@@ -1,0 +1,254 @@
+[
+  {
+    "region": "neck",
+    "motion": "turn",
+    "role": "observe",
+    "ordinal": 0,
+    "state": "mock"
+  },
+  {
+    "region": "neck",
+    "motion": "stretch",
+    "role": "example",
+    "ordinal": 1,
+    "state": "mock"
+  },
+  {
+    "region": "shoulder",
+    "motion": "raise",
+    "role": "observe",
+    "ordinal": 0,
+    "state": "mock"
+  },
+  {
+    "region": "shoulder",
+    "motion": "abduct",
+    "role": "observe",
+    "ordinal": 1,
+    "state": "mock"
+  },
+  {
+    "region": "shoulder",
+    "motion": "across",
+    "role": "example",
+    "ordinal": 1,
+    "state": "mock"
+  },
+  {
+    "region": "shoulder",
+    "motion": "lateral",
+    "role": "example",
+    "ordinal": 2,
+    "state": "mock"
+  },
+  {
+    "region": "upperarm",
+    "motion": "reach",
+    "role": "observe",
+    "ordinal": 0,
+    "state": "mock"
+  },
+  {
+    "region": "upperarm",
+    "motion": "curl",
+    "role": "example",
+    "ordinal": 1,
+    "state": "mock"
+  },
+  {
+    "region": "upperarm",
+    "motion": "raise",
+    "role": "example",
+    "ordinal": 2,
+    "state": "mock"
+  },
+  {
+    "region": "elbow",
+    "motion": "curl",
+    "role": "observe",
+    "ordinal": 0,
+    "state": "mock"
+  },
+  {
+    "region": "elbow",
+    "motion": "reach",
+    "role": "example",
+    "ordinal": 1,
+    "state": "mock"
+  },
+  {
+    "region": "forearm",
+    "motion": "wrist",
+    "role": "observe",
+    "ordinal": 0,
+    "state": "mock"
+  },
+  {
+    "region": "forearm",
+    "motion": "curl",
+    "role": "example",
+    "ordinal": 1,
+    "state": "mock"
+  },
+  {
+    "region": "wrist",
+    "motion": "wrist",
+    "role": "observe",
+    "ordinal": 0,
+    "state": "mock"
+  },
+  {
+    "region": "wrist",
+    "motion": "grip",
+    "role": "example",
+    "ordinal": 1,
+    "state": "mock"
+  },
+  {
+    "region": "hand",
+    "motion": "grip",
+    "role": "observe",
+    "ordinal": 0,
+    "state": "mock"
+  },
+  {
+    "region": "hand",
+    "motion": "wrist",
+    "role": "example",
+    "ordinal": 1,
+    "state": "mock"
+  },
+  {
+    "region": "upperback",
+    "motion": "twist",
+    "role": "observe",
+    "ordinal": 0,
+    "state": "mock"
+  },
+  {
+    "region": "upperback",
+    "motion": "open",
+    "role": "example",
+    "ordinal": 1,
+    "state": "mock"
+  },
+  {
+    "region": "upperback",
+    "motion": "sit",
+    "role": "example",
+    "ordinal": 2,
+    "state": "mock"
+  },
+  {
+    "region": "lumbar",
+    "motion": "rise",
+    "role": "observe",
+    "ordinal": 0,
+    "state": "mock"
+  },
+  {
+    "region": "lumbar",
+    "motion": "sit",
+    "role": "example",
+    "ordinal": 1,
+    "state": "mock"
+  },
+  {
+    "region": "lumbar",
+    "motion": "twist",
+    "role": "example",
+    "ordinal": 2,
+    "state": "mock"
+  },
+  {
+    "region": "hip",
+    "motion": "march",
+    "role": "observe",
+    "ordinal": 0,
+    "state": "mock"
+  },
+  {
+    "region": "hip",
+    "motion": "rise",
+    "role": "example",
+    "ordinal": 1,
+    "state": "mock"
+  },
+  {
+    "region": "thigh",
+    "motion": "leg",
+    "role": "observe",
+    "ordinal": 0,
+    "state": "mock"
+  },
+  {
+    "region": "thigh",
+    "motion": "march",
+    "role": "example",
+    "ordinal": 1,
+    "state": "mock"
+  },
+  {
+    "region": "thigh",
+    "motion": "rise",
+    "role": "example",
+    "ordinal": 2,
+    "state": "mock"
+  },
+  {
+    "region": "knee",
+    "motion": "rise",
+    "role": "observe",
+    "ordinal": 0,
+    "state": "mock"
+  },
+  {
+    "region": "knee",
+    "motion": "leg",
+    "role": "example",
+    "ordinal": 1,
+    "state": "mock"
+  },
+  {
+    "region": "shin",
+    "motion": "toe",
+    "role": "observe",
+    "ordinal": 0,
+    "state": "mock"
+  },
+  {
+    "region": "shin",
+    "motion": "leg",
+    "role": "example",
+    "ordinal": 1,
+    "state": "mock"
+  },
+  {
+    "region": "ankle",
+    "motion": "toe",
+    "role": "observe",
+    "ordinal": 0,
+    "state": "mock"
+  },
+  {
+    "region": "ankle",
+    "motion": "toe",
+    "role": "example",
+    "ordinal": 1,
+    "state": "mock"
+  },
+  {
+    "region": "foot",
+    "motion": "toe",
+    "role": "observe",
+    "ordinal": 0,
+    "state": "mock"
+  },
+  {
+    "region": "foot",
+    "motion": "toe",
+    "role": "example",
+    "ordinal": 1,
+    "state": "mock"
+  }
+]

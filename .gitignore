@@ -1,0 +1,17 @@
+.DS_Store
+.env
+.env.*
+.dev.vars*
+*.pem
+*.key
+*.p12
+.wrangler/
+node_modules/
+__pycache__/
+.package.*/
+/dist/
+/move-note*.zip
+/assets/anatomy.glb
+/data/*.sqlite*
+/data/*.tsv
+/research/*/catalog/

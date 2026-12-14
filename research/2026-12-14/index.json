@@ -1,0 +1,31 @@
+{
+  "queries": 12,
+  "returned_ids": 305,
+  "unique_search_ids": 294,
+  "previous_hits": 14,
+  "new_unique": 280,
+  "records": 280,
+  "book_documents": 2,
+  "with_abstract": 280,
+  "blocked": [
+    "41636290"
+  ],
+  "corrected": [
+    "19455478",
+    "19818846",
+    "20102734",
+    "26618066"
+  ],
+  "catalog": [
+    {
+      "file": "catalog/186363-40581593.json",
+      "records": 250
+    },
+    {
+      "file": "catalog/40617113-43146320.json",
+      "records": 30
+    }
+  ],
+  "previous_index": "../2026-12-13/index.json",
+  "total_with_previous": 2904
+}

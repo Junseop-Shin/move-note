@@ -1,0 +1,136 @@
+[
+  {
+    "region": "all",
+    "label": "전신 공통",
+    "search_terms": "(\"pain drawing\" OR \"body map\" OR \"digital manikin\")",
+    "phase": "common"
+  },
+  {
+    "region": "head",
+    "label": "머리",
+    "search_terms": "(\"headache\" OR \"jaw pain\" OR \"temporomandibular\")",
+    "phase": "record_only"
+  },
+  {
+    "region": "neck",
+    "label": "목",
+    "search_terms": "(\"neck pain\" OR \"cervical pain\")",
+    "phase": "A"
+  },
+  {
+    "region": "shoulder",
+    "label": "어깨",
+    "search_terms": "(\"shoulder pain\" OR \"rotator cuff\")",
+    "phase": "A",
+    "zones": {
+      "": "어깨 전체",
+      "front": "앞쪽",
+      "outer": "바깥쪽",
+      "back": "뒤쪽"
+    }
+  },
+  {
+    "region": "upperarm",
+    "label": "위팔",
+    "search_terms": "(\"upper arm pain\" OR \"biceps tendinopathy\")",
+    "phase": "B"
+  },
+  {
+    "region": "elbow",
+    "label": "팔꿈치",
+    "search_terms": "(\"elbow pain\" OR \"lateral epicondylalgia\")",
+    "phase": "B"
+  },
+  {
+    "region": "forearm",
+    "label": "아래팔",
+    "search_terms": "(\"forearm pain\" OR \"forearm strain\")",
+    "phase": "B"
+  },
+  {
+    "region": "wrist",
+    "label": "손목",
+    "search_terms": "(\"wrist pain\" OR \"carpal tunnel\")",
+    "phase": "B"
+  },
+  {
+    "region": "hand",
+    "label": "손",
+    "search_terms": "(\"hand pain\" OR \"hand osteoarthritis\" OR \"finger pain\")",
+    "phase": "B"
+  },
+  {
+    "region": "upperback",
+    "label": "등",
+    "search_terms": "(\"thoracic spine pain\" OR \"upper back pain\")",
+    "phase": "C"
+  },
+  {
+    "region": "chest",
+    "label": "가슴",
+    "search_terms": "(\"chest wall pain\" OR \"chest pain\")",
+    "phase": "record_only"
+  },
+  {
+    "region": "abdomen",
+    "label": "배",
+    "search_terms": "(\"abdominal pain\")",
+    "phase": "record_only"
+  },
+  {
+    "region": "groin",
+    "label": "사타구니",
+    "search_terms": "(\"groin pain\")",
+    "phase": "record_only"
+  },
+  {
+    "region": "lumbar",
+    "label": "허리",
+    "search_terms": "(\"low back pain\" OR \"lumbar pain\")",
+    "phase": "A"
+  },
+  {
+    "region": "hip",
+    "label": "골반·엉덩이",
+    "search_terms": "(\"hip pain\" OR \"hip osteoarthritis\" OR \"buttock pain\")",
+    "phase": "B"
+  },
+  {
+    "region": "thigh",
+    "label": "허벅지",
+    "search_terms": "(\"thigh pain\" OR \"hamstring injury\" OR \"quadriceps strain\")",
+    "phase": "C",
+    "zones": {
+      "front": "앞쪽",
+      "back": "뒤쪽"
+    }
+  },
+  {
+    "region": "knee",
+    "label": "무릎",
+    "search_terms": "(\"knee pain\" OR \"patellofemoral pain\" OR \"knee osteoarthritis\")",
+    "phase": "A"
+  },
+  {
+    "region": "shin",
+    "label": "종아리·정강이",
+    "search_terms": "(\"calf pain\" OR \"shin pain\" OR \"Achilles tendinopathy\")",
+    "phase": "C",
+    "zones": {
+      "front": "앞쪽(정강이)",
+      "back": "뒤쪽"
+    }
+  },
+  {
+    "region": "ankle",
+    "label": "발목",
+    "search_terms": "(\"ankle pain\" OR \"ankle sprain\" OR \"ankle instability\")",
+    "phase": "B"
+  },
+  {
+    "region": "foot",
+    "label": "발",
+    "search_terms": "(\"foot pain\" OR \"plantar heel pain\" OR \"plantar fasciitis\")",
+    "phase": "B"
+  }
+]
