@@ -1,0 +1,375 @@
+{
+  "checked_on": "2026-12-14",
+  "purpose": "editorial_only",
+  "clinical_approval": false,
+  "links": [
+    {
+      "region": "neck",
+      "motion": "turn",
+      "role": "observe",
+      "fit": "related",
+      "pmids": [
+        "32800971"
+      ],
+      "note": "좌우를 볼 때 본인이 느낀 제한은 기록 가능하다. 장비로 잰 각도와 혼동하지 않도록 질문한다."
+    },
+    {
+      "region": "neck",
+      "motion": "stretch",
+      "role": "example",
+      "fit": "program",
+      "pmids": [
+        "25780258"
+      ],
+      "note": "목·어깨를 함께 늘리는 4주 프로그램이다. 한쪽으로 기울이는 시연 하나의 효과는 분리되지 않았다."
+    },
+    {
+      "region": "shoulder",
+      "motion": "raise",
+      "role": "observe",
+      "fit": "related",
+      "pmids": [
+        "18514116",
+        "37755433"
+      ],
+      "note": "앞쪽으로 드는 범위를 그림에서 골랐다. 올릴 때와 내릴 때의 불편은 별도 항목이다."
+    },
+    {
+      "region": "shoulder",
+      "motion": "abduct",
+      "role": "observe",
+      "fit": "related",
+      "pmids": [
+        "37755433",
+        "35562030",
+        "28122541"
+      ],
+      "note": "사진에서 양쪽 벌림 범위 차이를 고르거나 원격 검사를 했다. 증상 시점으로 근육을 판정하는 질문은 검증되지 않았다."
+    },
+    {
+      "region": "shoulder",
+      "motion": "across",
+      "role": "example",
+      "fit": "mismatch",
+      "pmids": [
+        "32017660"
+      ],
+      "note": "원문 그림 4는 옆으로 누워 반대팔의 도움을 받는다. 현재 서 있는 시연은 보조가 생략돼 있다."
+    },
+    {
+      "region": "shoulder",
+      "motion": "lateral",
+      "role": "example",
+      "fit": "mismatch",
+      "pmids": [
+        "40692697",
+        "32824894"
+      ],
+      "note": "아령 동작 연구는 근육 두께를 측정했고, 근전도 연구는 앉은 자세에서 위팔 회전과 팔꿈치 굽힘을 구분했다. 시연의 자세를 기록하되 통증 완화나 적정 무게를 추정하지 않는다."
+    },
+    {
+      "region": "upperarm",
+      "motion": "reach",
+      "role": "observe",
+      "fit": "mismatch",
+      "pmids": [
+        "20848276"
+      ],
+      "note": "목·어깨 통증 집단이 반복해서 팔을 뻗었다. 한 번 뻗을 때 위팔이 불편한 시점을 묻는 현재 질문과 대상, 반복 수, 지표가 다르다."
+    },
+    {
+      "region": "upperarm",
+      "motion": "curl",
+      "role": "example",
+      "fit": "mismatch",
+      "pmids": [
+        "27457712"
+      ],
+      "note": "팔꿈치 굽힘을 그린 가동 범위 설문 연구다. 위팔 운동 효과를 비교하지 않았다."
+    },
+    {
+      "region": "upperarm",
+      "motion": "raise",
+      "role": "example",
+      "fit": "mismatch",
+      "pmids": [
+        "18514116",
+        "36978047"
+      ],
+      "note": "어깨 앞쪽 거상 평가와 위팔두갈래근에 관한 문헌을 위팔 통증 운동의 효과 근거로 연결하지 않는다."
+    },
+    {
+      "region": "elbow",
+      "motion": "curl",
+      "role": "observe",
+      "fit": "related",
+      "pmids": [
+        "27457712"
+      ],
+      "note": "팔꿈치 굽힘과 폄은 도식에도 구분돼 있다. 설문으로 고르는 가동 범위와 증상 시점은 다르다."
+    },
+    {
+      "region": "elbow",
+      "motion": "reach",
+      "role": "example",
+      "fit": "gap",
+      "pmids": [],
+      "note": "팔꿈치 통증과 팔 뻗기를 함께 검색해 반환된 13건 중 서서 앞으로 뻗는 단독 운동을 평가한 연구를 찾지 못했다."
+    },
+    {
+      "region": "forearm",
+      "motion": "wrist",
+      "role": "observe",
+      "fit": "related",
+      "pmids": [
+        "27457712"
+      ],
+      "note": "아래팔의 엎침·뒤침과 손목 굽힘·폄을 별도 항목으로 나눌 수 있다. 현재 손목의 양방향 시연에 회전은 포함되지 않는다."
+    },
+    {
+      "region": "forearm",
+      "motion": "curl",
+      "role": "example",
+      "fit": "mismatch",
+      "pmids": [
+        "21496112"
+      ],
+      "note": "연구한 운동은 손목 폄근의 편심 부하다. 팔꿈치를 굽혔다 펴는 시연과 구별한다."
+    },
+    {
+      "region": "wrist",
+      "motion": "wrist",
+      "role": "observe",
+      "fit": "related",
+      "pmids": [
+        "27457712"
+      ],
+      "note": "연구에서 손목 굽힘·폄과 좌우 편위를 구분했다. 화면의 ‘한쪽’과 ‘반대쪽’은 방향 설명을 보완할 여지가 있다."
+    },
+    {
+      "region": "wrist",
+      "motion": "grip",
+      "role": "example",
+      "fit": "mismatch",
+      "pmids": [
+        "33855879"
+      ],
+      "note": "부목과 병행한 신경·힘줄 활주 운동을 손가락 쥐기로 대체할 근거가 없다."
+    },
+    {
+      "region": "hand",
+      "motion": "grip",
+      "role": "observe",
+      "fit": "related",
+      "pmids": [
+        "38278698"
+      ],
+      "note": "여러 손가락의 굽힘을 검사자가 측정한 연구다. 손을 쥐었다 펼 때의 체감은 직접 측정값과 구분한다."
+    },
+    {
+      "region": "hand",
+      "motion": "wrist",
+      "role": "example",
+      "fit": "program",
+      "pmids": [
+        "28141914",
+        "30401613",
+        "24667900"
+      ],
+      "note": "손 골관절염 대상의 운동 묶음, 병행 치료, 전화 지도가 있었다. 손목 한 동작의 효과를 추론하지 않는다."
+    },
+    {
+      "region": "upperback",
+      "motion": "twist",
+      "role": "observe",
+      "fit": "related",
+      "pmids": [
+        "22488230"
+      ],
+      "note": "앉은 회전 검사의 자세와 도구를 통제했다. 허리나 골반이 함께 돈 정도를 이 시연으로 알 수 없다."
+    },
+    {
+      "region": "upperback",
+      "motion": "open",
+      "role": "example",
+      "fit": "gap",
+      "pmids": [],
+      "note": "밴드를 사용해 날개뼈를 모으는 복합 운동과 서서 양팔을 벌리는 동작은 구별한다. 검토한 자료에서는 현재 동작을 직접 다루지 않았다."
+    },
+    {
+      "region": "upperback",
+      "motion": "sit",
+      "role": "example",
+      "fit": "mismatch",
+      "pmids": [
+        "35257630"
+      ],
+      "note": "앉은 자세에서 등 굽힘·폄을 측정했으나 운동을 시킨 뒤의 효과는 평가하지 않았다. 시연에서 두 방향을 구분하는 데만 참고한다."
+    },
+    {
+      "region": "lumbar",
+      "motion": "rise",
+      "role": "observe",
+      "fit": "related",
+      "pmids": [
+        "36376556",
+        "29128293"
+      ],
+      "note": "다섯 번 일어서는 수행검사와 표식을 부착한 움직임 연구다. 한 번의 동작 중 불편했던 시점을 떠올리는 질문과 구분한다."
+    },
+    {
+      "region": "lumbar",
+      "motion": "sit",
+      "role": "example",
+      "fit": "mismatch",
+      "pmids": [
+        "33894470"
+      ],
+      "note": "앉아서 반복해 뻗는 움직임을 광학 장비로 분석했다. 등 굽힘·폄 운동의 효과 연구가 아니다."
+    },
+    {
+      "region": "lumbar",
+      "motion": "twist",
+      "role": "example",
+      "fit": "mismatch",
+      "pmids": [
+        "22488230"
+      ],
+      "note": "건강한 사람의 흉추 회전 측정 연구다. 허리 통증에 몸통 회전을 추천할 근거가 되지 않는다."
+    },
+    {
+      "region": "hip",
+      "motion": "march",
+      "role": "observe",
+      "fit": "related",
+      "pmids": [
+        "23989748"
+      ],
+      "note": "앉아서 한쪽 무릎을 들 때 고관절·골반·허리의 움직임을 함께 계측했다. 옆모습에서 세 부위가 보이게 한다. 사용자의 느낌으로 특정 구조를 판정할 근거는 없다."
+    },
+    {
+      "region": "hip",
+      "motion": "rise",
+      "role": "example",
+      "fit": "mismatch",
+      "pmids": [
+        "40330808"
+      ],
+      "note": "고관절 또는 무릎 골관절염 환자가 일어선 횟수를 기록했다. 일어서기 자체의 운동 효과를 비교하지 않았다."
+    },
+    {
+      "region": "thigh",
+      "motion": "leg",
+      "role": "observe",
+      "fit": "mismatch",
+      "pmids": [
+        "17850669"
+      ],
+      "note": "같은 자세의 무릎 폄 과제에서 물리치료사가 본 항목은 허리의 움직임 조절이다. 허벅지 앞뒤의 원인을 구별하지 못한다."
+    },
+    {
+      "region": "thigh",
+      "motion": "march",
+      "role": "example",
+      "fit": "mismatch",
+      "pmids": [
+        "35303927"
+      ],
+      "note": "축구 선수의 허벅지 앞쪽 외상 평가에서 고관절 굽힘을 언급한다. 앞·뒤 허벅지 불편에 무릎 들기를 권할 근거로 사용할 수 없다."
+    },
+    {
+      "region": "thigh",
+      "motion": "rise",
+      "role": "example",
+      "fit": "mismatch",
+      "pmids": [
+        "35338036",
+        "21825112"
+      ],
+      "note": "운동선수의 손상 후 재활 시기와 손상 예방 연구다. 일반인의 일어서기 운동에 결과를 옮기지 않는다."
+    },
+    {
+      "region": "knee",
+      "motion": "rise",
+      "role": "observe",
+      "fit": "related",
+      "pmids": [
+        "40330808",
+        "35592902",
+        "29128879"
+      ],
+      "note": "30초 횟수는 연습과 측정 방식의 영향을 받았다. 처음 일어나거나 다시 앉을 때의 느낌으로 수행 점수를 매기지 않는다."
+    },
+    {
+      "region": "knee",
+      "motion": "leg",
+      "role": "example",
+      "fit": "program",
+      "pmids": [
+        "40462206"
+      ],
+      "note": "무릎 폄을 포함하는 강화 프로그램의 결과다. 시연의 부하와 반복 횟수는 정해져 있지 않다."
+    },
+    {
+      "region": "shin",
+      "motion": "toe",
+      "role": "observe",
+      "fit": "related",
+      "pmids": [
+        "40747726"
+      ],
+      "note": "발등 굽힘 그림을 비교할 때 무릎 자세를 구분했다. 정강이와 종아리의 통증 원인을 비교하지 않았다."
+    },
+    {
+      "region": "shin",
+      "motion": "leg",
+      "role": "example",
+      "fit": "gap",
+      "pmids": [],
+      "note": "조사한 정강이 연구에서 무릎 폄은 평가 항목이었다. 이 동작을 반복해 종아리·정강이 통증이 변하는지를 보여 주는 근거가 비어 있다."
+    },
+    {
+      "region": "ankle",
+      "motion": "toe",
+      "role": "observe",
+      "fit": "related",
+      "pmids": [
+        "40747726"
+      ],
+      "note": "발등 굽힘과 발바닥 굽힘을 구분할 수 있다. 무릎 각도와 실제 가동 범위를 추정하지 않는다."
+    },
+    {
+      "region": "ankle",
+      "motion": "toe",
+      "role": "example",
+      "fit": "mismatch",
+      "pmids": [
+        "19589822",
+        "23914912"
+      ],
+      "note": "염좌 후 균형판 훈련이나 표준 관리에 포함한 스트레칭은 앉아서 발끝을 드는 동작과 다르다."
+    },
+    {
+      "region": "foot",
+      "motion": "toe",
+      "role": "observe",
+      "fit": "mismatch",
+      "pmids": [
+        "31731071",
+        "33771432"
+      ],
+      "note": "뒤꿈치 통증 연구는 관절 범위를 평가했고, 일부는 검사자가 힘을 줘서 움직였다. 자신의 발끝을 올리거나 내릴 때의 느낌을 각도나 질병으로 해석하지 않는다."
+    },
+    {
+      "region": "foot",
+      "motion": "toe",
+      "role": "example",
+      "fit": "mismatch",
+      "pmids": [
+        "25145882",
+        "33218515"
+      ],
+      "note": "연구한 뒤꿈치 들기와 현재 발끝 들기는 동작 방향이 다르다. 족저근막 스트레칭도 별도 동작이다."
+    }
+  ]
+}

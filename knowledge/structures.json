@@ -1,0 +1,248 @@
+[
+  {
+    "region": "head",
+    "fma": "FMA52734",
+    "mesh_id": "BP8209",
+    "structure_en": "frontal bone"
+  },
+  {
+    "region": "head",
+    "fma": "FMA52735",
+    "mesh_id": "BP9177",
+    "structure_en": "occipital bone"
+  },
+  {
+    "region": "neck",
+    "fma": "FMA9915",
+    "mesh_id": "BP7846",
+    "structure_en": "cervical vertebra"
+  },
+  {
+    "region": "neck",
+    "fma": "FMA13407",
+    "mesh_id": "BP4908",
+    "structure_en": "sternocleidomastoid"
+  },
+  {
+    "region": "shoulder",
+    "fma": "FMA13394",
+    "mesh_id": "BP9102",
+    "structure_en": "scapula"
+  },
+  {
+    "region": "shoulder",
+    "fma": "FMA34678",
+    "mesh_id": "BP9076",
+    "structure_en": "acromial part of deltoid"
+  },
+  {
+    "region": "shoulder",
+    "fma": "FMA34677",
+    "mesh_id": "BP8260",
+    "structure_en": "clavicular part of deltoid"
+  },
+  {
+    "region": "shoulder",
+    "fma": "FMA34679",
+    "mesh_id": "BP8152",
+    "structure_en": "spinal part of deltoid"
+  },
+  {
+    "region": "shoulder",
+    "fma": "FMA9629",
+    "mesh_id": "BP8377",
+    "structure_en": "supraspinatus"
+  },
+  {
+    "region": "shoulder",
+    "fma": "FMA32555",
+    "mesh_id": "BP8226",
+    "structure_en": "ascending part of trapezius"
+  },
+  {
+    "region": "shoulder",
+    "fma": "FMA32556",
+    "mesh_id": "BP8253",
+    "structure_en": "transverse part of trapezius"
+  },
+  {
+    "region": "shoulder",
+    "fma": "FMA32557",
+    "mesh_id": "BP8268",
+    "structure_en": "descending part of trapezius"
+  },
+  {
+    "region": "shoulder",
+    "fma": "FMA13397",
+    "mesh_id": "BP8761",
+    "structure_en": "serratus anterior"
+  },
+  {
+    "region": "upperarm",
+    "fma": "FMA13303",
+    "mesh_id": "BP9192",
+    "structure_en": "humerus"
+  },
+  {
+    "region": "upperarm",
+    "fma": "FMA37683",
+    "mesh_id": "BP8817",
+    "structure_en": "long head of biceps brachii"
+  },
+  {
+    "region": "elbow",
+    "fma": "FMA23466",
+    "mesh_id": "BP8234",
+    "structure_en": "ulna"
+  },
+  {
+    "region": "elbow",
+    "fma": "FMA37692",
+    "mesh_id": "BP8345",
+    "structure_en": "long head of triceps brachii"
+  },
+  {
+    "region": "forearm",
+    "fma": "FMA23463",
+    "mesh_id": "BP8465",
+    "structure_en": "radius"
+  },
+  {
+    "region": "forearm",
+    "fma": "FMA38485",
+    "mesh_id": "BP8245",
+    "structure_en": "brachioradialis"
+  },
+  {
+    "region": "wrist",
+    "fma": "FMA23889",
+    "mesh_id": "BP7883",
+    "structure_en": "carpal bone"
+  },
+  {
+    "region": "wrist",
+    "fma": "FMA38459",
+    "mesh_id": "BP8941",
+    "structure_en": "flexor carpi radialis"
+  },
+  {
+    "region": "hand",
+    "fma": "FMA9612",
+    "mesh_id": "BP8002",
+    "structure_en": "metacarpal bone"
+  },
+  {
+    "region": "upperback",
+    "fma": "FMA9139",
+    "mesh_id": "BP8044",
+    "structure_en": "thoracic vertebra"
+  },
+  {
+    "region": "upperback",
+    "fma": "FMA32556",
+    "mesh_id": "BP8253",
+    "structure_en": "transverse part of trapezius"
+  },
+  {
+    "region": "chest",
+    "fma": "FMA7487",
+    "mesh_id": "BP8989",
+    "structure_en": "body of sternum"
+  },
+  {
+    "region": "abdomen",
+    "fma": "FMA20278",
+    "mesh_id": "BP8156",
+    "structure_en": "muscle of anterior abdominal wall"
+  },
+  {
+    "region": "lumbar",
+    "fma": "FMA9921",
+    "mesh_id": "BP8134",
+    "structure_en": "lumbar vertebra"
+  },
+  {
+    "region": "lumbar",
+    "fma": "FMA22702",
+    "mesh_id": "BP8938",
+    "structure_en": "iliocostalis lumborum"
+  },
+  {
+    "region": "hip",
+    "fma": "FMA16202",
+    "mesh_id": "BP9174",
+    "structure_en": "sacrum"
+  },
+  {
+    "region": "hip",
+    "fma": "FMA22314",
+    "mesh_id": "BP8402",
+    "structure_en": "gluteus maximus"
+  },
+  {
+    "region": "hip",
+    "fma": "FMA22315",
+    "mesh_id": "BP9214",
+    "structure_en": "gluteus medius"
+  },
+  {
+    "region": "thigh",
+    "fma": "FMA9611",
+    "mesh_id": "BP8921",
+    "structure_en": "femur"
+  },
+  {
+    "region": "thigh",
+    "fma": "FMA22430",
+    "mesh_id": "BP8095",
+    "structure_en": "rectus femoris"
+  },
+  {
+    "region": "knee",
+    "fma": "FMA24485",
+    "mesh_id": "BP8379",
+    "structure_en": "patella"
+  },
+  {
+    "region": "knee",
+    "fma": "FMA24476",
+    "mesh_id": "BP8032",
+    "structure_en": "tibia"
+  },
+  {
+    "region": "shin",
+    "fma": "FMA24476",
+    "mesh_id": "BP8032",
+    "structure_en": "tibia"
+  },
+  {
+    "region": "shin",
+    "fma": "FMA22532",
+    "mesh_id": "BP8721",
+    "structure_en": "tibialis anterior"
+  },
+  {
+    "region": "shin",
+    "fma": "FMA45956",
+    "mesh_id": "BP9218",
+    "structure_en": "medial head of gastrocnemius"
+  },
+  {
+    "region": "ankle",
+    "fma": "FMA9708",
+    "mesh_id": "BP8034",
+    "structure_en": "talus"
+  },
+  {
+    "region": "ankle",
+    "fma": "FMA24479",
+    "mesh_id": "BP8010",
+    "structure_en": "fibula"
+  },
+  {
+    "region": "foot",
+    "fma": "FMA24496",
+    "mesh_id": "BP8534",
+    "structure_en": "calcaneus"
+  }
+]
