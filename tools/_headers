@@ -4,5 +4,14 @@
   X-Frame-Options: DENY
   Permissions-Policy: geolocation=(), camera=(), microphone=()
 
+/
+  Cache-Control: public, no-transform, max-age=0, must-revalidate
+
+/anatomy
+  Cache-Control: public, no-transform, max-age=0, must-revalidate
+
+/404
+  Cache-Control: public, no-transform, max-age=0, must-revalidate
+
 /offline.js
   Cache-Control: no-cache

@@ -1,6 +1,6 @@
 # 무브노트
 
-[무브노트 열기](https://xyle-move.pages.dev/) · [로컬 실행 파일](share.html) · [전신 해부 보기](anatomy.html) · [기획서](PLAN.md) · [자료와 출처](SOURCES.md)
+[무브노트 열기](https://move.xyle.co.kr/) · [로컬 실행 파일](share.html) · [전신 해부 보기](anatomy.html) · [기획서](PLAN.md) · [자료와 출처](SOURCES.md)
 
 성인이 평소 불편한 위치와 동작을 기록하고 운동 전후의 느낌을 공유할 수 있는 무료 정적 웹 앱이다. 가입하거나 사용 기록을 운영자에게 보내지 않는다.
 
@@ -19,7 +19,7 @@
 
 ## 정적 배포와 오프라인
 
-Cloudflare Pages의 `xyle-move` 프로젝트에는 `dist/`만 직접 업로드한다. 이 빌드는 홈 주소 `/`와 전신 해부 주소 `/anatomy`를 오프라인 목록에도 사용한다. 저장소에 푸시해도 자동으로 배포되지 않는다. 기존 자일 홈페이지와 배포 대상이 다르다.
+[무브노트](https://move.xyle.co.kr/)는 Cloudflare Pages의 `xyle-move` 프로젝트에서 제공한다. 배포할 때는 `dist/`만 직접 업로드한다. 이 빌드는 홈 주소 `/`와 전신 해부 주소 `/anatomy`를 오프라인 목록에도 사용한다. 저장소에 푸시해도 자동으로 배포되지 않는다. 기존 자일 홈페이지와 배포 대상이 다르다.
 
 ```sh
 sh tools/package-preview.sh --pages
