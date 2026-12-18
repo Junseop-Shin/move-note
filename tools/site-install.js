@@ -9,8 +9,9 @@ if(location.protocol==='https:'||location.protocol==='http:'){
   document.querySelector('.info-links').append(entry)
   entry.onclick=()=>{
     viewer?.pause()
+    wristModel?.pause()
     const advice=document.getElementById('advice')
-    advice.innerHTML='<h2 id="info-title">홈 화면에서 열기</h2><p>휴대폰 브라우저의 공유 또는 메뉴에서 ‘홈 화면에 추가’나 ‘앱 설치’를 선택하세요. 기기와 브라우저에 따라 메뉴가 다를 수 있어요.</p><h2>인터넷 없이 사용하기</h2><p>전신 해부 보기까지 포함해 약 52MB의 앱 파일을 이 브라우저에 저장해요. 답변이나 메모는 포함되지 않습니다. 브라우저가 저장 공간을 비우면 다시 준비해야 할 수 있어요.</p>'
+    advice.innerHTML='<h2 id="info-title">홈 화면에서 열기</h2><p>휴대폰 브라우저의 공유 또는 메뉴에서 ‘홈 화면에 추가’나 ‘앱 설치’를 선택하세요. 기기와 브라우저에 따라 메뉴가 다를 수 있어요.</p><h2>인터넷 없이 사용하기</h2><p>전신 해부 보기까지 포함해 약 68MB의 앱 파일을 이 브라우저에 저장해요. 답변이나 메모는 포함되지 않습니다. 브라우저가 저장 공간을 비우면 다시 준비해야 할 수 있어요.</p>'
     const b=document.createElement('button')
     b.className='choice'
     b.textContent='오프라인 사용 준비'

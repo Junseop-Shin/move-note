@@ -1,0 +1,85 @@
+{
+  "sources": {
+    "urgentChest": ["NHS · 가슴 압박감과 호흡곤란", "https://www.nhs.uk/symptoms/shortness-of-breath/"],
+    "contact": ["RJAH 정형외과병원 · 테니스 엘보에서의 아래팔 마사지", "https://www.rjah.nhs.uk/our-services/therapy/supported-self-care/tennis-elbow/"],
+    "weighted": ["Royal Berkshire 병원 · 손목 강화 운동", "https://royalberkshire.nhs.uk/media/2nlmnkdu/wrist-strengthening-exercises_mar23.pdf"],
+    "chestOpen": ["NHS · 앉아서 가슴 열기", "https://www.nhs.uk/live-well/exercise/sitting-exercises/"],
+    "external": ["케임브리지대병원 · 어깨 능동 운동", "https://www.cuh.nhs.uk/patient-information/shoulder-range-of-movement-exercises-active/"],
+    "bar": ["Barbell Medicine · 그립과 바 위치에 따른 자세 비교", "https://www.barbellmedicine.com/blog/how-to-bench-press/"],
+    "benchGrip": ["벤치프레스 그립 너비와 팔꿈치·어깨의 회전력", "https://pubmed.ncbi.nlm.nih.gov/33555823/"],
+    "bench": ["벤치프레스 자세와 어깨 관절 부하", "https://pubmed.ncbi.nlm.nih.gov/38974522/"],
+    "angle": ["벤치 각도와 가슴 근육 활동", "https://pubmed.ncbi.nlm.nih.gov/25799093/"]
+  },
+  "groups": {
+    "contact": {"name":"팔 이완","items":["forearm","upperarm"],"sources":["contact","nerve","palpation"],"links":["manual_contact"]},
+    "stretch": {"name":"양손 스트레칭","items":["09","10"],"sources":["stretch","assisted"]},
+    "move": {"name":"가동성","items":["06","05","03","07","08"],"sources":["motion","action"],"links":["forearm_rotation","gripping"]},
+    "brace": {"name":"손목 고정 · 저항","items":["11"],"sources":["strength"],"links":["grip_training"]},
+    "weight": {"name":"덤벨 강화","items":["12","13","14","15","16"],"sources":["weighted"],"links":["elbow_position"]},
+    "chain": {"name":"어깨·가슴","items":["outward","open","across","reach"],"sources":["external","chestOpen"],"links":["rotation_shoulder","desk_support","scapular_training"],"studies":["26749459","35141685","35093733","28943236"]},
+    "press": {"name":"벤치프레스","items":["bench"],"sources":["bar","bench","benchGrip","angle"],"links":["bench_press"],"studies":["28943236"]}
+  },
+  "maps": {
+    "upperarm":["biceps"],
+    "outward":["infraspinatus","teres_minor"],
+    "open":["pectoralis_major"],
+    "across":["pectoralis_major","deltoid"],
+    "reach":["serratus","pectoralis_minor"],
+    "bench_chest":["pectoralis_major"],
+    "bench_shoulder":["deltoid"],
+    "bench_upperarm":["triceps"]
+  },
+  "body": {
+    "reach": {
+      "name":"팔 뻗기와 날개뼈","region":"shoulder",
+      "steps":["물건을 잡지 않고 팔만 앞으로 뻗어요. 손목을 고정해도 어깨와 날개뼈가 움직여 손이 앞으로 나가요.","앞톱니근(전거근)과 작은가슴근은 날개뼈를 앞으로 움직이는 데 참여해요. 아래 그림은 이 근육들의 위치예요. 모델은 날개뼈 자체의 움직임을 재현하지 않아요."],
+      "limit":"날개뼈 운동을 추가한 연구는 주로 손목 골절이나 팔꿈치 질환을 다뤘어요. 일반적인 손목 불편감에 같은 효과를 기대할 근거는 부족해요."
+    },
+    "forearm": {
+      "name":"아래팔 짚기와 손목 굽히기","region":"forearm",
+      "steps":["반대 손을 팔꿈치와 손목 사이의 살집 있는 부분에 가볍게 얹어요. 손목이 조금 굽혀질 때 아래팔 뒤쪽이 길어지는 모습을 보세요.","아래팔을 받치는 것과 세게 누르는 것은 달라요. 팔꿈치 안쪽, 뼈, 아픈 힘줄을 누르거나 문지르지 마세요."],
+      "limit":"부드러운 마사지는 일부 바깥쪽 팔꿈치 통증 자료에 나와요. 손목 통증을 푸는 지압점이나 압력은 확인되지 않았어요."
+    },
+    "upperarm": {
+      "name":"위팔에 손 얹기","region":"upperarm",
+      "steps":["어깨와 팔꿈치 사이가 위팔(상박)이에요. 반대 손이 위팔 앞쪽에 닿았다가 떨어지는 위치를 확인하세요.","손목을 움직이는 주요 근육의 두툼한 부분은 주로 팔꿈치 아래에 있어요. 위팔과 아래팔을 구분해서 어느 쪽이 편했는지 떠올려 보세요."],
+      "limit":"위팔을 누르면 손목이 좋아진다는 근거는 부족해요. 이 그림은 위치 비교용이에요. 압박하거나 저린 느낌을 재현하지 마세요."
+    },
+    "outward": {
+      "name":"어깨 바깥돌림","region":"shoulder",
+      "steps":["팔꿈치를 몸통 가까이에 둔 채 아래팔이 바깥으로 벌어져요. 손목은 곧게 유지돼요.","어깨 뒤의 가시아래근과 작은원근이 위팔을 돌리는 데 참여해요. 손바닥만 뒤집는 아래팔 돌림과 비교해 보세요."],
+      "limit":"가시아래근 연구 중에는 엎드려 운동한 조건도 있어요. 앉은 시연의 근활성 크기나 손목 통증의 원인을 뜻하지 않아요."
+    },
+    "open": {
+      "name":"가슴 열기","region":"chest",
+      "steps":["어깨가 귀 쪽으로 올라가지 않게 두고 양팔이 옆으로 열리는 모습을 보세요. 손에 힘을 주거나 손목을 뒤로 젖히지 않아요.","위팔을 앞으로 모으는 큰가슴근(대흉근)의 반대 방향이에요. 가슴 앞쪽이 열릴 때 허리가 대신 꺾이는지도 살펴보세요."],
+      "limit":"팔 높이에 따라 큰가슴근 각 부분의 참여가 달라져요. 가슴이 뻣뻣해서 손목이 아프다는 뜻은 아니에요."
+    },
+    "across": {
+      "name":"팔을 가슴 앞으로","region":"shoulder",
+      "steps":["편 손을 반대편으로 가져오면 위팔이 가슴 앞으로 모여요. 반대 손으로 팔꿈치를 잡아당기지 않아요.","큰가슴근과 앞쪽 어깨세모근이 참여해요. 손목을 가만히 둔 채 손의 위치를 바꾸는 어깨 움직임이에요."],
+      "limit":"위팔 회전과 가슴 앞으로 모으는 힘을 비교한 자료예요. 어깨 운동이 손목을 치료한다는 근거는 아니에요."
+    },
+    "bench": {
+      "name":"벤치프레스 · 손목에서 가슴까지","region":"wrist",
+      "steps":["바와 손목, 아래팔의 선을 보세요. 손목이 과하게 뒤로 접히지 않고 아래팔 위에서 바를 받치는 모습이에요.","내릴 때 팔꿈치가 굽고 위팔이 벌어져요. 밀 때는 위팔이 가슴 앞으로 모이고 팔꿈치가 펴져요."],
+      "limit":"손목이 불편한 동안 바를 들어 시험하지 마세요. 그립과 어깨뼈 자세에 따른 어깨 부하 연구이며, 손목 보호대나 벤치프레스의 치료 효과는 확인하지 않았어요."
+    }
+  },
+  "regions": {
+    "wrist":["손목","아래팔의 굽힘근과 폄근이 함께 손목 각도를 지탱해요. 바를 움직이는 동안 손목만 따로 꺾이지 않는지 보세요."],
+    "upperarm":["위팔","위팔 뒤쪽의 위팔세갈래근이 팔꿈치를 펴는 데 참여해요."],
+    "shoulder":["어깨","앞쪽 어깨세모근이 위팔을 앞으로 모을 때 참여해요. 손의 간격은 어깨가 받는 힘에도 영향을 줘요."],
+    "chest":["가슴","큰가슴근이 위팔을 가슴 앞으로 모아요. 벤치 기울기에 따라 부위별 근육 활동이 달라질 수 있어요."],
+    "forearm":["아래팔","손목과 팔꿈치 사이에서 손이 닿는 위치를 보세요."]
+  },
+  "routes": {
+    "grasp":["brace","contact","가방을 쥐면 손가락을 굽히는 동안 손목폄근도 버텨요. 팔 전체로 무게를 받는 자세와 비교해 보세요."],
+    "twist":["chain","move","손잡이를 돌릴 때 아래팔 회전을 제한한 실험에서는 어깨 움직임도 달라졌어요. 손바닥이 도는지, 위팔까지 돌아가는지 비교해 보세요."],
+    "load":["press","chain","손을 짚을 때와 바를 밀 때 모두 손을 거쳐 힘이 전달돼요. 두 상황에서 손목 각도와 어깨 움직임은 달라요."],
+    "thumb":["chain","contact","한 손으로 휴대폰을 들면 엄지를 움직이는 동안 어깨도 팔의 위치를 지탱해요. 휴대폰을 받쳤을 때를 떠올려 보세요."],
+    "desk":["contact","chain","책상에서 아래팔을 받치면 어깨 근육이 덜 일할 수 있어요. 손목 한 점을 누르는 것과 팔 전체를 받치는 차이를 살펴보세요."],
+    "stiff":["stretch","move","당김이 손목 각도에 따라 달라지는지, 손가락이나 팔꿈치 자세와 함께 달라지는지 비교해 보세요."],
+    "training":["press","weight","밀 때는 손목 각도를 지탱하고 손목 컬에서는 각도가 바뀌어요. 팔꿈치와 어깨, 가슴이 언제 움직이는지 비교해 보세요."]
+  }
+}

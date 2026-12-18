@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; connect-src 'none'; img-src 'self' data:; base-uri 'none'; form-action 'none'">
+<title>손목 동작 비교실 · 무브노트</title>
+<link rel="stylesheet" href="lab.css">
+<script defer src="../../assets/three.min.js"></script>
+<script defer src="../../mesh-loader.js"></script>
+<script defer src="../../studio.js"></script>
+<script defer src="../../assets/wrist-guide.js"></script>
+<script defer id="packet" src="../../assets/wrist-1.js"></script>
+<script defer src="pilot-data.js"></script>
+<script defer src="../../motion-pair.js"></script>
+<script defer src="../../motion-poses.js"></script>
+<script defer src="lab.js"></script>
+</head>
+<body>
+<header><div>
+  <strong><svg viewBox="0 0 38 24" width="34" aria-hidden="true"><path d="M2 20 11 4l8 16L27 4l9 16" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round" stroke-width="3"/></svg> MOVE NOTE</strong>
+  <span>손목 동작 비교실</span><small>연구용 · 미배포</small>
+</div></header>
+<main>
+  <nav aria-label="시범 목록">
+    <div class="navtitle">원본 시범 <span id="total"></span></div>
+    <div id="items"></div>
+  </nav>
+  <article>
+    <div class="title"><div><div id="method"></div><h1 id="name"></h1></div>
+      <a id="source" target="_blank" rel="noopener noreferrer">출처 열기 ↗</a></div>
+    <div class="stage">
+      <section class="left">
+        <div class="cap">원본 <button id="zoom" hidden>손 확대</button><span id="stamp"></span></div>
+        <div class="viewport" id="raw">
+          <img id="frame" alt="선택한 영상의 시범 장면">
+          <svg id="overlay" aria-hidden="true"></svg>
+          <span class="empty" hidden id="absent">로컬 프레임이 없습니다. 출처에서 원본을 확인하세요.</span>
+        </div>
+        <div class="legend"><span id="pose"></span><button id="points" aria-pressed="true">추적점</button></div>
+      </section>
+      <section class="right">
+        <div class="cap">무브 3D <span id="mode"></span></div>
+        <div class="viewport" id="model">
+          <canvas id="scene" aria-label="3D 아래팔과 손"></canvas>
+          <span class="empty" id="notice">모델 준비 중</span>
+        </div>
+        <div class="legend"><span id="motion"></span><button id="turn">시점 전환</button></div>
+      </section>
+    </div>
+    <div class="controls">
+      <div class="line"><button id="play">재생</button>
+        <button id="back" aria-label="이전 프레임">‹</button>
+        <button id="next" aria-label="다음 프레임">›</button>
+        <output id="counter" for="seek"></output>
+        <button id="speed" aria-label="재생 속도">1×</button>
+        <button id="peak">전환점</button>
+      </div>
+      <div id="track">
+        <svg viewBox="0 0 1000 52" preserveAspectRatio="none" aria-hidden="true">
+          <rect id="band" height="52"></rect>
+          <path id="wave"></path>
+          <g id="reference"></g>
+        </svg>
+        <input type="range" value="0" min="0" step="1" id="seek" aria-label="원본과 3D 동시 탐색">
+      </div>
+      <div id="axis"><span id="start"></span><span id="explain"></span><span id="end"></span></div>
+    </div>
+    <div id="layers"></div>
+    <div class="info">
+      <section><h2 id="detail"></h2><p id="note"></p></section>
+      <section id="quality"><h2>구간 검증</h2><p id="result"></p></section>
+    </div>
+    <details id="summary"><summary>전체 검증 결과 · 13개 영상</summary>
+      <p>후보 16건 중 2건은 재생 주소가 없었고 1건은 중복이었습니다. 고유 영상 13개에서 한 구간씩 골라 맨손 5개, 덤벨 5개, 양손 3개를 3D로 표현했습니다.</p>
+      <p>양손 시범에서 두 손을 동시에 검출한 장면은 손등 맞대기 5/17장, 손목 펴기 0/20장, 저항 주기 16/17장입니다. 두 손의 간격이나 손끝의 움직임으로 시점을 맞추고, 손가락이 가려진 부분은 직접 구성했습니다.</p>
+      <p>선택한 구간의 지정 영역에서 손목 하나가 검출된 비율은 맨손 79/81장, 덤벨 49/106장이었습니다. 덤벨을 쥐면 손이 가려져 기구의 높이를 추적했습니다.</p>
+      <h2>화면에 표시된 덤벨 높이의 평균 오차</h2>
+      <p>원본과 3D에서 가장 낮은 지점을 0, 높은 지점을 1로 맞춰 42개 시점을 비교했습니다. 덤벨이 그리는 원호를 반영하자 평균 오차가 3.77%에서 1.91%로 줄었습니다. 무릎에 지지한 폄에서는 오차가 조금 늘었습니다.</p>
+      <table>
+        <thead><tr><th>시범</th><th>각도 비례</th><th>원호 반영</th></tr></thead>
+        <tbody>
+          <tr><td>굽힘 · 무릎</td><td>4.73%</td><td>0.54%</td></tr>
+          <tr><td>폄 · 무릎</td><td>1.44%</td><td>1.75%</td></tr>
+          <tr><td>굽힘 · 탁자</td><td>2.53%</td><td>1.48%</td></tr>
+          <tr><td>굽힘 · 허벅지</td><td>7.03%</td><td>3.39%</td></tr>
+          <tr><td>폄 · 허벅지</td><td>2.73%</td><td>2.34%</td></tr>
+        </tbody>
+      </table>
+      <p>위의 표는 같은 영상에서 덤벨 높이의 상대적 변화를 비교한 결과입니다. 실제 관절 각도와 힘의 정확도는 알 수 없습니다. 각 시범의 ‘구간 검증’은 3D 변환 전의 추적 오차를 보여 줍니다.</p>
+    </details>
+    <details><summary>분석 방법과 해석 범위</summary>
+      <p>한 영상에서 카메라가 바뀌지 않는 구간을 직접 골랐습니다. 원본을 초당 5장씩 표시하고 그 사이의 3D 자세를 이어 재생합니다. 그래프는 이 구간에서 움직임이 진행된 상대적 크기를 나타냅니다. 음영은 눈으로 확인한 전환 구간이며, 양손 시범에서는 두 손이 닿아 보이는 구간입니다.</p>
+      <p>손 추적에는 손목과 중지 뿌리 또는 검지와 새끼손가락 뿌리를 사용했습니다. 덤벨은 표시한 한 점 주변의 움직임으로 높이를 추적했습니다. 덤벨 그래프의 점은 원본에서 따로 읽은 높이입니다. 첫 점은 추적을 시작할 때 사용해 오차 계산에서 제외했습니다. 검출 수는 지정한 영역에 손목 하나가 잡힌 횟수입니다. 방향과 운동 종류는 원본과 설명을 보고 직접 분류했습니다.</p>
+      <p>3D 각도, 손가락 모양과 접촉면은 설명용입니다. 지지대는 생략했습니다. 양손 시범의 파란 손은 반대 손입니다. ‘접촉면 보기’에서는 두 손을 떼어 맞닿는 부위를 펼쳐 보여 줍니다. ‘스트레칭 부위’에서는 시범 원문에서 설명한 근육군의 예시를 볼 수 있습니다. 저항 시범은 손을 가져다 대는 자세까지만 표현합니다.</p>
+      <p>근육은 <a href="https://anatomy.ttuhscep.edu/schemes/forearm_tables.html" target="_blank" rel="noopener noreferrer">해부학 자료</a>와 무브노트의 방향별 목록에서 가져왔습니다. 근활성도, 통증 원인이나 운동 효과를 검증하지 않았습니다.</p>
+    </details>
+  </article>
+</main>
+<footer>영상 분석용 로컬 화면 · 운동 처방에 사용하지 마세요. <span>3D · <a href="https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html" target="_blank" rel="noopener noreferrer">BodyParts3D © DBCLS</a> · <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer">CC BY 4.0</a> · 분리, 색상 및 동작 변형</span></footer>
+</body></html>

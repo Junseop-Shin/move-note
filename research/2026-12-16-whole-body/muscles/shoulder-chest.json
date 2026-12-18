@@ -1,0 +1,372 @@
+[
+  {
+    "id": "trapezius",
+    "name": "승모근",
+    "english": "trapezius",
+    "regions": [
+      "neck",
+      "shoulder",
+      "upperback"
+    ],
+    "mesh": "bilateral",
+    "anatomy": "os5",
+    "action": "갈래별로 견갑골의 올림·모음·내림과 위쪽 돌림에 참여",
+    "landmark": "목 뒤·등 중앙과 어깨뼈 가시를 잇는 위·중간·아래 갈래",
+    "compare": "팔을 올릴 때 어깨만 들리는 모습과 견갑골 아래각이 도는 모습",
+    "observe": [
+      "wallSlide",
+      "scap"
+    ],
+    "movementOrStretch": [
+      "neckTilt",
+      "reach"
+    ],
+    "strength": [
+      "row"
+    ],
+    "priorReviews": [
+      "27504044",
+      "15288449",
+      "26409400"
+    ],
+    "abstractReviews": [
+      "26868896"
+    ],
+    "searchCount": 42,
+    "notInPriorIndex": 39,
+    "limit": "editorial_only"
+  },
+  {
+    "id": "deltoid",
+    "name": "삼각근",
+    "english": "deltoid",
+    "regions": [
+      "shoulder",
+      "chest"
+    ],
+    "mesh": "bilateral",
+    "anatomy": "os5",
+    "action": "앞·중간·뒤 갈래가 위팔을 앞·옆·뒤로 움직임",
+    "landmark": "어깨를 덮는 세 갈래와 위팔 바깥 중간",
+    "compare": "팔꿈치를 굽히거나 편 채 같은 높이까지 위팔을 올릴 때 손의 이동 거리",
+    "observe": [
+      "armRaise"
+    ],
+    "movementOrStretch": [
+      "cross"
+    ],
+    "strength": [
+      "external",
+      "internal"
+    ],
+    "priorReviews": [
+      "28943236",
+      "26491615"
+    ],
+    "abstractReviews": [
+      "27847244"
+    ],
+    "searchCount": 42,
+    "notInPriorIndex": 33,
+    "limit": "editorial_only"
+  },
+  {
+    "id": "supraspinatus",
+    "name": "극상근",
+    "english": "supraspinatus",
+    "regions": [
+      "shoulder"
+    ],
+    "mesh": "bilateral",
+    "anatomy": "os5",
+    "action": "위팔 벌림과 어깨 관절 안정에 참여",
+    "landmark": "어깨뼈 가시 위에서 위팔뼈 윗부분으로 가는 경로",
+    "compare": "팔 들기 시작과 중간을 나누고 견갑골과 위팔의 상대 각도를 표시",
+    "observe": [
+      "armRaise",
+      "wallSlide"
+    ],
+    "movementOrStretch": [
+      "passiveIn"
+    ],
+    "strength": [],
+    "priorReviews": [
+      "30580126",
+      "26491615"
+    ],
+    "abstractReviews": [
+      "34587575"
+    ],
+    "searchCount": 42,
+    "notInPriorIndex": 27,
+    "limit": "no_strength_candidate"
+  },
+  {
+    "id": "infraspinatus",
+    "name": "극하근",
+    "english": "infraspinatus",
+    "regions": [
+      "shoulder"
+    ],
+    "mesh": "bilateral",
+    "anatomy": "os5",
+    "action": "위팔 바깥 돌림",
+    "landmark": "견갑골 가시 아래 넓은 면에서 위팔뼈 뒤쪽으로 향하는 선",
+    "compare": "팔을 가로지르는 동안 견갑골이 함께 이동할 때와 유지될 때",
+    "observe": [
+      "external",
+      "cross"
+    ],
+    "movementOrStretch": [
+      "cross"
+    ],
+    "strength": [
+      "external"
+    ],
+    "priorReviews": [
+      "30580126",
+      "26491615",
+      "35141685"
+    ],
+    "abstractReviews": [
+      "34587575",
+      "27847244"
+    ],
+    "searchCount": 42,
+    "notInPriorIndex": 31,
+    "limit": "editorial_only"
+  },
+  {
+    "id": "subscapularis",
+    "name": "견갑하근",
+    "english": "subscapularis",
+    "regions": [
+      "shoulder"
+    ],
+    "mesh": "bilateral",
+    "anatomy": "os5",
+    "action": "위팔 안쪽 돌림",
+    "landmark": "갈비뼈와 마주 보는 견갑골 앞면",
+    "compare": "팔꿈치를 옆구리에 둔 채 손이 안쪽으로 갈 때 몸통이 같이 도는지",
+    "observe": [
+      "internal"
+    ],
+    "movementOrStretch": [
+      "passiveOut"
+    ],
+    "strength": [
+      "internal"
+    ],
+    "priorReviews": [
+      "26491615"
+    ],
+    "abstractReviews": [],
+    "searchCount": 42,
+    "notInPriorIndex": 34,
+    "limit": "editorial_only"
+  },
+  {
+    "id": "teres_minor",
+    "name": "소원근",
+    "english": "teres minor",
+    "regions": [
+      "shoulder"
+    ],
+    "mesh": "bilateral",
+    "anatomy": "os5",
+    "action": "위팔 바깥 돌림에 참여",
+    "landmark": "어깨뼈 바깥 가장자리에서 위팔뼈 뒤로 향하는 짧은 선",
+    "compare": "팔꿈치가 몸 옆에 있을 때와 높아졌을 때 위팔의 회전축 비교",
+    "observe": [
+      "external"
+    ],
+    "movementOrStretch": [
+      "cross"
+    ],
+    "strength": [
+      "external"
+    ],
+    "priorReviews": [
+      "35141685"
+    ],
+    "abstractReviews": [
+      "27847244"
+    ],
+    "searchCount": 42,
+    "notInPriorIndex": 35,
+    "limit": "editorial_only"
+  },
+  {
+    "id": "serratus_anterior",
+    "name": "전거근",
+    "english": "serratus anterior",
+    "regions": [
+      "shoulder",
+      "chest"
+    ],
+    "mesh": "bilateral",
+    "anatomy": "os5",
+    "action": "견갑골을 앞으로 내밀고 위쪽으로 돌림",
+    "landmark": "옆 갈비뼈와 견갑골 안쪽 가장자리의 앞면",
+    "compare": "벽 밀기 끝에서 팔꿈치가 펴지는 순간과 견갑골이 더 이동하는 순간",
+    "observe": [
+      "scap",
+      "wallSlide"
+    ],
+    "movementOrStretch": [],
+    "strength": [
+      "wallPress"
+    ],
+    "priorReviews": [
+      "26749459",
+      "26491615"
+    ],
+    "abstractReviews": [],
+    "searchCount": 42,
+    "notInPriorIndex": 28,
+    "limit": "editorial_only"
+  },
+  {
+    "id": "pectoralis_major",
+    "name": "대흉근",
+    "english": "pectoralis major",
+    "regions": [
+      "shoulder",
+      "chest"
+    ],
+    "mesh": "bilateral",
+    "anatomy": "os5",
+    "action": "위팔 수평 모음과 안쪽 돌림에 참여",
+    "landmark": "빗장뼈 쪽과 복장뼈 쪽에서 위팔 앞쪽으로 모이는 갈래",
+    "compare": "팔 높이를 유지한 채 골반을 돌릴 때와 정면에 둘 때의 가슴 앞 경로",
+    "observe": [
+      "wallPress",
+      "armRaise"
+    ],
+    "movementOrStretch": [
+      "pecStretch"
+    ],
+    "strength": [
+      "wallPress",
+      "internal"
+    ],
+    "priorReviews": [
+      "35093733",
+      "28943236"
+    ],
+    "abstractReviews": [
+      "33894472"
+    ],
+    "searchCount": 42,
+    "notInPriorIndex": 30,
+    "limit": "editorial_only"
+  },
+  {
+    "id": "pectoralis_minor",
+    "name": "소흉근",
+    "english": "pectoralis minor",
+    "regions": [
+      "shoulder",
+      "chest"
+    ],
+    "mesh": "bilateral",
+    "anatomy": "os5",
+    "action": "견갑골의 앞 기울임과 전인에 참여",
+    "landmark": "앞쪽 갈비뼈와 어깨뼈 부리돌기",
+    "compare": "위팔 위치가 같을 때 어깨 앞쪽이 앞으로 이동하는지",
+    "observe": [
+      "scap",
+      "wallSlide"
+    ],
+    "movementOrStretch": [
+      "pecStretch"
+    ],
+    "strength": [],
+    "priorReviews": [
+      "26749459"
+    ],
+    "abstractReviews": [
+      "26868896"
+    ],
+    "searchCount": 42,
+    "notInPriorIndex": 23,
+    "limit": "no_strength_candidate"
+  },
+  {
+    "id": "external_intercostal",
+    "name": "외늑간근",
+    "english": "external intercostal",
+    "regions": [
+      "chest"
+    ],
+    "mesh": "bilateral",
+    "anatomy": "thorax",
+    "action": "들숨 때 갈비뼈 올림에 참여",
+    "landmark": "인접한 갈비뼈 사이의 바깥층",
+    "compare": "고정한 어깨선 아래에서 흉곽이 넓어졌다 돌아오는 모습",
+    "observe": [
+      "breath"
+    ],
+    "movementOrStretch": [],
+    "strength": [],
+    "priorReviews": [
+      "11208979"
+    ],
+    "abstractReviews": [],
+    "searchCount": 54,
+    "notInPriorIndex": 30,
+    "limit": "observe_only"
+  },
+  {
+    "id": "internal_intercostal",
+    "name": "내늑간근",
+    "english": "internal intercostal",
+    "regions": [
+      "chest"
+    ],
+    "mesh": "bilateral",
+    "anatomy": "thorax",
+    "action": "갈비뼈 사이 구간과 복장뼈 옆 구간의 호흡 작용이 다름",
+    "landmark": "흉골 옆 연골 사이와 옆가슴의 깊은 층",
+    "compare": "들숨과 날숨에서 흉골 옆 구간을 갈비뼈 사이 전체와 분리해 표시",
+    "observe": [
+      "breath"
+    ],
+    "movementOrStretch": [],
+    "strength": [],
+    "priorReviews": [
+      "11208979"
+    ],
+    "abstractReviews": [
+      "30650399"
+    ],
+    "searchCount": 29,
+    "notInPriorIndex": 26,
+    "limit": "observe_only"
+  },
+  {
+    "id": "subclavius",
+    "name": "쇄골하근",
+    "english": "subclavius",
+    "regions": [
+      "chest"
+    ],
+    "mesh": "bilateral",
+    "anatomy": "os5",
+    "action": "빗장뼈의 위치 안정에 참여",
+    "landmark": "빗장뼈 아래와 첫째 갈비뼈 사이",
+    "compare": "팔이 올라갈 때 빗장뼈와 그 밑의 좁은 공간을 분리해 관찰",
+    "observe": [
+      "armRaise"
+    ],
+    "movementOrStretch": [],
+    "strength": [],
+    "priorReviews": [
+      "539365"
+    ],
+    "abstractReviews": [],
+    "searchCount": 27,
+    "notInPriorIndex": 22,
+    "limit": "observe_only"
+  }
+]

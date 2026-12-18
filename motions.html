@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; connect-src 'none'; form-action 'none'; base-uri 'none'; img-src 'self' data:">
+<meta name="theme-color" content="#f6f9f7">
+<title>손목 3D 동작 보기 · 무브노트</title>
+<link rel="icon" href="assets/app-180.png">
+<link rel="stylesheet" href="motions.css">
+<script defer src="assets/three.min.js"></script>
+<script defer src="mesh-loader.js"></script>
+<script defer src="studio.js"></script>
+<script defer src="assets/wrist-guide.js"></script>
+<script defer src="assets/wrist-demos.js"></script>
+<script defer id="packet" src="assets/wrist-1.js"></script>
+<script defer src="motion-pair.js"></script>
+<script defer src="motion-poses.js"></script>
+<script defer src="motions.js"></script>
+</head>
+<body>
+<header>
+  <a href="share.html"><svg viewBox="0 0 36 36" width="32" aria-hidden="true"><rect width="36" height="36" rx="12" fill="#006956"/><path d="M7 24 13 12 18 24 23 12 29 24" fill="none" stroke="#caffda" stroke-width="3.8" stroke-linejoin="round" stroke-linecap="round"/></svg>무브노트</a>
+  <strong>손목 3D 동작 보기</strong><a href="share.html" class="home">전신 보기 ↗</a>
+</header>
+<main>
+  <nav aria-label="손목 시범 목록" id="menu"></nav>
+  <article>
+    <div class="title"><div><small id="group"></small><h1 id="name"></h1></div>
+      <div class="arrows"><a id="prev" aria-label="이전 동작">‹</a><a id="next" aria-label="다음 동작">›</a></div>
+    </div>
+    <div class="stage">
+      <div class="caption"><span id="legend"></span><button id="angle" hidden>시점 전환</button></div>
+      <div class="frame">
+        <canvas id="scene" aria-label="손목과 아래팔 3D 시범"></canvas>
+        <span id="notice" role="status">손목 모델을 준비하고 있어요…</span>
+      </div>
+      <div id="player" hidden>
+        <button id="play">재생</button><input id="timeline" type="range" value="0" min="0" step=".01" aria-label="동작 시점">
+        <button id="rate" aria-label="재생 속도">1×</button><button id="keypose"></button>
+      </div>
+    </div>
+    <div id="layers" role="group" aria-label="동작과 해부 보기" hidden></div>
+    <section aria-live="polite"><h2 id="detail"></h2><p id="note"></p></section>
+    <p class="safety">자세를 이해하기 위한 예시예요. 통증이 있다면 따라 하거나 표시된 부위를 누르지 마세요.</p>
+    <div class="source"><span>각도와 손 모양은 설명을 위해 단순화했어요.</span><a id="source" target="_blank" rel="noopener noreferrer"></a></div>
+  </article>
+</main>
+<footer><a href="https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html">BodyParts3D</a> © DBCLS · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> · 부위 분리, 색상 및 동작 변형</footer>
+</body>
+</html>

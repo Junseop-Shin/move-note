@@ -1,0 +1,195 @@
+[
+  {
+    "id": "biceps_brachii",
+    "name": "상완이두근",
+    "english": "biceps brachii",
+    "regions": [
+      "upperarm",
+      "elbow",
+      "forearm"
+    ],
+    "mesh": "bilateral",
+    "anatomy": "os5",
+    "action": "팔꿈치 굽힘과 아래팔 뒤침",
+    "landmark": "위팔 앞 두 갈래에서 팔꿈치 아래 노뼈로 향하는 경로",
+    "compare": "같은 팔꿈치 굽힘에서 손바닥이 위를 볼 때와 엄지가 위를 볼 때",
+    "observe": [
+      "elbowROM",
+      "palmUp"
+    ],
+    "movementOrStretch": [
+      "elbowROM"
+    ],
+    "strength": [
+      "curl"
+    ],
+    "priorReviews": [
+      "40604986",
+      "25468488",
+      "14656682",
+      "41743813",
+      "1806846"
+    ],
+    "abstractReviews": [
+      "29305049"
+    ],
+    "searchCount": 42,
+    "notInPriorIndex": 37,
+    "limit": "editorial_only"
+  },
+  {
+    "id": "triceps_brachii",
+    "name": "상완삼두근",
+    "english": "triceps brachii",
+    "regions": [
+      "upperarm",
+      "elbow"
+    ],
+    "mesh": "bilateral",
+    "anatomy": "os5",
+    "action": "팔꿈치 폄과 긴갈래의 어깨 폄 참여",
+    "landmark": "어깨를 지나는 긴갈래와 팔꿈치 뒤쪽으로 모이는 힘줄",
+    "compare": "위팔을 몸 옆과 머리 위에 둔 두 자세에서 팔꿈치가 펴지는 범위",
+    "observe": [
+      "elbowROM"
+    ],
+    "movementOrStretch": [
+      "tricepsStretch"
+    ],
+    "strength": [
+      "triceps"
+    ],
+    "priorReviews": [
+      "1806846"
+    ],
+    "abstractReviews": [
+      "35819335"
+    ],
+    "searchCount": 42,
+    "notInPriorIndex": 31,
+    "limit": "editorial_only"
+  },
+  {
+    "id": "brachialis",
+    "name": "상완근",
+    "english": "brachialis",
+    "regions": [
+      "upperarm",
+      "elbow"
+    ],
+    "mesh": "bilateral",
+    "anatomy": "os5",
+    "action": "아래팔 방향에 관계없이 팔꿈치 굽힘에 참여",
+    "landmark": "상완이두근 아래 깊은 층에서 자뼈 앞쪽으로 이어지는 선",
+    "compare": "손바닥을 뒤집어도 팔꿈치 굽힘축이 유지되는 모습",
+    "observe": [
+      "elbowROM",
+      "palmDown"
+    ],
+    "movementOrStretch": [
+      "elbowROM"
+    ],
+    "strength": [
+      "curl"
+    ],
+    "priorReviews": [
+      "25468488"
+    ],
+    "abstractReviews": [],
+    "searchCount": 42,
+    "notInPriorIndex": 31,
+    "limit": "editorial_only"
+  },
+  {
+    "id": "coracobrachialis",
+    "name": "오훼완근",
+    "english": "coracobrachialis",
+    "regions": [
+      "upperarm"
+    ],
+    "mesh": "bilateral",
+    "anatomy": "os5",
+    "action": "위팔 굽힘과 모음에 참여",
+    "landmark": "어깨 앞 부리돌기에서 위팔 안쪽 중간까지",
+    "compare": "팔이 가슴 쪽으로 이동하는 장면과 팔꿈치만 굽는 장면",
+    "observe": [
+      "armRaise",
+      "cross"
+    ],
+    "movementOrStretch": [
+      "armRaise"
+    ],
+    "strength": [],
+    "priorReviews": [
+      "41743813"
+    ],
+    "abstractReviews": [],
+    "searchCount": 14,
+    "notInPriorIndex": 12,
+    "limit": "no_strength_candidate"
+  },
+  {
+    "id": "brachioradialis",
+    "name": "상완요골근",
+    "english": "brachioradialis",
+    "regions": [
+      "upperarm",
+      "elbow",
+      "forearm"
+    ],
+    "mesh": "bilateral",
+    "anatomy": "os5",
+    "action": "팔꿈치 굽힘과 아래팔의 중간 자세 복귀에 참여",
+    "landmark": "팔꿈치 바깥 위쪽에서 엄지 쪽 손목 가까이 이어지는 선",
+    "compare": "엄지를 위로 둔 자세와 손바닥을 위로 둔 자세의 팔꿈치 굽힘",
+    "observe": [
+      "elbowROM",
+      "palmUp"
+    ],
+    "movementOrStretch": [
+      "elbowROM"
+    ],
+    "strength": [
+      "curl"
+    ],
+    "priorReviews": [
+      "40604986",
+      "25468488"
+    ],
+    "abstractReviews": [
+      "29305049"
+    ],
+    "searchCount": 42,
+    "notInPriorIndex": 36,
+    "limit": "editorial_only"
+  },
+  {
+    "id": "anconeus",
+    "name": "주근",
+    "english": "anconeus",
+    "regions": [
+      "elbow"
+    ],
+    "mesh": "bilateral",
+    "anatomy": "os5",
+    "action": "팔꿈치 폄을 도움",
+    "landmark": "팔꿈치 바깥 돌기에서 자뼈 뒤로 이어지는 작은 삼각형",
+    "compare": "펴기 끝부분에서 위팔의 움직임과 아래팔의 움직임 구분",
+    "observe": [
+      "elbowROM"
+    ],
+    "movementOrStretch": [
+      "elbowROM"
+    ],
+    "strength": [
+      "triceps"
+    ],
+    "priorReviews": [
+      "1806846"
+    ],
+    "abstractReviews": [],
+    "searchCount": 28,
+    "notInPriorIndex": 21,
+    "limit": "editorial_only"
+  }
+]

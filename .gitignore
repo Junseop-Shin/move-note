@@ -15,3 +15,8 @@ __pycache__/
 /data/*.sqlite*
 /data/*.tsv
 /research/*/catalog/
+/research/2026-12-15-release/
+/research/2026-12-15-wrist-pilot/motions.json
+/research/2026-12-15-wrist-pilot/pilot-data.js
+/research/2026-12-15-wrist-pilot/results.json
+/research/2026-12-16-whole-body/index.json

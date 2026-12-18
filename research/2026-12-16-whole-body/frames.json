@@ -1,0 +1,310 @@
+{
+  "pt_march": {
+    "motion": "hipMarch",
+    "durationSeconds": 12.12,
+    "timesSeconds": [
+      1.51,
+      3.03,
+      4.54,
+      6.06
+    ],
+    "observation": "앉은 자세에서 발이 번갈아 들리고 반대발은 바닥에 남는다.",
+    "display": "고관절과 무릎을 함께 표시하고 바닥에서 떨어진 발만 강조한다.",
+    "sha256": "e488bbb74a3a96d1c833bbc92ad087143ee87daf1df7b412e21ea2927c154b65"
+  },
+  "pt_squeeze": {
+    "motion": "squeeze",
+    "durationSeconds": 11.04,
+    "timesSeconds": [
+      0.0,
+      4.14,
+      8.28
+    ],
+    "observation": "바로 누워 무릎을 굽히고 공을 무릎 사이에 둔다. 겉으로 보이는 이동이 작다.",
+    "display": "공과 양 무릎의 접촉면을 표시한다. 조이는 세기와 시작 시각을 추정하지 않는다.",
+    "sha256": "9ab3c3303c15282607e9bd07fd3c4de70294a6631067a54e46e3cf3e5ad27a53"
+  },
+  "pt_add": {
+    "motion": "adduct",
+    "durationSeconds": 61.48,
+    "timesSeconds": [
+      22.5,
+      24.5,
+      26.5
+    ],
+    "observation": "옆으로 누워 위쪽 무릎을 세우고 그 발을 앞에 짚는다. 곧은 아래쪽 다리를 들었다 내린다.",
+    "display": "아래쪽 발목의 높이와 위쪽 발의 지지점을 나눈다. 발목에 보이는 장비는 권장하지 않는다.",
+    "sha256": "ebcca2f87f0104e7aade18959a3a6049d8fab533a4599dcd16f23228e2eb920b"
+  },
+  "pt_pir": {
+    "motion": "piriformis",
+    "durationSeconds": 35.92,
+    "timesSeconds": [
+      4.49,
+      8.98,
+      17.96,
+      31.43
+    ],
+    "observation": "한쪽 발목을 반대 넓적다리에 얹은 뒤 받친 다리를 양손으로 몸 쪽에 당긴다. 중간에 카메라 방향이 바뀐다.",
+    "display": "받친 허벅지 뒤쪽의 손과 교차한 발목을 강조한다. 촬영 방향 변화는 몸의 회전에 포함하지 않는다.",
+    "sha256": "e542d197a599beb15946aa997c1eb27d7b94e9cdb6a10b8df59c0ffbc24492b9"
+  },
+  "pt_hamcurl": {
+    "motion": "hamCurl",
+    "durationSeconds": 43.44,
+    "timesSeconds": [
+      10.86,
+      16.29,
+      21.72
+    ],
+    "observation": "의자를 잡고 서서 한쪽 발을 바닥에서 떼고 뒤꿈치를 올렸다 내린다.",
+    "display": "손과 반대발을 고정점으로 두고 무릎 뒤에 회전호를 그린다. 화면 배율 변화는 제외한다.",
+    "sha256": "8642efbfd0d4cb518dd010e7c2f9b39df23db86979d7edeff61e4644b26e9fa6"
+  },
+  "pt_hamstr": {
+    "motion": "hamStretch",
+    "durationSeconds": 22.8,
+    "timesSeconds": [
+      2.85,
+      5.7,
+      8.55,
+      17.1,
+      19.95
+    ],
+    "observation": "바로 누워 허벅지 뒤를 두 손으로 받친 다음 무릎을 펴고 다시 굽힌다.",
+    "display": "허벅지와 손이 닿는 면, 정강이의 움직임을 따로 표시한다.",
+    "sha256": "fa9ecb786a65a6b1e4f4714717fb21dcebcd4d9959e475f4d1a7f6506bdd94de"
+  },
+  "pt_slr": {
+    "motion": "legRaise",
+    "durationSeconds": 30.12,
+    "timesSeconds": [
+      7.53,
+      11.29,
+      15.06
+    ],
+    "observation": "누운 상태에서 한쪽 무릎을 곧게 유지한 채 다리를 들었다 내린다.",
+    "display": "양쪽 무릎 각도와 움직이는 쪽 발목 높이를 표시한다.",
+    "sha256": "c9ef82b383acef7bcedf2c060884b25e77f3d08755f4c513ab160c6e3ae2f58e"
+  },
+  "pt_rowvid": {
+    "motion": "row",
+    "durationSeconds": 57.057,
+    "timesSeconds": [
+      21.4,
+      35.66,
+      49.92
+    ],
+    "observation": "앞쪽에 연결된 밴드를 잡은 두 팔이 몸통 쪽으로 왔다가 다시 앞으로 뻗는다.",
+    "display": "밴드 방향과 팔꿈치의 앞뒤 이동을 표시한다. 밴드의 저항 크기는 알 수 없다.",
+    "sha256": "fc5592cfcfa5c7b4e42009b2180d2831bc3bd3b4cabe211caf61387d95da225d"
+  },
+  "pt_quad": {
+    "motion": "kneeExtend",
+    "durationSeconds": 23.24,
+    "timesSeconds": [
+      2.9,
+      5.81,
+      11.62
+    ],
+    "observation": "의자에서 한 무릎을 펴고 내린다. 정면과 옆면 촬영이 섞여 있다.",
+    "display": "두 시점을 구분하고 옆에서 본 허벅지와 정강이의 각도를 비교한다.",
+    "sha256": "c2285fc5afad94a82f5ce0649438c6ccbddd7cebe551ee70c82d614aef1cf8fe"
+  },
+  "pt_bird": {
+    "motion": "birdDog",
+    "durationSeconds": 18.88,
+    "timesSeconds": [
+      4.72,
+      7.08,
+      9.44,
+      11.8
+    ],
+    "observation": "네발 자세에서 반대쪽 팔과 다리를 동시에 뻗고 돌아온다. 앞부분에 그림이 있다.",
+    "display": "도입 그림을 건너뛰고 남아 있는 손과 무릎, 뻗은 손끝과 발목을 구분한다.",
+    "sha256": "09f0b14cfc9c31d4287abca825f2ae55d0aeaecb17bfc1956806a97840b157ab"
+  },
+  "pt_armstr": {
+    "motion": "cross",
+    "durationSeconds": 14.64,
+    "timesSeconds": [
+      0.0,
+      3.66,
+      7.32,
+      12.81
+    ],
+    "observation": "한 팔이 가슴 앞을 가로질러 반대 어깨에 닿고 다른 손이 위팔을 받친다.",
+    "display": "정면에서 두 어깨선과 손의 접촉면을 표시한다. 견갑골이 고정됐다고 추정하지 않는다.",
+    "sha256": "3ec5579e79d3a3bec4bfb59c83229aed6bb6d8613d0d6e05fcdce937549ab7dd"
+  },
+  "pt_sidep": {
+    "motion": "sidePlank",
+    "durationSeconds": 15.88,
+    "timesSeconds": [
+      1.99,
+      5.96,
+      9.93,
+      13.9
+    ],
+    "observation": "옆으로 누워 굽힌 무릎과 아래팔을 받친 채 골반이 들렸다 내려온다.",
+    "display": "지지 팔꿈치와 아래 무릎을 고정점으로 두고 골반의 높이 변화를 표시한다.",
+    "sha256": "cc477274e519800865acfee7a79c21a68c245e3f46818d764c96ecc419332036"
+  },
+  "pt_ankleRange": {
+    "motion": "ankleRange",
+    "durationSeconds": 62.6,
+    "timesSeconds": [
+      7.83,
+      15.65,
+      23.48,
+      31.3,
+      46.95
+    ],
+    "observation": "의자에서 한 발을 들고 여러 방향으로 돌린다. 앞과 옆에서 본 화면이 교차한다.",
+    "display": "정강이 축과 앞발 중심을 표시한다. 촬영 방향을 바꾼 지점에서 궤적을 이어 그리지 않는다.",
+    "sha256": "69b4a5f4309ee145981a4d205776a456008353422d8bd7169879b7fca4358d05"
+  },
+  "pt_brace": {
+    "motion": "brace",
+    "durationSeconds": 14.4,
+    "timesSeconds": [
+      0.0,
+      3.6,
+      9.0,
+      12.6
+    ],
+    "observation": "무릎을 세우고 누운 자세가 거의 유지되며 손 위치가 변한다. 설명은 배꼽을 가볍게 당기는 변형이다.",
+    "display": "배를 당기는 장면과 복부 전체에 힘을 주는 장면을 구분한다. 겉모습으로 수축 시점을 정하지 않는다.",
+    "sha256": "7759b4260271f482aee7b875f3890134c26c39e6ed68430141941ca12f9ce6c2"
+  },
+  "pt_clam": {
+    "motion": "clam",
+    "durationSeconds": 37.912875,
+    "timesSeconds": [
+      4.74,
+      9.48,
+      14.22,
+      23.7
+    ],
+    "observation": "옆으로 누워 두 발이 닿은 채 윗무릎이 올라갔다 내려온다.",
+    "display": "두 발이 만나는 위치와 골반이 유지되는지 표시한다.",
+    "sha256": "899727a07cf6b1c0c15b92b845dbc96d990d9f53de205a4c42cc6cc7bf819451"
+  },
+  "pt_crunch": {
+    "motion": "crunch",
+    "durationSeconds": 47.92,
+    "timesSeconds": [
+      5.99,
+      17.97,
+      23.96,
+      35.94
+    ],
+    "observation": "팔을 가슴 앞으로 교차하고 누워 어깨와 등이 조금 들렸다 돌아온다.",
+    "display": "어깨와 바닥 간격을 강조하고 몸통 전체를 세우는 동작과 구분한다.",
+    "sha256": "9e6bffa8bcc8d0c4ba54b0e98a12b3a5af676fa69ac0911b4aae21207b08750f"
+  },
+  "pt_fingerSpread": {
+    "motion": "fingerSpread",
+    "durationSeconds": 37.6,
+    "timesSeconds": [
+      9.4,
+      14.1,
+      18.8,
+      23.5
+    ],
+    "observation": "탁자에 손바닥을 놓고 손가락 사이를 벌렸다가 모은다.",
+    "display": "손목과 가운데손가락 축을 함께 표시한다. 검지와 새끼손가락의 경로를 분리한다.",
+    "sha256": "522fcd3c4412bb3c9684e717df5bc10cff6e3d23d42eda2f8dacf02fa2c65ed9"
+  },
+  "pt_groinStretch": {
+    "motion": "groinStretch",
+    "durationSeconds": 17.64,
+    "timesSeconds": [
+      2.21,
+      4.41,
+      11.03,
+      15.44
+    ],
+    "observation": "발을 넓게 딛고 한쪽 무릎을 굽히며 반대쪽 다리를 편 상태로 옆으로 이동한다.",
+    "display": "골반의 옆 이동과 두 무릎의 각도를 함께 표시한다.",
+    "sha256": "d60bd13ef7248083298cdbf56a01e144b8befe5927c7570aed0ff1a065697c9f"
+  },
+  "pt_hipExtend": {
+    "motion": "hipExtend",
+    "durationSeconds": 30.84,
+    "timesSeconds": [
+      7.71,
+      11.56,
+      15.42,
+      19.27
+    ],
+    "observation": "엎드려 한쪽 무릎을 먼저 굽힌 뒤 허벅지를 들어 올렸다 내린다.",
+    "display": "무릎 굽힘이 끝난 순간과 허벅지가 바닥에서 떨어지는 순간을 구분한다.",
+    "sha256": "9045fdf238eaa9c45dc1b8a1d5eaa186510569e5f8202b1775bd1402784cdd8e"
+  },
+  "pt_outerHip": {
+    "motion": "outerHip",
+    "durationSeconds": 19.68,
+    "timesSeconds": [
+      2.46,
+      4.92,
+      9.84,
+      14.76
+    ],
+    "observation": "서서 두 다리를 교차하고 골반과 몸통이 옆으로 움직인 뒤 다리를 다시 푼다.",
+    "display": "두 발의 위치와 몸통 기울기를 표시한다. 장경인대 길이를 측정하지 않는다.",
+    "sha256": "3d00807c333d447758d495617192e8bb1ac823a4b5e18a31a749bd07cc869ed5"
+  },
+  "pt_passiveIn": {
+    "motion": "passiveIn",
+    "durationSeconds": 46.64,
+    "timesSeconds": [
+      5.83,
+      11.66,
+      17.49,
+      29.15
+    ],
+    "observation": "등 뒤에서 세로 막대의 위와 아래를 두 손으로 잡고 아래쪽 손 높이가 바뀐다.",
+    "display": "위·아래 손의 접촉점을 구분한다. 막대를 가로로 쓰는 변형과 분리한다.",
+    "sha256": "dbd822d7007cdf851f388da11578f4e22e487051ea7f145b0a781d9b4d611c96"
+  },
+  "pt_passiveOut": {
+    "motion": "passiveOut",
+    "durationSeconds": 54.84,
+    "timesSeconds": [
+      13.71,
+      20.57,
+      27.42,
+      34.28
+    ],
+    "observation": "선 상태에서 가로 막대를 옆으로 이동시키며 굽힌 팔의 아래팔이 바깥으로 움직인다.",
+    "display": "팔꿈치와 옆구리 간격, 막대 양끝을 함께 표시한다.",
+    "sha256": "ca95fea76000704e92d269622c6be89741101bb2a2e80e23eab76114f63ebbf0"
+  },
+  "pt_reverseClam": {
+    "motion": "reverseClam",
+    "durationSeconds": 47.92,
+    "timesSeconds": [
+      5.99,
+      11.98,
+      23.96,
+      29.95
+    ],
+    "observation": "윗다리 전체를 먼저 띄운 뒤 굽힌 무릎을 축으로 위쪽 발을 반복해서 올린다.",
+    "display": "AAOS 그림은 무릎이 닿는 변형이다. 영상은 무릎 사이가 떨어져 있어 회전축 높이를 따로 잡는다.",
+    "sha256": "4a2bc0f5d92d63e531905038b959b4c7bc1520c9f29b1e0f34d04e1cf45106d5"
+  },
+  "pt_wristHold": {
+    "motion": "wristHold",
+    "durationSeconds": 52.64,
+    "timesSeconds": [
+      6.58,
+      19.74,
+      26.32,
+      39.48
+    ],
+    "observation": "아래팔을 탁자에 받치고 손을 모서리 밖에 둔다. 반대 손이 손등을 덮고 손목 각도는 거의 유지된다.",
+    "display": "손등 맞닿는 면과 받침 끝을 표시한다. 폄 방향에 저항한 예이며 힘의 크기는 확인할 수 없다.",
+    "sha256": "2868a5bdce227f569599a72ada73c972888907801dbde7b9785127797049837a"
+  }
+}

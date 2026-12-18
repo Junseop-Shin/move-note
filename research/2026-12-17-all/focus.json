@@ -1,0 +1,1097 @@
+[
+  {
+    "pmid": "9372463",
+    "muscles": [
+      "masseter",
+      "temporalis_muscle",
+      "digastric"
+    ],
+    "motions": [
+      "jawOpen"
+    ],
+    "design": "건강한 젊은 성인 40명의 턱 근전도",
+    "finding": "쉬기·악물기·입 벌리기·옆 이동을 비교했고 이복근 앞부분은 크게 벌리거나 옆으로 옮길 때도 활동했다.",
+    "limit": "턱끝의 세로 이동과 옆 이동을 나눠 본다. 최대로 벌리거나 악무는 검사는 시키지 않는다."
+  },
+  {
+    "pmid": "8854980",
+    "muscles": [
+      "sternocleidomastoid"
+    ],
+    "motions": [
+      "neckTurn"
+    ],
+    "design": "20명에게 문서 위치를 바꾸며 읽기와 입력 과제 수행",
+    "finding": "문서를 책상 한쪽에 눕혀 놓은 조건에서 머리 회전 변화와 목 폄근의 긴장이 컸다. 흉쇄유돌근도 영향을 받았다.",
+    "limit": "문서 방향과 몸통 방향을 함께 묻는다. 최적의 모니터 각도는 정하지 않는다."
+  },
+  {
+    "pmid": "15288449",
+    "muscles": [
+      "sternocleidomastoid",
+      "splenius_capitis",
+      "scalenus_medius",
+      "trapezius"
+    ],
+    "motions": [
+      "neckIso"
+    ],
+    "design": "18명의 수평면 12방향 최대 등척성 힘과 근전도",
+    "finding": "흉쇄유돌근과 승모근 중간 섬유는 좌우 대칭 양상이었으나 중사각근과 두판상근은 달랐다.",
+    "limit": "머리 각도와 힘 방향을 분리한다. 정상 좌우 차이를 병변으로 해석하지 않는다."
+  },
+  {
+    "pmid": "26119465",
+    "muscles": [
+      "levator_scapulae",
+      "pectoralis_minor",
+      "rhomboid_major"
+    ],
+    "motions": [
+      "scap"
+    ],
+    "design": "건강인 21명의 견갑거근·소흉근·대능형근 검사 자세 비교",
+    "finding": "여러 자세에서 높은 근전도가 관찰됐다. 모든 참여자에게 같은 근육의 최댓값을 만드는 단일 검사는 없었다.",
+    "limit": "어깨뼈의 움직임 하나로 세 근육 중 원인을 결정할 수 없다."
+  },
+  {
+    "pmid": "12774999",
+    "muscles": [
+      "trapezius",
+      "serratus_anterior"
+    ],
+    "motions": [
+      "armRaise",
+      "scap"
+    ],
+    "design": "건강한 30명이 어깨 운동 10가지를 할 때의 표면 근전도",
+    "finding": "어깨를 으쓱할 때 위쪽 승모근, 엎드려 팔을 들거나 뒤로 벌릴 때 가운데 승모근 등 위치에 따라 높은 신호를 보인 과제가 달랐다.",
+    "limit": "팔의 높이와 어깨뼈 움직임을 함께 비교한다. 높은 신호를 운동 권장 순위로 옮기지 않는다."
+  },
+  {
+    "pmid": "15296366",
+    "muscles": [
+      "deltoid",
+      "supraspinatus",
+      "infraspinatus",
+      "teres_minor"
+    ],
+    "motions": [
+      "external",
+      "armRaise"
+    ],
+    "design": "건강인 10명, 어깨 운동 7가지의 근육 내 근전도",
+    "finding": "옆으로 누운 바깥돌림에서 극하근·소원근 신호가 컸다. 극상근과 중간·뒤 삼각근은 엎드려 팔을 옆으로 드는 조건에서 컸다.",
+    "limit": "같은 팔 회전도 중력 방향과 위팔 높이를 기록해야 한다. 선 자세 밴드 시범과 구분한다."
+  },
+  {
+    "pmid": "25172119",
+    "muscles": [
+      "subscapularis"
+    ],
+    "motions": [
+      "internal",
+      "external",
+      "armRaise"
+    ],
+    "design": "24명이 어깨 벌림·굽힘·안팎 돌림을 수행한 근전도 연구",
+    "finding": "견갑하근의 위와 아래 신호는 벌림과 굽힘에서 달랐고 안쪽 돌림에서는 비슷한 양상이었다.",
+    "limit": "연구에서 전극을 둔 위아래 부위와 3D 길이 삼등분은 일치하지 않는다."
+  },
+  {
+    "pmid": "32405430",
+    "muscles": [
+      "trapezius",
+      "subscapularis",
+      "serratus_anterior",
+      "pectoralis_major",
+      "biceps_brachii"
+    ],
+    "motions": [
+      "wallPress",
+      "row"
+    ],
+    "design": "몸통과 다리를 함께 쓰는 어깨 운동의 연구들을 검토",
+    "finding": "하부 승모근과 전거근에서 더 높은 활동을 보고한 비교는 각각 11건 중 5건이었다. 반대 결과와 차이가 없는 결과도 있었다.",
+    "limit": "주변 부위 참여를 보여 준다. 연결 운동이 항상 우월하거나 보상이 원인이라는 결론은 보류한다."
+  },
+  {
+    "pmid": "33049982",
+    "muscles": [
+      "deltoid",
+      "pectoralis_major",
+      "triceps_brachii"
+    ],
+    "motions": [],
+    "design": "훈련 경험자 30명의 다섯 가지 벤치 경사 비교",
+    "finding": "경사에 따라 대흉근 윗부분과 앞 삼각근의 활성 양상이 달라졌다.",
+    "limit": "경사, 손 간격, 바 위치를 구별한다. 손목 통증에 맞춘 그립을 처방할 수 없다."
+  },
+  {
+    "pmid": "23439770",
+    "muscles": [
+      "pectoralis_minor"
+    ],
+    "motions": [
+      "pecStretch"
+    ],
+    "design": "증상이 없는 대학 수영선수 29명의 어깨 50개에서 두 수동 스트레칭 비교",
+    "finding": "한 조건에서 소흉근 길이는 증가했으나 어깨뼈의 세 움직임에서는 집단 차이가 뚜렷하지 않았다.",
+    "limit": "근육 길이 변화와 실제 동작 개선을 별도 항목으로 본다. 다른 스트레칭으로 효과를 전용하지 않는다."
+  },
+  {
+    "pmid": "12563017",
+    "muscles": [
+      "external_intercostal"
+    ],
+    "motions": [
+      "breath"
+    ],
+    "design": "갈비뼈 사이의 여러 위치에서 들숨 때 운동단위 측정",
+    "finding": "같은 바깥갈비사이근 계통 안에서도 앞뒤와 높이에 따라 들숨 신호 분포가 달랐다.",
+    "limit": "가슴 전체가 한꺼번에 같은 크기로 수축하는 표현을 피한다. 구조 설명에만 참고한다."
+  },
+  {
+    "pmid": "10904223",
+    "muscles": [
+      "internal_intercostal"
+    ],
+    "motions": [
+      "breath"
+    ],
+    "design": "건강인 17명의 초음파 유도 가로막 근전도 측정",
+    "finding": "전극을 정밀하게 놓아도 인접한 속갈비사이근 신호나 전극 이동의 영향이 섞일 수 있었다.",
+    "limit": "가슴 움직임 영상으로 개별 호흡근 활성도를 표시할 수 없다."
+  },
+  {
+    "pmid": "30675592",
+    "muscles": [
+      "subclavius"
+    ],
+    "motions": [],
+    "design": "냉동 상지 표본 30개에서 인대 구조와 일부 표본의 역학 비교",
+    "finding": "쇄골하근의 근막과 이어지는 인대 다발을 기술했다. 실험의 대상은 인대와 관절 안정성이다.",
+    "limit": "쇄골하근이 등장하는 문헌이지만 해당 근육을 늘리거나 누르는 동작 근거로 쓰지 않는다."
+  },
+  {
+    "pmid": "26300781",
+    "muscles": [
+      "biceps_brachii",
+      "brachioradialis"
+    ],
+    "motions": [
+      "curl",
+      "elbowROM"
+    ],
+    "design": "건강인 16명, 아래팔 엎침·중립·뒤침에서 팔꿈치 굽힘",
+    "finding": "엎친 자세에서 상완요골근 기여가 다른 두 조건과 달랐다. 상완이두근은 세 자세 사이에 유의한 차이가 없었다.",
+    "limit": "팔꿈치 굽힘이 같아도 손바닥 방향을 구분한다. 이두근을 분리하는 자세로 단정하지 않는다."
+  },
+  {
+    "pmid": "29503079",
+    "muscles": [
+      "triceps_brachii"
+    ],
+    "motions": [
+      "triceps",
+      "tricepsStretch"
+    ],
+    "design": "건강인 10명, 위팔을 드는 각도별 삼두근 갈래의 근활동과 추정 힘",
+    "finding": "팔이 몸 옆에 있을 때와 위로 올라갔을 때 힘이 큰 갈래가 달랐다.",
+    "limit": "팔꿈치 각도 외에 위팔 높이를 화면에 남긴다. 스트레칭 효과와 강화 효과는 구별한다."
+  },
+  {
+    "pmid": "35002781",
+    "muscles": [
+      "brachialis"
+    ],
+    "motions": [
+      "elbowROM"
+    ],
+    "design": "무게를 들지 않은 팔꿈치 굽힘에서 위팔근 신호를 전극별 비교",
+    "finding": "표면 전극과 가는 철사 전극에서 얻은 위팔근 활동 패턴의 차이가 유의하지 않았다. 이두근과는 다른 양상이었다.",
+    "limit": "빈손 시범에 위팔근을 함께 표시하되 중량 운동으로 결과를 일반화하지 않는다."
+  },
+  {
+    "pmid": "33794413",
+    "muscles": [
+      "coracobrachialis"
+    ],
+    "motions": [
+      "armRaise"
+    ],
+    "design": "건강한 젊은 남성 18명의 여덟 어깨 자세에서 전단탄성률 비교",
+    "finding": "위팔을 뒤로 보낸 자세가 일부 다른 자세보다 오훼완근의 전단탄성률이 높았다.",
+    "limit": "위팔이 앞뒤 어디에 있는지 구분한다. 수동 조직 지표로 통증 완화나 최대 각도를 정하지 않는다."
+  },
+  {
+    "pmid": "39742949",
+    "muscles": [
+      "anconeus",
+      "extensor_carpi_radialis_brevis",
+      "flexor_digitorum_superficialis"
+    ],
+    "motions": [
+      "grasp"
+    ],
+    "design": "가쪽 팔꿈치 힘줄병증 11명과 대조 11명, 두 강도에서 쥐기",
+    "finding": "환자군의 주근 상대 활동은 굽힘근과 비교할 때 높았으나 폄근과 비교할 때 같은 차이는 없었다.",
+    "limit": "팔꿈치와 아래팔을 함께 볼 근거다. 쥘 때 불편하다는 답으로 주근을 특정하지 않는다."
+  },
+  {
+    "pmid": "41159989",
+    "muscles": [
+      "pronator_teres",
+      "pronator_quadratus"
+    ],
+    "motions": [
+      "palmDown",
+      "rotateLoad"
+    ],
+    "design": "건강인 12명, 팔꿈치 각도 세 가지에서 저항을 바꾸며 엎침",
+    "finding": "저항 조건에서는 모두 원회내근과 방형회내근이 활동했다. 저항이 없으면 개인별 양상이 달랐다.",
+    "limit": "맨손 회전과 도구 저항을 다른 과제로 표시한다. 한 자세로 두 근육을 분리하지 않는다."
+  },
+  {
+    "pmid": "14656682",
+    "muscles": [
+      "biceps_brachii",
+      "pronator_teres",
+      "pronator_quadratus",
+      "supinator_muscle"
+    ],
+    "motions": [
+      "palmDown",
+      "palmUp"
+    ],
+    "design": "건강인 14명, 다섯 회전 자세에서 등척성 힘 측정",
+    "finding": "엎침에 두 회내근이, 뒤침에 회외근과 이두근이 기여했다. 방형회내근 깊은 부분은 양방향에 참여했다.",
+    "limit": "같은 근육이 반대 동작에 참여할 수 있다. 최대 힘 검사를 재현하지 않는다."
+  },
+  {
+    "pmid": "37304875",
+    "muscles": [
+      "flexor_carpi_radialis",
+      "flexor_digitorum_superficialis",
+      "flexor_digitorum_profundus",
+      "extensor_digitorum_communis"
+    ],
+    "motions": [
+      "grasp"
+    ],
+    "design": "등반자 25명의 세 가지 손잡이 모양별 매달리기",
+    "finding": "손 모양에 따라 얕은손가락굽힘근·노쪽손목굽힘근과 총지신근의 신호가 서로 다른 방향으로 바뀌었다.",
+    "limit": "쥐는 물체 모양과 손목 고정을 구분한다. 매달리기 강도를 일상 동작으로 옮기지 않는다."
+  },
+  {
+    "pmid": "37125755",
+    "muscles": [
+      "flexor_carpi_ulnaris",
+      "extensor_carpi_ulnaris"
+    ],
+    "motions": [
+      "wristSide",
+      "wristHold"
+    ],
+    "design": "건강인 40명의 두 자쪽 근육 수축과 이완 조건에서 초음파 측정",
+    "finding": "함께 수축했을 때 먼쪽노자관절의 평균 앞뒤 이동량이 줄었다.",
+    "limit": "한 근육의 효과나 통증 감소로 추론하지 않는다. 기울임과 지지를 구별한다."
+  },
+  {
+    "pmid": "16861576",
+    "muscles": [
+      "pronator_teres",
+      "flexor_carpi_radialis",
+      "extensor_carpi_radialis_longus",
+      "extensor_carpi_radialis_brevis",
+      "extensor_digitorum_communis"
+    ],
+    "motions": [
+      "grasp"
+    ],
+    "design": "대학 테니스 선수 16명의 한 손 백핸드, 세 가지 그립 굵기 비교",
+    "finding": "시험한 범위에서 근육별 활동의 유의한 차이가 없었다.",
+    "limit": "손잡이 굵기와 벤치프레스 양손 너비를 같은 변수로 취급하지 않는다."
+  },
+  {
+    "pmid": "15189014",
+    "muscles": [
+      "extensor_carpi_radialis_brevis",
+      "extensor_digitorum_communis"
+    ],
+    "motions": [
+      "grasp",
+      "wristHold"
+    ],
+    "design": "쥐는 힘을 세 수준으로 바꾸고 손바닥에 손목 폄 방향의 외력을 적용",
+    "finding": "같은 쥐는 힘에서 일부 폄근 신호가 감소했고 짧은노쪽손목폄근과 총지신근에서 감소가 두드러졌다.",
+    "limit": "외부에서 지지하는 조건과 스스로 버티는 조건을 분리한다. 사용자가 아픈 곳을 누르는 방법으로 해석하지 않는다."
+  },
+  {
+    "pmid": "37066631",
+    "muscles": [
+      "flexor_carpi_ulnaris",
+      "extensor_carpi_radialis_longus",
+      "extensor_carpi_radialis_brevis",
+      "extensor_carpi_ulnaris"
+    ],
+    "motions": [
+      "wristSide"
+    ],
+    "design": "손목을 대각선으로 움직일 때 아래팔 근육 활성 비교",
+    "finding": "자쪽손목폄근의 평균 신호가 가장 컸지만 개인별 참여 양상이 달랐다.",
+    "limit": "대각선 궤적을 단순 좌우 기울기와 구별한다. 개인의 원인 근육으로 지목하지 않는다."
+  },
+  {
+    "pmid": "28479225",
+    "muscles": [
+      "flexor_digitorum_profundus",
+      "extensor_digitorum_communis"
+    ],
+    "motions": [
+      "fingerGlide"
+    ],
+    "design": "건강인 5명, 검지 중간마디의 고정 각도별 끝마디 운동",
+    "finding": "중간마디 고정 각도에 따라 끝마디가 펴지는 범위가 달라졌다. 자유 운동에서 두 근육의 신호는 같은 방식으로 바뀌지 않았다.",
+    "limit": "어느 마디를 받치는지 표시한다. 관절 범위와 근활동을 분리한다."
+  },
+  {
+    "pmid": "37353200",
+    "muscles": [
+      "extensor_digitorum_communis"
+    ],
+    "motions": [
+      "fingerGlide"
+    ],
+    "design": "건강인 24명의 검지 뿌리 각도와 굽힘·폄 속도 비교",
+    "finding": "속도가 빠를 때 벌레근과 총지신근 활동이 증가했다. 검지 뿌리 각도의 영향은 벌레근에서만 확인됐다.",
+    "limit": "애니메이션 재생 속도와 처방 속도를 구별한다."
+  },
+  {
+    "pmid": "43015183",
+    "muscles": [
+      "abductor_pollicis_brevis",
+      "opponens_pollicis",
+      "first_dorsal_interosseous"
+    ],
+    "motions": [
+      "thumbAway",
+      "thumbOppose",
+      "grasp"
+    ],
+    "design": "건강한 오른손잡이 7명, 네 가지 손 과제의 예비 연구",
+    "finding": "전체 쥐기와 집기, 검지 벌림 과제에서 짧은엄지벌림근과 엄지맞섬근의 활성 양상이 달랐다.",
+    "limit": "엄지만 움직이는 것과 손가락이 함께 힘을 내는 장면을 구분한다. 작은 표본으로 우열을 정하지 않는다."
+  },
+  {
+    "pmid": "31269006",
+    "muscles": [
+      "abductor_digiti_minimi",
+      "vastus_lateralis"
+    ],
+    "motions": [
+      "fingerSpread"
+    ],
+    "design": "간헐적 고정 수축 전후 새끼벌림근 10명과 외측광근 9명의 강성 비교",
+    "finding": "피로 과제 뒤 두 근육의 최대 힘과 활동 시 강성이 감소했다.",
+    "limit": "손가락 벌리기 한 번의 느낌과 장시간 반복 후 피로를 구별한다. 두 근육의 인과 연결을 뜻하지 않는다."
+  },
+  {
+    "pmid": "27504044",
+    "muscles": [
+      "trapezius",
+      "rhomboid_major"
+    ],
+    "motions": [
+      "row",
+      "scap"
+    ],
+    "design": "건강인 12명, 날개뼈를 모으는 네 자세 비교",
+    "finding": "모든 자세에서 승모근과 능형근이 함께 활동했다. 팔꿈치가 굽은 당기기와 편 바깥돌림에서 상대 기여가 달랐다.",
+    "limit": "팔꿈치 각도와 위팔 회전을 함께 표시한다. 영문 retraction은 이 연구에서 날개뼈 모으기를 뜻한다."
+  },
+  {
+    "pmid": "38335837",
+    "muscles": [
+      "levator_scapulae",
+      "serratus_anterior",
+      "rhomboid_minor"
+    ],
+    "motions": [
+      "scap"
+    ],
+    "design": "건강한 남성 10명의 양쪽 어깨에서 전단탄성률 관찰",
+    "finding": "늘린 조건에서 견갑거근과 전거근의 지표는 증가했지만 소능형근의 차이는 유의하지 않았다.",
+    "limit": "인접한 근육 모두에 같은 자극이 전달된다고 표시하지 않는다."
+  },
+  {
+    "pmid": "39342770",
+    "muscles": [
+      "latissimus_dorsi"
+    ],
+    "motions": [
+      "row"
+    ],
+    "design": "증상 없는 10명의 몸통과 어깨 등척성 과제 비교",
+    "finding": "표면과 근육 내 전극 모두 어깨를 뒤로 보내는 과제의 광배근 활성이 비교한 다른 과제보다 컸다.",
+    "limit": "몸통을 고정하는 역할과 위팔을 뒤로 보내는 역할을 나눠 본다. 동적 당기기의 운동량 근거로 쓰지 않는다."
+  },
+  {
+    "pmid": "25736953",
+    "muscles": [
+      "iliocostalis_thoracis",
+      "longissimus_thoracis",
+      "iliocostalis_lumborum"
+    ],
+    "motions": [
+      "sideBend",
+      "birdDog"
+    ],
+    "design": "건강인 39명의 엎드린 몸통 폄 네 조건 비교",
+    "finding": "받침 끝을 장골능에서 검상돌기 쪽으로 바꾸자 흉최장근과 흉장늑근의 요장늑근 대비 신호 비가 높아졌다. 폄 정도에 따른 비율 차이는 뚜렷하지 않았다.",
+    "limit": "받침이 닿는 범위와 몸통 이동량을 따로 표시한다. 네발 자세의 효과를 시험한 연구는 아니다."
+  },
+  {
+    "pmid": "29353149",
+    "muscles": [
+      "longissimus_thoracis"
+    ],
+    "motions": [
+      "sideBend"
+    ],
+    "design": "허리 통증 과거력에 따른 앉은 자세 비교",
+    "finding": "통증 과거력이 있는 참여자는 긴 전만 자세에서 편평한 자세보다 흉최장근 활동이 컸지만 통증 없는 집단에서는 차이가 뚜렷하지 않았다.",
+    "limit": "앉은 자세를 관찰 조건으로 남긴다. 특정 곡선을 모두에게 좋은 정렬로 제시하지 않는다."
+  },
+  {
+    "pmid": "16284595",
+    "muscles": [
+      "longissimus_thoracis",
+      "iliocostalis_lumborum",
+      "lumbar_multifidus",
+      "quadratus_lumborum"
+    ],
+    "motions": [
+      "birdDog",
+      "sidePlank"
+    ],
+    "design": "허리 폄 세 강도의 근기능 MRI",
+    "finding": "T2 증가폭은 다열근, 척추세움근, 요방형근 순이었다. 척추세움근 안쪽과 가쪽의 상대적 양상은 강도에 따라 바뀌었다.",
+    "limit": "자세와 힘의 정도를 구분한다. 영상 지표를 통증 감소로 읽지 않는다."
+  },
+  {
+    "pmid": "26387423",
+    "muscles": [
+      "lumbar_multifidus",
+      "rectus_abdominis",
+      "internal_oblique",
+      "transversus_abdominis"
+    ],
+    "motions": [
+      "birdDog",
+      "brace"
+    ],
+    "design": "허리 안정화 운동 경험이 없는 건강인 25명의 여섯 자세",
+    "finding": "비교한 자세 중 네발로 한 다리만 뻗을 때 다열근, 누워 한쪽 발을 들 때 복횡근·내복사근 합산 신호가 가장 컸다.",
+    "limit": "두 복근의 신호는 분리할 수 없다. 한 다리만 드는 조건과 반대 팔까지 드는 조건도 나눈다."
+  },
+  {
+    "pmid": "39593652",
+    "muscles": [
+      "external_oblique",
+      "internal_oblique"
+    ],
+    "motions": [
+      "sideBend",
+      "trunkTurn",
+      "breath"
+    ],
+    "design": "건강한 남성 30명의 강한 날숨과 몸통 자세 비교",
+    "finding": "오른쪽 외복사근 신호는 오른쪽으로 기울일 때 중립과 오른쪽 회전보다 컸고 오른쪽 회전에서는 중립보다 작았다.",
+    "limit": "날숨 조건을 별도로 기록한다. 일상 호흡 중에도 같은 차이라고 가정하지 않는다."
+  },
+  {
+    "pmid": "9037214",
+    "muscles": [
+      "rectus_abdominis",
+      "external_oblique",
+      "internal_oblique",
+      "transversus_abdominis"
+    ],
+    "motions": [
+      "hipMarch"
+    ],
+    "design": "허리 통증 과거력이 없는 15명의 다리 움직임에 따른 근반응 시간",
+    "finding": "시험한 과제에서 복횡근은 다른 검사 근육보다 먼저 활동했다. 복직근 등의 반응 시점은 방향에 따라 달랐다.",
+    "limit": "활동 시작 시점과 크기를 구분한다. 사용자 개인의 반응 지연을 판정할 수 없다."
+  },
+  {
+    "pmid": "25740240",
+    "muscles": [
+      "quadratus_lumborum",
+      "rectus_abdominis",
+      "psoas_major"
+    ],
+    "motions": [
+      "crunch"
+    ],
+    "design": "남성 12명의 네 가지 몸통 운동과 확산강조영상",
+    "finding": "무릎을 굽힌 윗몸일으키기 후 복직근과 대요근 등에서, 몸통 폄 후 요방형근 등에서 겉보기확산계수가 증가했다.",
+    "limit": "크런치와 몸통 전체를 일으키는 과제를 구별한다. 영상 변화로 증상 개선을 설명하지 않는다."
+  },
+  {
+    "pmid": "9118976",
+    "muscles": [
+      "rectus_abdominis",
+      "iliacus",
+      "sartorius",
+      "rectus_femoris"
+    ],
+    "motions": [
+      "hipMarch",
+      "legRaise",
+      "crunch"
+    ],
+    "design": "건강한 남성 6명의 몸통·고관절 과제 38종",
+    "finding": "고관절을 굽혀 몸을 일으킬 때보다 양다리 들기에서 장골근과 봉공근 신호가 컸고 대퇴직근은 반대였다.",
+    "limit": "몸통을 드는지 다리를 드는지 표시한다. 한 다리 들기의 운동량으로 환산하지 않는다."
+  },
+  {
+    "pmid": "22814446",
+    "muscles": [
+      "pectineus",
+      "adductor_longus",
+      "adductor_magnus",
+      "gracilis"
+    ],
+    "motions": [
+      "squeeze"
+    ],
+    "design": "남자 유소년 축구선수 21명의 고관절 모음 검사 6종",
+    "finding": "치골근 신호는 고관절 굽힘 90도 조건에서, 대내전근·장내전근·박근 신호는 0도 또는 45도 조건에서 가장 높았다.",
+    "limit": "고관절 각도를 표시한다. 검사 결과로 개인별 각도를 처방하지 않는다."
+  },
+  {
+    "pmid": "41931009",
+    "muscles": [
+      "adductor_longus",
+      "adductor_brevis",
+      "adductor_magnus",
+      "gracilis"
+    ],
+    "motions": [
+      "adduct",
+      "squeeze",
+      "squat"
+    ],
+    "design": "손상 없는 15명의 8개 운동을 근전도 보조 근골격 모델로 분석",
+    "finding": "긴 지레 코펜하겐 운동은 모든 모음근에서 추정 힘이 높은 군에, 짧은 지레는 단내전근과 장내전근에서 높은 군에 속했다.",
+    "limit": "무릎과 발 중 어디를 받치는지 표시한다. 모델 추정값으로 고강도 과제를 일반 사용자에게 권하지 않는다."
+  },
+  {
+    "pmid": "23511698",
+    "muscles": [
+      "adductor_longus"
+    ],
+    "motions": [
+      "adduct"
+    ],
+    "design": "건강한 남자 축구선수 40명의 여덟 운동",
+    "finding": "장내전근의 정규화한 최고 근전도는 과제에 따라 14~108%였고 세 과제에서 양쪽 차이가 있었다.",
+    "limit": "지지 다리와 움직이는 다리의 역할을 나눈다. 신호 크기로 통증 원인을 특정하지 않는다."
+  },
+  {
+    "pmid": "34496710",
+    "muscles": [
+      "gluteus_maximus",
+      "biceps_femoris",
+      "semitendinosus",
+      "semimembranosus"
+    ],
+    "motions": [
+      "hipExtend",
+      "bridge"
+    ],
+    "design": "건강인 13명의 네 가지 고관절 폄 등척성 조건",
+    "finding": "대둔근의 회전력 기여는 고관절 굽힘 45도 조건에서, 햄스트링은 무릎을 편 조건에서 가장 컸다.",
+    "limit": "골반과 무릎 위치를 함께 표시한다. 어느 조건도 특정 근육의 고립을 뜻하지 않는다."
+  },
+  {
+    "pmid": "29584533",
+    "muscles": [
+      "gluteus_minimus"
+    ],
+    "motions": [
+      "abduct",
+      "bridge"
+    ],
+    "design": "소둔근 앞·뒤 구간의 활동 비교",
+    "finding": "앞 구간은 저항에 맞서 벌림과 폄을 결합할 때, 뒤 구간은 한 발 브리지와 옆으로 누워 다리 벌리기 등 여러 조건에서 활동이 컸다.",
+    "limit": "연구의 앞·뒤 구획과 모델의 길이 방향 삼등분을 구별한다."
+  },
+  {
+    "pmid": "26161629",
+    "muscles": [
+      "gluteus_maximus",
+      "gluteus_medius",
+      "tensor_fasciae_latae"
+    ],
+    "motions": [
+      "abduct",
+      "squat"
+    ],
+    "design": "건강인 24명의 밴드 옆걸음",
+    "finding": "대둔근·중둔근·대퇴근막장근 모두 이동 다리보다 지지 다리에서 활동이 컸다. 스쿼트 자세에서 둔근 신호는 크고 대퇴근막장근 신호는 작았다.",
+    "limit": "체중을 받는 다리를 별도로 보여 준다. 옆으로 누운 다리 들기에 결과를 그대로 적용하지 않는다."
+  },
+  {
+    "pmid": "29410588",
+    "muscles": [
+      "gluteus_maximus",
+      "piriformis"
+    ],
+    "motions": [
+      "hipExtend",
+      "piriformis"
+    ],
+    "design": "일곱 움직임을 근육 내 전극으로 비교",
+    "finding": "엎드려 다리를 바깥으로 돌린 채 고관절을 펼 때 이상근 신호가 가장 컸고 대둔근 신호도 높았다.",
+    "limit": "스스로 펴는 동작과 팔로 받쳐 늘리는 동작을 분리한다. 늘리기의 효과를 측정한 결과는 아니다."
+  },
+  {
+    "pmid": "26808843",
+    "muscles": [
+      "rectus_femoris",
+      "vastus_medialis",
+      "vastus_lateralis",
+      "biceps_femoris",
+      "gastrocnemius"
+    ],
+    "motions": [
+      "squat"
+    ],
+    "design": "스쿼트 정렬 조건과 움직임 단계 비교",
+    "finding": "앞뒤 정렬을 바꾼 조건에서 내려가기 초기와 올라오기 말기에 대퇴사두근 세 부위 신호가 줄었지만 올라오기 초기의 외측광근·대퇴직근 신호는 커졌다.",
+    "limit": "내려갈 때와 올라올 때를 따로 표시한다. 연구에서 사용한 정렬을 따라 하도록 유도하지 않는다."
+  },
+  {
+    "pmid": "15946862",
+    "muscles": [
+      "rectus_femoris",
+      "vastus_intermedius"
+    ],
+    "motions": [
+      "kneeExtend"
+    ],
+    "design": "무릎 폄 중 표면 전극과 삽입 전극 비교",
+    "finding": "대퇴직근 표면 기록에 중간광근 신호가 섞였을 가능성이 보고됐다.",
+    "limit": "겉에서 느끼는 위치나 표면 기록으로 깊은 근육의 힘을 특정하지 않는다."
+  },
+  {
+    "pmid": "40586278",
+    "muscles": [
+      "biceps_femoris",
+      "semitendinosus",
+      "semimembranosus"
+    ],
+    "motions": [
+      "hamCurl"
+    ],
+    "design": "9주 노르딕 햄스트링 운동과 무릎을 편 데드리프트 비교",
+    "finding": "전자는 반건양근, 후자는 반막양근의 선택적 비대가 관찰됐다. 근활동 분포 변화는 유의하지 않았다.",
+    "limit": "장기 변화와 한 번의 근활동은 별개다. 서서 무릎 굽히기에 같은 결과를 기대하거나 고강도 운동을 지시하지 않는다."
+  },
+  {
+    "pmid": "17868117",
+    "muscles": [
+      "popliteus"
+    ],
+    "motions": [
+      "kneeExtend",
+      "squat"
+    ],
+    "design": "무릎 각도와 힘 방향, 발이 고정된 조건과 자유로운 조건 비교",
+    "finding": "시험한 조건 중 발이 자유롭고 무릎을 30도 굽혔을 때 슬와근 신호가 컸다. 역학 조건만으로 활동을 설명하기 어려웠다.",
+    "limit": "발 지지 여부만 비교한다. 무릎 뒤쪽을 직접 누르는 지침으로 사용하지 않는다."
+  },
+  {
+    "pmid": "39786921",
+    "muscles": [
+      "gastrocnemius",
+      "soleus"
+    ],
+    "motions": [
+      "heelRaise",
+      "calfBent",
+      "calfStraight"
+    ],
+    "design": "남성 30명의 장비를 이용한 다섯 속도 발바닥 굽힘",
+    "finding": "무릎을 굽힌 조건에서 안쪽 비복근 신호는 평균 35% 낮았다. 가자미근 신호 증가는 느린 속도 동작 전반부 일부에서 나타났다.",
+    "limit": "속도와 무릎 각도를 구분한다. 몸의 지지 자세도 달랐으며 서서 늘리기의 효과는 확인할 수 없다."
+  },
+  {
+    "pmid": "28324821",
+    "muscles": [
+      "tibialis_anterior",
+      "extensor_digitorum_longus",
+      "extensor_hallucis_longus"
+    ],
+    "motions": [
+      "toeUp"
+    ],
+    "design": "41명이 발목 중립에서 힘을 네 수준으로 조절",
+    "finding": "앞정강근·긴발가락폄근·긴엄지폄근 신호로 설명되는 회전력 변동 비율이 힘 수준에 따라 달라졌다.",
+    "limit": "발목을 드는지 발가락을 드는지 분리한다. 모양으로 개별 힘을 계산하지 않는다."
+  },
+  {
+    "pmid": "35927570",
+    "muscles": [
+      "lumbar_multifidus",
+      "semitendinosus",
+      "tibialis_anterior",
+      "tibialis_posterior",
+      "fibularis_longus",
+      "abductor_hallucis"
+    ],
+    "motions": [
+      "squat",
+      "invert"
+    ],
+    "design": "건강한 남성 12명의 장비 유무에 따른 스쿼트 비교",
+    "finding": "해머로빅스 동기화 스쿼트에서 뒤정강근을 포함한 여러 다리·몸통 근육 신호가 기본 등척성 스쿼트보다 컸다.",
+    "limit": "몸통과 발이 함께 참여한 과제다. 단독 발목 안쪽 움직임에 대한 효과로 확대하지 않는다."
+  },
+  {
+    "pmid": "28391722",
+    "muscles": [
+      "fibularis_longus",
+      "fibularis_brevis"
+    ],
+    "motions": [
+      "evert"
+    ],
+    "design": "만성 발목 불안정군과 대조군의 발목 중립·발바닥 굽힘 비교",
+    "finding": "불안정군은 가쪽으로 미는 힘이 작았지만 장·단비골근의 표면 근전도 차이는 뚜렷하지 않았다.",
+    "limit": "힘과 전기 신호를 별개로 해석한다. 움직임만으로 불안정성을 진단하지 않는다."
+  },
+  {
+    "pmid": "33019530",
+    "muscles": [
+      "extensor_hallucis_longus",
+      "abductor_hallucis",
+      "flexor_hallucis_brevis"
+    ],
+    "motions": [
+      "toeMove",
+      "arch"
+    ],
+    "design": "건강한 성인 16명이 한 시간 배운 세 가지 발 운동",
+    "finding": "짧은발 운동·발가락 벌리기·입체 발목 운동에서 엄지벌림근·긴엄지폄근·짧은엄지굽힘근 활동 양상이 달랐다.",
+    "limit": "발가락 시작 자세와 발목 움직임을 함께 보여 준다. 장기 훈련 효과는 알 수 없다."
+  },
+  {
+    "pmid": "37898055",
+    "muscles": [
+      "flexor_hallucis_longus",
+      "flexor_digitorum_longus",
+      "abductor_hallucis",
+      "flexor_hallucis_brevis",
+      "flexor_digitorum_brevis"
+    ],
+    "motions": [
+      "towel",
+      "arch"
+    ],
+    "design": "건강인 15명의 발가락 마디 굽힘 유무에 따른 조직 강성 비교",
+    "finding": "마디 사이까지 구부릴 때 긴 두 굽힘근의 강성이 높았고, 구부리지 않은 조건에서는 짧은 두 굽힘근과 엄지벌림근이 더 활동하는 것으로 해석됐다.",
+    "limit": "발가락을 구부리는 수건 쥐기와 발가락을 편 아치 운동을 구분한다. 근전도나 치료 효과로 읽지 않는다."
+  },
+  {
+    "pmid": "42031355",
+    "muscles": [
+      "abductor_hallucis",
+      "flexor_digitorum_brevis",
+      "abductor_digiti_minimi_of_foot"
+    ],
+    "motions": [
+      "arch"
+    ],
+    "design": "건강한 청년 32명의 보행 중 깔창 표면 비교",
+    "finding": "같은 발 자세에서 질감 있는 깔창을 썼을 때 발의 내재근 활동이 더 높았다.",
+    "limit": "지지면을 표시한다. 걷기 결과로 아치 운동 효과를 추정하거나 특정 깔창을 권하지 않는다."
+  },
+  {
+    "pmid": "28578252",
+    "muscles": [
+      "levator_scapulae"
+    ],
+    "motions": [
+      "neckTilt"
+    ],
+    "design": "견갑거근이 짧은 대학생 24명의 스트레칭 자세 비교",
+    "finding": "앉아서 시행한 후 목 움직임 범위가 시작 전 및 네발 지지 조건보다 컸다.",
+    "limit": "몸을 어떻게 받치는지 표시한다. 단순히 목을 기울이는 시연과 연구의 스트레칭은 구별한다."
+  },
+  {
+    "pmid": "38570915",
+    "muscles": [
+      "sternocleidomastoid"
+    ],
+    "motions": [
+      "neckBack"
+    ],
+    "design": "맥켄지 목 운동과 머리·목 굽힘 운동 프로그램 비교",
+    "finding": "목 깊은 굽힘근의 근력·지구력과 증상 등에서 두 프로그램의 결과가 비슷했다.",
+    "limit": "턱을 수평으로 당기는 장면과 끄덕이는 장면을 분리한다. 흉쇄유돌근 단독 효과나 한 동작의 효과를 추정하지 않는다."
+  },
+  {
+    "pmid": "17193867",
+    "muscles": [
+      "serratus_anterior"
+    ],
+    "motions": [
+      "wallSlide",
+      "armRaise"
+    ],
+    "design": "벽을 따라 팔 올리기 등 세 과제에서 전거근 활동 비교",
+    "finding": "위팔 높이 90도에서 세 과제의 전거근 신호 차이는 유의하지 않았다. 벽을 따라 올리기와 견갑면 올리기에서 높이에 따라 신호가 증가했다.",
+    "limit": "위팔 각도와 벽 접촉을 함께 표시한다. 높을수록 더 낫다는 순서를 만들지 않는다."
+  },
+  {
+    "pmid": "27847244",
+    "muscles": [
+      "infraspinatus"
+    ],
+    "motions": [
+      "cross"
+    ],
+    "design": "건강한 남성 20명의 어깨 가로지르기 전후 탄성 비교",
+    "finding": "날개뼈를 고정한 조건에서 극하근 위·아래 구간의 전단탄성률이 감소했다. 고정하지 않은 조건에서는 유의한 변화가 없었다.",
+    "limit": "고정 여부를 표시한다. 한 조건의 유의성만으로 두 조건 차이나 자가 고정의 효과를 단정하지 않는다."
+  },
+  {
+    "pmid": "32533204",
+    "muscles": [
+      "subscapularis",
+      "infraspinatus",
+      "teres_minor"
+    ],
+    "motions": [
+      "passiveIn",
+      "internal"
+    ],
+    "design": "팔 벌림 각도가 다른 어깨 안쪽 돌림 후 추적자 섭취 비교",
+    "finding": "견갑하근 아래 구획의 섭취 지표가 팔을 내린 조건보다 90도 벌린 조건에서 컸다.",
+    "limit": "능동 회전과 막대가 돕는 수동 회전을 분리한다. 등 뒤로 손을 올리는 높이를 지정할 근거는 없다."
+  },
+  {
+    "pmid": "9626271",
+    "muscles": [],
+    "motions": [
+      "passiveOut"
+    ],
+    "design": "환자 34명의 수동 어깨 바깥 돌림을 치료사 2명이 반복 평가",
+    "finding": "어떤 지점을 재는지에 따라 평가자 간 일치도가 달랐다. 끝 느낌 판정과 각도 측정의 지표도 달랐다.",
+    "limit": "도구로 돕는 팔과 움직이는 팔을 나눈다. 사용자의 끝 느낌으로 관절 각도나 병변을 추정하지 않는다."
+  },
+  {
+    "pmid": "26749459",
+    "muscles": [
+      "serratus_anterior",
+      "pectoralis_minor"
+    ],
+    "motions": [
+      "reach",
+      "wallPress"
+    ],
+    "design": "26명이 벽과 바닥에서 변형 푸시업 플러스와 펀치 동작 수행",
+    "finding": "두 푸시업 조건에서 전거근과 소흉근의 활동 수준이 비슷했고 펀치에서는 전거근이 더 컸다.",
+    "limit": "손이 고정되는지 공중으로 뻗는지 나눈다. 정적인 등 스트레칭과 구분하고 연결된 논평을 확인한다."
+  },
+  {
+    "pmid": "39819577",
+    "muscles": [
+      "flexor_carpi_radialis",
+      "flexor_carpi_ulnaris",
+      "extensor_carpi_radialis_brevis",
+      "extensor_carpi_ulnaris"
+    ],
+    "motions": [
+      "wristCurl",
+      "reverseCurl"
+    ],
+    "design": "건강한 상지 40개에서 일정한 회전력으로 세 아래팔 방향 비교",
+    "finding": "손목 폄 시 엎침에서 짧은노쪽손목폄근, 굽힘 시 뒤침에서 노쪽손목굽힘근 활동이 컸다. 자쪽손목폄근에서는 차이가 뚜렷하지 않았다.",
+    "limit": "손바닥 방향부터 보여 준다. 덤벨 무게나 특정 각도를 정할 수 없다."
+  },
+  {
+    "pmid": "28826010",
+    "muscles": [
+      "extensor_carpi_radialis_brevis"
+    ],
+    "motions": [
+      "wristFlex"
+    ],
+    "design": "냉동·해동한 상지 표본 8개에서 견인 조건 비교",
+    "finding": "손목 견인에 손가락 견인을 더하면 짧은노쪽손목폄근 시작 부위의 변형률이 증가했다.",
+    "limit": "손목과 손가락을 따로 표시한다. 사람에게 견인이나 압박을 안내하지 않는다."
+  },
+  {
+    "pmid": "41219719",
+    "muscles": [
+      "extensor_carpi_radialis_brevis",
+      "extensor_carpi_ulnaris"
+    ],
+    "motions": [
+      "wristFlex",
+      "wristExtend"
+    ],
+    "design": "생활체육 테니스 참여자 32명의 연부조직 가동술과 자가 늘리기 비교",
+    "finding": "공통 폄힘줄의 강성은 가동술 집단에서 직후와 15분 뒤 더 낮아졌다. 무처치 대조군이 없었다.",
+    "limit": "통증 완화와 힘줄 강성은 다르다. 굽힘근이나 특정 근육 중간을 손으로 누르는 지침으로 쓰지 않는다."
+  },
+  {
+    "pmid": "22464201",
+    "muscles": [
+      "lumbar_multifidus",
+      "gluteus_maximus",
+      "semitendinosus"
+    ],
+    "motions": [
+      "pelvic",
+      "hipExtend"
+    ],
+    "design": "건강인 16명이 엎드려 고관절을 펴는 동안의 골반과 몸통 신호",
+    "finding": "골반이 앞으로 기울어지는 정도가 양쪽 다열근과 반대편 척추세움근의 활동 시작 시점과 관련됐다.",
+    "limit": "골반과 허벅지를 함께 보여 준다. 누운 자세에서 골반을 움직이는 과제로 같은 관계를 추론하지 않는다."
+  },
+  {
+    "pmid": "32019680",
+    "muscles": [
+      "adductor_longus",
+      "adductor_magnus"
+    ],
+    "motions": [
+      "groinStretch"
+    ],
+    "design": "건강한 남성 16명의 최대 고관절 벌림과 다섯 굽힘 각도",
+    "finding": "장내전근의 전단탄성률은 늘린 자세들 사이에 유의한 차이가 없었다. 대내전근 뒤쪽은 90도에서 30도 및 60도보다 높았다.",
+    "limit": "모으는 힘을 재는 검사와 늘리는 자세를 나눈다. 최대 각도나 압박 위치를 권하지 않는다."
+  },
+  {
+    "pmid": "37405181",
+    "muscles": [
+      "gluteus_maximus",
+      "gluteus_medius",
+      "tensor_fasciae_latae",
+      "external_oblique"
+    ],
+    "motions": [
+      "clam"
+    ],
+    "design": "건강한 남성 20명의 옆으로 누운 무릎 열기에서 큰돌기 이동을 세 유형으로 분류",
+    "finding": "중둔근 활동이 대각선 위와 뒤쪽 이동군에서 위쪽 이동군보다 컸다.",
+    "limit": "무릎 간격 외에 골반과 허벅지 바깥쪽의 움직임을 함께 본다. 다른 사용자에게 특정 이동을 강제하지 않는다."
+  },
+  {
+    "pmid": "40977436",
+    "muscles": [
+      "gluteus_medius",
+      "gluteus_minimus",
+      "tensor_fasciae_latae",
+      "piriformis"
+    ],
+    "motions": [
+      "clam",
+      "reverseClam",
+      "abduct",
+      "bridge"
+    ],
+    "design": "건강한 성인 10명의 네 과제 전후 근기능 MRI",
+    "finding": "한 다리 브리지와 벌림·바깥 돌림 조합은 무릎 열기보다 중둔근 T2 변화가 컸다. 이상근 변화는 발을 드는 역동작에서 다른 세 조건보다 작았다.",
+    "limit": "위 무릎을 여는지 위 발을 드는지 구별한다. 두 다리 브리지나 회전을 더하지 않은 벌림과 동일시하지 않는다."
+  },
+  {
+    "pmid": "26388173",
+    "muscles": [
+      "tensor_fasciae_latae"
+    ],
+    "motions": [
+      "outerHip"
+    ],
+    "design": "건강한 남성 20명의 고관절 모음·폄에서 회전과 무릎 각도 비교",
+    "finding": "대퇴근막장근 전단탄성률은 고관절 회전보다 무릎 각도에 따라 달랐다. 90도와 135도에서 0도와 45도보다 컸다.",
+    "limit": "두 무릎의 굽힘을 표시한다. 실험 각도를 서 있는 교차 자세의 기준으로 쓰지 않는다."
+  },
+  {
+    "pmid": "36530599",
+    "muscles": [
+      "rectus_femoris"
+    ],
+    "motions": [
+      "quadStretch"
+    ],
+    "design": "양측 경도·중등도 무릎 골관절염 환자 60명의 무작위 비교",
+    "finding": "공통 운동에 대퇴직근 스트레칭을 더한 군에서 4주 후 보폭과 속도가 더 컸다. 무릎 폄 범위의 집단 차이는 유의하지 않았다.",
+    "limit": "여러 운동을 함께 한 환자 연구다. 한 번의 앞 허벅지 늘리기로 일반인의 증상 변화를 예상하지 않는다."
+  },
+  {
+    "pmid": "1622314",
+    "muscles": [
+      "rectus_abdominis",
+      "gluteus_maximus",
+      "rectus_femoris",
+      "vastus_medialis",
+      "biceps_femoris"
+    ],
+    "motions": [
+      "sitStand"
+    ],
+    "design": "건강한 65~76세 10명의 의자에서 일어서기",
+    "finding": "척추세움근·대퇴직근·내측광근이 첫 단계에, 대퇴이두근·대둔근·복직근은 다음 단계에 활동을 시작했다. 팔 사용 전략이 두 가지였다.",
+    "limit": "엉덩이가 떨어지기 전후와 손 지지를 나눈다. 다시 앉는 단계는 별도로 검토한다."
+  },
+  {
+    "pmid": "26669626",
+    "muscles": [
+      "biceps_femoris",
+      "semitendinosus",
+      "semimembranosus"
+    ],
+    "motions": [
+      "hamStretch",
+      "kneeHug"
+    ],
+    "design": "남성 12명에게 무릎을 펴는 방식과 고관절을 굽히는 방식의 수동 늘리기 비교",
+    "finding": "무릎을 펴는 방식 후 세 근육의 전단탄성률이 감소했고 고관절을 굽히는 방식 후 유의한 변화는 반건양근과 반막양근에서 나타났다.",
+    "limit": "무릎을 펴는지 굽힌 채 안는지 구분한다. 무릎 안기 자체의 효과나 용량을 입증하지 않는다."
+  },
+  {
+    "pmid": "27721087",
+    "muscles": [
+      "gastrocnemius",
+      "tibialis_anterior",
+      "tibialis_posterior",
+      "fibularis_longus"
+    ],
+    "motions": [
+      "ankleRange",
+      "invert",
+      "evert"
+    ],
+    "design": "젊은 성인 49명의 발 모양과 등척성 힘 방향 비교",
+    "finding": "검사 근육은 주된 작용을 할 때보다 다른 움직임을 도울 때 신호가 작았다. 앞정강근에서는 발 모양과 수축 유형의 상호작용이 있었다.",
+    "limit": "원을 그리는 장면은 방향별로 나눈다. 최대 저항 검사를 시키거나 아치 형태를 판정하지 않는다."
+  },
+  {
+    "pmid": "33218515",
+    "muscles": [],
+    "motions": [
+      "toeStretch",
+      "calfStraight"
+    ],
+    "design": "발바닥근막염 관련 무작위 시험 8편의 체계적 고찰",
+    "finding": "발바닥근막을 대상으로 한 늘리기와 종아리 늘리기의 통증 감소 비교에서 전자를 지지하는 중간 수준의 근거가 보고됐다. 다른 비교는 불확실성이 컸다.",
+    "limit": "발가락을 젖히는 자세와 발목을 젖히는 자세를 구분한다. 질환이 확인되지 않은 개인에게 같은 효과를 약속하지 않는다."
+  }
+]

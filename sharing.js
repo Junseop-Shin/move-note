@@ -3,7 +3,7 @@ const closing='본인이 기록한 경험입니다. 진단이나 운동 처방�
 function noteText(rows){
   return ['내 움직임 메모',...rows.map(([name,value])=>name+'　'+value),closing].join('\n')
 }
-function saveCard(rows){
+function saveCard(rows,picture){
   const canvas=document.createElement('canvas')
   const ctx=canvas.getContext('2d')
   const font=' -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif'
@@ -21,7 +21,7 @@ function saveCard(rows){
     return lines
   }
   const entries=rows.map(([key,value])=>[key,wrap(value,860)])
-  const h=entries.reduce((n,[,lines])=>n+104+lines.length*51,420)
+  const h=entries.reduce((n,[,lines])=>n+104+lines.length*51,420+(picture?picture.height+82:0))
   canvas.width=1080
   canvas.height=h
   ctx.fillStyle='#e8f3ed';ctx.fillRect(0,0,1080,h)
@@ -34,6 +34,13 @@ function saveCard(rows){
   text('무브노트',104,137,32,800,'#006956')
   text('내 움직임 메모',104,224,56,800,'#143331')
   let y=275
+  if(picture){
+    ctx.drawImage(picture,104,y)
+    y+=picture.height
+    text('BodyParts3D © The Database Center for Life Science · 모델 발췌, 자세와 색상 변경',104,y+23,18,500,'#506761')
+    text('dbarchive.biosciencedbc.jp/en/bodyparts3d/  ·  CC BY 4.0  ·  creativecommons.org/licenses/by/4.0/',104,y+49,17,500,'#506761')
+    y+=82
+  }
   for(const [key,lines] of entries){
     ctx.fillStyle='#d8e7e2';ctx.fillRect(104,y,872,2)
     text(key,104,y+51,27,600,'#437267')
@@ -47,7 +54,7 @@ function saveCard(rows){
   link.download='move-note.png'
   link.click()
 }
-function shareActions(box,getRows,status){
+function shareActions(box,getRows,status,illustration){
   const group=document.createElement('div')
   group.className='share-actions'
   const fallback=document.createElement('textarea')
@@ -77,7 +84,7 @@ function shareActions(box,getRows,status){
     }
   }).className='primary'
   if(navigator.share)add('기기 공유',rows=>navigator.share({text:noteText(rows)}))
-  add('이미지 저장',saveCard)
+  add('이미지 저장',rows=>saveCard(rows,illustration?.()))
   if(box.id==='panel')add('인쇄 / PDF',()=>window.print())
   box.append(group,fallback)
   return enabled=>{

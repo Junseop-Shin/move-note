@@ -16,10 +16,12 @@ self.addEventListener('activate',event=>{
 self.addEventListener('fetch',event=>{
   const request=event.request
   if(request.method!=='GET')return
-  let href=request.url
+  let href=request.url.split('#',1)[0]
   if(href===base&&!urls.has(base))href=new URL('index.html',base).href
   if(urls.has(base)&&href===new URL('index.html',base).href)href=base
   if(urls.has(base)&&href===new URL('anatomy.html',base).href)href=new URL('anatomy',base).href
+  if(urls.has(base)&&href===new URL('motions.html',base).href)href=new URL('motions',base).href
+  if(!urls.has(href)&&href===new URL('principles.html',base).href)href=new URL('principles',base).href
   if(!urls.has(href))return
   event.respondWith(caches.open(cacheName).then(cache=>cache.match(href)).then(hit=>hit||fetch(request)))
 })

@@ -13,10 +13,11 @@ function createViewer(onPick,skin) {
   }
   const surface=createSurface(scene,skin)
   let motion=null
+  const visual=createBodyVisual(renderer,scene,surface,stage,canvas)
   const shadowCanvas=document.createElement('canvas')
   shadowCanvas.width=shadowCanvas.height=128
   const ctx=shadowCanvas.getContext('2d'), shade=ctx.createRadialGradient(64,64,0,64,64,64)
-  shade.addColorStop(0,'#2d504c50');shade.addColorStop(1,'#2d504c00')
+  shade.addColorStop(0,'#020b16ba');shade.addColorStop(1,'#020b1600')
   ctx.fillStyle=shade;ctx.fillRect(0,0,128,128)
   const shadow=new T.Mesh(new T.PlaneGeometry(1.2,.73),new T.MeshBasicMaterial({map:new T.CanvasTexture(shadowCanvas),transparent:true,depthWrite:false}))
   shadow.rotation.x=-Math.PI/2
@@ -33,12 +34,15 @@ function createViewer(onPick,skin) {
   }
   function tint(){
     surface.paint(group?null:mark)
-    if(clip)motion.tint(mark)
+    if(clip)motion.tint(mark?.study?null:mark)
     dirty=true
   }
   function sync(){
-    const width=stage.clientWidth,height=stage.clientHeight, aspect=width/height
+    const width=stage.clientWidth,full=stage.clientHeight
+    const height=visual.height(full),aspect=width/height
     const h=span/zoom
+    camera.near=clip==='body_arch'?4.845:.1
+    camera.far=visual.depth()
     camera.left=-aspect*h*.5;camera.right=aspect*h*.5
     camera.top=h*.5;camera.bottom=-h*.5
     camera.position.set(Math.sin(yaw)*Math.cos(pitch),Math.sin(pitch),Math.cos(yaw)*Math.cos(pitch)).multiplyScalar(5).add(center)
@@ -48,7 +52,7 @@ function createViewer(onPick,skin) {
     const facing=Math.cos(yaw)
     el('compass').hidden=!!mark||!!clip||Math.abs(facing)<.9||zoom>1.2
     el('compass').classList.toggle('rear',facing<0)
-    renderer.render(scene,camera)
+    visual.draw(motion,camera,width,full,height)
     dirty=false
   }
   function frame(now){
@@ -74,21 +78,40 @@ function createViewer(onPick,skin) {
   }
   function home(){
     zoom=1
-    const ratio=stage.clientHeight/stage.clientWidth
+    const ratio=visual.height(stage.clientHeight)/stage.clientWidth
     goal={center:new V(0,.775,.085),span:Math.max(2.01,ratio*.98),yaw:0,pitch:.035}
     const sign=mark?.side==='오른쪽'?-1:1
+    if(clip&&visual.camera(goal,clip,sign,ratio)){
+      dirty=true
+      return
+    }
     if(group){
       const focus=surface.frame(group,mark)
       goal.center.set(...focus.center)
       goal.span=Math.max(focus.span,ratio*focus.span*.86)
-      goal.yaw=sign*muscles[group].yaw
-      if(mark.side==='가운데')goal.yaw=group==='scalene'?0:Math.PI
-      goal.pitch=mark.key==='foot'?-.86:group==='supraspinatus'?.56:.12
+      goal.yaw=group==='pelvis'?0:sign*muscles[group].yaw
+      if(mark.side==='가운데'&&group!=='pelvis')goal.yaw=Math.abs(muscles[group].yaw)>1.6?Math.PI:0
+      goal.pitch=mark.key==='foot'&&['hallux','littletoe','flexor_hallucis_brevis','flexor_digitorum_brevis'].includes(group)?-1.1:group==='supraspinatus'?.56:.12
     }else if(clip&&clips[clip].guide.position==='누워서'){
       goal.center.set(0,.27,-.1)
-      goal.yaw=sign*(clip==='sway'?.48:1.31)
-      goal.pitch=clip==='sway'?.78:.32
-      goal.span=Math.max(clip==='sway'?1.94:1.3,ratio*2.09)
+      goal.yaw=sign*(clip==='sway'||clip==='fallout'?.48:1.31)
+      goal.pitch=clip==='sway'||clip==='fallout'?.78:.32
+      goal.span=Math.max(clip==='sway'||clip==='fallout'?1.94:1.3,ratio*2.09)
+    }else if(clip==='outward'||clip==='lean'){
+      goal.center.set(0,clip==='lean'?.79:.92,.19)
+      goal.span=Math.max(1.4,ratio*1.42)
+      goal.yaw=sign*.12
+      goal.pitch=clip==='outward'?.55:.07
+    }else if(clip==='spread'){
+      goal.center.set(sign*.27,1.09,.315)
+      goal.span=Math.max(.44,ratio*.46)
+      goal.yaw=sign*.12
+      goal.pitch=1.19
+    }else if(clip==='circle'){
+      goal.center.set(sign*.14,.23,.53)
+      goal.yaw=sign*.55
+      goal.pitch=.48
+      goal.span=Math.max(.79,ratio*.8)
     }else if(clip&&mark.key==='shoulder'){
       const sideLift=clip==='lateral'||clip==='abduct'
       goal.center.set(sign*(sideLift?.23:.05),1.20,clip==='raise'?.23:.10)
@@ -137,8 +160,8 @@ function createViewer(onPick,skin) {
         goal.center.set(sign*.088,thigh?.60:.18,thigh?.089:.055)
         goal.span=Math.max(.64,ratio*.52)
         goal.yaw=mark.zone==='back'?Math.PI:0
-      }else if(mark.key==='abdomen'||mark.key==='groin'){
-        goal.center.set(0,mark.key==='groin'?.815:.958,.105)
+      }else if(mark.key==='abdomen'||mark.key==='groin'||mark.zone==='crease'){
+        goal.center.set(0,mark.key==='abdomen'?.958:.815,.105)
         goal.span=Math.max(.69,ratio*.56)
         goal.yaw=0
       }
@@ -232,7 +255,7 @@ function createViewer(onPick,skin) {
     if(running)clearStep()
   }
   function clearStep(){
-    for(const step of document.querySelectorAll('.steps [aria-pressed=true]'))step.setAttribute('aria-pressed',false)
+    for(const step of document.querySelectorAll('.steps [aria-pressed=true],.body-scrub [aria-pressed=true]'))step.setAttribute('aria-pressed',false)
   }
   el('pause').onclick=()=>play(!running)
   el('time').oninput=e=>{play(false);clearStep();progress=e.target.value/1000;pose(progress)}
@@ -240,6 +263,7 @@ function createViewer(onPick,skin) {
   document.addEventListener('visibilitychange',()=>{if(document.hidden)play(false)})
   new ResizeObserver(()=>{renderer.setSize(stage.clientWidth,stage.clientHeight,false);home()}).observe(stage)
   function show(id,interactive,clear=false){
+    visual.reset()
     clip=id
     el('hover').hidden=true
     el('aim').hidden=true
@@ -264,9 +288,10 @@ function createViewer(onPick,skin) {
     tint()
     home()
   }
-  function inspect(value){
+  function inspect(value,related=[]){
     group=value
-    surface.reveal(group,mark)
+    surface.reveal(group,mark,related)
+    el('hint').textContent=related.length?'주황은 선택한 근육 · 청록은 같은 동작의 다른 근육':'드래그로 회전'
     tint()
     home()
   }
@@ -283,7 +308,12 @@ function createViewer(onPick,skin) {
     el('time').value=1000*t
     pose(t)
   }
-  return {show,refine,inspect,addRig,select,seek,addDetails:surface.addDetails,pause:()=>play(false)}
+  function guide(key,index=-1){
+    const labels=visual.start(motion,clip,mark,key,index,progress)
+    home()
+    return labels
+  }
+  return {show,guide,refine,inspect,addRig,select,seek,setStudy:hit=>{mark=hit},addDetails:surface.addDetails,pause:()=>play(false)}
 }
 
 function createMotionRig(scene,BODY){
@@ -297,11 +327,10 @@ function createMotionRig(scene,BODY){
   geom.setAttribute('skinWeight',new T.BufferAttribute(weights,4))
   geom.setIndex(new T.BufferAttribute(read(BODY.f,Uint16Array),1))
   geom.computeVertexNormals()
-  const parts=[], colors=new Float32Array(points.length)
-  const colorAttr=new T.BufferAttribute(colors,3)
-  geom.setAttribute('color',colorAttr)
-  const palette=['#c9a58a','#365866','#274552'].map(s=>new T.Color(s))
-  const mesh=new T.SkinnedMesh(geom,new T.MeshStandardMaterial({vertexColors:true,roughness:.78}))
+  const parts=[],smoothed=new Float32Array(points.length/3)
+  const heatAttr=new T.BufferAttribute(smoothed,1)
+  geom.setAttribute('heat',heatAttr)
+  const mesh=new T.SkinnedMesh(geom,studioMaterial('rig'))
   const bones=BODY.rig.map(([name])=>Object.assign(new T.Bone(),{name}))
   const rig=Object.fromEntries(bones.map(b=>[b.name,b]))
   BODY.rig.forEach(([,p,x,y,z],i)=>{
@@ -310,6 +339,7 @@ function createMotionRig(scene,BODY){
     bones[i].position.set(x,y,z)
     if(p>=0) bones[i].position.sub(new V(...BODY.rig[p].slice(2)))
   })
+  studioEyes(rig.head,[.031,.038,.085],[.015,.010,.010])
   mesh.bind(new T.Skeleton(bones))
   mesh.normalizeSkinWeights()
   mesh.frustumCulled=false
@@ -361,14 +391,11 @@ function createMotionRig(scene,BODY){
     if(y>.043&&z<.082)return 'ankle'
     return 'foot'
   }
-  for(let i=0;i<colors.length/3;i++){
-    const {y}=getPoint(i), region=classify(i)
-    parts.push(region)
-    const arm=['hand','wrist','forearm','elbow','upperarm'].includes(region)
-    const tone=arm||y<.60||y>.932?0:y<.903?1:2
-    palette[tone].toArray(colors,i*3)
-  }
-  const original=colors.slice(), hot=new T.Color('#ff302e')
+  for(let i=0;i<smoothed.length;i++)parts.push(classify(i))
+  const heat=new Float32Array(parts.length)
+  const weight=new Uint16Array(parts.length)
+  const triangles=geom.index.array
+  for(const i of triangles)weight[i]++
   const setRotation=(bone,x=0,y=0,z=0)=>bone.quaternion.setFromEuler(new T.Euler(x,y,z,'ZXY'))
   const worldRotation=(bone,q)=>{
     bone.quaternion.copy(bone.parent.getWorldQuaternion(new Q()).invert().multiply(q))
@@ -385,7 +412,7 @@ function createMotionRig(scene,BODY){
     axis.addScaledVector(line,-line.dot(axis)).normalize()
     return start.clone().addScaledVector(line,offset).addScaledVector(axis,Math.sqrt(Math.max(0,a*a-offset*offset)))
   }
-  function floorPose(clip,w,wave){
+  function floorPose(clip,w,wave,side){
     // Place the chain relative to the shoulders, then solve each knee between hip and ankle.
     const bridge=clip==='bridge'?w:0,tilt=clip==='pelvic'?w:0
     const roll=clip==='sway'?wave:0,hug=clip==='hug'?w:0
@@ -401,14 +428,15 @@ function createMotionRig(scene,BODY){
       const thigh=limb('thigh'),calf=limb('calf'),foot=limb('foot')
       const hip=thigh.getWorldPosition(new V())
       const end=new V(.117*s,.325+.268*hug,-.031+.241*hug)
-      const knee=solveJoint(hip,end,calf.position.length(),foot.position.length(),new V(.54*roll,0,1))
+      const opening=clip==='fallout'&&s===side?s*.52*w:0
+      const knee=solveJoint(hip,end,calf.position.length(),foot.position.length(),new V(.54*roll+opening,0,1))
       function aim(bone,child,point){
         const direction=point.clone().sub(bone.getWorldPosition(new V())).normalize()
         worldRotation(bone,new Q().setFromUnitVectors(child.position.clone().normalize(),direction))
       }
       aim(thigh,calf,knee)
       aim(calf,foot,end)
-      worldRotation(foot,rotation(1.57-.87*hug,0,s*.06))
+      worldRotation(foot,rotation(1.57-.87*hug,0,s*.06+.17*opening))
       setRotation(limb('ball'))
       const arm=limb('upperarm'),forearm=limb('lowerarm'),hand=limb('hand')
       const shoulder=arm.getWorldPosition(new V())
@@ -433,7 +461,20 @@ function createMotionRig(scene,BODY){
     mesh.updateMatrixWorld(true)
     mesh.skeleton.update()
   }
+  let extra
   function pose(clip,mark,t) {
+    if(clip.startsWith('body_')){
+      const id=clip.slice(5)
+      extra??=createBodyPoses({rig,mesh,mat,worldRotation,rotation,setRotation,solveJoint})
+      const w=(1-Math.cos(t*2*Math.PI))/2
+      const time={rotateLoad:Math.asin(.63*Math.sin(t*2*Math.PI))/(2*Math.PI),palmUp:w*.25,palmDown:1-.25*w,wristFlex:.25*w,wristCurl:.25,wristExtend:1-.25*w,reverseCurl:.75,triceps:(t+.5)%1}
+      const [base]=bodyScenes[id]
+      const baseMark=mark.key==='shoulder'&&base==='curl'?{...mark,key:'upperarm'}:mark
+      pose(base,baseMark,time[id]??(id===base||['neckTurn','neckTilt','armRaise','cross','elbowROM','external','fingerSpread','trunkTurn','sideBend','kneeHug','hipMarch','kneeExtend','sitStand','ankleRange','toeUp','pecStretch'].includes(id)?t:0))
+      extra.apply(id,mark,t)
+      return
+    }
+    extra?.reset()
     const cycle=Math.PI*2*t, w=(1-Math.cos(cycle))*.5, wave=Math.sin(cycle)
     mesh.visible=!!clip
     mat.visible=!!clip&&clips[clip].guide.position==='누워서'
@@ -443,21 +484,22 @@ function createMotionRig(scene,BODY){
     setRotation(rig.pelvis)
     if(mat.visible){
       chair.visible=false
-      return floorPose(clip,w,wave)
+      return floorPose(clip,w,wave,mark?.side==='오른쪽'?-1:1)
     }
     if(!clip){
       chair.visible=false
       return
     }
-    const seated=['sit','rise','march','leg','toe','heel','slide','twist'].includes(clip)
+    const seated=['sit','rise','march','leg','toe','heel','slide','twist','circle','outward','lean'].includes(clip)
     const stand=clip==='rise'?w:0
     const flex=seated?1.5*(1-stand):0
     const tilt=clip==='sit'?.27*w:clip==='rise'?.46*Math.sin(Math.PI*w):0
     const side=mark?.side==='오른쪽'?-1:1
     chair.visible=seated
-    setRotation(rig.spine_01,tilt*.28)
-    setRotation(rig.spine_02,tilt*.38,clip==='twist'?.17*wave:0)
-    setRotation(rig.spine_03,tilt*.34,clip==='twist'?.17*wave:0)
+    const lean=clip==='lean'?-.29*wave:0
+    setRotation(rig.spine_01,tilt*.28,0,lean*.28)
+    setRotation(rig.spine_02,tilt*.38,clip==='twist'?.17*wave:0,lean*.38)
+    setRotation(rig.spine_03,tilt*.34,clip==='twist'?.17*wave:0,lean*.34)
     setRotation(rig.neck_01,-tilt*.24,clip==='turn'?.60*wave:0,clip==='stretch'?.27*wave:0)
     for(const s of [-1,1]) {
       const suffix=s<0?'_r':'_l'
@@ -469,23 +511,27 @@ function createMotionRig(scene,BODY){
       // Keep the distal contact point on the floor while the knee follows the ankle.
       const up=clip==='march'&&active?.225*w:heel*.26-.5*slide*slide-.01*slide
       setRotation(limb('thigh'),-flex-up)
-      const shin=clip==='leg'&&active?-1.16*w:-slide-.18*heel
+      const circle=clip==='circle'&&active
+      const shin=circle?-.64:clip==='leg'&&active?-1.16*w:-slide-.18*heel
       worldRotation(limb('calf'),rotation(shin))
-      worldRotation(limb('foot'),rotation(heel-toe))
+      worldRotation(limb('foot'),circle?rotation(-.45-.22*Math.cos(cycle),s*.18*wave,s*.13*wave):rotation(heel-toe))
       setRotation(limb('ball'),-heel)
-      const shoulder=mark.key==='shoulder'
+      const outward=clip==='outward'
+      const shoulder=mark.key==='shoulder'||outward
       const base=rotation(0,0,-s*(shoulder?.61:.435))
-      const lift=clip==='across'&&active?1.26+.23*w:clip==='raise'&&active?1.46*w:clip==='reach'&&active?.89*w:clip==='rise'?.85:seated?.25:0
-      const spread=clip==='open'?1.03*w:active&&['abduct','lateral'].includes(clip)?1.22*w:0
-      const armTurn=active&&(clip==='wrist'||clip==='roll')
+      const lift=clip==='across'&&active?1.26+.23*w:clip==='raise'&&active?1.46*w:clip==='reach'&&active?.89*w:clip==='rise'?.85:outward||clip==='lean'?0:seated?.25:0
+      const spread=clip==='lean'?.18:clip==='open'?1.03*w:active&&['abduct','lateral'].includes(clip)?1.22*w:0
+      const armTurn=active&&['wrist','roll','spread'].includes(clip)
       const elbow=clip==='curl'&&active?1.15*w:armTurn?1.38:0
       const upper=rotation(-lift,0,s*spread).multiply(base)
       if(clip==='across'&&active)upper.premultiply(rotation(0,-s*(.42+.92*w),0))
+      const external=outward?rotation(0,s*.82*w,0):null
+      if(external)upper.premultiply(external)
       worldRotation(limb('upperarm'),upper)
-      const lower=shoulder?upper.clone().multiply(rotation(.76-(clip==='across'&&active?.28:0))):
+      const lower=outward?external.multiply(rotation(-1.38)).multiply(base).multiply(rotation(.76)):shoulder?upper.clone().multiply(rotation(.76-(clip==='across'&&active?.28:0))):
         rotation(-elbow).multiply(upper).multiply(rotation(.76))
       if(armTurn){
-        const twist=.42+(clip==='roll'?1.24*wave:0)
+        const twist=clip==='spread'?-1.34:.42+(clip==='roll'?1.24*wave:0)
         lower.premultiply(rotation(0,0,-s*twist))
       }
       worldRotation(limb('lowerarm'),lower)
@@ -495,7 +541,8 @@ function createMotionRig(scene,BODY){
         for(const digit of ['01','02','03']){
           const bone=limb(finger+'_'+digit)
           const curl=clip==='grip'?w*.64:clip==='lateral'?1.08:0
-          setRotation(bone,0,0,active?-s*curl:0)
+          const fan=clip==='spread'&&active&&digit==='01'?w*({index:-.23,middle:0,ring:.17,pinky:.36})[finger]:0
+          setRotation(bone,fan,s*.45*fan,s*(.32*fan-(active?curl:0)))
         }
       }
     }
@@ -509,31 +556,49 @@ function createMotionRig(scene,BODY){
     mesh.skeleton.update()
   }
   function tint(mark){
-    colors.set(original)
+    smoothed.fill(0)
     if(mark){
-      const tmp=new T.Color()
+      heat.fill(0)
       for(let i=0;i<parts.length;i++){
-        if(parts[i]!==mark.key)continue
+        if(parts[i]!==mark.key&&!(mark.zone==='crease'&&parts[i]==='abdomen'))continue
         const x=points[i*3],z=points[i*3+2]
         if(mark.zone){
           // The demonstration rig has a different origin and rest pose from the skin.
-          if(mark.key==='thigh'&&(z>=.032)!==(mark.zone==='front'))continue
+          if(mark.key==='thigh'){
+            const zone=Math.abs(x)<.072?(points[i*3+1]>.744?'proximal':'inner'):z>=.032?'front':'back'
+            if(mark.zone!==zone)continue
+          }
+          if(mark.zone==='crease'&&(z<.045||Math.abs(x)>.155||points[i*3+1]<.79||points[i*3+1]>.886))continue
           if(mark.key==='shin'&&(z>=.002)!==(mark.zone==='front'))continue
           if(mark.key==='shoulder'&&(z>.04?'front':z<-.01?'back':'outer')!==mark.zone)continue
         }
-        if(mark.side==='가운데'||(x>0)===(mark.side==='왼쪽'))tmp.fromArray(original,i*3).lerp(hot,.76).toArray(colors,i*3)
+        if(mark.side==='가운데'||(x>0)===(mark.side==='왼쪽'))heat[i]=.85
+      }
+      for(let i=0;i<triangles.length;i+=3){
+        const a=triangles[i],b=triangles[i+1],c=triangles[i+2]
+        const mean=(heat[a]+heat[b]+heat[c])/3
+        smoothed[a]+=mean/weight[a]
+        smoothed[b]+=mean/weight[b]
+        smoothed[c]+=mean/weight[c]
       }
     }
-    colorAttr.needsUpdate=true
+    heatAttr.needsUpdate=true
   }
   function props(clip,mark){
-    dumbbell.visible=clip==='lateral'
+    dumbbell.visible=clip==='lateral'||Boolean(mark?.equipment&&['body_curl','body_reverseCurl','body_wristCurl'].includes(clip))
     if(dumbbell.visible){
       const s=mark.side==='오른쪽'?-1:1
       rig[s===1?'hand_l':'hand_r'].add(dumbbell)
+      dumbbell.scale.set(1,1,1)
+      if(clip.startsWith('body_')){
+        dumbbell.scale.set(.7,1,.7)
+        dumbbell.position.set(s*.021,-.069,.074)
+        dumbbell.quaternion.setFromUnitVectors(new V(0,1,0),new V(-s*.027,.031,.056).normalize())
+        return
+      }
       dumbbell.position.set(s*.014,-.068,.077)
       dumbbell.quaternion.setFromUnitVectors(new V(0,1,0),new V(-s*.033,.063,.053).normalize())
     }
   }
-  return {pose,tint,props}
+  return {pose,tint,props,rig,mesh,worldRotation,solveJoint,setRotation}
 }

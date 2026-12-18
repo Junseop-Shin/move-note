@@ -15,9 +15,10 @@ function resumable(note){
   if(!data||!Object.hasOwn(regions,data.key)||!regions[data.key].path)return false
   if(!['가운데','왼쪽','오른쪽'].includes(data.side))return false
   const area=regions[data.key]
-  if(data.zone&&!Object.hasOwn(area.zones||{},data.zone))return false
+  const local=locationRoute(data)
+  if(!local&&data.zone&&!Object.hasOwn(area.zones||{},data.zone))return false
   const path=area.path
-  const allowed=[...area.observe,path.second,path.back?.second,path.alternate?.second]
+  const allowed=local?[local.first,local.second]:[...area.observe,path.second,path.optional,path.back?.second,path.alternate?.second]
   return Array.isArray(data.items)&&data.items.length>0&&data.items.every(item=>
     item&&typeof item.id==='string'&&allowed.includes(item.id)&&typeof item.value==='string')
 }

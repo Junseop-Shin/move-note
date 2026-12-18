@@ -1,0 +1,285 @@
+[
+  {
+    "id": "pronator_teres",
+    "name": "원회내근",
+    "english": "pronator teres",
+    "regions": [
+      "elbow",
+      "forearm"
+    ],
+    "mesh": "bilateral",
+    "anatomy": "os5",
+    "action": "아래팔 엎침과 팔꿈치 굽힘을 도움",
+    "landmark": "팔꿈치 안쪽에서 노뼈 바깥 중간까지의 사선",
+    "compare": "팔꿈치가 제자리에 있을 때와 어깨가 함께 돌아갈 때 손바닥 방향",
+    "observe": [
+      "palmDown",
+      "palmUp"
+    ],
+    "movementOrStretch": [
+      "palmUp"
+    ],
+    "strength": [
+      "rotateLoad"
+    ],
+    "priorReviews": [
+      "14656682"
+    ],
+    "abstractReviews": [
+      "29305049"
+    ],
+    "searchCount": 42,
+    "notInPriorIndex": 36,
+    "wristId": "pronator",
+    "displayName": "원엎침근",
+    "limit": "editorial_only"
+  },
+  {
+    "id": "pronator_quadratus",
+    "name": "방형회내근",
+    "english": "pronator quadratus",
+    "regions": [
+      "elbow",
+      "forearm"
+    ],
+    "mesh": "bilateral",
+    "anatomy": "os5",
+    "action": "아래팔 엎침에 참여",
+    "landmark": "손목 가까이 노뼈와 자뼈를 가로지르는 깊은 층",
+    "compare": "팔꿈치 근처 원회내근과 손목 가까운 방형회내근의 위치 차이",
+    "observe": [
+      "palmDown"
+    ],
+    "movementOrStretch": [
+      "palmUp"
+    ],
+    "strength": [
+      "rotateLoad"
+    ],
+    "priorReviews": [
+      "14656682"
+    ],
+    "abstractReviews": [
+      "29305049"
+    ],
+    "searchCount": 22,
+    "notInPriorIndex": 13,
+    "limit": "editorial_only"
+  },
+  {
+    "id": "supinator_muscle",
+    "name": "회외근",
+    "english": "supinator muscle",
+    "regions": [
+      "elbow",
+      "forearm"
+    ],
+    "mesh": "bilateral",
+    "anatomy": "os5",
+    "action": "아래팔 뒤침에 참여",
+    "landmark": "팔꿈치 바깥의 깊은 층에서 노뼈 위쪽을 감싸는 선",
+    "compare": "손바닥을 위로 돌리는 동안 팔꿈치 굽힘이 추가되는지",
+    "observe": [
+      "palmUp"
+    ],
+    "movementOrStretch": [
+      "palmDown"
+    ],
+    "strength": [
+      "rotateLoad"
+    ],
+    "priorReviews": [
+      "14656682"
+    ],
+    "abstractReviews": [],
+    "searchCount": 24,
+    "notInPriorIndex": 19,
+    "wristId": "supinator",
+    "displayName": "뒤침근",
+    "limit": "editorial_only"
+  },
+  {
+    "id": "flexor_carpi_radialis",
+    "name": "요측수근굴근",
+    "english": "flexor carpi radialis",
+    "regions": [
+      "forearm",
+      "wrist"
+    ],
+    "mesh": "bilateral",
+    "anatomy": "os5",
+    "action": "손목 굽힘과 엄지 쪽 기울임",
+    "landmark": "아래팔 앞면에서 엄지 쪽 손바닥 뿌리로 향하는 경로",
+    "compare": "손바닥 쪽 굽힘과 엄지 쪽 기울임, 두 축을 별도로 표시",
+    "observe": [
+      "wristCurl",
+      "wristSide"
+    ],
+    "movementOrStretch": [
+      "wristExtend"
+    ],
+    "strength": [
+      "wristCurl",
+      "wristHold"
+    ],
+    "priorReviews": [
+      "39819577",
+      "35074561"
+    ],
+    "abstractReviews": [
+      "29305049"
+    ],
+    "searchCount": 42,
+    "notInPriorIndex": 35,
+    "wristId": "fcr",
+    "displayName": "노쪽손목굽힘근",
+    "limit": "editorial_only"
+  },
+  {
+    "id": "flexor_carpi_ulnaris",
+    "name": "척측수근굴근",
+    "english": "flexor carpi ulnaris",
+    "regions": [
+      "forearm",
+      "wrist"
+    ],
+    "mesh": "bilateral",
+    "anatomy": "os5",
+    "action": "손목 굽힘과 새끼손가락 쪽 기울임",
+    "landmark": "팔꿈치 안쪽에서 새끼손가락 쪽 손바닥 뿌리까지",
+    "compare": "새끼 쪽 기울임이 같아도 손바닥 쪽으로 굽힐 때와 손등 쪽으로 펼 때",
+    "observe": [
+      "wristSide",
+      "wristCurl"
+    ],
+    "movementOrStretch": [
+      "wristExtend"
+    ],
+    "strength": [
+      "wristCurl",
+      "wristHold"
+    ],
+    "priorReviews": [
+      "39819577",
+      "35074561"
+    ],
+    "abstractReviews": [
+      "37125755"
+    ],
+    "searchCount": 42,
+    "notInPriorIndex": 35,
+    "wristId": "fcu",
+    "displayName": "자쪽손목굽힘근",
+    "limit": "editorial_only"
+  },
+  {
+    "id": "extensor_carpi_radialis_longus",
+    "name": "장요측수근신근",
+    "english": "extensor carpi radialis longus",
+    "regions": [
+      "forearm",
+      "wrist"
+    ],
+    "mesh": "bilateral",
+    "anatomy": "ecrl",
+    "action": "손목 폄과 엄지 쪽 기울임",
+    "landmark": "팔꿈치 바깥 위쪽에서 둘째 손허리뼈 뿌리까지",
+    "compare": "손목이 펴지는 모습과 엄지 쪽으로 이동하는 모습을 위에서 비교",
+    "observe": [
+      "reverseCurl",
+      "wristSide"
+    ],
+    "movementOrStretch": [
+      "wristFlex"
+    ],
+    "strength": [
+      "reverseCurl",
+      "wristHold"
+    ],
+    "priorReviews": [
+      "35074561"
+    ],
+    "abstractReviews": [],
+    "searchCount": 42,
+    "notInPriorIndex": 32,
+    "wristId": "ecrl",
+    "displayName": "긴노쪽손목폄근",
+    "limit": "editorial_only"
+  },
+  {
+    "id": "extensor_carpi_radialis_brevis",
+    "name": "단요측수근신근",
+    "english": "extensor carpi radialis brevis",
+    "regions": [
+      "elbow",
+      "forearm",
+      "wrist"
+    ],
+    "mesh": "bilateral",
+    "anatomy": "os5",
+    "action": "손목 폄과 엄지 쪽 기울임",
+    "landmark": "팔꿈치 바깥에서 셋째 손허리뼈 뿌리까지",
+    "compare": "같은 손목 각도로 손가락을 편 자세와 물건을 쥔 자세",
+    "observe": [
+      "reverseCurl",
+      "grasp"
+    ],
+    "movementOrStretch": [
+      "wristFlex"
+    ],
+    "strength": [
+      "reverseCurl",
+      "wristHold"
+    ],
+    "priorReviews": [
+      "39819577"
+    ],
+    "abstractReviews": [
+      "30179209"
+    ],
+    "searchCount": 42,
+    "notInPriorIndex": 25,
+    "wristId": "ecrb",
+    "displayName": "짧은노쪽손목폄근",
+    "limit": "editorial_only"
+  },
+  {
+    "id": "extensor_carpi_ulnaris",
+    "name": "척측수근신근",
+    "english": "extensor carpi ulnaris",
+    "regions": [
+      "forearm",
+      "wrist"
+    ],
+    "mesh": "bilateral",
+    "anatomy": "os5",
+    "action": "손목 폄과 새끼손가락 쪽 기울임",
+    "landmark": "아래팔 뒤에서 새끼손가락 쪽 손등 뿌리까지",
+    "compare": "새끼 쪽 기울임과 손목 폄을 분리하고 고정 장면에서 굽힘근 경로를 함께 표시",
+    "observe": [
+      "wristSide",
+      "reverseCurl",
+      "wristHold"
+    ],
+    "movementOrStretch": [
+      "wristFlex"
+    ],
+    "strength": [
+      "reverseCurl",
+      "wristHold"
+    ],
+    "priorReviews": [
+      "39819577",
+      "35074561"
+    ],
+    "abstractReviews": [
+      "37125755",
+      "30179209"
+    ],
+    "searchCount": 42,
+    "notInPriorIndex": 31,
+    "wristId": "ecu",
+    "displayName": "자쪽손목폄근",
+    "limit": "editorial_only"
+  }
+]

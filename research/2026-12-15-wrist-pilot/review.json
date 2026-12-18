@@ -1,0 +1,90 @@
+{
+  "06": {
+    "name":"손목 좌우 기울이기","family":"side_to_side","window":[8.2,11.8],
+    "pose":"손바닥 아래 · 탁자 지지","note":"손을 탁자에 둔 채 엄지 쪽에서 새끼손가락 쪽으로 갔다가 돌아옵니다. 같은 영상을 쓴 출처가 두 곳입니다.",
+    "directions":["ulnar","radial"],"axis":"deviation","range":[-16,27],"grip":"open","palm":"down","side":"right",
+    "roi":[540,290,730,455],"signal":"hand_angle","turn":[9.2,9.8]
+  },
+  "05": {
+    "name":"새끼손가락 쪽 기울이기","family":"ulnar_return","window":[6.4,9.0],
+    "pose":"손바닥 아래 · 탁자 지지","note":"가운데에서 새끼손가락 쪽으로 움직입니다. 양쪽 끝을 오가는 시범과 시작점을 구분했습니다.",
+    "directions":["ulnar"],"axis":"deviation","range":[0,26],"grip":"open","palm":"down","side":"right",
+    "roi":[540,290,730,455],"signal":"hand_angle","turn":[7.4,8]
+  },
+  "03": {
+    "name":"주먹 쥐며 펴기와 굽히기","family":"grip_release","window":[0.8,3.0],
+    "pose":"아래팔 지지 · 손은 탁자 밖","note":"손목을 펼 때 주먹을 쥐고 굽힐 때 손을 폅니다. 손가락 모양은 손목 타이밍에 맞춰 단순화했습니다.",
+    "directions":["flex","extend"],"axis":"bend","range":[30,-34],"grip":"changing","palm":"down","side":"right",
+    "roi":[520,150,800,390],"signal":"bend_y","turn":[1.8,2.2]
+  },
+  "07": {
+    "name":"손 편 채 아래팔 돌리기","family":"forearm_turn","window":[7.2,11.4],
+    "pose":"손 펼침 · 탁자 지지","note":"손바닥이 아래에서 위로 뒤집힙니다. 손날이 카메라를 향할 때 검출이 두 번 끊겨 이웃 프레임 사이를 이었습니다.",
+    "directions":["up","down"],"axis":"twist","range":[-74,74],"grip":"open","palm":"down","side":"left",
+    "roi":[700,370,1000,570],"signal":"knuckle_x","turn":[8.6,10]
+  },
+  "08": {
+    "name":"주먹 쥐고 아래팔 돌리기","family":"forearm_turn","window":[0.8,3.4],
+    "pose":"팔꿈치 지지 · 아래팔 세움","note":"반대 손은 팔꿈치 근처에 머뭅니다. 위쪽 주먹만 추적했고 보조하는 손은 모델에서 생략했습니다.",
+    "directions":["down","up"],"axis":"twist","range":[-75,75],"grip":"closed","palm":"vertical","side":"right",
+    "roi":[350,265,530,470],"signal":"knuckle_x","turn":[1.6,2.6]
+  },
+  "12": {
+    "name":"덤벨 굽힘 · 무릎 지지","family":"weighted_flex","window":[10.2,13.8],
+    "pose":"손바닥 위 · 팔꿈치를 무릎에","note":"덤벨 끝이 올라갔다 내려옵니다. 들어 올릴 때 손목을 굽힙니다. 손의 기준점이 덤벨에 가려 기구를 추적했습니다.",
+    "directions":["flex"],"axis":"bend","range":[30,-42],"grip":"closed","palm":"up","side":"left",
+    "roi":[490,120,650,390],"signal":"weight_y","turn":[11.4,12.2],
+    "track":[532,450,35],"check":[0.4,50,450,190,[169,134,80,37,30,37,100,133,155,166]]
+  },
+  "13": {
+    "name":"덤벨 폄 · 무릎 지지","family":"weighted_extend","window":[11.6,15.2],
+    "pose":"손바닥 아래 · 팔꿈치를 무릎에","note":"같은 덤벨이라도 손바닥이 아래를 향합니다. 손등을 들어 올리는 구간을 손목 폄으로 구분했습니다.",
+    "directions":["extend"],"axis":"bend","range":[-6,32],"grip":"closed","palm":"down","side":"left",
+    "roi":[580,145,780,380],"signal":"weight_y","turn":[12.8,13.6],
+    "repeat":{"window":[15.6,18.8],"marks":[125,107,77,64,64,68,85,110,123]},
+    "track":[612,403,35],"check":[0.4,100,490,206,[128,125,95,76,70,74,93,114,125,125]]
+  },
+  "14": {
+    "name":"덤벨 굽힘 · 탁자 지지","family":"weighted_flex","window":[1.8,4.6],
+    "pose":"손바닥 위 · 아래팔을 탁자에","note":"탁자 끝에서 손을 굽혔다 폅니다. 같은 영상 후반에 다른 손으로 아래팔을 누르는 구간은 제외했습니다.",
+    "directions":["flex"],"axis":"bend","range":[21,-33],"grip":"closed","palm":"up","side":"right",
+    "roi":[565,350,760,590],"signal":"weight_y","turn":[3,3.6],
+    "repeat":{"window":[5.0,7.4],"marks":[102,84,67,61,75,112,112]},
+    "track":[787,536,35],"check":[0.4,300,450,191,[100,98,67,52,44,58,66,95]]
+  },
+  "15": {
+    "name":"덤벨 굽힘 · 허벅지 지지","family":"weighted_flex","window":[0.4,5.8],
+    "pose":"손바닥 위 · 아래팔을 허벅지에","note":"멀리서 촬영한 영상입니다. 반대 손도 보여서 움직이는 쪽 덤벨 원판을 기준으로 삼았습니다.",
+    "directions":["flex"],"axis":"bend","range":[26,-35],"grip":"closed","palm":"up","side":"left",
+    "roi":[380,270,475,415],"signal":"weight_y","turn":[2.4,3],
+    "track":[406,406,15],"check":[0.6,245,208,182,[141,131,116,92,87,99,114,125,138,142]]
+  },
+  "16": {
+    "name":"덤벨 폄 · 허벅지 지지","family":"weighted_extend","window":[0,4.8],
+    "pose":"손바닥 아래 · 아래팔을 허벅지에","note":"덤벨 굽힘과 기구의 이동 방향은 비슷합니다. 손바닥 방향을 따로 확인해 손목 폄으로 분류했습니다.",
+    "directions":["extend"],"axis":"bend","range":[-14,33],"grip":"closed","palm":"down","side":"left",
+    "roi":[380,270,475,415],"signal":"weight_y","turn":[1.8,2.6],
+    "track":[401,371,15],"check":[0.6,245,208,182,[110,106,92,70,60,70,86,100,112]]
+  },
+  "09": {
+    "name":"양쪽 손등 맞대기","pose":"좌우 손등 · 손가락은 아래로","window":[3,6.2],
+    "family":"back_to_back","axis":"pair","signal":"gap","directions":["flex"],"stretchGroup":"extend","side":"right","range":[-54,-86],
+    "turn":[3.6,4.4],"contact":[3.8,6.2],"inspect":5.4,
+    "site":"서로 마주 보는 양쪽 손등",
+    "note":"두 손이 가까워진 뒤 양쪽 손등이 나란해집니다. 손등을 맞댄 뒤 아래팔이 기울어지는 모습은 원본을 보고 직접 조정했습니다."
+  },
+  "10": {
+    "name":"반대 손으로 손목 펴기","pose":"손가락을 감싼 채 손목 펴기","window":[10.8,14.6],
+    "family":"assisted_extension","axis":"pair","signal":"outline","directions":["extend"],"stretchGroup":"flex","side":"left","range":[-8,67],
+    "turn":[13.4,14.6],"contact":[10.8,14.6],"inspect":13.8,
+    "site":"펴는 손의 손가락 뿌리와 감싸는 손의 손바닥 쪽",
+    "note":"펼친 손을 따라 보조 손도 함께 움직입니다. 손끝의 윤곽으로 진행 속도를 정했고 가려진 손가락 모양은 단순화했습니다."
+  },
+  "11": {
+    "name":"반대 손으로 저항 주기","pose":"손목 고정 · 보조 손 접근","window":[9.8,13],
+    "family":"braced_wrist","axis":"pair","signal":"helper","directions":[],"side":"left","range":[0,0],
+    "turn":[10.2,10.6],"contact":[10.4,13],"inspect":11.4,
+    "site":"손목과 새끼손가락 뿌리 사이의 손등, 보조 손의 손가락 뿌리",
+    "note":"손목 위치는 그대로 두고 반대 손이 손등에 닿는 과정만 보여 줍니다. 원문은 손등과 새끼손가락 쪽으로 움직이려는 힘에 저항하는 동작을 설명합니다. 영상에서 힘을 측정할 수는 없습니다."
+  }
+}

@@ -1,0 +1,1729 @@
+{
+  "jawOpen": {
+    "label": "거울 앞에서 턱 여닫기",
+    "kind": "control",
+    "watch": "턱끝의 세로 경로와 좌우 이동",
+    "appName": "턱끝 여닫기",
+    "appStatus": "3D 관찰 전용",
+    "appMuscles": "",
+    "guides": [
+      "jaw"
+    ],
+    "supplement": null,
+    "studies": [
+      "9372463"
+    ],
+    "videos": {
+      "jawvid4": "변형"
+    },
+    "status": "변형",
+    "review": "정면에서 입을 열고 닫다가 양손을 턱 아래에 댄다. 손의 도움 유무를 나눈다.",
+    "priorWrist": [],
+    "priorHip": null
+  },
+  "breath": {
+    "label": "앉은 자세와 누운 자세의 호흡",
+    "kind": "observe",
+    "watch": "가슴 앞과 아래 갈비뼈가 움직이는 시점",
+    "appName": "호흡과 가슴 폭의 변화",
+    "appStatus": "3D 관찰 전용",
+    "appMuscles": "",
+    "guides": [
+      "breathing"
+    ],
+    "supplement": null,
+    "studies": [
+      "12563017",
+      "10904223",
+      "39593652"
+    ],
+    "videos": {
+      "west0": "일치",
+      "west4": "일치"
+    },
+    "status": "일치",
+    "review": "앉아서 손을 몸통에 댄다. 손 위치와 자세를 확인하되 호흡량은 측정할 수 없다.",
+    "priorWrist": [],
+    "priorHip": null
+  },
+  "neckTurn": {
+    "label": "고개 좌우 돌리기",
+    "kind": "mobility",
+    "watch": "코끝 방향과 양 어깨선",
+    "appName": "고개 좌우 돌리기",
+    "appStatus": "근육 직접 연결",
+    "appMuscles": "두판상근",
+    "guides": [
+      "neck"
+    ],
+    "supplement": null,
+    "studies": [
+      "8854980"
+    ],
+    "videos": {
+      "cervical3": "변형"
+    },
+    "status": "변형",
+    "review": "정면에서 고개를 돌린 뒤 손을 얼굴에 댄다. 보조 없이 회전한 구간만 비교한다.",
+    "priorWrist": [],
+    "priorHip": null
+  },
+  "neckTilt": {
+    "label": "고개 옆으로 기울이기",
+    "kind": "stretch",
+    "watch": "귀와 어깨 간격, 어깨가 들리는 시점",
+    "appName": "목 옆 기울이기",
+    "appStatus": "근육 직접 연결",
+    "appMuscles": "흉쇄유돌근, 중간목갈비근, 견갑거근, 승모근",
+    "guides": [
+      "neck"
+    ],
+    "supplement": null,
+    "studies": [
+      "28578252"
+    ],
+    "videos": {
+      "cervical4": "변형",
+      "cervical6": "변형"
+    },
+    "status": "변형",
+    "review": "머리를 옆으로 기울인 뒤 위로 손을 올린다. 손의 추가 압력을 추정하지 않는다.",
+    "priorWrist": [],
+    "priorHip": null
+  },
+  "neckBack": {
+    "label": "앉아서 턱을 뒤로 당기는 모습",
+    "kind": "control",
+    "watch": "턱의 수평 이동과 고개 숙임을 구분",
+    "appName": "턱 뒤로 당기기",
+    "appStatus": "상황별 비교",
+    "appMuscles": "",
+    "guides": [
+      "cervical"
+    ],
+    "supplement": null,
+    "studies": [
+      "38570915"
+    ],
+    "videos": {
+      "cervical10": "변형"
+    },
+    "status": "변형",
+    "review": "앉아 뒤통수에 손을 두고 턱을 당긴다. 손이 없는 장면과 구별한다.",
+    "priorWrist": [],
+    "priorHip": null
+  },
+  "neckIso": {
+    "label": "머리 위치를 유지하며 돌림 방향으로 힘주는 장면",
+    "kind": "strength",
+    "watch": "고개 각도가 유지되는 동안의 힘 방향만 표시",
+    "appName": "머리 고정과 회전 힘의 방향",
+    "appStatus": "근육 직접 연결",
+    "appMuscles": "흉쇄유돌근, 두판상근",
+    "guides": [
+      "cervical"
+    ],
+    "supplement": "https://dynamichealth.nhs.uk/help-and-advice/neck-pain/",
+    "studies": [
+      "15288449"
+    ],
+    "videos": {
+      "cervical8": "일치"
+    },
+    "status": "일치",
+    "review": "손이 얼굴 옆에 닿고 머리 각도는 거의 유지된다. 제목이 회전 저항을 명시한다. 영상만으로 힘은 알 수 없다.",
+    "priorWrist": [],
+    "priorHip": null
+  },
+  "armRaise": {
+    "label": "팔꿈치를 굽혀 들기와 펴서 들기",
+    "kind": "mobility",
+    "watch": "팔꿈치 각도가 바뀔 때 손이 그리는 호",
+    "appName": "팔 앞으로 올리기",
+    "appStatus": "근육 직접 연결",
+    "appMuscles": "오훼완근",
+    "guides": [
+      "ouh",
+      "hand"
+    ],
+    "supplement": null,
+    "studies": [
+      "12774999",
+      "15296366",
+      "25172119",
+      "33794413",
+      "17193867"
+    ],
+    "videos": {
+      "ouh1": "변형",
+      "hand3": "변형"
+    },
+    "status": "변형",
+    "review": "누워서 팔꿈치를 굽힌 자세와 편 자세로 팔을 든다. 팔 길이와 소도구 유무가 달라진다.",
+    "priorWrist": [],
+    "priorHip": null
+  },
+  "wallSlide": {
+    "label": "벽을 따라 팔 올리기",
+    "kind": "control",
+    "watch": "손이 올라가는 동안 어깨뼈 아래각 이동",
+    "appName": "양팔 올리기 · 벽면 기준",
+    "appStatus": "근육 직접 연결",
+    "appMuscles": "전거근",
+    "guides": [
+      "cuff"
+    ],
+    "supplement": null,
+    "studies": [
+      "17193867"
+    ],
+    "videos": {
+      "cuff2": "일치",
+      "cuff8": "변형"
+    },
+    "status": "일치",
+    "review": "벽에 양쪽 아래팔을 대고 위로 민다. 벽과 손의 접촉과 몸통 이동을 따로 본다.",
+    "priorWrist": [],
+    "priorHip": null
+  },
+  "wallPress": {
+    "label": "벽 밀기",
+    "kind": "strength",
+    "watch": "팔꿈치가 펴지는 시점과 날개뼈가 멀어지는 시점",
+    "appName": "벽을 미는 팔의 각도",
+    "appStatus": "근육 직접 연결",
+    "appMuscles": "전거근, 대흉근",
+    "guides": [
+      "stretch",
+      "cuff"
+    ],
+    "supplement": null,
+    "studies": [
+      "32405430",
+      "26749459"
+    ],
+    "videos": {
+      "cuff3": "일치",
+      "stretch2": "변형"
+    },
+    "status": "일치",
+    "review": "벽에 두 손을 대고 팔꿈치를 굽혔다 편다. 발 위치와 몸통 각도를 함께 본다.",
+    "priorWrist": [],
+    "priorHip": null
+  },
+  "cross": {
+    "label": "팔을 반대쪽 어깨 앞으로 가져오기",
+    "kind": "stretch",
+    "watch": "위팔의 수평 이동과 견갑골의 동반 이동",
+    "appName": "가슴 앞 가로지르기",
+    "appStatus": "근육 직접 연결",
+    "appMuscles": "삼각근, 극하근, 소원근",
+    "guides": [
+      "shoulder"
+    ],
+    "supplement": null,
+    "studies": [
+      "27847244"
+    ],
+    "videos": {
+      "pt_armstr": "일치"
+    },
+    "status": "일치",
+    "review": "한쪽 팔을 몸 앞쪽으로 넘기고 반대 손이 위팔을 받친다. 손의 위치와 어깨 이동을 구분한다.",
+    "priorWrist": [],
+    "priorHip": null
+  },
+  "passiveIn": {
+    "label": "등 뒤에서 양손을 연결해 안으로 돌리기",
+    "kind": "stretch",
+    "watch": "몸통 돌림과 팔의 안쪽 돌림 구분",
+    "appName": "등 뒤 막대로 어깨 안쪽 돌림",
+    "appStatus": "근육 직접 연결",
+    "appMuscles": "극상근",
+    "guides": [
+      "shoulder"
+    ],
+    "supplement": null,
+    "studies": [
+      "32533204"
+    ],
+    "videos": {
+      "pt_passiveIn": "변형"
+    },
+    "status": "변형",
+    "review": "등 뒤의 막대를 양손으로 잡고 한쪽 손을 올린다. 보조 손과 관찰하는 손목 경로가 다르다.",
+    "priorWrist": [],
+    "priorHip": null
+  },
+  "passiveOut": {
+    "label": "보조 막대와 함께 어깨 바깥 돌림",
+    "kind": "stretch",
+    "watch": "팔꿈치와 몸통 사이 간격, 손의 이동",
+    "appName": "막대로 돕는 어깨 바깥 돌림",
+    "appStatus": "근육 직접 연결",
+    "appMuscles": "견갑하근",
+    "guides": [
+      "shoulder"
+    ],
+    "supplement": null,
+    "studies": [
+      "9626271"
+    ],
+    "videos": {
+      "pt_passiveOut": "일치"
+    },
+    "status": "일치",
+    "review": "굽힌 팔꿈치를 몸 옆에 두고 막대를 가로로 민다. 앞과 옆에서 아래팔 이동을 비교한다.",
+    "priorWrist": [],
+    "priorHip": null
+  },
+  "row": {
+    "label": "선 자세에서 양쪽 팔꿈치 뒤로 당기기",
+    "kind": "strength",
+    "watch": "손을 당기는 거리와 날개뼈 사이 거리",
+    "appName": "팔꿈치 뒤로 당기기",
+    "appStatus": "근육 직접 연결",
+    "appMuscles": "승모근, 대능형근, 소능형근, 광배근",
+    "guides": [
+      "shoulder"
+    ],
+    "supplement": null,
+    "studies": [
+      "32405430",
+      "27504044",
+      "39342770"
+    ],
+    "videos": {
+      "pt_rowvid": "일치"
+    },
+    "status": "일치",
+    "review": "양손으로 앞쪽 밴드를 당긴다. 어깨와 팔꿈치가 움직이는 순서를 본다.",
+    "priorWrist": [],
+    "priorHip": null
+  },
+  "external": {
+    "label": "어깨 바깥 돌림",
+    "kind": "strength",
+    "watch": "팔꿈치 위치와 아래팔의 부채꼴 궤적",
+    "appName": "어깨 바깥 돌리기",
+    "appStatus": "근육 직접 연결",
+    "appMuscles": "삼각근, 극하근, 소원근",
+    "guides": [
+      "shoulder",
+      "cuff"
+    ],
+    "supplement": null,
+    "studies": [
+      "15296366",
+      "25172119"
+    ],
+    "videos": {
+      "cuff4": "변형",
+      "cuff9": "변형"
+    },
+    "status": "변형",
+    "review": "앉아서 팔꿈치를 받치고 아래팔을 회전한다. 팔꿈치 높이와 소도구 유무가 달라진다.",
+    "priorWrist": [],
+    "priorHip": null
+  },
+  "internal": {
+    "label": "어깨 안쪽 돌림",
+    "kind": "strength",
+    "watch": "상완의 회전축과 몸통의 회전축",
+    "appName": "어깨 안쪽 돌리기",
+    "appStatus": "근육 직접 연결",
+    "appMuscles": "삼각근, 견갑하근, 대흉근",
+    "guides": [
+      "shoulder",
+      "cuff"
+    ],
+    "supplement": null,
+    "studies": [
+      "25172119",
+      "32533204"
+    ],
+    "videos": {
+      "cuff4": "변형",
+      "cuff10": "변형"
+    },
+    "status": "변형",
+    "review": "앉아서 팔꿈치를 받치고 아래팔을 회전한다. 팔꿈치 높이와 소도구 유무가 달라진다.",
+    "priorWrist": [],
+    "priorHip": null
+  },
+  "scap": {
+    "label": "날개뼈 모으기와 내밀기",
+    "kind": "control",
+    "watch": "양쪽 날개뼈 안쪽 가장자리 간격",
+    "appName": "양 어깨 앞으로 내밀기",
+    "appStatus": "상황별 비교",
+    "appMuscles": "",
+    "guides": [
+      "shoulder"
+    ],
+    "supplement": null,
+    "studies": [
+      "26119465",
+      "12774999",
+      "27504044",
+      "38335837"
+    ],
+    "videos": {
+      "ouh2": "변형",
+      "ouh5": "변형"
+    },
+    "status": "변형",
+    "review": "서서 앞쪽에 고정한 밴드를 양팔로 당긴다. 팔꿈치와 어깨가 함께 뒤로 간다.",
+    "priorWrist": [],
+    "priorHip": null
+  },
+  "pecStretch": {
+    "label": "가슴 앞 펴기",
+    "kind": "stretch",
+    "watch": "어깨선과 흉곽 앞면, 몸통의 돌아간 정도",
+    "appName": "가슴 앞 펴기",
+    "appStatus": "근육 직접 연결",
+    "appMuscles": "대흉근, 소흉근",
+    "guides": [
+      "general",
+      "stretch"
+    ],
+    "supplement": null,
+    "studies": [
+      "23439770"
+    ],
+    "videos": {
+      "stretch6": "일치"
+    },
+    "status": "일치",
+    "review": "서서 두 팔을 몸 뒤로 옮긴다. 어깨와 몸통의 기울기를 함께 본다.",
+    "priorWrist": [],
+    "priorHip": null
+  },
+  "reach": {
+    "label": "팔을 앞으로 뻗어 등 위쪽 늘리기",
+    "kind": "stretch",
+    "watch": "날개뼈 사이와 등 윗부분의 곡선",
+    "appName": "등 위쪽 늘리기",
+    "appStatus": "근육 직접 연결",
+    "appMuscles": "승모근, 대능형근, 소능형근, 광배근, 등가장긴근",
+    "guides": [
+      "stretch",
+      "ouh"
+    ],
+    "supplement": null,
+    "studies": [
+      "26749459"
+    ],
+    "videos": {
+      "stretch7": "일치",
+      "ouh21": "변형"
+    },
+    "status": "일치",
+    "review": "손을 앞으로 모아 뻗는다. 팔꿈치 각도와 등 윗부분의 움직임을 비교한다.",
+    "priorWrist": [],
+    "priorHip": null
+  },
+  "elbowROM": {
+    "label": "팔꿈치 굽혔다 펴기",
+    "kind": "mobility",
+    "watch": "위팔 축과 아래팔 축이 이루는 각도",
+    "appName": "팔꿈치 굽혔다 펴기",
+    "appStatus": "근육 직접 연결",
+    "appMuscles": "위팔두갈래근, 상완근, 위팔노근, 주근",
+    "guides": [
+      "arm",
+      "hand"
+    ],
+    "supplement": null,
+    "studies": [
+      "26300781",
+      "35002781"
+    ],
+    "videos": {
+      "hand8": "일치"
+    },
+    "status": "일치",
+    "review": "팔꿈치를 펴고 굽히거나 아래팔을 돌린다. 저항 없는 범위 시범을 중량 운동의 근거로 쓰지 않는다.",
+    "priorWrist": [],
+    "priorHip": null
+  },
+  "curl": {
+    "label": "팔꿈치 굽혀 들어 올리기",
+    "kind": "strength",
+    "watch": "어깨에서 팔꿈치까지의 축과 손바닥 방향",
+    "appName": "팔꿈치 굽히기",
+    "appStatus": "근육 직접 연결",
+    "appMuscles": "위팔두갈래근, 상완근, 위팔노근",
+    "guides": [
+      "shoulder"
+    ],
+    "supplement": null,
+    "studies": [
+      "26300781"
+    ],
+    "videos": {
+      "hand8": "제외"
+    },
+    "status": "기존 연결 제외",
+    "review": "AAOS 어깨 10번과 NHS 근력 운동의 팔꿈치 굽힘에서 도구와 위팔 위치를 대조한다. 저항 시범 영상은 보류한다.",
+    "priorWrist": [],
+    "priorHip": null
+  },
+  "triceps": {
+    "label": "위팔을 유지하고 팔꿈치 펴기",
+    "kind": "strength",
+    "watch": "위팔 높이와 팔꿈치가 펴지는 구간",
+    "appName": "팔꿈치 펴기",
+    "appStatus": "근육 직접 연결",
+    "appMuscles": "위팔세갈래근, 주근",
+    "guides": [
+      "shoulder"
+    ],
+    "supplement": null,
+    "studies": [
+      "29503079"
+    ],
+    "videos": {
+      "hand8": "제외"
+    },
+    "status": "기존 연결 제외",
+    "review": "AAOS 어깨 11번의 위팔 지지와 저항 조건을 참조한다. 맨손 폄 영상은 관절 방향에만 쓴다.",
+    "priorWrist": [],
+    "priorHip": null
+  },
+  "tricepsStretch": {
+    "label": "팔을 위로 올리고 팔꿈치 접기",
+    "kind": "stretch",
+    "watch": "위팔이 올라간 높이와 굽힌 팔꿈치",
+    "appName": "위팔을 들고 팔꿈치 굽히기",
+    "appStatus": "근육 직접 연결",
+    "appMuscles": "위팔세갈래근",
+    "guides": [
+      "stretch"
+    ],
+    "supplement": null,
+    "studies": [
+      "29503079"
+    ],
+    "videos": {
+      "stretch8": "일치"
+    },
+    "status": "일치",
+    "review": "한쪽 팔꿈치를 머리 위로 굽히고 다른 손을 댄다. 팔꿈치에 가한 힘은 알 수 없다.",
+    "priorWrist": [],
+    "priorHip": null
+  },
+  "palmUp": {
+    "label": "손바닥 위로 돌리기",
+    "kind": "mobility",
+    "watch": "팔꿈치가 옆에 있는 동안 엄지 쪽 뼈가 돌아가는 모습",
+    "appName": "손바닥 위로 돌리기",
+    "appStatus": "근육 직접 연결",
+    "appMuscles": "원엎침근, 방형회내근, 회외근",
+    "guides": [
+      "forearmmov",
+      "wrist"
+    ],
+    "supplement": null,
+    "studies": [
+      "14656682"
+    ],
+    "videos": {
+      "hand2": "변형",
+      "hand8": "일치"
+    },
+    "status": "일치",
+    "review": "팔꿈치를 펴고 굽히거나 아래팔을 돌린다. 저항 없는 범위 시범을 중량 운동의 근거로 쓰지 않는다.",
+    "priorWrist": [
+      "07",
+      "08"
+    ],
+    "priorHip": null
+  },
+  "palmDown": {
+    "label": "손바닥 아래로 돌리기",
+    "kind": "mobility",
+    "watch": "어깨가 따라 돌아가는지와 손바닥 면",
+    "appName": "손바닥 아래로 돌리기",
+    "appStatus": "근육 직접 연결",
+    "appMuscles": "원엎침근, 방형회내근, 회외근",
+    "guides": [
+      "forearmmov"
+    ],
+    "supplement": null,
+    "studies": [
+      "41159989",
+      "14656682"
+    ],
+    "videos": {
+      "hand2": "변형",
+      "hand8": "일치"
+    },
+    "status": "일치",
+    "review": "팔꿈치를 펴고 굽히거나 아래팔을 돌린다. 저항 없는 범위 시범을 중량 운동의 근거로 쓰지 않는다.",
+    "priorWrist": [
+      "07",
+      "08"
+    ],
+    "priorHip": null
+  },
+  "rotateLoad": {
+    "label": "아래팔을 지지한 채 회전 저항 비교",
+    "kind": "strength",
+    "watch": "손목 굽힘 각도와 기구 회전축 분리",
+    "appName": "아래팔 지지와 회전 저항",
+    "appStatus": "관찰용",
+    "appMuscles": "",
+    "guides": [
+      "wrist"
+    ],
+    "supplement": "https://plr.cht.nhs.uk/download/1064/Medial%20Elbow%20Pain%20A4#page=3",
+    "studies": [
+      "41159989"
+    ],
+    "videos": {
+      "hand2": "제외"
+    },
+    "status": "기존 연결 제외",
+    "review": "기존 팔꿈치 자료 3쪽에서 회전축을 확인한다. 저항 장면은 관찰 전용으로 두고 맨손 영상으로 하중을 설명하지 않는다.",
+    "priorWrist": [],
+    "priorHip": null
+  },
+  "wristFlex": {
+    "label": "손목을 손바닥 쪽으로 굽혀 아래팔 뒤쪽 늘리기",
+    "kind": "stretch",
+    "watch": "아래팔 받침선과 손등 쪽에서 길어지는 경로",
+    "appName": "손바닥 쪽으로 굽히기",
+    "appStatus": "근육 직접 연결",
+    "appMuscles": "긴노쪽손목폄근, 단요측수근신근, 척측수근신근",
+    "guides": [
+      "wrist",
+      "forearmmov"
+    ],
+    "supplement": null,
+    "studies": [
+      "28826010",
+      "41219719"
+    ],
+    "videos": {
+      "hand2": "변형"
+    },
+    "status": "변형",
+    "review": "손목 별도 영상 09의 손등 접촉을 확인한다. 맨손 굽힘은 방향에만 참고한다.",
+    "priorWrist": [
+      "09"
+    ],
+    "priorHip": null
+  },
+  "wristExtend": {
+    "label": "두 손바닥을 마주 대고 아래팔 앞쪽 늘리기",
+    "kind": "stretch",
+    "watch": "손바닥의 접촉면과 팔꿈치 높이",
+    "appName": "손등 쪽으로 젖히기",
+    "appStatus": "근육 직접 연결",
+    "appMuscles": "노쪽손목굽힘근, 척측수근굴근",
+    "guides": [
+      "wrist",
+      "forearmmov"
+    ],
+    "supplement": null,
+    "studies": [
+      "41219719"
+    ],
+    "videos": {
+      "hand2": "변형"
+    },
+    "status": "변형",
+    "review": "손목 별도 영상 10은 반대 손으로 돕는 변형이다. 손바닥을 맞대는 장면과 구별한다.",
+    "priorWrist": [
+      "10"
+    ],
+    "priorHip": null
+  },
+  "wristSide": {
+    "label": "엄지 쪽과 새끼손가락 쪽으로 기울이기",
+    "kind": "mobility",
+    "watch": "가운데 손허리뼈 축과 아래팔 축",
+    "appName": "손목 좌우 기울이기",
+    "appStatus": "상황별 비교",
+    "appMuscles": "",
+    "guides": [
+      "forearmmov"
+    ],
+    "supplement": null,
+    "studies": [
+      "37125755",
+      "37066631"
+    ],
+    "videos": {
+      "hand2": "변형"
+    },
+    "status": "변형",
+    "review": "손목 별도 영상 05는 한 방향, 06은 양방향이다. 두 방향의 응답을 구분한다.",
+    "priorWrist": [
+      "05",
+      "06"
+    ],
+    "priorHip": null
+  },
+  "wristCurl": {
+    "label": "손바닥이 위인 손목 굽힘",
+    "kind": "strength",
+    "watch": "아래팔 지지점과 손목 각도",
+    "appName": "손목 굽힘 방향",
+    "appStatus": "근육 직접 연결",
+    "appMuscles": "노쪽손목굽힘근, 척측수근굴근",
+    "guides": [
+      "wrist"
+    ],
+    "supplement": null,
+    "studies": [
+      "39819577"
+    ],
+    "videos": {
+      "hand2": "제외"
+    },
+    "status": "기존 연결 제외",
+    "review": "손목 별도 영상 12·14·15에서 손바닥이 위인 덤벨 굽힘을 확인한다. 14의 반대 손은 접촉만 표시한다.",
+    "priorWrist": [
+      "12",
+      "14",
+      "15"
+    ],
+    "priorHip": null
+  },
+  "reverseCurl": {
+    "label": "손등이 위인 손목 폄",
+    "kind": "strength",
+    "watch": "주먹 쥠과 손목 자체의 각도 변화",
+    "appName": "손목 폄 방향",
+    "appStatus": "근육 직접 연결",
+    "appMuscles": "긴노쪽손목폄근, 단요측수근신근, 척측수근신근",
+    "guides": [
+      "wrist"
+    ],
+    "supplement": null,
+    "studies": [
+      "39819577"
+    ],
+    "videos": {
+      "hand2": "제외"
+    },
+    "status": "기존 연결 제외",
+    "review": "손목 별도 영상 13·16에서 손등이 위인 덤벨 폄을 확인한다. 물체와 손목의 회전축을 나눈다.",
+    "priorWrist": [
+      "13",
+      "16"
+    ],
+    "priorHip": null
+  },
+  "wristHold": {
+    "label": "손목 각도를 유지하는 저항 동작",
+    "kind": "strength",
+    "watch": "손목이 움직이지 않을 때 반대 손의 접촉면",
+    "appName": "반대 손을 대고 손목 고정",
+    "appStatus": "3D 관찰 전용",
+    "appMuscles": "",
+    "guides": [
+      "isometric"
+    ],
+    "supplement": null,
+    "studies": [
+      "37125755",
+      "15189014"
+    ],
+    "videos": {
+      "pt_wristHold": "일치"
+    },
+    "status": "일치",
+    "review": "손목 별도 영상 11은 폄과 기울임이 결합된다. 단순 폄 고정은 CUH 손목 등척성 자료를 참조한다.",
+    "priorWrist": [
+      "11"
+    ],
+    "priorHip": null
+  },
+  "fingerGlide": {
+    "label": "갈고리 손과 가벼운 주먹 모양 비교",
+    "kind": "mobility",
+    "watch": "각 손가락의 뿌리·중간·끝 관절",
+    "appName": "손가락 마디 굽히기",
+    "appStatus": "근육 직접 연결",
+    "appMuscles": "천지굴근, 심지굴근, 총지신근",
+    "guides": [
+      "fingers",
+      "hand"
+    ],
+    "supplement": null,
+    "studies": [
+      "28479225",
+      "37353200"
+    ],
+    "videos": {
+      "hand0": "일치",
+      "hand1": "변형"
+    },
+    "status": "일치",
+    "review": "손가락을 편 자세와 갈고리, 주먹 자세를 옆에서 비교한다. 손가락 마디마다 굽힘이 다르다.",
+    "priorWrist": [],
+    "priorHip": null
+  },
+  "fingerSpread": {
+    "label": "손가락 벌리기와 모으기",
+    "kind": "mobility",
+    "watch": "가운데손가락을 기준으로 손가락 사이 간격",
+    "appName": "손가락 벌리기",
+    "appStatus": "근육 직접 연결",
+    "appMuscles": "새끼벌림근(손), 첫째 등쪽뼈사이근(손)",
+    "guides": [
+      "fingers"
+    ],
+    "supplement": null,
+    "studies": [
+      "31269006"
+    ],
+    "videos": {
+      "pt_fingerSpread": "일치"
+    },
+    "status": "일치",
+    "review": "손을 탁자에 대고 손가락 사이를 벌렸다 모은다. 손목 전체의 옆 이동과 구별한다.",
+    "priorWrist": [],
+    "priorHip": null
+  },
+  "grasp": {
+    "label": "쥐기와 집기 비교",
+    "kind": "strength",
+    "watch": "손가락의 접촉면과 손목 각도",
+    "appName": "손가락 오므리기",
+    "appStatus": "근육 직접 연결",
+    "appMuscles": "천지굴근, 심지굴근, 무지대립근, 첫째 등쪽뼈사이근(손)",
+    "guides": [
+      "wrist",
+      "hand"
+    ],
+    "supplement": null,
+    "studies": [
+      "39742949",
+      "37304875",
+      "16861576",
+      "15189014",
+      "43015183"
+    ],
+    "videos": {
+      "hand10": "변형"
+    },
+    "status": "변형",
+    "review": "탁자에서 공을 쥐거나 손가락으로 누른다. 전체 쥐기와 손끝 집기를 구별한다.",
+    "priorWrist": [],
+    "priorHip": null
+  },
+  "thumbAway": {
+    "label": "엄지를 손바닥 면에서 들어 올리기",
+    "kind": "mobility",
+    "watch": "엄지와 검지 사이가 열리는 평면",
+    "appName": "엄지 벌리기",
+    "appStatus": "근육 직접 연결",
+    "appMuscles": "짧은엄지벌림근",
+    "guides": [
+      "thumb"
+    ],
+    "supplement": null,
+    "studies": [
+      "43015183"
+    ],
+    "videos": {
+      "hand7": "일치"
+    },
+    "status": "일치",
+    "review": "엄지 마디를 굽히고 손가락 끝에 댄다. 손바닥 면에서 옆으로 벌리는 동작도 구분한다.",
+    "priorWrist": [],
+    "priorHip": null
+  },
+  "thumbOppose": {
+    "label": "엄지와 손끝 마주 대기",
+    "kind": "mobility",
+    "watch": "엄지 끝이 향하는 방향과 엄지 뿌리의 회전",
+    "appName": "엄지와 검지 가까이",
+    "appStatus": "근육 직접 연결",
+    "appMuscles": "무지대립근",
+    "guides": [
+      "thumb"
+    ],
+    "supplement": null,
+    "studies": [
+      "43015183"
+    ],
+    "videos": {
+      "hand7": "일치"
+    },
+    "status": "일치",
+    "review": "엄지 마디를 굽히고 손가락 끝에 댄다. 손바닥 면에서 옆으로 벌리는 동작도 구분한다.",
+    "priorWrist": [],
+    "priorHip": null
+  },
+  "trunkTurn": {
+    "label": "앉아서 가슴 돌리기",
+    "kind": "mobility",
+    "watch": "양쪽 어깨선과 골반선의 각도 차이",
+    "appName": "앉아서 몸통 돌리기",
+    "appStatus": "상황별 비교",
+    "appMuscles": "",
+    "guides": [
+      "general",
+      "spine"
+    ],
+    "supplement": null,
+    "studies": [
+      "39593652"
+    ],
+    "videos": {
+      "ouh17": "일치",
+      "ouh18": "변형",
+      "back6": "일치"
+    },
+    "status": "일치",
+    "review": "가슴에 팔을 포개고 몸통을 돌린다. 무릎 방향과 양어깨 선을 대조한다.",
+    "priorWrist": [],
+    "priorHip": null
+  },
+  "sideBend": {
+    "label": "앉아서 몸통 옆으로 기울이기",
+    "kind": "stretch",
+    "watch": "아래 갈비뼈와 골반 위쪽의 간격",
+    "appName": "앉아서 옆으로 기울이기",
+    "appStatus": "근육 직접 연결",
+    "appMuscles": "등엉덩갈비근, 허리엉덩갈비근, 요방형근",
+    "guides": [
+      "neck",
+      "ouh"
+    ],
+    "supplement": null,
+    "studies": [
+      "25736953",
+      "29353149",
+      "39593652"
+    ],
+    "videos": {
+      "ouh15": "일치",
+      "ouh16": "변형"
+    },
+    "status": "일치",
+    "review": "의자에 앉아 팔을 가슴에 포개고 몸통을 기울인다. 양쪽 엉덩이와 발 위치를 비교한다.",
+    "priorWrist": [],
+    "priorHip": null
+  },
+  "pelvic": {
+    "label": "누워서 골반 기울이기",
+    "kind": "control",
+    "watch": "골반 좌우 기준선과 허리 곡선",
+    "appName": "누워서 골반 기울이기",
+    "appStatus": "상황별 비교",
+    "appMuscles": "",
+    "guides": [
+      "back"
+    ],
+    "supplement": null,
+    "studies": [
+      "22464201"
+    ],
+    "videos": {
+      "back5": "일치"
+    },
+    "status": "일치",
+    "review": "앉을 때와 누울 때의 골반 기울임이 연이어 나온다. 허리 아래 지지면을 구별한다.",
+    "priorWrist": [],
+    "priorHip": null
+  },
+  "birdDog": {
+    "label": "네발 자세에서 반대 팔과 다리 뻗기",
+    "kind": "strength",
+    "watch": "지지 손·무릎과 골반 좌우 높이",
+    "appName": "네발 자세에서 팔다리 뻗기",
+    "appStatus": "근육 직접 연결",
+    "appMuscles": "등엉덩갈비근, 등가장긴근, 허리엉덩갈비근, 요추 다열근",
+    "guides": [
+      "spine"
+    ],
+    "supplement": null,
+    "studies": [
+      "25736953",
+      "16284595",
+      "26387423"
+    ],
+    "videos": {
+      "pt_bird": "일치"
+    },
+    "status": "일치",
+    "review": "네발 자세에서 반대편 팔과 다리를 뻗는다. 골반과 양어깨 선이 기우는지 비교한다.",
+    "priorWrist": [],
+    "priorHip": null
+  },
+  "sidePlank": {
+    "label": "무릎을 받친 옆 지지",
+    "kind": "strength",
+    "watch": "어깨·골반·무릎을 잇는 선",
+    "appName": "무릎을 댄 옆 플랭크",
+    "appStatus": "3D 관찰 전용",
+    "appMuscles": "",
+    "guides": [
+      "spine"
+    ],
+    "supplement": null,
+    "studies": [
+      "16284595"
+    ],
+    "videos": {
+      "pt_sidep": "일치"
+    },
+    "status": "일치",
+    "review": "아래팔과 굽힌 무릎으로 받친다. 양발로 받친 자세보다 지지 길이가 짧다.",
+    "priorWrist": [],
+    "priorHip": null
+  },
+  "brace": {
+    "label": "누워서 몸통을 안정시키는 모습",
+    "kind": "control",
+    "watch": "배가 움직이는 방향과 골반이 기울어지는지 구별",
+    "appName": "누워서 몸통 위치 유지",
+    "appStatus": "3D 관찰 전용",
+    "appMuscles": "",
+    "guides": [
+      "spine"
+    ],
+    "supplement": null,
+    "studies": [
+      "26387423"
+    ],
+    "videos": {
+      "pt_brace": "변형"
+    },
+    "status": "변형",
+    "review": "바로 누워 무릎을 세우고 몸통은 거의 그대로다. 복부의 힘과 숨을 멈췄는지는 보이지 않는다.",
+    "priorWrist": [],
+    "priorHip": null
+  },
+  "crunch": {
+    "label": "누워서 윗몸 조금 들기",
+    "kind": "strength",
+    "watch": "어깨뼈 아래쪽과 바닥 사이 거리",
+    "appName": "누워서 어깨 살짝 들기",
+    "appStatus": "3D 관찰 전용",
+    "appMuscles": "",
+    "guides": [
+      "spine"
+    ],
+    "supplement": null,
+    "studies": [
+      "25740240",
+      "9118976"
+    ],
+    "videos": {
+      "pt_crunch": "일치"
+    },
+    "status": "일치",
+    "review": "가슴에 팔을 포개고 머리와 어깨를 든다. 골반과 무릎이 남는지 본다.",
+    "priorWrist": [],
+    "priorHip": null
+  },
+  "kneeHug": {
+    "label": "누워서 무릎을 가슴 쪽으로 가져오기",
+    "kind": "stretch",
+    "watch": "엉덩관절 굽힘과 골반이 말리는 시점",
+    "appName": "두 무릎 안기",
+    "appStatus": "근육 직접 연결",
+    "appMuscles": "요추 다열근, 요방형근, 큰볼기근, 중간볼기근",
+    "guides": [
+      "hipstretch",
+      "spine"
+    ],
+    "supplement": null,
+    "studies": [
+      "26669626"
+    ],
+    "videos": {
+      "ouh19": "변형",
+      "back3": "변형"
+    },
+    "status": "변형",
+    "review": "누워 한 무릎을 양손으로 받친다. 반대 무릎과 발이 지지면에서 변하는 시점을 구분한다.",
+    "priorWrist": [],
+    "priorHip": "hug"
+  },
+  "hipMarch": {
+    "label": "앉아서 한쪽 무릎 들기",
+    "kind": "mobility",
+    "watch": "골반의 높이와 허벅지의 각도 변화",
+    "appName": "앉아서 무릎 들기",
+    "appStatus": "근육 직접 연결",
+    "appMuscles": "대요근, 장골근, 봉공근",
+    "guides": [
+      "general"
+    ],
+    "supplement": null,
+    "studies": [
+      "9037214",
+      "9118976"
+    ],
+    "videos": {
+      "pt_march": "일치"
+    },
+    "status": "일치",
+    "review": "의자에 앉아 한쪽 발이 들릴 때 반대 발이 남는다. 몸통과 무릎 이동을 분리한다.",
+    "priorWrist": [],
+    "priorHip": null
+  },
+  "legRaise": {
+    "label": "무릎을 펴고 다리 들기",
+    "kind": "strength",
+    "watch": "무릎을 유지하는 동안 골반이 돌아가는지",
+    "appName": "무릎을 펴고 다리 들기",
+    "appStatus": "근육 직접 연결",
+    "appMuscles": "대요근, 장골근, 넙다리곧은근",
+    "guides": [
+      "knee"
+    ],
+    "supplement": null,
+    "studies": [
+      "9118976"
+    ],
+    "videos": {
+      "pt_slr": "일치"
+    },
+    "status": "일치",
+    "review": "누워 한쪽 다리를 편 채 들어 올린다. 반대 다리와 지지면이 만나는 위치를 확인한다.",
+    "priorWrist": [],
+    "priorHip": null
+  },
+  "groinStretch": {
+    "label": "양발을 벌리고 한쪽으로 체중 옮기기",
+    "kind": "stretch",
+    "watch": "무릎이 굽는 쪽과 반대쪽 허벅지 안쪽 선",
+    "appName": "다리를 벌리고 옆으로 이동",
+    "appStatus": "근육 직접 연결",
+    "appMuscles": "치골근, 장내전근, 단내전근, 대내전근, 박근",
+    "guides": [
+      "hipstretch"
+    ],
+    "supplement": null,
+    "studies": [
+      "32019680"
+    ],
+    "videos": {
+      "pt_groinStretch": "일치"
+    },
+    "status": "일치",
+    "review": "두 발을 벌린 채 한쪽 무릎을 굽히고 몸을 옆으로 옮긴다. 반대 무릎과 발 방향을 본다.",
+    "priorWrist": [],
+    "priorHip": null
+  },
+  "squeeze": {
+    "label": "양 무릎 사이에서 받침 모으기",
+    "kind": "strength",
+    "watch": "양 무릎과 받침의 접촉면",
+    "appName": "두 무릎 사이 간격 줄이기",
+    "appStatus": "근육 직접 연결",
+    "appMuscles": "치골근, 장내전근",
+    "guides": [
+      "adduct"
+    ],
+    "supplement": null,
+    "studies": [
+      "22814446",
+      "41931009"
+    ],
+    "videos": {
+      "pt_squeeze": "변형"
+    },
+    "status": "변형",
+    "review": "바로 누워 양 무릎을 세우고 사이에 물체를 둔다. 압력이나 근육별 수축량은 볼 수 없다.",
+    "priorWrist": [],
+    "priorHip": null
+  },
+  "adduct": {
+    "label": "옆으로 누워 아래쪽 다리 들기",
+    "kind": "strength",
+    "watch": "윗다리 지지점과 아래쪽 다리의 높이",
+    "appName": "옆으로 누워 아래 다리 들기",
+    "appStatus": "근육 직접 연결",
+    "appMuscles": "장내전근, 단내전근, 대내전근, 박근",
+    "guides": [
+      "adduct",
+      "hip"
+    ],
+    "supplement": null,
+    "studies": [
+      "41931009",
+      "23511698"
+    ],
+    "videos": {
+      "pt_add": "일치"
+    },
+    "status": "일치",
+    "review": "옆으로 누워 위 발을 앞에 짚고 아래 다리를 든다. 위아래 다리의 역할을 나눈다.",
+    "priorWrist": [],
+    "priorHip": null
+  },
+  "bridge": {
+    "label": "두 발로 바닥을 지지해 골반 들기",
+    "kind": "strength",
+    "watch": "어깨·골반·무릎 선과 허리 곡선",
+    "appName": "두 발로 골반 들기",
+    "appStatus": "근육 직접 연결",
+    "appMuscles": "큰볼기근, 넙다리두갈래근, 반힘줄근",
+    "guides": [
+      "spine"
+    ],
+    "supplement": null,
+    "studies": [
+      "34496710",
+      "29584533",
+      "40977436"
+    ],
+    "videos": {
+      "ouh22": "일치",
+      "back7": "일치"
+    },
+    "status": "일치",
+    "review": "누워 두 발과 어깨를 받치고 골반을 들었다 내린다. 무릎과 골반 높이를 비교한다.",
+    "priorWrist": [],
+    "priorHip": "bridge"
+  },
+  "hipExtend": {
+    "label": "엎드려 무릎을 굽힌 채 허벅지 들기",
+    "kind": "strength",
+    "watch": "골반이 뜨는 시점과 허벅지의 이동",
+    "appName": "엎드려 허벅지 들기",
+    "appStatus": "근육 직접 연결",
+    "appMuscles": "큰볼기근",
+    "guides": [
+      "hip"
+    ],
+    "supplement": null,
+    "studies": [
+      "34496710",
+      "29410588",
+      "22464201"
+    ],
+    "videos": {
+      "pt_hipExtend": "일치"
+    },
+    "status": "일치",
+    "review": "엎드려 먼저 한 무릎을 굽히고 허벅지를 든다. 골반과 다리의 움직임을 나눈다.",
+    "priorWrist": [],
+    "priorHip": "extension"
+  },
+  "abduct": {
+    "label": "옆으로 누워 위쪽 다리 벌리기",
+    "kind": "strength",
+    "watch": "골반 위쪽의 뒤로 넘어감과 발끝 방향",
+    "appName": "옆으로 누워 다리 벌리기",
+    "appStatus": "근육 직접 연결",
+    "appMuscles": "중간볼기근, 소둔근",
+    "guides": [
+      "hip"
+    ],
+    "supplement": null,
+    "studies": [
+      "29584533",
+      "26161629",
+      "40977436"
+    ],
+    "videos": {
+      "ouh12": "제외",
+      "ouh13": "제외"
+    },
+    "status": "기존 연결 제외",
+    "review": "AAOS 고관절 5번의 무릎을 편 자세를 참조한다. 무릎을 연 두 영상은 8번 유형과 비교하고 펴서 들기 시범에서는 제외한다.",
+    "priorWrist": [],
+    "priorHip": null
+  },
+  "clam": {
+    "label": "옆으로 누워 발을 모으고 무릎 벌리기",
+    "kind": "strength",
+    "watch": "발 접촉면을 유지하는 동안 골반과 대퇴골의 상대 회전",
+    "appName": "발을 모으고 무릎 열기",
+    "appStatus": "근육 직접 연결",
+    "appMuscles": "중간볼기근, 소둔근",
+    "guides": [
+      "hip"
+    ],
+    "supplement": null,
+    "studies": [
+      "37405181",
+      "40977436"
+    ],
+    "videos": {
+      "pt_clam": "일치"
+    },
+    "status": "일치",
+    "review": "옆으로 누워 무릎을 굽히고 발을 모아 위 무릎을 연다. 골반이 뒤로 넘어가는지 본다.",
+    "priorWrist": [],
+    "priorHip": null
+  },
+  "reverseClam": {
+    "label": "옆으로 누워 위쪽 발을 들어 올리기",
+    "kind": "strength",
+    "watch": "위쪽 무릎을 축으로 발이 그리는 호와 양 무릎 사이 간격",
+    "appName": "무릎을 모으고 발 열기",
+    "appStatus": "근육 직접 연결",
+    "appMuscles": "대퇴근막장근",
+    "guides": [
+      "hip"
+    ],
+    "supplement": null,
+    "studies": [
+      "40977436"
+    ],
+    "videos": {
+      "pt_reverseClam": "변형"
+    },
+    "status": "변형",
+    "review": "위 무릎이 아래 무릎과 떨어진 채 위쪽 발을 든다. 두 무릎이 닿는 형태와 구별한다.",
+    "priorWrist": [],
+    "priorHip": null
+  },
+  "piriformis": {
+    "label": "누워서 다리를 교차해 무릎 당기기",
+    "kind": "stretch",
+    "watch": "허벅지의 돌림과 골반 동반 이동",
+    "appName": "누워서 한쪽 발목 올리기",
+    "appStatus": "근육 직접 연결",
+    "appMuscles": "이상근",
+    "guides": [
+      "hipstretch"
+    ],
+    "supplement": null,
+    "studies": [
+      "29410588"
+    ],
+    "videos": {
+      "pt_pir": "일치"
+    },
+    "status": "일치",
+    "review": "발목을 반대쪽 무릎 위에 얹고 아래쪽 다리를 손으로 받친다. 골반과 무릎 사이 거리를 본다.",
+    "priorWrist": [],
+    "priorHip": null
+  },
+  "outerHip": {
+    "label": "서서 다리를 교차해 몸통 옆으로 옮기기",
+    "kind": "stretch",
+    "watch": "골반 옆선과 교차한 무릎 위치",
+    "appName": "다리 교차와 골반 옆 이동",
+    "appStatus": "근육 직접 연결",
+    "appMuscles": "대퇴근막장근",
+    "guides": [
+      "hip"
+    ],
+    "supplement": null,
+    "studies": [
+      "26388173"
+    ],
+    "videos": {
+      "pt_outerHip": "일치"
+    },
+    "status": "일치",
+    "review": "서서 발을 교차하고 몸통을 옆으로 옮긴다. 두 발의 앞뒤와 골반을 비교한다.",
+    "priorWrist": [],
+    "priorHip": null
+  },
+  "quadStretch": {
+    "label": "무릎을 굽혀 앞 허벅지 늘리기",
+    "kind": "stretch",
+    "watch": "두 무릎의 상대 위치와 골반 기울기",
+    "appName": "엎드려 무릎 굽히기",
+    "appStatus": "근육 직접 연결",
+    "appMuscles": "넙다리곧은근, 안쪽넓은근, 외측광근, 중간광근",
+    "guides": [
+      "knee",
+      "hipstretch",
+      "stretch"
+    ],
+    "supplement": null,
+    "studies": [
+      "36530599"
+    ],
+    "videos": {
+      "stretch3": "일치"
+    },
+    "status": "일치",
+    "review": "서서 한쪽 무릎을 굽히고 벤치를 짚는다. 앉은 변형은 지지면이 다르다.",
+    "priorWrist": [],
+    "priorHip": null
+  },
+  "kneeExtend": {
+    "label": "앉아서 무릎 펴기",
+    "kind": "strength",
+    "watch": "허벅지의 지지면과 정강이가 그리는 호",
+    "appName": "앉아서 무릎 펴기",
+    "appStatus": "근육 직접 연결",
+    "appMuscles": "넙다리곧은근, 안쪽넓은근, 외측광근, 중간광근",
+    "guides": [
+      "knee"
+    ],
+    "supplement": null,
+    "studies": [
+      "15946862",
+      "17868117"
+    ],
+    "videos": {
+      "pt_quad": "일치",
+      "early1": "변형",
+      "early2": "제외"
+    },
+    "status": "일치",
+    "review": "앉은 자세는 pt_quad에서 확인한다. early2의 서 있는 과제는 제외한다.",
+    "priorWrist": [],
+    "priorHip": null
+  },
+  "squat": {
+    "label": "양발을 지지하는 반 스쿼트",
+    "kind": "strength",
+    "watch": "무릎과 발끝 진행선, 뒤꿈치, 골반의 이동",
+    "appName": "두 발로 무릎 굽히기",
+    "appStatus": "근육 직접 연결",
+    "appMuscles": "안쪽넓은근, 외측광근",
+    "guides": [
+      "knee",
+      "stretch"
+    ],
+    "supplement": null,
+    "studies": [
+      "41931009",
+      "26161629",
+      "26808843",
+      "17868117",
+      "35927570"
+    ],
+    "videos": {
+      "stretch4": "일치"
+    },
+    "status": "일치",
+    "review": "벤치 앞에서 팔을 뻗고 앉듯이 낮춘다. 무릎과 발을 함께 보는 화면이 있다.",
+    "priorWrist": [],
+    "priorHip": null
+  },
+  "sitStand": {
+    "label": "의자에서 일어섰다가 앉기",
+    "kind": "control",
+    "watch": "몸통이 기울고 엉덩이가 의자에서 떨어지는 순서",
+    "appName": "의자에서 일어서기",
+    "appStatus": "관찰용",
+    "appMuscles": "",
+    "guides": [
+      "nhs",
+      "stretch"
+    ],
+    "supplement": null,
+    "studies": [
+      "1622314"
+    ],
+    "videos": {
+      "stretch9": "일치"
+    },
+    "status": "일치",
+    "review": "벤치에서 팔을 앞으로 뻗으며 일어선다. 몸통이 움직이고 엉덩이가 떨어지는 순서를 본다.",
+    "priorWrist": [],
+    "priorHip": "rise"
+  },
+  "hamStretch": {
+    "label": "누워서 허벅지를 받치고 무릎 펴기",
+    "kind": "stretch",
+    "watch": "엉덩관절이 굽은 상태에서 정강이와 허벅지 사이 각도",
+    "appName": "누워서 무릎 펴기",
+    "appStatus": "근육 직접 연결",
+    "appMuscles": "넙다리두갈래근, 반힘줄근, 반막양근",
+    "guides": [
+      "knee",
+      "hipstretch"
+    ],
+    "supplement": null,
+    "studies": [
+      "26669626"
+    ],
+    "videos": {
+      "pt_hamstr": "변형"
+    },
+    "status": "변형",
+    "review": "바로 누워 한쪽 넓적다리를 받치고 무릎을 편다. 다른 다리의 받침을 확인한다.",
+    "priorWrist": [],
+    "priorHip": null
+  },
+  "hamCurl": {
+    "label": "서서 무릎 굽히기",
+    "kind": "strength",
+    "watch": "양 무릎 위치와 뒤꿈치가 그리는 궤적",
+    "appName": "서서 무릎 굽히기",
+    "appStatus": "근육 직접 연결",
+    "appMuscles": "넙다리두갈래근, 반힘줄근, 반막양근",
+    "guides": [
+      "knee"
+    ],
+    "supplement": null,
+    "studies": [
+      "40586278"
+    ],
+    "videos": {
+      "pt_hamcurl": "일치"
+    },
+    "status": "일치",
+    "review": "등받이를 잡고 한쪽 뒤꿈치를 뒤로 보낸다. 무릎이 앞쪽으로 이동하는지 본다.",
+    "priorWrist": [],
+    "priorHip": null
+  },
+  "calfStraight": {
+    "label": "뒤쪽 무릎을 펴고 종아리 늘리기",
+    "kind": "stretch",
+    "watch": "뒤꿈치 접촉과 무릎이 펴진 상태",
+    "appName": "뒷무릎 펴고 종아리 늘리기",
+    "appStatus": "근육 직접 연결",
+    "appMuscles": "장딴지근",
+    "guides": [
+      "aaos",
+      "neck"
+    ],
+    "supplement": null,
+    "studies": [
+      "39786921",
+      "33218515"
+    ],
+    "videos": {
+      "ouh10": "일치",
+      "torbay4": "일치"
+    },
+    "status": "일치",
+    "review": "벽을 짚고 뒷무릎을 편 채 앞무릎을 굽힌다. 뒷발의 뒤꿈치와 발끝을 함께 본다.",
+    "priorWrist": [],
+    "priorHip": null
+  },
+  "calfBent": {
+    "label": "뒤쪽 무릎을 굽히고 종아리 늘리기",
+    "kind": "stretch",
+    "watch": "같은 뒤꿈치 접촉에서 달라지는 정강이 각도",
+    "appName": "뒷무릎 굽혀 종아리 늘리기",
+    "appStatus": "근육 직접 연결",
+    "appMuscles": "가자미근",
+    "guides": [
+      "aaos"
+    ],
+    "supplement": null,
+    "studies": [
+      "39786921"
+    ],
+    "videos": {
+      "ouh11": "일치",
+      "torbay5": "일치"
+    },
+    "status": "일치",
+    "review": "벽을 짚고 뒷무릎까지 굽힌다. 앞뒤 발 간격과 뒤꿈치가 바닥에 남는지 본다.",
+    "priorWrist": [],
+    "priorHip": null
+  },
+  "heelRaise": {
+    "label": "발 앞부분을 지지해 뒤꿈치 들기",
+    "kind": "strength",
+    "watch": "뒤꿈치 높이와 좌우 이동",
+    "appName": "뒤꿈치 들기",
+    "appStatus": "근육 직접 연결",
+    "appMuscles": "장딴지근, 가자미근",
+    "guides": [
+      "aaos",
+      "knee"
+    ],
+    "supplement": null,
+    "studies": [
+      "39786921"
+    ],
+    "videos": {
+      "torbay2": "일치",
+      "toes3": "일치"
+    },
+    "status": "일치",
+    "review": "앉은 자세와 선 자세에서 뒤꿈치가 들린다. 발 앞이 바닥에 남는지 비교한다.",
+    "priorWrist": [],
+    "priorHip": null
+  },
+  "ankleRange": {
+    "label": "발목으로 여러 방향 그리기",
+    "kind": "mobility",
+    "watch": "정강이 축을 기준으로 발등과 발바닥 방향",
+    "appName": "발목 원 그리기",
+    "appStatus": "근육 직접 연결",
+    "appMuscles": "앞정강근, 후경골근, 긴종아리근, 단비골근",
+    "guides": [
+      "aaos",
+      "general"
+    ],
+    "supplement": null,
+    "studies": [
+      "27721087"
+    ],
+    "videos": {
+      "pt_ankleRange": "일치"
+    },
+    "status": "일치",
+    "review": "앉아서 다리를 들어 발끝으로 원을 그린다. 정강이와 발의 방향을 비교한다.",
+    "priorWrist": [],
+    "priorHip": null
+  },
+  "toeUp": {
+    "label": "발등을 정강이 쪽으로 당기기",
+    "kind": "strength",
+    "watch": "발목 각도와 발가락 들림 구분",
+    "appName": "발등 들어 올리기",
+    "appStatus": "근육 직접 연결",
+    "appMuscles": "앞정강근, 장지신근, 장무지신근",
+    "guides": [
+      "aaos",
+      "torbay"
+    ],
+    "supplement": null,
+    "studies": [
+      "28324821"
+    ],
+    "videos": {
+      "torbay0": "변형"
+    },
+    "status": "변형",
+    "review": "앉아 발 앞쪽에 밴드를 건다. 발등을 들 때 밴드의 고정 방향을 함께 본다.",
+    "priorWrist": [],
+    "priorHip": null
+  },
+  "invert": {
+    "label": "발 안쪽을 들어 올리는 모습",
+    "kind": "strength",
+    "watch": "안쪽 복사뼈 뒤에서 안쪽 아치로 이어지는 선",
+    "appName": "발 안쪽 들기",
+    "appStatus": "근육 직접 연결",
+    "appMuscles": "후경골근",
+    "guides": [
+      "torbay"
+    ],
+    "supplement": null,
+    "studies": [
+      "35927570",
+      "27721087"
+    ],
+    "videos": {
+      "torbay3": "변형"
+    },
+    "status": "변형",
+    "review": "서서 뒤꿈치를 드는 장면과 앉아 밴드를 안쪽으로 당기는 장면이 섞여 있다.",
+    "priorWrist": [],
+    "priorHip": null
+  },
+  "evert": {
+    "label": "발 바깥쪽을 들어 올리는 모습",
+    "kind": "strength",
+    "watch": "종아리 바깥에서 복사뼈 뒤를 지나는 선",
+    "appName": "발 바깥쪽 들기",
+    "appStatus": "근육 직접 연결",
+    "appMuscles": "긴종아리근, 단비골근",
+    "guides": [
+      "torbay"
+    ],
+    "supplement": null,
+    "studies": [
+      "28391722",
+      "27721087"
+    ],
+    "videos": {
+      "torbay1": "변형"
+    },
+    "status": "변형",
+    "review": "의자에서 발 앞에 밴드를 걸고 바깥으로 움직인다. 무릎 회전과 발 방향을 구분한다.",
+    "priorWrist": [],
+    "priorHip": null
+  },
+  "toeMove": {
+    "label": "발목을 두고 발가락 움직이기",
+    "kind": "mobility",
+    "watch": "엄지와 나머지 발가락의 뿌리·끝 관절",
+    "appName": "발가락 펴기",
+    "appStatus": "근육 직접 연결",
+    "appMuscles": "장지신근, 장무지신근, 엄지벌림근, 새끼벌림근(발)",
+    "guides": [
+      "toes"
+    ],
+    "supplement": null,
+    "studies": [
+      "33019530"
+    ],
+    "videos": {
+      "toes0": "일치"
+    },
+    "status": "일치",
+    "review": "발바닥을 대고 발가락 끝이 들리고 내려온다. 발목 전체가 들리는 경우와 나눈다.",
+    "priorWrist": [],
+    "priorHip": null
+  },
+  "toeStretch": {
+    "label": "발가락을 젖혀 발바닥 경로 보기",
+    "kind": "stretch",
+    "watch": "뒤꿈치에서 발가락 뿌리까지 이어지는 선",
+    "appName": "발가락 뿌리 젖히기",
+    "appStatus": "근육 직접 연결",
+    "appMuscles": "장무지굴근, 장지굴근, 단무지굴근, 단지굴근",
+    "guides": [
+      "plantar"
+    ],
+    "supplement": null,
+    "studies": [
+      "33218515"
+    ],
+    "videos": {
+      "toes4": "변형"
+    },
+    "status": "변형",
+    "review": "수건으로 발목을 함께 당기는 장면을 발가락만 젖히는 동작과 구별한다.",
+    "priorWrist": [],
+    "priorHip": null
+  },
+  "towel": {
+    "label": "발가락으로 수건 모으기",
+    "kind": "strength",
+    "watch": "발가락 뿌리와 끝 관절이 굽는 순서",
+    "appName": "발가락 말기 방향",
+    "appStatus": "근육 직접 연결",
+    "appMuscles": "장무지굴근, 장지굴근, 단무지굴근, 단지굴근",
+    "guides": [
+      "aaos",
+      "toes"
+    ],
+    "supplement": null,
+    "studies": [
+      "37898055"
+    ],
+    "videos": {
+      "toes2": "일치"
+    },
+    "status": "일치",
+    "review": "의자에 앉아 발가락으로 수건을 당긴다. 발꿈치와 수건 주름을 함께 본다.",
+    "priorWrist": [],
+    "priorHip": null
+  },
+  "arch": {
+    "label": "발가락을 편 채 발 아치 모양 비교",
+    "kind": "control",
+    "watch": "뒤꿈치와 엄지 뿌리 간 거리, 발가락이 말리는지",
+    "appName": "발 안쪽 아치 들기",
+    "appStatus": "3D 관찰 전용",
+    "appMuscles": "",
+    "guides": [
+      "toes"
+    ],
+    "supplement": null,
+    "studies": [
+      "33019530",
+      "37898055",
+      "42031355"
+    ],
+    "videos": {
+      "toes1": "변형",
+      "toes6": "변형"
+    },
+    "status": "변형",
+    "review": "공과 밴드를 쓰는 영상 두 개를 도구 없이 아치를 만드는 장면으로 확정하지 않는다.",
+    "priorWrist": [],
+    "priorHip": null
+  }
+}

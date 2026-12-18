@@ -1,0 +1,166 @@
+{
+  "aaos": {
+    "title": "Foot and Ankle Conditioning Program - OrthoInfo - AAOS",
+    "url": "https://orthoinfo.aaos.org/en/recovery/foot-and-ankle-conditioning-program/"
+  },
+  "adduct": {
+    "title": "Physiotherapy advice for groin strain | Berkshire Healthcare NHS Foundation Trust",
+    "url": "https://www.berkshirehealthcare.nhs.uk/advice/groin-strain"
+  },
+  "arm": {
+    "title": "Elbow ROM - South Tees Hospitals NHS Foundation Trust",
+    "url": "https://www.southtees.nhs.uk/resources/elbow-rom/"
+  },
+  "back": {
+    "title": "Back Pain: Calderdale and Huddersfield NHS Foundation Trust",
+    "url": "https://www.cht.nhs.uk/services/clinical-services/physiotherapy-outpatients/the-low-back/back-pain"
+  },
+  "breathing": {
+    "title": "Breathing exercises for stress - NHS",
+    "url": "https://www.nhs.uk/mental-health/self-help/guides-tools-and-activities/breathing-exercises-for-stress/"
+  },
+  "cervical": {
+    "title": "Cervical Spine: Calderdale and Huddersfield NHS Foundation Trust",
+    "url": "https://www.cht.nhs.uk/services/clinical-services/physiotherapy-outpatients/neck/cervical-spine"
+  },
+  "cuff": {
+    "title": "Subacromial Pain: Calderdale and Huddersfield NHS Foundation Trust",
+    "url": "https://www.cht.nhs.uk/services/clinical-services/physiotherapy-outpatients/shoulder/subacromial-pain"
+  },
+  "early": {
+    "title": "Early knee exercises videos | CUH",
+    "url": "https://www.cuh.nhs.uk/our-services/physiotherapy-outpatients/outpatient-physio-resources/resources/knee/early-knee-exercises/"
+  },
+  "fingers": {
+    "title": "Hand therapy active finger exercises | CUH",
+    "url": "https://www.cuh.nhs.uk/patient-information/hand-therapy-active-finger-exercises/"
+  },
+  "forearmmov": {
+    "title": "Hand Therapy Active Wrist exercises | CUH",
+    "url": "https://www.cuh.nhs.uk/patient-information/hand-therapy-active-wrist-exercises/"
+  },
+  "general": {
+    "title": "Sitting exercises - NHS",
+    "url": "https://www.nhs.uk/live-well/exercise/sitting-exercises/"
+  },
+  "hand": {
+    "title": "Hand therapy exercise videos - South Tees Hospitals NHS Foundation Trust",
+    "url": "https://www.southtees.nhs.uk/services/physiotherapy/hand-therapy/hand-therapy-exercise-videos/"
+  },
+  "heels": {
+    "title": "Plantar Heel Pain: Calderdale and Huddersfield NHS Foundation Trust",
+    "url": "https://www.cht.nhs.uk/services/clinical-services/physiotherapy-outpatients/foot-ankle/plantar-fasciitis"
+  },
+  "hip": {
+    "title": "Hip Conditioning Program - OrthoInfo - AAOS",
+    "url": "https://orthoinfo.aaos.org/en/recovery/hip-conditioning-program/"
+  },
+  "hipstretch": {
+    "title": "Stretches for the hip | CUH",
+    "url": "https://www.cuh.nhs.uk/patient-information/stretches-for-the-hip/"
+  },
+  "isometric": {
+    "title": "Hand therapy isometric wrist exercises | CUH",
+    "url": "https://www.cuh.nhs.uk/patient-information/hand-therapy-isometric-wrist-exercises/"
+  },
+  "jaw": {
+    "title": "Temporomandibular Disorders (TMD) - Newcastle Hospitals NHS Foundation Trust",
+    "url": "https://www.newcastle-hospitals.nhs.uk/resources/temporomandibular-disorders-tmd/"
+  },
+  "jawvid": {
+    "title": "Facial pain - Newcastle Hospitals NHS Foundation Trust",
+    "url": "https://www.newcastle-hospitals.nhs.uk/services/facial-pain/"
+  },
+  "knee": {
+    "title": "Knee Conditioning Program - OrthoInfo - AAOS",
+    "url": "https://orthoinfo.aaos.org/en/recovery/knee-conditioning-program/"
+  },
+  "lateral": {
+    "title": "Lateral hip pain: Calderdale and Huddersfield NHS Foundation Trust",
+    "url": "https://www.cht.nhs.uk/services/clinical-services/physiotherapy-outpatients/hip/lateral-hip-pain"
+  },
+  "neck": {
+    "title": "Flexibility exercises - NHS",
+    "url": "https://www.nhs.uk/live-well/exercise/flexibility-exercises/"
+  },
+  "nhs": {
+    "title": "Strength exercises - NHS",
+    "url": "https://www.nhs.uk/live-well/exercise/strength-exercises/"
+  },
+  "os3": {
+    "title": "11.3 Axial Muscles of the Head, Neck, and Back - Anatomy and Physiology 2e | OpenStax",
+    "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-3-axial-muscles-of-the-head-neck-and-back"
+  },
+  "os4": {
+    "title": "11.4 Axial Muscles of the Abdominal Wall, and Thorax - Anatomy and Physiology 2e | OpenStax",
+    "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-4-axial-muscles-of-the-abdominal-wall-and-thorax"
+  },
+  "os5": {
+    "title": "11.5 Muscles of the Pectoral Girdle and Upper Limbs - Anatomy and Physiology 2e | OpenStax",
+    "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-5-muscles-of-the-pectoral-girdle-and-upper-limbs"
+  },
+  "os6": {
+    "title": "11.6 Appendicular Muscles of the Pelvic Girdle and Lower Limbs - Anatomy and Physiology 2e | OpenStax",
+    "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-6-appendicular-muscles-of-the-pelvic-girdle-and-lower-limbs"
+  },
+  "ouh": {
+    "title": "Exercise videos - Physiotherapy at the NOC - Oxford University Hospitals",
+    "url": "https://www.ouh.nhs.uk/physiotherapy/outpatients/videos/"
+  },
+  "plantar": {
+    "title": "Plantar fasciitis | CUH",
+    "url": "https://www.cuh.nhs.uk/patient-information/plantar-fasciitis/"
+  },
+  "shoulder": {
+    "title": "Rotator Cuff and Shoulder Conditioning Program - OrthoInfo - AAOS",
+    "url": "https://orthoinfo.aaos.org/en/recovery/rotator-cuff-and-shoulder-conditioning-program/"
+  },
+  "spine": {
+    "title": "Spine Conditioning Program - OrthoInfo - AAOS",
+    "url": "https://orthoinfo.aaos.org/en/recovery/spine-conditioning-program/"
+  },
+  "stretch": {
+    "title": "Strength and Flex exercise plan: How-to videos - NHS",
+    "url": "https://www.nhs.uk/live-well/exercise/strength-and-flex-exercise-plan-how-to-videos/"
+  },
+  "thumb": {
+    "title": "Thumb action range of motion (AROM) | Kent Community Health NHS Foundation Trust",
+    "url": "https://www.kentcht.nhs.uk/leaflet/thumbactionrangeofmotion-copy/"
+  },
+  "toes": {
+    "title": "Foot pain - Leeds Community Healthcare",
+    "url": "https://leedscommunityhealthcare.nhs.uk/our-services-a-z/podiatry/foot-pain/"
+  },
+  "torbay": {
+    "title": "Foot and ankle pain exercises support videos - Podiatry -Torbay and South Devon NHS Foundation Trust",
+    "url": "https://www.torbayandsouthdevon.nhs.uk/services/podiatry/support-videos/foot-and-ankle-pain-exercises/"
+  },
+  "west": {
+    "title": "Exercise videos :: West Hertfordshire Teaching Hospitals NHS Trust",
+    "url": "https://www.westhertshospitals.nhs.uk/services/physiotherapy-outpatients/exercise-videos"
+  },
+  "wrist": {
+    "title": "Wrist, hand and thumb pain",
+    "url": "https://www.dynamichealth.nhs.uk/help-and-advice/wrist-hand-and-thumb-pain/"
+  },
+  "levator": {
+    "title": "NCBI Bookshelf · Levator scapulae",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/31971759/"
+  },
+  "ecrl": {
+    "title": "NCBI Bookshelf · Wrist extensor muscles",
+    "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK534805/"
+  },
+  "fdi": {
+    "title": "NCBI Bookshelf · Hand dorsal interossei",
+    "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK536922/"
+  },
+  "intrinsic": {
+    "title": "NCBI Bookshelf · Plantar intrinsic foot muscles",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK539705/table/article-32230.table3/"
+  },
+  "thorax": {
+    "title": "NCBI Bookshelf · Thorax muscles",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK538321/"
+  }
+}

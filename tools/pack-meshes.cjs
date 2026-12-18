@@ -12,13 +12,13 @@ function delta(array){
   for(let i=values.length-1;i>=3;i--)values[i]-=values[i-3]
   return Buffer.from(values.buffer)
 }
-function writePacks(name,parts){
+function writePacks(name,parts,header=credit){
   const files=[]
   let catalog=[],bytes=[],size=0
   function flush(){
     const file=name+'-'+(files.length+1)+'.js'
     const data=gzipSync(Buffer.concat(bytes),{level:6}).toString('base64')
-    fs.writeFileSync(path.join(assets,file),credit+'document.currentScript.payload = '+JSON.stringify({catalog,data})+'\n')
+    fs.writeFileSync(path.join(assets,file),header+'document.currentScript.payload = '+JSON.stringify({catalog,data})+'\n')
     files.push(file)
     catalog=[];bytes=[];size=0
   }
@@ -32,14 +32,14 @@ function writePacks(name,parts){
   if(size)flush()
   return files
 }
-function writeSurface(parts){
+function writeSurface(parts,extra){
   const skin=parts[0].part.group==='skin'?writePacks('skin',[parts.shift()]):['skin-1.js']
   if(!fs.existsSync(path.join(assets,skin[0])))throw Error('Build the skin before building details')
-  const files={skin,detail:writePacks('detail',parts)}
+  const files={skin,detail:[...writePacks('detail',parts),...writePacks('detail-more',extra)]}
   fs.writeFileSync(path.join(assets,'surface-data.js'),credit+'const surfacePacks = '+JSON.stringify(files)+'\n')
 }
 function writeAtlas(parts){
   const files=writePacks('atlas',parts)
   fs.writeFileSync(path.join(assets,'anatomy-data.js'),credit+'const atlasPacks = '+JSON.stringify(files)+'\n')
 }
-module.exports={writeSurface,writeAtlas}
+module.exports={writeSurface,writeAtlas,writePacks}

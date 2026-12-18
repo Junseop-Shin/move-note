@@ -1,0 +1,66 @@
+{
+  "sources": {
+    "desk": ["미국 산업안전보건청 · 손목 자세와 책상 모서리 접촉", "https://www.osha.gov/etools/computer-workstations/components/desks/"],
+    "thumb": ["레스터대병원 · 휴대폰 사용과 엄지 부담 줄이기", "https://yourhealth.leicestershospitals.nhs.uk/library/csi/therapies/occupational-therapy/4193-managing-de-quervains-syndrome/file#page=3"],
+    "load": ["NHS · 안정된 의자에서 일어나는 자세", "https://www.nhs.uk/live-well/exercise/strength-exercises/"],
+    "safety": ["NHS · 손목 통증, 일상 관리와 진료 기준", "https://www.nhs.uk/symptoms/hand-pain/wrist-pain/"],
+    "ulnar": ["Mayo Clinic · 새끼손가락 쪽 손목 통증", "https://www.mayoclinic.org/diseases-conditions/ulnar-wrist-pain/symptoms-causes/syc-20355510"],
+    "start":["NHS inform · 손목과 손 운동 시작 횟수, 중단 기준","https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/arm-shoulder-and-hand-problems-and-conditions/exercises-for-wrist-hand-and-finger-problems"],
+    "fingers":["케임브리지대병원 · 손가락 벌리기와 모으기","https://www.cuh.nhs.uk/patient-information/hand-therapy-active-finger-exercises/"],
+    "glide":["East Kent NHS · 손목을 곧게 두고 손가락 관절 굽히기","https://leaflets.ekhuft.nhs.uk/tendon-glide-exercises/html/"],
+    "motion": ["케임브리지대병원 · 손목과 아래팔 움직임", "https://www.cuh.nhs.uk/patient-information/hand-therapy-active-wrist-exercises/"],
+    "stretch": ["NHS DynamicHealth · 손목 스트레칭과 운동", "https://www.dynamichealth.nhs.uk/help-and-advice/wrist-hand-and-thumb-pain/"],
+    "assisted": ["사우샘프턴 대학병원 · 반대 손을 이용하는 손목 운동", "https://www.uhs.nhs.uk/Media/UHS-website-2019/Patientinformation/Medicinestherapiesandanaesthetics/Wrist-exercises-3459-PIL.pdf"],
+    "strength": ["케임브리지대병원 · 손목을 고정한 채 힘주기", "https://www.cuh.nhs.uk/patient-information/hand-therapy-isometric-wrist-exercises/"],
+    "cool": ["NHS inform · 냉찜질과 피부 보호", "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/arm-shoulder-and-hand-problems-and-conditions/wrist-hand-finger-and-thumb-problems"],
+    "anatomy": ["텍사스텍 의대 · 아래팔과 손목의 구조", "https://anatomy.ttuhscep.edu/schemes/forearm_tables.html"],
+    "action": ["텍사스텍 의대 · 방향별로 함께 쓰이는 근육", "https://anatomy.ttuhscep.edu/modules/upper_limb_module/upper_limb_13.html"],
+    "palpation": ["체계적 문헌고찰 · 촉진으로 지점을 찾는 방법의 한계", "https://pubmed.ncbi.nlm.nih.gov/28098584/"],
+    "nerve": ["North Tees NHS · 팔꿈치 안쪽의 신경과 압박", "https://www.nth.nhs.uk/resources/hand-therapy-cubital-tunnel-syndrome/"]
+  },
+  "muscles": {
+    "ecrb":{"files":["FJ1489M"],"face":"back","name":"짧은노쪽손목폄근","detail":"단요측수근신근 · 팔꿈치 바깥쪽에서 손등의 중지 뿌리 방향으로 이어져요. 손목을 펴고 엄지 쪽으로 기울이는 데 참여해요."},
+    "ecrl":{"files":["FJ1490M"],"face":"back","name":"긴노쪽손목폄근","detail":"장요측수근신근 · 팔꿈치 바깥 위쪽에서 손등의 검지 뿌리 방향으로 이어져요. 손목을 펴고 엄지 쪽으로 기울이는 데 참여해요."},
+    "ecu":{"files":["FJ1472M","FJ1517M"],"face":"back","name":"자쪽손목폄근","detail":"척측수근신근 · 팔꿈치 바깥쪽과 자뼈에서 손등의 새끼손가락 뿌리 방향으로 이어져요. 손목을 펴고 새끼손가락 쪽으로 기울이는 데 참여해요."},
+    "fcr":{"files":["FJ1496M"],"face":"palm","name":"노쪽손목굽힘근","detail":"요측수근굴근 · 팔꿈치 안쪽에서 아래팔 앞면을 지나 검지 뿌리 방향으로 이어져요. 손목을 굽히고 엄지 쪽으로 기울이는 데 참여해요."},
+    "fcu":{"files":["FJ1473M","FJ1518M"],"face":"palm","name":"자쪽손목굽힘근","detail":"척측수근굴근 · 팔꿈치 안쪽과 자뼈에서 손바닥 새끼손가락 쪽으로 이어져요. 손목을 굽히고 새끼손가락 쪽으로 기울이는 데 참여해요."},
+    "pronator":{"files":["FJ1474M","FJ1516M"],"face":"palm","name":"원엎침근","detail":"원회내근 · 팔꿈치 안쪽 부근에서 아래팔을 비스듬히 가로질러 노뼈로 이어져요. 손바닥이 아래를 향하게 돌리는 데 참여해요."},
+    "supinator":{"files":["FJ1505M"],"face":"back","name":"뒤침근","detail":"회외근 · 팔꿈치 바깥쪽 근처에서 노뼈 윗부분을 감싸요. 손바닥이 위를 향하게 돌리는 데 참여해요."}
+  },
+  "directions": {
+    "extend":{"name":"손등 쪽으로 젖히기","hint":"아래팔은 그대로 두고 손등이 아래팔 뒤쪽과 가까워져요.","groups":["ecrb","ecrl","ecu"]},
+    "flex":{"name":"손바닥 쪽 굽히기","hint":"아래팔은 그대로 두고 손바닥이 아래팔 안쪽과 가까워져요.","groups":["fcr","fcu"]},
+    "radial":{"name":"엄지 쪽 기울이기","hint":"손바닥이 아래를 향한 채 엄지 쪽으로만 움직여요.","groups":["fcr","ecrb","ecrl"]},
+    "ulnar":{"name":"새끼 쪽 기울이기","hint":"손바닥이 아래를 향한 채 새끼손가락 쪽으로만 움직여요.","groups":["ecu","fcu"]},
+    "down":{"name":"손바닥 아래로 돌리기","hint":"악수하는 자세에서 손등이 위로 오게 아래팔을 돌려요. 손목은 곧게 유지해요.","groups":["pronator"]},
+    "up":{"name":"손바닥 위로 돌리기","hint":"악수하는 자세에서 손바닥이 위로 오게 아래팔을 돌려요. 손목은 곧게 유지해요.","groups":["supinator"]}
+  },
+  "connections": {
+    "extend":{"movement":"flex","demo":"09","region":"아래팔 뒤쪽","reason":"손목을 손바닥 쪽으로 굽히면 손목을 펴는 근육들이 길어져요."},
+    "flex":{"movement":"extend","demo":"10","region":"아래팔 앞쪽","reason":"손목을 손등 쪽으로 젖히면 손목을 굽히는 근육들이 길어져요."},
+    "down":{"movement":"up","region":"아래팔 안쪽","reason":"손바닥을 아래로 돌리는 원엎침근과 반대 방향이에요. 손목은 곧게 두고 아래팔만 돌려요."},
+    "up":{"movement":"down","region":"팔꿈치 바깥쪽","reason":"손바닥을 위로 돌리는 뒤침근과 반대 방향이에요. 손목은 곧게 두고 아래팔만 돌려요."}
+  },
+  "tasks": {
+    "load":["바닥을 짚거나 일어날 때","손바닥으로 몸을 밀어 올리는 동작은 쉬세요. 일어날 때는 흔들리지 않는 의자에서 두 발을 바닥에 두고 다리로 일어나 보세요. 혼자 일어서기 불안하면 도움을 받으세요."],
+    "twist":["병뚜껑을 돌리거나 비틀 때","비트는 동작을 쉬고, 병을 받침대에 놓고 뚜껑 열기 도구를 이용하거나 다른 사람의 도움을 받으세요."],
+    "grasp":["가방이나 물건을 세게 쥘 때","손잡이를 세게 쥐지 말고 무게를 나눠 보세요. 무거운 물건을 한 손으로 드는 일은 쉬세요."],
+    "thumb":["엄지로 휴대폰을 조작할 때","휴대폰을 받침대에 기대고 다른 손 검지나 음성 입력을 써 보세요. 엄지를 크게 벌린 채 한 손으로 잡는 시간은 줄이세요."],
+    "desk":["마우스나 키보드를 오래 쓸 때","손목이 위나 옆으로 꺾이지 않도록 마우스를 가까이 두세요. 아래팔을 받치고 손목 한 점이 책상 모서리에 눌리지 않게 하세요. 작업 사이에 손을 쉬세요."],
+    "stiff":["가볍게 움직일 때 뻣뻣해요","한 자세를 오래 유지하지 말고 중간중간 손에 힘을 빼세요. 편안했던 범위가 있다면 작은 움직임부터 살펴보세요."],
+    "training":["벤치프레스나 덤벨 운동을 할 때","통증을 확인하려고 무게를 들지 마세요. 불편했던 그립과 동작은 쉬고 다시 운동하기 전 자세와 부하를 상담하세요."],
+    "unknown":["딱히 모르겠어요","불편해지는 활동은 줄이고 손을 세게 쥐거나 무거운 물건을 드는 동작은 잠시 쉬세요."]
+  },
+  "care": {
+    "flex":{"name":"아래팔 뒤쪽 가볍게 늘리기","direction":"flex","steps":["앉아서 아래팔을 탁자에 받치고 손은 가장자리 밖에 둬요. 손바닥은 아래를 향해요.","손가락 힘을 빼고 손목을 손바닥 쪽으로 조금만 굽혀요. 다른 손으로 누르지 마세요.","아래팔 뒤쪽이 가볍게 늘어나는 범위까지만 갔다가 손목을 곧게 돌려놔요. 손등 쪽으로 더 젖히지 않아요."],"sources":["motion","stretch"],"tab":"뒤쪽 늘리기"},
+    "extend":{"name":"아래팔 앞쪽 가볍게 늘리기","direction":"extend","steps":["팔꿈치를 편하게 구부리고 아래팔을 받쳐요. 손은 가장자리 밖에 두고 손바닥은 아래를 향해요.","손가락에 힘을 빼고 손등이 위로 오도록 손목만 조금 들어요. 반대 손으로 당기지 마세요.","아래팔 앞쪽이 가볍게 늘어나는 범위에서 천천히 처음 위치까지만 돌아와요."],"sources":["motion","stretch"],"tab":"앞쪽 늘리기"},
+    "radial":{"name":"엄지 쪽으로 작게 움직이기","direction":"radial","steps":["손바닥과 아래팔을 탁자에 가볍게 얹어요. 손으로 체중을 받치지 않아요.","아래팔을 고정하고 손을 엄지 쪽으로 조금만 미끄러뜨려요.","손을 들어 올리거나 누르지 않고 가운데까지만 돌아와요."],"sources":["motion"],"tab":"엄지 쪽 이동"},
+    "ulnar":{"name":"새끼손가락 쪽으로 작게 움직이기","direction":"ulnar","steps":["손바닥과 아래팔을 탁자에 가볍게 얹어요. 손으로 체중을 받치지 않아요.","아래팔을 고정하고 손을 새끼손가락 쪽으로 조금만 미끄러뜨려요.","손을 들어 올리거나 누르지 않고 가운데까지만 돌아와요."],"sources":["motion"],"tab":"새끼 쪽 이동"},
+    "cool":{"name":"수건을 댄 냉찜질","steps":["피부 감각이나 혈액순환에 문제가 있거나 피부에 상처가 있으면 건너뛰세요.","차가운 팩을 수건으로 감싸 불편한 손목 주변에 가볍게 대요. 맨살에 대거나 힘으로 누르지 마세요.","한 번에 20분을 넘기지 말고 다음까지 몇 시간 쉬세요. 피부색 변화, 붉어짐, 물집이나 감각 이상이 생기면 바로 멈추세요."],"sources":["safety","cool"]},
+    "hold":{"name":"손목을 곧게 유지하며 힘주기","steps":["이미 이 운동을 안내받은 경우에만 기존 지시에 따라요. 불편함이 남아 있으면 무리해서 시작하지 마세요.","아래팔을 책상에 놓고 손바닥은 아래로 향해요. 반대 손으로 손등을 가볍게 받쳐요.","손등을 살짝 들어 올리려는 힘과 반대 손의 저항을 맞춰 손목 각도를 유지해요. 통증 없이 힘을 풀어요. 시간과 횟수는 안내받은 범위를 따라요."],"sources":["strength"],"tab":"강화 원리"},
+    "up":{"name":"손바닥을 위로 돌리는 아래팔 운동","direction":"up","steps":["앉아서 팔꿈치를 옆구리에 붙이고 직각으로 구부려요. 손은 비우고 엄지가 위로 오게 둬요.","손목은 곧게 둔 채 손바닥이 천장을 향하도록 아래팔만 조금 돌려요.","어깨나 팔꿈치가 따라가지 않는 범위에서 천천히 악수 자세로 돌아와요."],"sources":["motion"],"tab":"위로 돌리기"},
+    "down":{"name":"손바닥을 아래로 돌리는 아래팔 운동","direction":"down","steps":["앉아서 팔꿈치를 옆구리에 붙이고 직각으로 구부려요. 손은 비우고 엄지가 위로 오게 둬요.","손목을 꺾지 말고 손바닥이 바닥을 향하도록 아래팔만 조금 돌려요.","어깨가 움직이기 전에 멈추고 악수 자세로 천천히 돌아와요."],"sources":["motion"],"tab":"아래로 돌리기"},
+    "curl":{"name":"손목을 곧게 두고 손가락 살짝 굽히기","tab":"가볍게 오므리기","steps":["앉아서 아래팔을 받쳐요. 손을 비우고 손목과 아래팔이 일직선이 되게 둬요.","엄지는 쉬게 두고 나머지 네 손가락을 손바닥 쪽으로 조금만 굽혀요. 손목이 함께 꺾이지 않게 해요.","손가락을 천천히 펴고 힘을 풀어요. 주먹을 꽉 쥐거나 물건을 쥐고 반복하지 마세요."],"sources":["glide","fingers","start"]},
+    "spread":{"name":"손목을 곧게 두고 손가락 벌리기","steps":["아래팔과 손바닥을 탁자에 편하게 얹고 손목을 곧게 둬요. 체중을 싣지 마세요.","엄지는 쉬게 두고 나머지 네 손가락을 부채처럼 살짝 벌려요. 손바닥을 누르지 마세요.","힘을 빼고 손가락을 천천히 모아요. 주먹을 쥐거나 끝까지 벌릴 필요는 없어요."],"sources":["fingers","start"],"tab":"손가락 벌리기"}
+  }
+}

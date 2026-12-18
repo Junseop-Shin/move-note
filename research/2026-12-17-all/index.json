@@ -1,0 +1,74 @@
+{
+  "asOf": "2026-12-17",
+  "counts": {
+    "whole": 2520,
+    "2026-12-13": 2584,
+    "2026-12-14": 294,
+    "2026-12-14-muscles": 2929,
+    "knowledge": 152,
+    "catalog": 5776,
+    "references": 52,
+    "docs": 8
+  },
+  "queries": 375,
+  "retrieved": 7696,
+  "unique": 7807,
+  "source": {
+    "tail": 3867,
+    "title": 36,
+    "structured": 3904
+  },
+  "screen": {
+    "population": 2337,
+    "safety": 375,
+    "background": 1079,
+    "mechanism": 401,
+    "motion": 2232,
+    "metadata_only": 31,
+    "measurement": 589,
+    "clinical": 617,
+    "check_version": 130,
+    "exclude_notice": 16
+  },
+  "remainingBatch": {
+    "population": 597,
+    "background": 207,
+    "mechanism": 267,
+    "motion": 1113,
+    "clinical": 71,
+    "measurement": 15,
+    "safety": 18
+  },
+  "units": 33511,
+  "resultWithMuscleAndMeasure": 924,
+  "flags": 506,
+  "additional": 2598,
+  "allNamed": 4979,
+  "named": 4794,
+  "notes": 263,
+  "reviewHistory": 325,
+  "musclePairs": 1289,
+  "sameSentencePairs": 423,
+  "focused": 78,
+  "regions": 19,
+  "muscles": 87,
+  "motions": 73,
+  "videos": 154,
+  "provider": {
+    "YouTube": 106,
+    "Vimeo": 9,
+    "Brightcove": 15,
+    "Physitrack": 24
+  },
+  "guides": 41,
+  "pairs": {
+    "변형": 39,
+    "일치": 50,
+    "제외": 8
+  },
+  "motionSupport": {
+    "변형": 23,
+    "일치": 44,
+    "기존 연결 제외": 6
+  }
+}

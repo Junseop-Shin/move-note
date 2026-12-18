@@ -486,5 +486,353 @@
   {
     "region": "shin",
     "pmid": "20561280"
+  },
+  {
+    "region": "elbow",
+    "pmid": "42177007"
+  },
+  {
+    "region": "elbow",
+    "pmid": "33148599"
+  },
+  {
+    "region": "elbow",
+    "pmid": "31425384"
+  },
+  {
+    "region": "upperback",
+    "pmid": "39768882"
+  },
+  {
+    "region": "upperback",
+    "pmid": "16584949"
+  },
+  {
+    "region": "upperback",
+    "pmid": "37924525"
+  },
+  {
+    "region": "shin",
+    "pmid": "22464032"
+  },
+  {
+    "region": "shin",
+    "pmid": "42462658"
+  },
+  {
+    "region": "shin",
+    "pmid": "39958697"
+  },
+  {
+    "region": "upperback",
+    "pmid": "37152585"
+  },
+  {
+    "region": "head",
+    "pmid": "35261336"
+  },
+  {
+    "region": "neck",
+    "pmid": "16193272"
+  },
+  {
+    "region": "shoulder",
+    "pmid": "30580126"
+  },
+  {
+    "region": "elbow",
+    "pmid": "40604986"
+  },
+  {
+    "region": "upperarm",
+    "pmid": "40604986"
+  },
+  {
+    "region": "upperarm",
+    "pmid": "25468488"
+  },
+  {
+    "region": "elbow",
+    "pmid": "25468488"
+  },
+  {
+    "region": "forearm",
+    "pmid": "14656682"
+  },
+  {
+    "region": "elbow",
+    "pmid": "14656682"
+  },
+  {
+    "region": "wrist",
+    "pmid": "39819577"
+  },
+  {
+    "region": "forearm",
+    "pmid": "39819577"
+  },
+  {
+    "region": "hand",
+    "pmid": "3980932"
+  },
+  {
+    "region": "upperback",
+    "pmid": "15834328"
+  },
+  {
+    "region": "upperback",
+    "pmid": "27504044"
+  },
+  {
+    "region": "shoulder",
+    "pmid": "27504044"
+  },
+  {
+    "region": "chest",
+    "pmid": "26749459"
+  },
+  {
+    "region": "shoulder",
+    "pmid": "26749459"
+  },
+  {
+    "region": "chest",
+    "pmid": "35093733"
+  },
+  {
+    "region": "chest",
+    "pmid": "28943236"
+  },
+  {
+    "region": "chest",
+    "pmid": "11208979"
+  },
+  {
+    "region": "all",
+    "pmid": "18849097"
+  },
+  {
+    "region": "abdomen",
+    "pmid": "28796125"
+  },
+  {
+    "region": "groin",
+    "pmid": "22814446"
+  },
+  {
+    "region": "thigh",
+    "pmid": "22814446"
+  },
+  {
+    "region": "hip",
+    "pmid": "22034614"
+  },
+  {
+    "region": "knee",
+    "pmid": "36232225"
+  },
+  {
+    "region": "thigh",
+    "pmid": "36232225"
+  },
+  {
+    "region": "thigh",
+    "pmid": "27467123"
+  },
+  {
+    "region": "shin",
+    "pmid": "39786921"
+  },
+  {
+    "region": "ankle",
+    "pmid": "39786921"
+  },
+  {
+    "region": "foot",
+    "pmid": "27690528"
+  },
+  {
+    "region": "ankle",
+    "pmid": "27721087"
+  },
+  {
+    "region": "shin",
+    "pmid": "27721087"
+  },
+  {
+    "region": "lumbar",
+    "pmid": "26730390"
+  },
+  {
+    "region": "neck",
+    "pmid": "15288449"
+  },
+  {
+    "region": "neck",
+    "pmid": "28578252"
+  },
+  {
+    "region": "shoulder",
+    "pmid": "28578252"
+  },
+  {
+    "region": "shoulder",
+    "pmid": "26491615"
+  },
+  {
+    "region": "shoulder",
+    "pmid": "35141685"
+  },
+  {
+    "region": "chest",
+    "pmid": "539365"
+  },
+  {
+    "region": "upperarm",
+    "pmid": "41743813"
+  },
+  {
+    "region": "elbow",
+    "pmid": "1806846"
+  },
+  {
+    "region": "wrist",
+    "pmid": "35074561"
+  },
+  {
+    "region": "forearm",
+    "pmid": "35074561"
+  },
+  {
+    "region": "hand",
+    "pmid": "1601807"
+  },
+  {
+    "region": "forearm",
+    "pmid": "1601807"
+  },
+  {
+    "region": "hand",
+    "pmid": "28279574"
+  },
+  {
+    "region": "forearm",
+    "pmid": "28279574"
+  },
+  {
+    "region": "hand",
+    "pmid": "4050986"
+  },
+  {
+    "region": "upperback",
+    "pmid": "26409400"
+  },
+  {
+    "region": "shoulder",
+    "pmid": "26409400"
+  },
+  {
+    "region": "upperback",
+    "pmid": "25736953"
+  },
+  {
+    "region": "upperback",
+    "pmid": "24462394"
+  },
+  {
+    "region": "lumbar",
+    "pmid": "22960605"
+  },
+  {
+    "region": "abdomen",
+    "pmid": "37624139"
+  },
+  {
+    "region": "lumbar",
+    "pmid": "37624139"
+  },
+  {
+    "region": "groin",
+    "pmid": "32789254"
+  },
+  {
+    "region": "hip",
+    "pmid": "32789254"
+  },
+  {
+    "region": "thigh",
+    "pmid": "32789254"
+  },
+  {
+    "region": "groin",
+    "pmid": "41931009"
+  },
+  {
+    "region": "thigh",
+    "pmid": "41931009"
+  },
+  {
+    "region": "hip",
+    "pmid": "40977436"
+  },
+  {
+    "region": "knee",
+    "pmid": "24075525"
+  },
+  {
+    "region": "thigh",
+    "pmid": "24075525"
+  },
+  {
+    "region": "knee",
+    "pmid": "7641442"
+  },
+  {
+    "region": "shin",
+    "pmid": "31989955"
+  },
+  {
+    "region": "ankle",
+    "pmid": "31989955"
+  },
+  {
+    "region": "ankle",
+    "pmid": "3710323"
+  },
+  {
+    "region": "foot",
+    "pmid": "37247509"
+  },
+  {
+    "region": "hip",
+    "pmid": "1622314"
+  },
+  {
+    "region": "knee",
+    "pmid": "1622314"
+  },
+  {
+    "region": "thigh",
+    "pmid": "1622314"
+  },
+  {
+    "region": "lumbar",
+    "pmid": "16924220"
+  },
+  {
+    "region": "upperback",
+    "pmid": "16924220"
+  },
+  {
+    "region": "foot",
+    "pmid": "28950148"
+  },
+  {
+    "region": "ankle",
+    "pmid": "28950148"
+  },
+  {
+    "region": "shin",
+    "pmid": "28950148"
   }
 ]

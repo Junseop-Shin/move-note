@@ -1,0 +1,1779 @@
+{
+  "jawvid0": {
+    "provider": "YouTube",
+    "url": "https://www.youtube.com/watch?v=IkpY37aMOMY",
+    "title": "What to do about jaw pain",
+    "channel": "NewcastleHospitals",
+    "providerId": "IkpY37aMOMY",
+    "listedBy": [
+      "jawvid"
+    ],
+    "verification": "oembed",
+    "status": "unlinked"
+  },
+  "jawvid1": {
+    "provider": "YouTube",
+    "url": "https://www.youtube.com/watch?v=dfjdyWoRwNw",
+    "title": "Self-management for Temporomandibular Disorders",
+    "channel": "NewcastleHospitals",
+    "providerId": "dfjdyWoRwNw",
+    "listedBy": [
+      "jawvid"
+    ],
+    "verification": "oembed",
+    "status": "unlinked"
+  },
+  "jawvid2": {
+    "provider": "YouTube",
+    "url": "https://www.youtube.com/watch?v=4wKv6juY4jg",
+    "title": "Thermal Modalities",
+    "channel": "NewcastleHospitals",
+    "providerId": "4wKv6juY4jg",
+    "listedBy": [
+      "jawvid"
+    ],
+    "verification": "oembed",
+    "status": "unlinked"
+  },
+  "jawvid3": {
+    "provider": "YouTube",
+    "url": "https://www.youtube.com/watch?v=KfvfT_-jNqY",
+    "title": "Self Massage",
+    "channel": "NewcastleHospitals",
+    "providerId": "KfvfT_-jNqY",
+    "listedBy": [
+      "jawvid"
+    ],
+    "verification": "oembed",
+    "status": "set_aside"
+  },
+  "jawvid4": {
+    "provider": "YouTube",
+    "url": "https://www.youtube.com/watch?v=yp6RgG8mryk",
+    "title": "Exercise 1 - N-stretch and N-stretch Combined",
+    "channel": "NewcastleHospitals",
+    "providerId": "yp6RgG8mryk",
+    "listedBy": [
+      "jawvid"
+    ],
+    "verification": "oembed",
+    "status": "metadata_lead"
+  },
+  "jawvid5": {
+    "provider": "YouTube",
+    "url": "https://www.youtube.com/watch?v=0WvqL1gawag",
+    "title": "Exercise 3 - Static Stretch",
+    "channel": "NewcastleHospitals",
+    "providerId": "0WvqL1gawag",
+    "listedBy": [
+      "jawvid"
+    ],
+    "verification": "oembed",
+    "status": "unlinked"
+  },
+  "jawvid6": {
+    "provider": "YouTube",
+    "url": "https://www.youtube.com/watch?v=Upa8G1oztpM",
+    "title": "Exercise 4 - Mobilisation",
+    "channel": "NewcastleHospitals",
+    "providerId": "Upa8G1oztpM",
+    "listedBy": [
+      "jawvid"
+    ],
+    "verification": "oembed",
+    "status": "unlinked"
+  },
+  "jawvid7": {
+    "provider": "YouTube",
+    "url": "https://www.youtube.com/watch?v=zVy5qGpbIr8",
+    "title": "Exercise 2 - Isometric Tension",
+    "channel": "NewcastleHospitals",
+    "providerId": "zVy5qGpbIr8",
+    "listedBy": [
+      "jawvid"
+    ],
+    "verification": "oembed",
+    "status": "unlinked"
+  },
+  "ouh0": {
+    "provider": "YouTube",
+    "url": "https://www.youtube.com/watch?v=o3TGXyiu-v8",
+    "title": "Pendular Exercises For The Shoulder",
+    "channel": "ouhnhs",
+    "providerId": "o3TGXyiu-v8",
+    "listedBy": [
+      "ouh"
+    ],
+    "verification": "oembed",
+    "status": "unlinked"
+  },
+  "ouh1": {
+    "provider": "YouTube",
+    "url": "https://www.youtube.com/watch?v=uxHBVaYMs4k",
+    "title": "Anterior Deltoid Short Lever and Long Lever",
+    "channel": "ouhnhs",
+    "providerId": "uxHBVaYMs4k",
+    "listedBy": [
+      "ouh"
+    ],
+    "verification": "oembed",
+    "status": "metadata_lead"
+  },
+  "ouh2": {
+    "provider": "YouTube",
+    "url": "https://www.youtube.com/watch?v=BYByzusYlk4",
+    "title": "Shoulder blade and rotator cuff exercise in standing 1",
+    "channel": "ouhnhs",
+    "providerId": "BYByzusYlk4",
+    "listedBy": [
+      "ouh"
+    ],
+    "verification": "oembed",
+    "status": "metadata_lead"
+  },
+  "ouh3": {
+    "provider": "YouTube",
+    "url": "https://www.youtube.com/watch?v=xs-SbGqtBP8",
+    "title": "Shoulder blade and rotator cuff exercise in standing 2",
+    "channel": "ouhnhs",
+    "providerId": "xs-SbGqtBP8",
+    "listedBy": [
+      "ouh"
+    ],
+    "verification": "oembed",
+    "status": "unlinked"
+  },
+  "ouh4": {
+    "provider": "YouTube",
+    "url": "https://www.youtube.com/watch?v=p3THUAeuI8g",
+    "title": "Shoulder blade and rotator cuff exercise in standing 3",
+    "channel": "ouhnhs",
+    "providerId": "p3THUAeuI8g",
+    "listedBy": [
+      "ouh"
+    ],
+    "verification": "oembed",
+    "status": "unlinked"
+  },
+  "ouh5": {
+    "provider": "YouTube",
+    "url": "https://www.youtube.com/watch?v=OHIOkgygNkg",
+    "title": "Shoulder blade and rotator cuff exercise lying down 1",
+    "channel": "ouhnhs",
+    "providerId": "OHIOkgygNkg",
+    "listedBy": [
+      "ouh"
+    ],
+    "verification": "oembed",
+    "status": "metadata_lead"
+  },
+  "ouh6": {
+    "provider": "YouTube",
+    "url": "https://www.youtube.com/watch?v=trBFOwzZI98",
+    "title": "Shoulder blade and rotator cuff exercise lying down 2",
+    "channel": "ouhnhs",
+    "providerId": "trBFOwzZI98",
+    "listedBy": [
+      "ouh"
+    ],
+    "verification": "oembed",
+    "status": "unlinked"
+  },
+  "ouh7": {
+    "provider": "YouTube",
+    "url": "https://www.youtube.com/watch?v=7OxxnV4s3fU",
+    "title": "Shoulder blade and rotator cuff exercise lying down 3",
+    "channel": "ouhnhs",
+    "providerId": "7OxxnV4s3fU",
+    "listedBy": [
+      "ouh"
+    ],
+    "verification": "oembed",
+    "status": "unlinked"
+  },
+  "ouh8": {
+    "provider": "YouTube",
+    "url": "https://www.youtube.com/watch?v=2qFNT0hIjNI",
+    "title": "Shoulder blade and rotator cuff exercise lying down 4",
+    "channel": "ouhnhs",
+    "providerId": "2qFNT0hIjNI",
+    "listedBy": [
+      "ouh"
+    ],
+    "verification": "oembed",
+    "status": "unlinked"
+  },
+  "ouh9": {
+    "provider": "YouTube",
+    "url": "https://www.youtube.com/watch?v=BF-M0QZf9ys",
+    "title": "Shoulder blade and rotator cuff exercise lying down 5",
+    "channel": "ouhnhs",
+    "providerId": "BF-M0QZf9ys",
+    "listedBy": [
+      "ouh"
+    ],
+    "verification": "oembed",
+    "status": "unlinked"
+  },
+  "ouh10": {
+    "provider": "YouTube",
+    "url": "https://www.youtube.com/watch?v=-IMZ90bI0Io",
+    "title": "Calf Stretch 1 - Gastrocnemius",
+    "channel": "ouhnhs",
+    "providerId": "-IMZ90bI0Io",
+    "listedBy": [
+      "ouh"
+    ],
+    "verification": "oembed",
+    "status": "metadata_lead"
+  },
+  "ouh11": {
+    "provider": "YouTube",
+    "url": "https://www.youtube.com/watch?v=QIwCLJo1nSU",
+    "title": "Calf Stretch 2 - Soleus",
+    "channel": "ouhnhs",
+    "providerId": "QIwCLJo1nSU",
+    "listedBy": [
+      "ouh"
+    ],
+    "verification": "oembed",
+    "status": "metadata_lead"
+  },
+  "ouh12": {
+    "provider": "YouTube",
+    "url": "https://www.youtube.com/watch?v=00F9lhGJYko",
+    "title": "Gluteus Medius Hip Strengthening Level 1",
+    "channel": "ouhnhs",
+    "providerId": "00F9lhGJYko",
+    "listedBy": [
+      "ouh"
+    ],
+    "verification": "oembed",
+    "status": "metadata_lead"
+  },
+  "ouh13": {
+    "provider": "YouTube",
+    "url": "https://www.youtube.com/watch?v=rgzojBSakNE",
+    "title": "Gluteus Medius Hip Strengthening Level 2",
+    "channel": "ouhnhs",
+    "providerId": "rgzojBSakNE",
+    "listedBy": [
+      "ouh"
+    ],
+    "verification": "oembed",
+    "status": "metadata_lead"
+  },
+  "ouh14": {
+    "provider": "YouTube",
+    "url": "https://www.youtube.com/watch?v=xuCO_OxbSRM",
+    "title": "Gluteus Medius Hip Strengthening Level 3",
+    "channel": "ouhnhs",
+    "providerId": "xuCO_OxbSRM",
+    "listedBy": [
+      "ouh"
+    ],
+    "verification": "oembed",
+    "status": "unlinked"
+  },
+  "ouh15": {
+    "provider": "YouTube",
+    "url": "https://www.youtube.com/watch?v=v4k1SY3POwc",
+    "title": "Sitting Side Bend (Thoracic Lateral Flexion Lower)",
+    "channel": "ouhnhs",
+    "providerId": "v4k1SY3POwc",
+    "listedBy": [
+      "ouh"
+    ],
+    "verification": "oembed",
+    "status": "metadata_lead"
+  },
+  "ouh16": {
+    "provider": "YouTube",
+    "url": "https://www.youtube.com/watch?v=0gp1v70fhaY",
+    "title": "Sitting Side Bend (Upper Thoracic Lateral Flexion)",
+    "channel": "ouhnhs",
+    "providerId": "0gp1v70fhaY",
+    "listedBy": [
+      "ouh"
+    ],
+    "verification": "oembed",
+    "status": "metadata_lead"
+  },
+  "ouh17": {
+    "provider": "YouTube",
+    "url": "https://www.youtube.com/watch?v=hFXmb7wy_No",
+    "title": "Sitting Rotations (Lower Thoracic Spine)",
+    "channel": "ouhnhs",
+    "providerId": "hFXmb7wy_No",
+    "listedBy": [
+      "ouh"
+    ],
+    "verification": "oembed",
+    "status": "metadata_lead"
+  },
+  "ouh18": {
+    "provider": "YouTube",
+    "url": "https://www.youtube.com/watch?v=Yme8L19kknA",
+    "title": "Sitting Rotations (Upper Thoracic Spine)",
+    "channel": "ouhnhs",
+    "providerId": "Yme8L19kknA",
+    "listedBy": [
+      "ouh"
+    ],
+    "verification": "oembed",
+    "status": "metadata_lead"
+  },
+  "ouh19": {
+    "provider": "YouTube",
+    "url": "https://www.youtube.com/watch?v=LQ76gxJAZlE",
+    "title": "Knee Hug",
+    "channel": "ouhnhs",
+    "providerId": "LQ76gxJAZlE",
+    "listedBy": [
+      "ouh"
+    ],
+    "verification": "oembed",
+    "status": "metadata_lead"
+  },
+  "ouh20": {
+    "provider": "YouTube",
+    "url": "https://www.youtube.com/watch?v=VCl1fln30e4",
+    "title": "Knee Rolling Lower Back Stretch",
+    "channel": "ouhnhs",
+    "providerId": "VCl1fln30e4",
+    "listedBy": [
+      "ouh"
+    ],
+    "verification": "oembed",
+    "status": "unlinked"
+  },
+  "ouh21": {
+    "provider": "YouTube",
+    "url": "https://www.youtube.com/watch?v=PaO3kYxTiqE",
+    "title": "Child's Pose Upper Back Stretch",
+    "channel": "ouhnhs",
+    "providerId": "PaO3kYxTiqE",
+    "listedBy": [
+      "ouh"
+    ],
+    "verification": "oembed",
+    "status": "metadata_lead"
+  },
+  "ouh22": {
+    "provider": "YouTube",
+    "url": "https://www.youtube.com/watch?v=NhisKl88VOA",
+    "title": "Bridging Level 1",
+    "channel": "ouhnhs",
+    "providerId": "NhisKl88VOA",
+    "listedBy": [
+      "ouh"
+    ],
+    "verification": "oembed",
+    "status": "metadata_lead"
+  },
+  "ouh23": {
+    "provider": "YouTube",
+    "url": "https://www.youtube.com/watch?v=tF7hO63AcKQ",
+    "title": "Bridging Level 2",
+    "channel": "ouhnhs",
+    "providerId": "tF7hO63AcKQ",
+    "listedBy": [
+      "ouh"
+    ],
+    "verification": "oembed",
+    "status": "unlinked"
+  },
+  "hand0": {
+    "provider": "YouTube",
+    "url": "https://www.youtube.com/watch?v=0jJWmuSibTs",
+    "title": "Finger tendon gliding exercises",
+    "channel": "South Tees",
+    "providerId": "0jJWmuSibTs",
+    "listedBy": [
+      "hand"
+    ],
+    "verification": "oembed",
+    "status": "metadata_lead"
+  },
+  "hand1": {
+    "provider": "YouTube",
+    "url": "https://www.youtube.com/watch?v=Lc5CP4zR2eE",
+    "title": "Finder tendon gliding blocking exercises",
+    "channel": "South Tees",
+    "providerId": "Lc5CP4zR2eE",
+    "listedBy": [
+      "hand"
+    ],
+    "verification": "oembed",
+    "status": "metadata_lead"
+  },
+  "hand2": {
+    "provider": "YouTube",
+    "url": "https://www.youtube.com/watch?v=dtwfwjMKWz4",
+    "title": "Wrist range of movement",
+    "channel": "South Tees",
+    "providerId": "dtwfwjMKWz4",
+    "listedBy": [
+      "hand"
+    ],
+    "verification": "oembed",
+    "status": "metadata_lead"
+  },
+  "hand3": {
+    "provider": "YouTube",
+    "url": "https://www.youtube.com/watch?v=HWIx6x71Wbw",
+    "title": "Shoulder range of movement",
+    "channel": "South Tees",
+    "providerId": "HWIx6x71Wbw",
+    "listedBy": [
+      "hand"
+    ],
+    "verification": "oembed",
+    "status": "metadata_lead"
+  },
+  "hand4": {
+    "provider": "YouTube",
+    "url": "https://www.youtube.com/watch?v=z6aBcO4g3Gc",
+    "title": "Mallet finger splint",
+    "channel": "South Tees",
+    "providerId": "z6aBcO4g3Gc",
+    "listedBy": [
+      "hand"
+    ],
+    "verification": "oembed",
+    "status": "set_aside"
+  },
+  "hand5": {
+    "provider": "YouTube",
+    "url": "https://www.youtube.com/watch?v=YizbjoKgEn8",
+    "title": "Flexor tendon repair early stages",
+    "channel": "South Tees",
+    "providerId": "YizbjoKgEn8",
+    "listedBy": [
+      "hand"
+    ],
+    "verification": "oembed",
+    "status": "set_aside"
+  },
+  "hand6": {
+    "provider": "YouTube",
+    "url": "https://www.youtube.com/watch?v=1uUfgenwJeY",
+    "title": "Extensor tendon repair early stages",
+    "channel": "South Tees",
+    "providerId": "1uUfgenwJeY",
+    "listedBy": [
+      "hand"
+    ],
+    "verification": "oembed",
+    "status": "set_aside"
+  },
+  "hand7": {
+    "provider": "YouTube",
+    "url": "https://www.youtube.com/watch?v=9bb6cLmKf1U",
+    "title": "Thumb active range of movement exercises",
+    "channel": "South Tees",
+    "providerId": "9bb6cLmKf1U",
+    "listedBy": [
+      "hand"
+    ],
+    "verification": "oembed",
+    "status": "metadata_lead"
+  },
+  "hand8": {
+    "provider": "YouTube",
+    "url": "https://www.youtube.com/watch?v=LDwUepsdA04",
+    "title": "Elbow range of movement exercises",
+    "channel": "South Tees",
+    "providerId": "LDwUepsdA04",
+    "listedBy": [
+      "hand",
+      "arm"
+    ],
+    "verification": "oembed",
+    "status": "metadata_lead"
+  },
+  "hand9": {
+    "provider": "YouTube",
+    "url": "https://www.youtube.com/watch?v=kc3A0ZyHLkQ",
+    "title": "Exercises following metacarpal fracture",
+    "channel": "South Tees",
+    "providerId": "kc3A0ZyHLkQ",
+    "listedBy": [
+      "hand"
+    ],
+    "verification": "oembed",
+    "status": "set_aside"
+  },
+  "hand10": {
+    "provider": "YouTube",
+    "url": "https://www.youtube.com/watch?v=nv5S0QwUYB4",
+    "title": "Grip and pinch exercises",
+    "channel": "South Tees",
+    "providerId": "nv5S0QwUYB4",
+    "listedBy": [
+      "hand"
+    ],
+    "verification": "oembed",
+    "status": "metadata_lead"
+  },
+  "hand11": {
+    "provider": "YouTube",
+    "url": "https://www.youtube.com/watch?v=_wr11DeliSE",
+    "title": "Carpal tunnel decompression exercises",
+    "channel": "South Tees",
+    "providerId": "_wr11DeliSE",
+    "listedBy": [
+      "hand"
+    ],
+    "verification": "oembed",
+    "status": "set_aside"
+  },
+  "hand12": {
+    "provider": "YouTube",
+    "url": "https://www.youtube.com/watch?v=p5wqa6CkXgs",
+    "title": "Ulnar nerve gliding exercises",
+    "channel": "South Tees",
+    "providerId": "p5wqa6CkXgs",
+    "listedBy": [
+      "hand"
+    ],
+    "verification": "oembed",
+    "status": "set_aside"
+  },
+  "hand13": {
+    "provider": "YouTube",
+    "url": "https://www.youtube.com/watch?v=9A9HnWXa_JU",
+    "title": "Median nerve gliding exercises",
+    "channel": "South Tees",
+    "providerId": "9A9HnWXa_JU",
+    "listedBy": [
+      "hand"
+    ],
+    "verification": "oembed",
+    "status": "set_aside"
+  },
+  "hand14": {
+    "provider": "YouTube",
+    "url": "https://www.youtube.com/watch?v=o6HRd1UZGco",
+    "title": "Radial nerve gliding exercises",
+    "channel": "South Tees",
+    "providerId": "o6HRd1UZGco",
+    "listedBy": [
+      "hand"
+    ],
+    "verification": "oembed",
+    "status": "set_aside"
+  },
+  "cervical0": {
+    "provider": "YouTube",
+    "url": "https://www.youtube.com/watch?v=doxMAJchjv8",
+    "title": "Postural Advice Video",
+    "channel": "Calderdale and Huddersfield NHS Foundation Trust",
+    "providerId": "doxMAJchjv8",
+    "listedBy": [
+      "cervical"
+    ],
+    "verification": "oembed",
+    "status": "unlinked"
+  },
+  "cervical1": {
+    "provider": "YouTube",
+    "url": "https://www.youtube.com/watch?v=TTf4Z259RK8",
+    "title": "Cervical Flexion Stretch | Physiotherapy",
+    "channel": "Calderdale and Huddersfield NHS Foundation Trust",
+    "providerId": "TTf4Z259RK8",
+    "listedBy": [
+      "cervical"
+    ],
+    "verification": "oembed",
+    "status": "unlinked"
+  },
+  "cervical2": {
+    "provider": "YouTube",
+    "url": "https://www.youtube.com/watch?v=C6CJM0dEffY",
+    "title": "Cervical Extension Stretch | Physiotherapy",
+    "channel": "Calderdale and Huddersfield NHS Foundation Trust",
+    "providerId": "C6CJM0dEffY",
+    "listedBy": [
+      "cervical"
+    ],
+    "verification": "oembed",
+    "status": "unlinked"
+  },
+  "cervical3": {
+    "provider": "YouTube",
+    "url": "https://www.youtube.com/watch?v=OX1d3SBQ2ro",
+    "title": "Cervical Rotation Stretch | Physiotherapy",
+    "channel": "Calderdale and Huddersfield NHS Foundation Trust",
+    "providerId": "OX1d3SBQ2ro",
+    "listedBy": [
+      "cervical"
+    ],
+    "verification": "oembed",
+    "status": "metadata_lead"
+  },
+  "cervical4": {
+    "provider": "YouTube",
+    "url": "https://www.youtube.com/watch?v=elj0SWjTiPo",
+    "title": "Cervical Side Flexion Stretch | Physiotherapy",
+    "channel": "Calderdale and Huddersfield NHS Foundation Trust",
+    "providerId": "elj0SWjTiPo",
+    "listedBy": [
+      "cervical"
+    ],
+    "verification": "oembed",
+    "status": "metadata_lead"
+  },
+  "cervical5": {
+    "provider": "YouTube",
+    "url": "https://www.youtube.com/watch?v=4OJclLtRwXQ",
+    "title": "Protraction Retraction Mobility Exercise  - Close the Drawer | Physiotherapy",
+    "channel": "Calderdale and Huddersfield NHS Foundation Trust",
+    "providerId": "4OJclLtRwXQ",
+    "listedBy": [
+      "cervical"
+    ],
+    "verification": "oembed",
+    "status": "unlinked"
+  },
+  "cervical6": {
+    "provider": "YouTube",
+    "url": "https://www.youtube.com/watch?v=5O3cDQNgv4A",
+    "title": "Upper Trapezius Stretch | Physiotherapy",
+    "channel": "Calderdale and Huddersfield NHS Foundation Trust",
+    "providerId": "5O3cDQNgv4A",
+    "listedBy": [
+      "cervical"
+    ],
+    "verification": "oembed",
+    "status": "metadata_lead"
+  },
+  "cervical7": {
+    "provider": "YouTube",
+    "url": "https://www.youtube.com/watch?v=Y0ok11JW08c",
+    "title": "Cervical Flexion Strength",
+    "channel": "Calderdale and Huddersfield NHS Foundation Trust",
+    "providerId": "Y0ok11JW08c",
+    "listedBy": [
+      "cervical"
+    ],
+    "verification": "oembed",
+    "status": "unlinked"
+  },
+  "cervical8": {
+    "provider": "YouTube",
+    "url": "https://www.youtube.com/watch?v=bFFLySX3jIA",
+    "title": "Cervical Rotation Strength Exercise | Physiotherapy",
+    "channel": "Calderdale and Huddersfield NHS Foundation Trust",
+    "providerId": "bFFLySX3jIA",
+    "listedBy": [
+      "cervical"
+    ],
+    "verification": "oembed",
+    "status": "metadata_lead"
+  },
+  "cervical9": {
+    "provider": "YouTube",
+    "url": "https://www.youtube.com/watch?v=cAs9m3wLOM0",
+    "title": "Cervical Side Flexion Strength Exercise | Physiotherapy",
+    "channel": "Calderdale and Huddersfield NHS Foundation Trust",
+    "providerId": "cAs9m3wLOM0",
+    "listedBy": [
+      "cervical"
+    ],
+    "verification": "oembed",
+    "status": "unlinked"
+  },
+  "cervical10": {
+    "provider": "YouTube",
+    "url": "https://www.youtube.com/watch?v=FHF4YzUWjBQ",
+    "title": "Cervical Retraction Strength Exercise - Sitting | Physiotherapy",
+    "channel": "Calderdale and Huddersfield NHS Foundation Trust",
+    "providerId": "FHF4YzUWjBQ",
+    "listedBy": [
+      "cervical"
+    ],
+    "verification": "oembed",
+    "status": "metadata_lead"
+  },
+  "cervical11": {
+    "provider": "YouTube",
+    "url": "https://www.youtube.com/watch?v=0eRHbhHsG1c",
+    "title": "Cervical Retraction Strength Exercise - Chin Tuck at the Wall | Physiotherapy",
+    "channel": "Calderdale and Huddersfield NHS Foundation Trust",
+    "providerId": "0eRHbhHsG1c",
+    "listedBy": [
+      "cervical"
+    ],
+    "verification": "oembed",
+    "status": "unlinked"
+  },
+  "cervical12": {
+    "provider": "YouTube",
+    "url": "https://www.youtube.com/watch?v=vfTUwgS-RPc",
+    "title": "Cervical Retraction Strength Exercise - Supine | Physiotherapy",
+    "channel": "Calderdale and Huddersfield NHS Foundation Trust",
+    "providerId": "vfTUwgS-RPc",
+    "listedBy": [
+      "cervical"
+    ],
+    "verification": "oembed",
+    "status": "unlinked"
+  },
+  "cervical13": {
+    "provider": "YouTube",
+    "url": "https://www.youtube.com/watch?v=rFVOyirMO3g",
+    "title": "Cervical Retraction Strength Exercise - Prone | Physiotherapy",
+    "channel": "Calderdale and Huddersfield NHS Foundation Trust",
+    "providerId": "rFVOyirMO3g",
+    "listedBy": [
+      "cervical"
+    ],
+    "verification": "oembed",
+    "status": "unlinked"
+  },
+  "cervical14": {
+    "provider": "YouTube",
+    "url": "https://www.youtube.com/watch?v=WonnOPob6Zo",
+    "title": "Upper zone - prone hundreds",
+    "channel": "Calderdale and Huddersfield NHS Foundation Trust",
+    "providerId": "WonnOPob6Zo",
+    "listedBy": [
+      "cervical"
+    ],
+    "verification": "oembed",
+    "status": "unlinked"
+  },
+  "cervical15": {
+    "provider": "YouTube",
+    "url": "https://www.youtube.com/watch?v=pbCWGJOIUYM",
+    "title": "Upper zone - Swan Dive",
+    "channel": "Calderdale and Huddersfield NHS Foundation Trust",
+    "providerId": "pbCWGJOIUYM",
+    "listedBy": [
+      "cervical"
+    ],
+    "verification": "oembed",
+    "status": "unlinked"
+  },
+  "torbay0": {
+    "provider": "Vimeo",
+    "url": "https://vimeo.com/196741766",
+    "title": "3202.TSD Strengthening exercises Tibialis muscles",
+    "channel": "Health and Care Videos",
+    "providerId": "196741766",
+    "listedBy": [
+      "torbay"
+    ],
+    "verification": "oembed",
+    "status": "metadata_lead"
+  },
+  "torbay1": {
+    "provider": "Vimeo",
+    "url": "https://vimeo.com/196741765",
+    "title": "3203.TSD Strengthening exercises for Peroneal muscles",
+    "channel": "Health and Care Videos",
+    "providerId": "196741765",
+    "listedBy": [
+      "torbay"
+    ],
+    "verification": "oembed",
+    "status": "metadata_lead"
+  },
+  "torbay2": {
+    "provider": "Vimeo",
+    "url": "https://vimeo.com/196741841",
+    "title": "3204.TSD Strengthening exercises for calf muscles",
+    "channel": "Health and Care Videos",
+    "providerId": "196741841",
+    "listedBy": [
+      "torbay"
+    ],
+    "verification": "oembed",
+    "status": "metadata_lead"
+  },
+  "torbay3": {
+    "provider": "Vimeo",
+    "url": "https://vimeo.com/196741867",
+    "title": "3205.TSD Exercises to strengthen your posterior tibialis muscle and tendon",
+    "channel": "Health and Care Videos",
+    "providerId": "196741867",
+    "listedBy": [
+      "torbay"
+    ],
+    "verification": "oembed",
+    "status": "metadata_lead"
+  },
+  "torbay4": {
+    "provider": "Vimeo",
+    "url": "https://vimeo.com/196741941",
+    "title": "3206.TSD Stretches for tight gastrocnemius muscles",
+    "channel": "Health and Care Videos",
+    "providerId": "196741941",
+    "listedBy": [
+      "torbay"
+    ],
+    "verification": "oembed",
+    "status": "metadata_lead"
+  },
+  "torbay5": {
+    "provider": "Vimeo",
+    "url": "https://vimeo.com/196741973",
+    "title": "3207.TSD Stretches for tight Soleus muscles",
+    "channel": "Health and Care Videos",
+    "providerId": "196741973",
+    "listedBy": [
+      "torbay"
+    ],
+    "verification": "oembed",
+    "status": "metadata_lead"
+  },
+  "torbay6": {
+    "provider": "Vimeo",
+    "url": "https://vimeo.com/197502325",
+    "title": "3208.TSD Rehabilitation exercises for non-insertional achilles teninopathy",
+    "channel": "Health and Care Videos",
+    "providerId": "197502325",
+    "listedBy": [
+      "torbay"
+    ],
+    "verification": "oembed",
+    "status": "set_aside"
+  },
+  "torbay7": {
+    "provider": "Vimeo",
+    "url": "https://vimeo.com/197521400",
+    "title": "3209.TSD Rehabilitation exercises for insertional achilles teninopathy",
+    "channel": "Health and Care Videos",
+    "providerId": "197521400",
+    "listedBy": [
+      "torbay"
+    ],
+    "verification": "oembed",
+    "status": "set_aside"
+  },
+  "torbay8": {
+    "provider": "Vimeo",
+    "url": "https://vimeo.com/197399842",
+    "title": "3210.TSD Using balance boards to strengthen lower limb muscles",
+    "channel": "Health and Care Videos",
+    "providerId": "197399842",
+    "listedBy": [
+      "torbay"
+    ],
+    "verification": "oembed",
+    "status": "unlinked"
+  },
+  "west0": {
+    "provider": "YouTube",
+    "url": "https://www.youtube.com/watch?v=ocf459p5pMI",
+    "title": "Diaphragmatic breathing (seated) - women's health physiotherapy - West Herts Trust",
+    "channel": "West Herts Teaching Hospitals NHS Trust",
+    "providerId": "ocf459p5pMI",
+    "listedBy": [
+      "west"
+    ],
+    "verification": "oembed",
+    "status": "metadata_lead"
+  },
+  "west2": {
+    "provider": "YouTube",
+    "url": "https://www.youtube.com/watch?v=E-fiqzh_Vts",
+    "title": "Bowel care massage - women's health physiotherapy - West Herts Trust",
+    "channel": "West Herts Teaching Hospitals NHS Trust",
+    "providerId": "E-fiqzh_Vts",
+    "listedBy": [
+      "west"
+    ],
+    "verification": "oembed",
+    "status": "set_aside"
+  },
+  "west4": {
+    "provider": "YouTube",
+    "url": "https://www.youtube.com/watch?v=nIuMH-ZGNX0",
+    "title": "Diaphragmatic breathing (crook lying) - women's health physiotherapy - West Herts Trust",
+    "channel": "West Herts Teaching Hospitals NHS Trust",
+    "providerId": "nIuMH-ZGNX0",
+    "listedBy": [
+      "west"
+    ],
+    "verification": "oembed",
+    "status": "metadata_lead"
+  },
+  "west6": {
+    "provider": "YouTube",
+    "url": "https://www.youtube.com/watch?v=9xMKvFDEug8",
+    "title": "Scar management - women's health physiotherapy - West Herts Trust",
+    "channel": "West Herts Teaching Hospitals NHS Trust",
+    "providerId": "9xMKvFDEug8",
+    "listedBy": [
+      "west"
+    ],
+    "verification": "oembed",
+    "status": "set_aside"
+  },
+  "jaw0": {
+    "provider": "YouTube",
+    "url": "https://www.youtube.com/watch?v=RWMKucuejIs",
+    "title": "Understanding Pain What to do about it in less than five minutes",
+    "channel": "Painaustralia",
+    "providerId": "RWMKucuejIs",
+    "listedBy": [
+      "jaw"
+    ],
+    "verification": "oembed",
+    "status": "unlinked"
+  },
+  "cuff0": {
+    "provider": "YouTube",
+    "url": "https://www.youtube.com/watch?v=s_BDnPssQFY",
+    "title": "Exercises for Shoulder Pain - Introduction",
+    "channel": "BESS - British Elbow & Shoulder Society",
+    "providerId": "s_BDnPssQFY",
+    "listedBy": [
+      "cuff"
+    ],
+    "verification": "oembed",
+    "status": "unlinked"
+  },
+  "cuff1": {
+    "provider": "YouTube",
+    "url": "https://www.youtube.com/watch?v=e7j4Sd5B8tE",
+    "title": "Exercises for Shoulder Pain - Getting the most out of your exercises",
+    "channel": "BESS - British Elbow & Shoulder Society",
+    "providerId": "e7j4Sd5B8tE",
+    "listedBy": [
+      "cuff"
+    ],
+    "verification": "oembed",
+    "status": "unlinked"
+  },
+  "cuff2": {
+    "provider": "YouTube",
+    "url": "https://www.youtube.com/watch?v=Eaj_NG5_hIo",
+    "title": "Exercises for Shoulder Pain: Wall Slides",
+    "channel": "BESS - British Elbow & Shoulder Society",
+    "providerId": "Eaj_NG5_hIo",
+    "listedBy": [
+      "cuff"
+    ],
+    "verification": "oembed",
+    "status": "metadata_lead"
+  },
+  "cuff3": {
+    "provider": "YouTube",
+    "url": "https://www.youtube.com/watch?v=G_c3QztMZNQ",
+    "title": "Exercises for Shoulder Pain:   Push-ups against a wall",
+    "channel": "BESS - British Elbow & Shoulder Society",
+    "providerId": "G_c3QztMZNQ",
+    "listedBy": [
+      "cuff"
+    ],
+    "verification": "oembed",
+    "status": "metadata_lead"
+  },
+  "cuff4": {
+    "provider": "YouTube",
+    "url": "https://www.youtube.com/watch?v=VbtcHtJartc",
+    "title": "Exercises for Shoulder Pain: Shoulder Rotation",
+    "channel": "BESS - British Elbow & Shoulder Society",
+    "providerId": "VbtcHtJartc",
+    "listedBy": [
+      "cuff"
+    ],
+    "verification": "oembed",
+    "status": "metadata_lead"
+  },
+  "cuff5": {
+    "provider": "YouTube",
+    "url": "https://www.youtube.com/watch?v=Hk9nxNhGZcI",
+    "title": "Correct Shoulder Posture",
+    "channel": "Calderdale and Huddersfield NHS Foundation Trust",
+    "providerId": "Hk9nxNhGZcI",
+    "listedBy": [
+      "cuff"
+    ],
+    "verification": "oembed",
+    "status": "unlinked"
+  },
+  "cuff6": {
+    "provider": "YouTube",
+    "url": "https://www.youtube.com/watch?v=OApHTa67H2w",
+    "title": "Shoulder isometrics",
+    "channel": "Calderdale and Huddersfield NHS Foundation Trust",
+    "providerId": "OApHTa67H2w",
+    "listedBy": [
+      "cuff"
+    ],
+    "verification": "oembed",
+    "status": "unlinked"
+  },
+  "cuff7": {
+    "provider": "YouTube",
+    "url": "https://www.youtube.com/watch?v=0FQxGVTuSmo",
+    "title": "Table weight bearing",
+    "channel": "Calderdale and Huddersfield NHS Foundation Trust",
+    "providerId": "0FQxGVTuSmo",
+    "listedBy": [
+      "cuff"
+    ],
+    "verification": "oembed",
+    "status": "unlinked"
+  },
+  "cuff8": {
+    "provider": "YouTube",
+    "url": "https://www.youtube.com/watch?v=X0qWYarElkA",
+    "title": "Wall slide cuff activation",
+    "channel": "Calderdale and Huddersfield NHS Foundation Trust",
+    "providerId": "X0qWYarElkA",
+    "listedBy": [
+      "cuff"
+    ],
+    "verification": "oembed",
+    "status": "metadata_lead"
+  },
+  "cuff9": {
+    "provider": "YouTube",
+    "url": "https://www.youtube.com/watch?v=qRvWQnT-jak",
+    "title": "Lateral Rotation side lying",
+    "channel": "Calderdale and Huddersfield NHS Foundation Trust",
+    "providerId": "qRvWQnT-jak",
+    "listedBy": [
+      "cuff"
+    ],
+    "verification": "oembed",
+    "status": "metadata_lead"
+  },
+  "cuff10": {
+    "provider": "YouTube",
+    "url": "https://www.youtube.com/watch?v=T90pWk3Bo7A",
+    "title": "Shoulder rotation - supine lying",
+    "channel": "Calderdale and Huddersfield NHS Foundation Trust",
+    "providerId": "T90pWk3Bo7A",
+    "listedBy": [
+      "cuff"
+    ],
+    "verification": "oembed",
+    "status": "metadata_lead"
+  },
+  "cuff11": {
+    "provider": "YouTube",
+    "url": "https://www.youtube.com/watch?v=bBPx3JFPmb8",
+    "title": "Shoulder rotation - prone lying",
+    "channel": "Calderdale and Huddersfield NHS Foundation Trust",
+    "providerId": "bBPx3JFPmb8",
+    "listedBy": [
+      "cuff"
+    ],
+    "verification": "oembed",
+    "status": "unlinked"
+  },
+  "cuff12": {
+    "provider": "YouTube",
+    "url": "https://www.youtube.com/watch?v=o7X2clYA5iU",
+    "title": "Floor weight bearing",
+    "channel": "Calderdale and Huddersfield NHS Foundation Trust",
+    "providerId": "o7X2clYA5iU",
+    "listedBy": [
+      "cuff"
+    ],
+    "verification": "oembed",
+    "status": "unlinked"
+  },
+  "cuff13": {
+    "provider": "YouTube",
+    "url": "https://www.youtube.com/watch?v=bhmXEVBIxx8",
+    "title": "Why does my shoulder still hurt? | Physiotherapy",
+    "channel": "Calderdale and Huddersfield NHS Foundation Trust",
+    "providerId": "bhmXEVBIxx8",
+    "listedBy": [
+      "cuff"
+    ],
+    "verification": "oembed",
+    "status": "unlinked"
+  },
+  "back0": {
+    "provider": "YouTube",
+    "url": "https://www.youtube.com/watch?v=NTGGoI7lRJQ",
+    "title": "Introduction",
+    "channel": "Calderdale and Huddersfield NHS Foundation Trust",
+    "providerId": "NTGGoI7lRJQ",
+    "listedBy": [
+      "back"
+    ],
+    "verification": "oembed",
+    "status": "unlinked"
+  },
+  "back1": {
+    "provider": "YouTube",
+    "url": "https://www.youtube.com/watch?v=xYS-JX2sXDc",
+    "title": "Advice for the management of mechanical lower back pain",
+    "channel": "Calderdale and Huddersfield NHS Foundation Trust",
+    "providerId": "xYS-JX2sXDc",
+    "listedBy": [
+      "back"
+    ],
+    "verification": "oembed",
+    "status": "unlinked"
+  },
+  "back2": {
+    "provider": "YouTube",
+    "url": "https://www.youtube.com/watch?v=a7EAx5B3FHY",
+    "title": "Advice - if your back pain doesn't improve",
+    "channel": "Calderdale and Huddersfield NHS Foundation Trust",
+    "providerId": "a7EAx5B3FHY",
+    "listedBy": [
+      "back"
+    ],
+    "verification": "oembed",
+    "status": "unlinked"
+  },
+  "back3": {
+    "provider": "YouTube",
+    "url": "https://www.youtube.com/watch?v=X_FfXVctIhI",
+    "title": "Knee Hugging",
+    "channel": "Calderdale and Huddersfield NHS Foundation Trust",
+    "providerId": "X_FfXVctIhI",
+    "listedBy": [
+      "back"
+    ],
+    "verification": "oembed",
+    "status": "metadata_lead"
+  },
+  "back4": {
+    "provider": "YouTube",
+    "url": "https://www.youtube.com/watch?v=PeOPbajabWQ",
+    "title": "Knee Rolling",
+    "channel": "Calderdale and Huddersfield NHS Foundation Trust",
+    "providerId": "PeOPbajabWQ",
+    "listedBy": [
+      "back"
+    ],
+    "verification": "oembed",
+    "status": "unlinked"
+  },
+  "back5": {
+    "provider": "YouTube",
+    "url": "https://www.youtube.com/watch?v=Y10Nla_WJvE",
+    "title": "Pelvic Tilting",
+    "channel": "Calderdale and Huddersfield NHS Foundation Trust",
+    "providerId": "Y10Nla_WJvE",
+    "listedBy": [
+      "back"
+    ],
+    "verification": "oembed",
+    "status": "metadata_lead"
+  },
+  "back6": {
+    "provider": "YouTube",
+    "url": "https://www.youtube.com/watch?v=PQA2UUqTAQU",
+    "title": "Thoracic rotation",
+    "channel": "Calderdale and Huddersfield NHS Foundation Trust",
+    "providerId": "PQA2UUqTAQU",
+    "listedBy": [
+      "back"
+    ],
+    "verification": "oembed",
+    "status": "metadata_lead"
+  },
+  "back7": {
+    "provider": "YouTube",
+    "url": "https://www.youtube.com/watch?v=8U4BappCZqo",
+    "title": "Bridging",
+    "channel": "Calderdale and Huddersfield NHS Foundation Trust",
+    "providerId": "8U4BappCZqo",
+    "listedBy": [
+      "back"
+    ],
+    "verification": "oembed",
+    "status": "metadata_lead"
+  },
+  "back8": {
+    "provider": "YouTube",
+    "url": "https://www.youtube.com/watch?v=qFXmD_nx4vg",
+    "title": "CHFT Physio Reactivation Exercise Class sept",
+    "channel": "Calderdale and Huddersfield NHS Foundation Trust",
+    "providerId": "qFXmD_nx4vg",
+    "listedBy": [
+      "back"
+    ],
+    "verification": "oembed",
+    "status": "unlinked"
+  },
+  "early0": {
+    "provider": "YouTube",
+    "url": "https://www.youtube.com/watch?v=2iB8pcKzJgo",
+    "title": "Early knee exercises – introduction",
+    "channel": "CUHNHS",
+    "providerId": "2iB8pcKzJgo",
+    "listedBy": [
+      "early"
+    ],
+    "verification": "oembed",
+    "status": "unlinked"
+  },
+  "early1": {
+    "provider": "YouTube",
+    "url": "https://www.youtube.com/watch?v=AmpUL3sOz5g",
+    "title": "Early knee exercises – part 1",
+    "channel": "CUHNHS",
+    "providerId": "AmpUL3sOz5g",
+    "listedBy": [
+      "early"
+    ],
+    "verification": "oembed",
+    "status": "metadata_lead"
+  },
+  "early2": {
+    "provider": "YouTube",
+    "url": "https://www.youtube.com/watch?v=rywp-fN_fsQ",
+    "title": "Early knee exercises - part 2",
+    "channel": "CUHNHS",
+    "providerId": "rywp-fN_fsQ",
+    "listedBy": [
+      "early"
+    ],
+    "verification": "oembed",
+    "status": "metadata_lead"
+  },
+  "toes0": {
+    "provider": "YouTube",
+    "url": "https://www.youtube.com/watch?v=R1gYl2sTdWs",
+    "title": "Toe Motion Exercise",
+    "channel": "NHS Lanarkshire",
+    "providerId": "R1gYl2sTdWs",
+    "listedBy": [
+      "toes"
+    ],
+    "verification": "oembed",
+    "status": "metadata_lead"
+  },
+  "toes1": {
+    "provider": "YouTube",
+    "url": "https://www.youtube.com/watch?v=GIVfpVxNyaY",
+    "title": "Foot Arch Exercise",
+    "channel": "NHS Lanarkshire",
+    "providerId": "GIVfpVxNyaY",
+    "listedBy": [
+      "toes"
+    ],
+    "verification": "oembed",
+    "status": "metadata_lead"
+  },
+  "toes2": {
+    "provider": "YouTube",
+    "url": "https://www.youtube.com/watch?v=XNy2hau7Qfw",
+    "title": "Intrinsic Exercises   Towel",
+    "channel": "NHS Lanarkshire",
+    "providerId": "XNy2hau7Qfw",
+    "listedBy": [
+      "toes"
+    ],
+    "verification": "oembed",
+    "status": "metadata_lead"
+  },
+  "toes3": {
+    "provider": "YouTube",
+    "url": "https://www.youtube.com/watch?v=MikhwO7lrLI",
+    "title": "Standing Heel Raises",
+    "channel": "NHS Lanarkshire",
+    "providerId": "MikhwO7lrLI",
+    "listedBy": [
+      "toes"
+    ],
+    "verification": "oembed",
+    "status": "metadata_lead"
+  },
+  "toes4": {
+    "provider": "YouTube",
+    "url": "https://www.youtube.com/watch?v=BOEkEDZm0pw",
+    "title": "Plantar Fascia Towel Stretch",
+    "channel": "NHS Lanarkshire",
+    "providerId": "BOEkEDZm0pw",
+    "listedBy": [
+      "toes"
+    ],
+    "verification": "oembed",
+    "status": "metadata_lead"
+  },
+  "toes6": {
+    "provider": "YouTube",
+    "url": "https://www.youtube.com/watch?v=eBmGN2xhEJM",
+    "title": "Intrinsic Exercises   Theraband",
+    "channel": "NHS Lanarkshire",
+    "providerId": "eBmGN2xhEJM",
+    "listedBy": [
+      "toes"
+    ],
+    "verification": "oembed",
+    "status": "metadata_lead"
+  },
+  "lateral0": {
+    "provider": "YouTube",
+    "url": "https://www.youtube.com/watch?v=n6HvASZlE8M",
+    "title": "Exercises to help your lateral hip pain",
+    "channel": "Calderdale and Huddersfield NHS Foundation Trust",
+    "providerId": "n6HvASZlE8M",
+    "listedBy": [
+      "lateral"
+    ],
+    "verification": "oembed",
+    "status": "unlinked"
+  },
+  "lateral1": {
+    "provider": "YouTube",
+    "url": "https://www.youtube.com/watch?v=dJo11IGJWeU",
+    "title": "Advice -  How to manage your lateral hip pain",
+    "channel": "Calderdale and Huddersfield NHS Foundation Trust",
+    "providerId": "dJo11IGJWeU",
+    "listedBy": [
+      "lateral"
+    ],
+    "verification": "oembed",
+    "status": "unlinked"
+  },
+  "heels0": {
+    "provider": "YouTube",
+    "url": "https://www.youtube.com/watch?v=6MDVl4jfmaM",
+    "title": "Plantar Fascia Pain Exercise: Level 1 | Physiotherapy - Outpatients",
+    "channel": "Calderdale and Huddersfield NHS Foundation Trust",
+    "providerId": "6MDVl4jfmaM",
+    "listedBy": [
+      "heels"
+    ],
+    "verification": "oembed",
+    "status": "unlinked"
+  },
+  "heels1": {
+    "provider": "YouTube",
+    "url": "https://www.youtube.com/watch?v=oHBIwjBI6KA",
+    "title": "Plantar Fascia Pain Exercise: Level 2 | Physiotherapy - Outpatients",
+    "channel": "Calderdale and Huddersfield NHS Foundation Trust",
+    "providerId": "oHBIwjBI6KA",
+    "listedBy": [
+      "heels"
+    ],
+    "verification": "oembed",
+    "status": "unlinked"
+  },
+  "heels2": {
+    "provider": "YouTube",
+    "url": "https://www.youtube.com/watch?v=VqYiNH4rF9A",
+    "title": "Plantar Fascia Pain Exercise: Level 3 | Physiotherapy - Outpatients",
+    "channel": "Calderdale and Huddersfield NHS Foundation Trust",
+    "providerId": "VqYiNH4rF9A",
+    "listedBy": [
+      "heels"
+    ],
+    "verification": "oembed",
+    "status": "unlinked"
+  },
+  "heels3": {
+    "provider": "YouTube",
+    "url": "https://www.youtube.com/watch?v=hlUziah6ZlE",
+    "title": "Plantar Fascia Pain Exercise: Stretches and Foam Roller | Physiotherapy - Outpatients",
+    "channel": "Calderdale and Huddersfield NHS Foundation Trust",
+    "providerId": "hlUziah6ZlE",
+    "listedBy": [
+      "heels"
+    ],
+    "verification": "oembed",
+    "status": "unlinked"
+  },
+  "stretch0": {
+    "provider": "Brightcove",
+    "url": "https://www.nhs.uk/live-well/exercise/strength-and-flex-exercise-plan-how-to-videos/#1763945815001",
+    "title": "warm-up",
+    "channel": "NHS",
+    "providerId": "1763945815001",
+    "listedBy": [
+      "stretch"
+    ],
+    "verification": "page_player",
+    "status": "unlinked"
+  },
+  "stretch1": {
+    "provider": "Brightcove",
+    "url": "https://www.nhs.uk/live-well/exercise/strength-and-flex-exercise-plan-how-to-videos/#1763467654001",
+    "title": "posture",
+    "channel": "NHS",
+    "providerId": "1763467654001",
+    "listedBy": [
+      "stretch"
+    ],
+    "verification": "page_player",
+    "status": "unlinked"
+  },
+  "stretch2": {
+    "provider": "Brightcove",
+    "url": "https://www.nhs.uk/live-well/exercise/strength-and-flex-exercise-plan-how-to-videos/#1763919379001",
+    "title": "standing press-up",
+    "channel": "NHS",
+    "providerId": "1763919379001",
+    "listedBy": [
+      "stretch"
+    ],
+    "verification": "page_player",
+    "status": "metadata_lead"
+  },
+  "stretch3": {
+    "provider": "Brightcove",
+    "url": "https://www.nhs.uk/live-well/exercise/strength-and-flex-exercise-plan-how-to-videos/#1763945841001",
+    "title": "thigh stretch",
+    "channel": "NHS",
+    "providerId": "1763945841001",
+    "listedBy": [
+      "stretch"
+    ],
+    "verification": "page_player",
+    "status": "metadata_lead"
+  },
+  "stretch4": {
+    "provider": "Brightcove",
+    "url": "https://www.nhs.uk/live-well/exercise/strength-and-flex-exercise-plan-how-to-videos/#1763919389001",
+    "title": "squat",
+    "channel": "NHS",
+    "providerId": "1763919389001",
+    "listedBy": [
+      "stretch"
+    ],
+    "verification": "page_player",
+    "status": "metadata_lead"
+  },
+  "stretch5": {
+    "provider": "Brightcove",
+    "url": "https://www.nhs.uk/live-well/exercise/strength-and-flex-exercise-plan-how-to-videos/#1763467667001",
+    "title": "calf stretch",
+    "channel": "NHS",
+    "providerId": "1763467667001",
+    "listedBy": [
+      "stretch"
+    ],
+    "verification": "page_player",
+    "status": "unlinked"
+  },
+  "stretch6": {
+    "provider": "Brightcove",
+    "url": "https://www.nhs.uk/live-well/exercise/strength-and-flex-exercise-plan-how-to-videos/#1763467661001",
+    "title": "chest stretch",
+    "channel": "NHS",
+    "providerId": "1763467661001",
+    "listedBy": [
+      "stretch"
+    ],
+    "verification": "page_player",
+    "status": "metadata_lead"
+  },
+  "stretch7": {
+    "provider": "Brightcove",
+    "url": "https://www.nhs.uk/live-well/exercise/strength-and-flex-exercise-plan-how-to-videos/#1763945821001",
+    "title": "upper back stretch",
+    "channel": "NHS",
+    "providerId": "1763945821001",
+    "listedBy": [
+      "stretch"
+    ],
+    "verification": "page_player",
+    "status": "metadata_lead"
+  },
+  "stretch8": {
+    "provider": "Brightcove",
+    "url": "https://www.nhs.uk/live-well/exercise/strength-and-flex-exercise-plan-how-to-videos/#1763945833001",
+    "title": "tricep stretch",
+    "channel": "NHS",
+    "providerId": "1763945833001",
+    "listedBy": [
+      "stretch"
+    ],
+    "verification": "page_player",
+    "status": "metadata_lead"
+  },
+  "stretch9": {
+    "provider": "Brightcove",
+    "url": "https://www.nhs.uk/live-well/exercise/strength-and-flex-exercise-plan-how-to-videos/#1763916272001",
+    "title": "sit to stand",
+    "channel": "NHS",
+    "providerId": "1763916272001",
+    "listedBy": [
+      "stretch"
+    ],
+    "verification": "page_player",
+    "status": "metadata_lead"
+  },
+  "stretch10": {
+    "provider": "Brightcove",
+    "url": "https://www.nhs.uk/live-well/exercise/strength-and-flex-exercise-plan-how-to-videos/#1763919441001",
+    "title": "wide squat",
+    "channel": "NHS",
+    "providerId": "1763919441001",
+    "listedBy": [
+      "stretch"
+    ],
+    "verification": "page_player",
+    "status": "unlinked"
+  },
+  "stretch11": {
+    "provider": "Brightcove",
+    "url": "https://www.nhs.uk/live-well/exercise/strength-and-flex-exercise-plan-how-to-videos/#1763919425001",
+    "title": "pull-up",
+    "channel": "NHS",
+    "providerId": "1763919425001",
+    "listedBy": [
+      "stretch"
+    ],
+    "verification": "page_player",
+    "status": "unlinked"
+  },
+  "stretch12": {
+    "provider": "Brightcove",
+    "url": "https://www.nhs.uk/live-well/exercise/strength-and-flex-exercise-plan-how-to-videos/#1763916229001",
+    "title": "bench dip",
+    "channel": "NHS",
+    "providerId": "1763916229001",
+    "listedBy": [
+      "stretch"
+    ],
+    "verification": "page_player",
+    "status": "unlinked"
+  },
+  "stretch13": {
+    "provider": "Brightcove",
+    "url": "https://www.nhs.uk/live-well/exercise/strength-and-flex-exercise-plan-how-to-videos/#1763940675001",
+    "title": "wide pull-up",
+    "channel": "NHS",
+    "providerId": "1763940675001",
+    "listedBy": [
+      "stretch"
+    ],
+    "verification": "page_player",
+    "status": "unlinked"
+  },
+  "stretch14": {
+    "provider": "Brightcove",
+    "url": "https://www.nhs.uk/live-well/exercise/strength-and-flex-exercise-plan-how-to-videos/#1763919414001",
+    "title": "sit to stand with calf raise",
+    "channel": "NHS",
+    "providerId": "1763919414001",
+    "listedBy": [
+      "stretch"
+    ],
+    "verification": "page_player",
+    "status": "unlinked"
+  },
+  "pt_march": {
+    "provider": "Physitrack",
+    "title": "Marching in Place While Sitting (exercise video)",
+    "url": "https://us.physitrack.com/home-exercise-video/marching-in-sitting",
+    "providerId": "e488bbb74a3a96d1c833bbc92ad087143ee87daf1df7b412e21ea2927c154b65",
+    "listedBy": [],
+    "verification": "sampled_frames",
+    "status": "frame_review"
+  },
+  "pt_squeeze": {
+    "provider": "Physitrack",
+    "title": "Adductor strength (exercise video)",
+    "url": "https://ie.physitrack.com/home-exercise-video/adductor-strength",
+    "providerId": "9ab3c3303c15282607e9bd07fd3c4de70294a6631067a54e46e3cf3e5ad27a53",
+    "listedBy": [],
+    "verification": "sampled_frames",
+    "status": "frame_review"
+  },
+  "pt_add": {
+    "provider": "Physitrack",
+    "title": "Active hip adduction in side lying (Hip adduction strengthening, lifting straight leg, side lying (top leg in front); 01) (exercise video)",
+    "url": "https://us.physitrack.com/home-exercise-video/hip-adduction-in-side-lying",
+    "providerId": "ebcca2f87f0104e7aade18959a3a6049d8fab533a4599dcd16f23228e2eb920b",
+    "listedBy": [],
+    "verification": "sampled_frames",
+    "status": "frame_review"
+  },
+  "pt_pir": {
+    "provider": "Physitrack",
+    "title": "Supine piriformis stretch (exercise video)",
+    "url": "https://uk.physitrack.com/home-exercise-video/supine-piriformis-stretch",
+    "providerId": "e542d197a599beb15946aa997c1eb27d7b94e9cdb6a10b8df59c0ffbc24492b9",
+    "listedBy": [],
+    "verification": "sampled_frames",
+    "status": "frame_review"
+  },
+  "pt_hamcurl": {
+    "provider": "Physitrack",
+    "title": "Active knee flexion in standing (Knee flexion AROM, standing behind chair) (exercise video)",
+    "url": "https://us.physitrack.com/home-exercise-video/active-knee-flexion-in-standing",
+    "providerId": "8642efbfd0d4cb518dd010e7c2f9b39df23db86979d7edeff61e4644b26e9fa6",
+    "listedBy": [],
+    "verification": "sampled_frames",
+    "status": "frame_review"
+  },
+  "pt_hamstr": {
+    "provider": "Physitrack",
+    "title": "Supine Hamstring Stretch - version 1 (exercise video)",
+    "url": "https://us.physitrack.com/home-exercise-video/supine-hamstring-stretch---version-1",
+    "providerId": "fa9ecb786a65a6b1e4f4714717fb21dcebcd4d9959e475f4d1a7f6506bdd94de",
+    "listedBy": [],
+    "verification": "sampled_frames",
+    "status": "frame_review"
+  },
+  "pt_slr": {
+    "provider": "Physitrack",
+    "title": "SLR (legs straight) (\"Straight leg raise\" Core/quadriceps strengthening, supine) (exercise video)",
+    "url": "https://us.physitrack.com/home-exercise-video/slr-%2528legs-straight%2529",
+    "providerId": "c9ef82b383acef7bcedf2c060884b25e77f3d08755f4c513ab160c6e3ae2f58e",
+    "listedBy": [],
+    "verification": "sampled_frames",
+    "status": "frame_review"
+  },
+  "pt_rowvid": {
+    "provider": "Physitrack",
+    "title": "Resisted low rows in standing (exercise video)",
+    "url": "https://us.physitrack.com/home-exercise-video/resisted-row-in-standing",
+    "providerId": "fc5592cfcfa5c7b4e42009b2180d2831bc3bd3b4cabe211caf61387d95da225d",
+    "listedBy": [],
+    "verification": "sampled_frames",
+    "status": "frame_review"
+  },
+  "pt_quad": {
+    "provider": "Physitrack",
+    "title": "Active knee extension in sitting (Knee extension strengthening isometric, sitting) (exercise video)",
+    "url": "https://us.physitrack.com/home-exercise-video/active-knee-extension-in-sitting",
+    "providerId": "c2285fc5afad94a82f5ce0649438c6ccbddd7cebe551ee70c82d614aef1cf8fe",
+    "listedBy": [],
+    "verification": "sampled_frames",
+    "status": "frame_review"
+  },
+  "pt_bird": {
+    "provider": "Physitrack",
+    "title": "Bird dog - v2 (exercise video)",
+    "url": "https://na.physitrack.com/home-exercise-video/bird-dog---v2",
+    "providerId": "09f0b14cfc9c31d4287abca825f2ae55d0aeaecb17bfc1956806a97840b157ab",
+    "listedBy": [],
+    "verification": "sampled_frames",
+    "status": "frame_review"
+  },
+  "pt_armstr": {
+    "provider": "Physitrack",
+    "title": "Cross Body Shoulder Stretch (exercise video)",
+    "url": "https://us.physitrack.com/home-exercise-video/cross-body-shoulder-stretch",
+    "providerId": "3ec5579e79d3a3bec4bfb59c83229aed6bb6d8613d0d6e05fcdce937549ab7dd",
+    "listedBy": [],
+    "verification": "sampled_frames",
+    "status": "frame_review"
+  },
+  "pt_sidep": {
+    "provider": "Physitrack",
+    "title": "Side plank on knees - version 2 (exercise video)",
+    "url": "https://uk.physitrack.com/home-exercise-video/side-plank-on-knees---version-2",
+    "providerId": "cc477274e519800865acfee7a79c21a68c245e3f46818d764c96ecc419332036",
+    "listedBy": [],
+    "verification": "sampled_frames",
+    "status": "frame_review"
+  },
+  "pt_ankleRange": {
+    "provider": "Physitrack",
+    "title": "Ankle circles seated (Ankle circles AROM, CW CCW, sitting) (exercise video)",
+    "url": "https://us.physitrack.com/home-exercise-video/ankle-circles-seated",
+    "providerId": "69b4a5f4309ee145981a4d205776a456008353422d8bd7169879b7fca4358d05",
+    "listedBy": [],
+    "verification": "sampled_frames",
+    "status": "frame_review"
+  },
+  "pt_brace": {
+    "provider": "Physitrack",
+    "title": "Lumbar stabilization in Supine (exercise video)",
+    "url": "https://us.physitrack.com/home-exercise-video/lumbar-stabilization-in-supine",
+    "providerId": "7759b4260271f482aee7b875f3890134c26c39e6ed68430141941ca12f9ce6c2",
+    "listedBy": [],
+    "verification": "sampled_frames",
+    "status": "frame_review"
+  },
+  "pt_clam": {
+    "provider": "Physitrack",
+    "title": "Clam shells (\"Clamshell\" Hip external rotation strengthening; 01) (exercise video)",
+    "url": "https://us.physitrack.com/home-exercise-video/clam-shells",
+    "providerId": "899727a07cf6b1c0c15b92b845dbc96d990d9f53de205a4c42cc6cc7bf819451",
+    "listedBy": [],
+    "verification": "sampled_frames",
+    "status": "frame_review"
+  },
+  "pt_crunch": {
+    "provider": "Physitrack",
+    "title": "Curl ups (\"Crunch\" Core/abdominal strengthening, arms crossed; 01) (exercise video)",
+    "url": "https://us.physitrack.com/home-exercise-video/curl-ups",
+    "providerId": "9e6bffa8bcc8d0c4ba54b0e98a12b3a5af676fa69ac0911b4aae21207b08750f",
+    "listedBy": [],
+    "verification": "sampled_frames",
+    "status": "frame_review"
+  },
+  "pt_fingerSpread": {
+    "provider": "Physitrack",
+    "title": "Finger abduction/adduction - palm down (exercise video)",
+    "url": "https://na.physitrack.com/home-exercise-video/finger-abduction%252fadduction",
+    "providerId": "522fcd3c4412bb3c9684e717df5bc10cff6e3d23d42eda2f8dacf02fa2c65ed9",
+    "listedBy": [],
+    "verification": "sampled_frames",
+    "status": "frame_review"
+  },
+  "pt_groinStretch": {
+    "provider": "Physitrack",
+    "title": "Standing hip adductor stretch - version 2 (exercise video)",
+    "url": "https://us.physitrack.com/home-exercise-video/standing-hip-adductor-stretch---version-2",
+    "providerId": "d60bd13ef7248083298cdbf56a01e144b8befe5927c7570aed0ff1a065697c9f",
+    "listedBy": [],
+    "verification": "sampled_frames",
+    "status": "frame_review"
+  },
+  "pt_hipExtend": {
+    "provider": "Physitrack",
+    "title": "Prone hip extension with knee bent - Version 1 (Hip extension, leg bent in prone; 01) (exercise video)",
+    "url": "https://us.physitrack.com/home-exercise-video/prone-hip-extension-with-knee-bent---version-1",
+    "providerId": "9045fdf238eaa9c45dc1b8a1d5eaa186510569e5f8202b1775bd1402784cdd8e",
+    "listedBy": [],
+    "verification": "sampled_frames",
+    "status": "frame_review"
+  },
+  "pt_outerHip": {
+    "provider": "Physitrack",
+    "title": "ITB/TFL stretch (Hip abductors iliotibial band stretch, legs crossed, standing; 02) (exercise video)",
+    "url": "https://us.physitrack.com/home-exercise-video/itb%252ftfl-stretch",
+    "providerId": "3d00807c333d447758d495617192e8bb1ac823a4b5e18a31a749bd07cc869ed5",
+    "listedBy": [],
+    "verification": "sampled_frames",
+    "status": "frame_review"
+  },
+  "pt_passiveIn": {
+    "provider": "Physitrack",
+    "title": "Shoulder internal rotation with stick (exercise video)",
+    "url": "https://na.physitrack.com/home-exercise-video/shoulder-internal-rotation-with-stick",
+    "providerId": "dbd822d7007cdf851f388da11578f4e22e487051ea7f145b0a781d9b4d611c96",
+    "listedBy": [],
+    "verification": "sampled_frames",
+    "status": "frame_review"
+  },
+  "pt_passiveOut": {
+    "provider": "Physitrack",
+    "title": "GHjt ER(N) stretch in stand with stick (Shoulder internal rotators stretch, with stick, arm bent at side, standing) (exercise video)",
+    "url": "https://us.physitrack.com/home-exercise-video/ghjt-er%2528n%2529-stretch-in-stand-with-stick",
+    "providerId": "ca95fea76000704e92d269622c6be89741101bb2a2e80e23eab76114f63ebbf0",
+    "listedBy": [],
+    "verification": "sampled_frames",
+    "status": "frame_review"
+  },
+  "pt_reverseClam": {
+    "provider": "Physitrack",
+    "title": "Reverse clams (close gap) (\"Clamshell, reverse\" Hip internal rotation strengthening, leg lifted; 01) (exercise video)",
+    "url": "https://ca.physitrack.com/home-exercise-video/reverse-clams-%2528close-gap%2529",
+    "providerId": "4a2bc0f5d92d63e531905038b959b4c7bc1520c9f29b1e0f34d04e1cf45106d5",
+    "listedBy": [],
+    "verification": "sampled_frames",
+    "status": "frame_review"
+  },
+  "pt_wristHold": {
+    "provider": "Physitrack",
+    "title": "Isometric strengthening - wrist extension with fingers flexed (Wrist extension strengthening isometric, over edge, palm down - digits flexed) (exercise video)",
+    "url": "https://us.physitrack.com/home-exercise-video/isometric-wrist-extension",
+    "providerId": "2868a5bdce227f569599a72ada73c972888907801dbde7b9785127797049837a",
+    "listedBy": [],
+    "verification": "sampled_frames",
+    "status": "frame_review"
+  }
+}

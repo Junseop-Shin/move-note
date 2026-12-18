@@ -1,0 +1,1004 @@
+{
+  "purpose": "editorial_only",
+  "regions": {
+    "head": {
+      "scope": "턱·관자·턱밑",
+      "boundary": "얼굴과 턱에 한정한 문헌이다. 두통 전반을 설명하지 않는다.",
+      "structures": [
+        "masseter",
+        "temporalis_muscle",
+        "digastric"
+      ],
+      "subareas": {},
+      "studies": [
+        "35261336"
+      ],
+      "safety_sources": [
+        "https://www.nhs.uk/symptoms/headaches/",
+        "https://www.nidcr.nih.gov/health-info/tmd"
+      ]
+    },
+    "neck": {
+      "scope": "목 앞·옆과 뒷목",
+      "boundary": "머리를 돌리는 방향과 근육의 좌우는 다를 수 있다.",
+      "structures": [
+        "sternocleidomastoid",
+        "splenius_capitis",
+        "scalenus_medius",
+        "levator_scapulae",
+        "trapezius"
+      ],
+      "subareas": {},
+      "studies": [
+        "16193272",
+        "15288449",
+        "28578252"
+      ]
+    },
+    "shoulder": {
+      "scope": "어깨 앞·바깥·뒤",
+      "boundary": "어깨관절을 움직이는 근육과 날개뼈를 움직이는 근육을 구분한다.",
+      "structures": [
+        "deltoid",
+        "supraspinatus",
+        "infraspinatus",
+        "subscapularis",
+        "teres_minor",
+        "trapezius",
+        "serratus_anterior",
+        "levator_scapulae",
+        "pectoralis_major",
+        "pectoralis_minor",
+        "rhomboid_major",
+        "rhomboid_minor"
+      ],
+      "subareas": {
+        "앞": [
+          "deltoid",
+          "subscapularis",
+          "pectoralis_major",
+          "pectoralis_minor"
+        ],
+        "바깥": [
+          "deltoid",
+          "supraspinatus"
+        ],
+        "뒤": [
+          "deltoid",
+          "infraspinatus",
+          "teres_minor",
+          "trapezius",
+          "rhomboid_major",
+          "rhomboid_minor"
+        ]
+      },
+      "studies": [
+        "30580126",
+        "27504044",
+        "26749459",
+        "28578252",
+        "26491615",
+        "35141685",
+        "26409400"
+      ]
+    },
+    "upperarm": {
+      "scope": "위팔 앞뒤",
+      "boundary": "팔꿈치가 굽혀지는 각도와 손바닥 방향을 따로 기록한다.",
+      "structures": [
+        "biceps_brachii",
+        "triceps_brachii",
+        "brachialis",
+        "coracobrachialis",
+        "brachioradialis"
+      ],
+      "subareas": {},
+      "studies": [
+        "40604986",
+        "25468488",
+        "41743813"
+      ]
+    },
+    "elbow": {
+      "scope": "팔꿈치를 지나는 근육",
+      "boundary": "굽힘·폄과 아래팔 회전의 협력근을 함께 본다.",
+      "structures": [
+        "biceps_brachii",
+        "triceps_brachii",
+        "brachialis",
+        "brachioradialis",
+        "anconeus",
+        "pronator_teres",
+        "pronator_quadratus",
+        "supinator_muscle",
+        "extensor_carpi_radialis_brevis"
+      ],
+      "subareas": {},
+      "studies": [
+        "40604986",
+        "25468488",
+        "14656682",
+        "1806846"
+      ]
+    },
+    "forearm": {
+      "scope": "아래팔 앞뒤",
+      "boundary": "팔꿈치와 손목을 지나는 근육이 섞여 있다.",
+      "structures": [
+        "pronator_teres",
+        "pronator_quadratus",
+        "supinator_muscle",
+        "brachioradialis",
+        "flexor_carpi_radialis",
+        "flexor_carpi_ulnaris",
+        "extensor_carpi_radialis_longus",
+        "extensor_carpi_radialis_brevis",
+        "extensor_carpi_ulnaris",
+        "flexor_digitorum_superficialis",
+        "flexor_digitorum_profundus",
+        "extensor_digitorum_communis",
+        "biceps_brachii"
+      ],
+      "subareas": {},
+      "studies": [
+        "14656682",
+        "39819577",
+        "35074561",
+        "1601807",
+        "28279574"
+      ]
+    },
+    "wrist": {
+      "scope": "손목과 아래팔 힘줄 경로",
+      "boundary": "힘줄이 손목을 지나는 근육도 포함했다.",
+      "structures": [
+        "flexor_carpi_radialis",
+        "flexor_carpi_ulnaris",
+        "extensor_carpi_radialis_longus",
+        "extensor_carpi_radialis_brevis",
+        "extensor_carpi_ulnaris",
+        "flexor_digitorum_superficialis",
+        "flexor_digitorum_profundus",
+        "extensor_digitorum_communis"
+      ],
+      "subareas": {},
+      "studies": [
+        "39819577",
+        "35074561"
+      ]
+    },
+    "hand": {
+      "scope": "손과 손가락",
+      "boundary": "손바닥 안쪽 근육과 아래팔에서 이어지는 긴 근육을 함께 본다.",
+      "structures": [
+        "abductor_pollicis_brevis",
+        "opponens_pollicis",
+        "abductor_digiti_minimi",
+        "first_dorsal_interosseous",
+        "flexor_digitorum_superficialis",
+        "flexor_digitorum_profundus",
+        "extensor_digitorum_communis"
+      ],
+      "subareas": {},
+      "studies": [
+        "3980932",
+        "1601807",
+        "28279574",
+        "4050986"
+      ]
+    },
+    "upperback": {
+      "scope": "날개뼈 사이와 등뼈 주변",
+      "boundary": "몸통의 회전과 날개뼈의 움직임을 구분한다.",
+      "structures": [
+        "trapezius",
+        "rhomboid_major",
+        "rhomboid_minor",
+        "latissimus_dorsi",
+        "iliocostalis_thoracis",
+        "longissimus_thoracis",
+        "levator_scapulae"
+      ],
+      "subareas": {},
+      "studies": [
+        "15834328",
+        "27504044",
+        "26409400",
+        "25736953",
+        "24462394"
+      ]
+    },
+    "chest": {
+      "scope": "앞가슴과 옆가슴",
+      "boundary": "가슴 통증은 움직임으로 안전 여부를 판단할 수 없다. 해부 구조를 공부하는 용도로만 본다.",
+      "structures": [
+        "pectoralis_major",
+        "pectoralis_minor",
+        "serratus_anterior",
+        "external_intercostal",
+        "internal_intercostal",
+        "subclavius",
+        "deltoid"
+      ],
+      "subareas": {
+        "앞": [
+          "pectoralis_major",
+          "pectoralis_minor",
+          "subclavius",
+          "deltoid"
+        ],
+        "옆": [
+          "serratus_anterior",
+          "external_intercostal",
+          "internal_intercostal",
+          "pectoralis_major"
+        ]
+      },
+      "studies": [
+        "26749459",
+        "35093733",
+        "28943236",
+        "11208979",
+        "539365"
+      ],
+      "safety_sources": [
+        "https://www.nhs.uk/symptoms/chest-pain/",
+        "https://www.nhs.uk/conditions/costochondritis/"
+      ]
+    },
+    "abdomen": {
+      "scope": "배 앞쪽·옆구리",
+      "boundary": "배 근육의 역할로 복통의 원인을 판정할 수 없다.",
+      "structures": [
+        "rectus_abdominis",
+        "external_oblique",
+        "internal_oblique",
+        "transversus_abdominis"
+      ],
+      "subareas": {},
+      "studies": [
+        "28796125",
+        "37624139"
+      ],
+      "safety_sources": [
+        "https://www.nhs.uk/symptoms/stomach-ache/",
+        "https://www.aafp.org/pubs/afp/issues/2018/1001/p429.html"
+      ]
+    },
+    "groin": {
+      "scope": "허벅지 안쪽과 골반 앞쪽",
+      "boundary": "선수의 근력 검사 결과를 일반인의 사타구니 통증에 그대로 적용할 수 없다.",
+      "structures": [
+        "pectineus",
+        "adductor_longus",
+        "adductor_brevis",
+        "adductor_magnus",
+        "gracilis",
+        "psoas_major",
+        "iliacus"
+      ],
+      "subareas": {},
+      "studies": [
+        "22814446",
+        "32789254",
+        "41931009"
+      ],
+      "safety_sources": [
+        "https://www.nhs.uk/conditions/hernia/",
+        "https://www.nhs.uk/symptoms/testicle-pain/",
+        "https://www.nhs.uk/conditions/pelvic-pain/"
+      ]
+    },
+    "lumbar": {
+      "scope": "등허리·옆구리",
+      "boundary": "관절 위치와 몸통 고정 조건을 함께 기록한다.",
+      "structures": [
+        "iliocostalis_lumborum",
+        "lumbar_multifidus",
+        "quadratus_lumborum",
+        "longissimus_thoracis",
+        "latissimus_dorsi",
+        "psoas_major"
+      ],
+      "subareas": {},
+      "studies": [
+        "26730390",
+        "22960605",
+        "37624139"
+      ]
+    },
+    "hip": {
+      "scope": "엉덩이와 골반 주변",
+      "boundary": "한 자세에서도 여러 볼기근이 같이 작용한다.",
+      "structures": [
+        "gluteus_maximus",
+        "gluteus_medius",
+        "gluteus_minimus",
+        "tensor_fasciae_latae",
+        "piriformis",
+        "psoas_major",
+        "iliacus"
+      ],
+      "subareas": {},
+      "studies": [
+        "22034614",
+        "32789254",
+        "40977436"
+      ]
+    },
+    "thigh": {
+      "scope": "허벅지 앞·뒤·안쪽",
+      "boundary": "고관절과 무릎을 모두 지나는 근육과 하나만 지나는 근육을 구분한다.",
+      "structures": [
+        "sartorius",
+        "rectus_femoris",
+        "vastus_medialis",
+        "vastus_lateralis",
+        "vastus_intermedius",
+        "biceps_femoris",
+        "semitendinosus",
+        "semimembranosus",
+        "pectineus",
+        "adductor_longus",
+        "adductor_brevis",
+        "adductor_magnus",
+        "gracilis",
+        "tensor_fasciae_latae"
+      ],
+      "subareas": {
+        "앞": [
+          "sartorius",
+          "rectus_femoris",
+          "vastus_medialis",
+          "vastus_lateralis",
+          "vastus_intermedius"
+        ],
+        "뒤": [
+          "biceps_femoris",
+          "semitendinosus",
+          "semimembranosus"
+        ],
+        "안쪽": [
+          "pectineus",
+          "adductor_longus",
+          "adductor_brevis",
+          "adductor_magnus",
+          "gracilis"
+        ]
+      },
+      "studies": [
+        "22814446",
+        "36232225",
+        "27467123",
+        "32789254",
+        "41931009",
+        "24075525"
+      ]
+    },
+    "knee": {
+      "scope": "무릎을 지나는 근육",
+      "boundary": "앉아서 무릎을 펴는 것과 몸을 지탱하며 펴는 것은 다른 조건이다.",
+      "structures": [
+        "rectus_femoris",
+        "vastus_medialis",
+        "vastus_lateralis",
+        "vastus_intermedius",
+        "biceps_femoris",
+        "semitendinosus",
+        "semimembranosus",
+        "popliteus",
+        "gastrocnemius"
+      ],
+      "subareas": {},
+      "studies": [
+        "36232225",
+        "24075525",
+        "7641442"
+      ]
+    },
+    "shin": {
+      "scope": "정강이와 종아리",
+      "boundary": "무릎 각도와 발의 움직임 방향이 연구마다 다르다.",
+      "structures": [
+        "gastrocnemius",
+        "soleus",
+        "tibialis_anterior",
+        "tibialis_posterior",
+        "fibularis_longus",
+        "fibularis_brevis",
+        "extensor_digitorum_longus",
+        "extensor_hallucis_longus"
+      ],
+      "subareas": {
+        "앞": [
+          "tibialis_anterior",
+          "extensor_digitorum_longus",
+          "extensor_hallucis_longus"
+        ],
+        "뒤": [
+          "gastrocnemius",
+          "soleus",
+          "tibialis_posterior"
+        ],
+        "가쪽": [
+          "fibularis_longus",
+          "fibularis_brevis"
+        ]
+      },
+      "studies": [
+        "39786921",
+        "27721087",
+        "31989955"
+      ]
+    },
+    "ankle": {
+      "scope": "발목을 지나는 근육",
+      "boundary": "발목 위아래 움직임과 발바닥 방향을 구분한다.",
+      "structures": [
+        "gastrocnemius",
+        "soleus",
+        "tibialis_anterior",
+        "tibialis_posterior",
+        "fibularis_longus",
+        "fibularis_brevis",
+        "extensor_digitorum_longus",
+        "extensor_hallucis_longus",
+        "flexor_hallucis_longus",
+        "flexor_digitorum_longus"
+      ],
+      "subareas": {},
+      "studies": [
+        "39786921",
+        "27721087",
+        "31989955",
+        "3710323"
+      ]
+    },
+    "foot": {
+      "scope": "발바닥과 발가락",
+      "boundary": "발가락만 움직이는 과제와 발목까지 움직이는 과제를 구분한다.",
+      "structures": [
+        "abductor_hallucis",
+        "flexor_hallucis_brevis",
+        "flexor_digitorum_brevis",
+        "abductor_digiti_minimi_of_foot",
+        "extensor_digitorum_longus",
+        "extensor_hallucis_longus",
+        "flexor_hallucis_longus",
+        "flexor_digitorum_longus",
+        "tibialis_posterior",
+        "fibularis_longus"
+      ],
+      "subareas": {},
+      "studies": [
+        "27690528",
+        "37247509"
+      ]
+    }
+  },
+  "studies": {
+    "35261336": {
+      "label": "스스로 입을 벌릴 때와 지지된 상태",
+      "focus": [
+        "masseter",
+        "temporalis_muscle",
+        "digastric"
+      ],
+      "discovery": "muscle_search",
+      "measure": "emg"
+    },
+    "16193272": {
+      "label": "고개 회전 방향과 시선",
+      "focus": [
+        "sternocleidomastoid",
+        "splenius_capitis"
+      ],
+      "discovery": "muscle_search",
+      "fixed_example": {
+        "direction": "right",
+        "left": [
+          "sternocleidomastoid"
+        ],
+        "right": [
+          "splenius_capitis"
+        ]
+      },
+      "measure": "emg"
+    },
+    "30580126": {
+      "label": "앞으로 들기와 옆으로 들기",
+      "focus": [
+        "supraspinatus",
+        "infraspinatus"
+      ],
+      "discovery": "muscle_search",
+      "measure": "emg"
+    },
+    "40604986": {
+      "label": "손바닥 방향을 달리한 팔꿈치 굽힘",
+      "focus": [
+        "biceps_brachii",
+        "brachioradialis"
+      ],
+      "discovery": "muscle_search",
+      "measure": "emg"
+    },
+    "25468488": {
+      "label": "팔꿈치 굽힘과 굽힘에 뒤침을 더한 조건",
+      "focus": [
+        "biceps_brachii",
+        "brachialis",
+        "brachioradialis"
+      ],
+      "discovery": "muscle_search",
+      "measure": "emg"
+    },
+    "14656682": {
+      "label": "아래팔 엎침과 뒤침",
+      "focus": [
+        "pronator_teres",
+        "pronator_quadratus",
+        "supinator_muscle",
+        "biceps_brachii"
+      ],
+      "discovery": "muscle_search",
+      "measure": "emg"
+    },
+    "39819577": {
+      "label": "아래팔 방향에 따른 손목 굽힘과 폄",
+      "focus": [
+        "flexor_carpi_radialis",
+        "flexor_carpi_ulnaris",
+        "extensor_carpi_radialis_brevis",
+        "extensor_carpi_ulnaris"
+      ],
+      "discovery": "muscle_search",
+      "measure": "emg"
+    },
+    "3980932": {
+      "label": "엄지 벌리기와 집기·쥐기",
+      "focus": [
+        "abductor_pollicis_brevis",
+        "opponens_pollicis",
+        "first_dorsal_interosseous"
+      ],
+      "discovery": "muscle_search",
+      "measure": "emg"
+    },
+    "15834328": {
+      "label": "앉은 자세에서 몸통 회전 방향",
+      "focus": [
+        "longissimus_thoracis"
+      ],
+      "discovery": "muscle_search",
+      "measure": "emg"
+    },
+    "27504044": {
+      "label": "날개뼈를 모을 때 팔꿈치와 위팔의 자세",
+      "focus": [
+        "trapezius",
+        "rhomboid_major"
+      ],
+      "discovery": "muscle_search",
+      "parts": {
+        "trapezius": [
+          "transverse part of trapezius"
+        ]
+      },
+      "measure": "emg"
+    },
+    "26749459": {
+      "label": "날개뼈를 앞쪽으로 내미는 동작",
+      "focus": [
+        "serratus_anterior",
+        "pectoralis_minor"
+      ],
+      "discovery": "muscle_search",
+      "measure": "emg"
+    },
+    "35093733": {
+      "label": "팔을 움직이는 방향과 대흉근 부위",
+      "focus": [
+        "pectoralis_major"
+      ],
+      "discovery": "supplemental",
+      "parts": {
+        "pectoralis_major": [
+          "clavicular part of pectoralis major",
+          "sternocostal part of pectoralis major"
+        ]
+      },
+      "measure": "emg"
+    },
+    "28943236": {
+      "label": "위팔 회전과 가슴 앞으로 모으는 힘",
+      "focus": [
+        "pectoralis_major",
+        "deltoid"
+      ],
+      "discovery": "supplemental",
+      "parts": {
+        "pectoralis_major": [
+          "clavicular part of pectoralis major",
+          "sternocostal part of pectoralis major"
+        ],
+        "deltoid": [
+          "clavicular part of deltoid"
+        ]
+      },
+      "measure": "emg"
+    },
+    "11208979": {
+      "label": "갈비뼈 사이 위치와 호흡 역학",
+      "focus": [
+        "external_intercostal",
+        "internal_intercostal"
+      ],
+      "discovery": "supplemental",
+      "measure": "mechanics"
+    },
+    "18849097": {
+      "label": "근전도 해석 범위",
+      "focus": [],
+      "discovery": "supplemental",
+      "measure": "review"
+    },
+    "28796125": {
+      "label": "몸통 굽힘에 회전이 더해진 과제",
+      "focus": [
+        "rectus_abdominis",
+        "internal_oblique"
+      ],
+      "discovery": "muscle_search",
+      "measure": "emg"
+    },
+    "22814446": {
+      "label": "고관절 각도에 따른 허벅지 모음",
+      "focus": [
+        "pectineus",
+        "adductor_longus",
+        "adductor_magnus",
+        "gracilis"
+      ],
+      "discovery": "muscle_search",
+      "measure": "emg"
+    },
+    "22034614": {
+      "label": "여러 재활 운동에서 엉덩이 근육의 동시 참여",
+      "focus": [
+        "gluteus_maximus",
+        "gluteus_medius"
+      ],
+      "discovery": "muscle_search",
+      "measure": "emg"
+    },
+    "36232225": {
+      "label": "앉아서 무릎 펴기·다리 들기·스쿼트 조건",
+      "focus": [
+        "rectus_femoris",
+        "vastus_medialis",
+        "vastus_lateralis"
+      ],
+      "discovery": "muscle_search",
+      "measure": "emg"
+    },
+    "27467123": {
+      "label": "엉덩관절 폄과 무릎 굽힘 중심의 운동",
+      "focus": [
+        "biceps_femoris",
+        "semitendinosus",
+        "semimembranosus"
+      ],
+      "discovery": "muscle_search",
+      "parts": {
+        "biceps_femoris": [
+          "long head of biceps femoris"
+        ]
+      },
+      "measure": "emg_mri"
+    },
+    "39786921": {
+      "label": "무릎 자세에 따른 발목 아래쪽 움직임",
+      "focus": [
+        "gastrocnemius",
+        "soleus"
+      ],
+      "discovery": "muscle_search",
+      "parts": {
+        "gastrocnemius": [
+          "medial head of gastrocnemius"
+        ]
+      },
+      "measure": "emg"
+    },
+    "27690528": {
+      "label": "발가락 벌리기·펴기와 발 아치 움직임",
+      "focus": [
+        "abductor_hallucis",
+        "flexor_hallucis_brevis",
+        "flexor_digitorum_brevis",
+        "abductor_digiti_minimi_of_foot"
+      ],
+      "discovery": "muscle_search",
+      "measure": "mri"
+    },
+    "27721087": {
+      "label": "발목 굽힘·폄과 발의 엎침·뒤침",
+      "focus": [
+        "tibialis_anterior",
+        "tibialis_posterior",
+        "fibularis_longus",
+        "gastrocnemius"
+      ],
+      "discovery": "muscle_search",
+      "parts": {
+        "gastrocnemius": [
+          "medial head of gastrocnemius"
+        ]
+      },
+      "measure": "emg"
+    },
+    "26730390": {
+      "label": "골반 고정 유무에 따른 허리 폄",
+      "focus": [
+        "iliocostalis_lumborum",
+        "lumbar_multifidus"
+      ],
+      "discovery": "muscle_search",
+      "measure": "emg"
+    },
+    "15288449": {
+      "label": "목을 고정한 채 힘의 방향을 바꾼 조건",
+      "focus": [
+        "sternocleidomastoid",
+        "splenius_capitis",
+        "scalenus_medius",
+        "trapezius"
+      ],
+      "discovery": "muscle_search",
+      "measure": "emg",
+      "parts": {
+        "trapezius": [
+          "transverse part of trapezius"
+        ]
+      }
+    },
+    "28578252": {
+      "label": "견갑거근 스트레칭 자세와 목의 움직임 범위",
+      "focus": [
+        "levator_scapulae"
+      ],
+      "discovery": "muscle_search",
+      "measure": "mobility"
+    },
+    "26491615": {
+      "label": "팔 높이가 다른 상태의 어깨 안쪽 돌림",
+      "focus": [
+        "deltoid",
+        "supraspinatus",
+        "infraspinatus",
+        "subscapularis",
+        "serratus_anterior",
+        "rhomboid_major"
+      ],
+      "discovery": "muscle_search",
+      "measure": "emg"
+    },
+    "35141685": {
+      "label": "엎드려 팔을 뒤로 벌릴 때와 바깥으로 돌릴 때",
+      "focus": [
+        "teres_minor",
+        "infraspinatus"
+      ],
+      "discovery": "muscle_search",
+      "measure": "emg"
+    },
+    "539365": {
+      "label": "팔 움직임과 쇄골의 안정성",
+      "focus": [
+        "subclavius"
+      ],
+      "discovery": "supplemental",
+      "measure": "emg"
+    },
+    "41743813": {
+      "label": "팔을 가슴 앞으로 모으기와 아래팔 뒤침",
+      "focus": [
+        "coracobrachialis",
+        "biceps_brachii"
+      ],
+      "discovery": "muscle_search",
+      "measure": "emg"
+    },
+    "1806846": {
+      "label": "팔꿈치를 굽히고 펼 때의 근육 활동",
+      "focus": [
+        "biceps_brachii",
+        "triceps_brachii",
+        "anconeus"
+      ],
+      "discovery": "muscle_search",
+      "measure": "emg"
+    },
+    "35074561": {
+      "label": "원통을 쥐는 힘과 아래팔 근육",
+      "focus": [
+        "extensor_carpi_radialis_longus",
+        "flexor_carpi_radialis",
+        "extensor_carpi_ulnaris",
+        "flexor_carpi_ulnaris"
+      ],
+      "discovery": "muscle_search",
+      "measure": "emg"
+    },
+    "1601807": {
+      "label": "손가락별로 굽힌 뒤 아래팔에서 관찰한 변화",
+      "focus": [
+        "flexor_digitorum_superficialis",
+        "flexor_digitorum_profundus"
+      ],
+      "discovery": "muscle_search",
+      "measure": "mri"
+    },
+    "28279574": {
+      "label": "손가락 하나를 굽힐 때 이웃 손가락의 반응",
+      "focus": [
+        "flexor_digitorum_superficialis",
+        "extensor_digitorum_communis"
+      ],
+      "discovery": "muscle_search",
+      "measure": "emg"
+    },
+    "4050986": {
+      "label": "새끼손가락을 벌리거나 모으거나 멈춘 조건",
+      "focus": [
+        "abductor_digiti_minimi"
+      ],
+      "discovery": "supplemental",
+      "measure": "emg"
+    },
+    "26409400": {
+      "label": "상자를 옮긴 선반의 높이와 등 근육",
+      "focus": [
+        "trapezius",
+        "rhomboid_minor"
+      ],
+      "discovery": "muscle_search",
+      "measure": "emg",
+      "parts": {
+        "trapezius": [
+          "descending part of trapezius"
+        ]
+      }
+    },
+    "25736953": {
+      "label": "몸통을 펼 때 지지 위치의 차이",
+      "focus": [
+        "longissimus_thoracis",
+        "iliocostalis_thoracis"
+      ],
+      "discovery": "muscle_search",
+      "measure": "emg"
+    },
+    "24462394": {
+      "label": "어깨를 펴거나 모으는 힘과 광배근",
+      "focus": [
+        "latissimus_dorsi"
+      ],
+      "discovery": "muscle_search",
+      "measure": "emg"
+    },
+    "22960605": {
+      "label": "몸통과 엉덩관절 과제에 따른 허리 깊은 근육",
+      "focus": [
+        "quadratus_lumborum",
+        "psoas_major"
+      ],
+      "discovery": "muscle_search",
+      "measure": "emg"
+    },
+    "37624139": {
+      "label": "배를 안으로 당길 때와 몸통에 힘을 줄 때",
+      "focus": [
+        "rectus_abdominis",
+        "external_oblique",
+        "internal_oblique",
+        "transversus_abdominis",
+        "iliocostalis_lumborum",
+        "lumbar_multifidus"
+      ],
+      "discovery": "muscle_search",
+      "measure": "ultrasound_emg"
+    },
+    "32789254": {
+      "label": "무릎을 편 다리와 엉덩관절 각도",
+      "focus": [
+        "psoas_major",
+        "iliacus",
+        "adductor_longus",
+        "tensor_fasciae_latae",
+        "sartorius",
+        "rectus_femoris"
+      ],
+      "discovery": "muscle_search",
+      "measure": "emg"
+    },
+    "41931009": {
+      "label": "다리 모음과 고관절 폄 과제에서 추정한 힘",
+      "focus": [
+        "adductor_brevis",
+        "adductor_longus",
+        "adductor_magnus",
+        "gracilis"
+      ],
+      "discovery": "muscle_search",
+      "measure": "force_model"
+    },
+    "40977436": {
+      "label": "한쪽 다리 브리지와 옆으로 누운 운동",
+      "focus": [
+        "gluteus_medius",
+        "gluteus_minimus",
+        "tensor_fasciae_latae",
+        "piriformis"
+      ],
+      "discovery": "muscle_search",
+      "measure": "mri"
+    },
+    "24075525": {
+      "label": "무릎 각도를 달리해 펴는 힘을 낸 조건",
+      "focus": [
+        "rectus_femoris",
+        "vastus_medialis",
+        "vastus_lateralis",
+        "vastus_intermedius"
+      ],
+      "discovery": "muscle_search",
+      "measure": "emg"
+    },
+    "7641442": {
+      "label": "평지 걷기와 짐을 멘 내리막 걷기",
+      "focus": [
+        "popliteus"
+      ],
+      "discovery": "muscle_search",
+      "measure": "emg"
+    },
+    "31989955": {
+      "label": "균형을 잡고 다른 발을 뻗는 방향",
+      "focus": [
+        "tibialis_anterior",
+        "fibularis_brevis",
+        "gastrocnemius"
+      ],
+      "discovery": "muscle_search",
+      "measure": "emg"
+    },
+    "3710323": {
+      "label": "발목의 저항 검사와 보행 속도",
+      "focus": [
+        "gastrocnemius",
+        "soleus",
+        "tibialis_posterior",
+        "flexor_digitorum_longus",
+        "flexor_hallucis_longus",
+        "tibialis_anterior",
+        "extensor_digitorum_longus",
+        "extensor_hallucis_longus"
+      ],
+      "discovery": "supplemental",
+      "measure": "emg"
+    },
+    "37247509": {
+      "label": "걷는 동안 발이 땅에 닿고 떨어지는 과정",
+      "focus": [
+        "abductor_hallucis",
+        "flexor_hallucis_longus",
+        "flexor_digitorum_longus",
+        "tibialis_posterior"
+      ],
+      "discovery": "muscle_search",
+      "measure": "emg"
+    }
+  }
+}

@@ -5,8 +5,9 @@ function createSurface(scene,geo) {
   const colors=new Float32Array(points.count*3),regions=[]
   const color=new T.BufferAttribute(colors,3)
   geo.setAttribute('color',color)
-  const skin=new T.Color('#c9a58a'),shorts=new T.Color('#365866'),hot=new T.Color('#ed3029')
-  function zoneAt(key,z){
+  const skin=new T.Color('#c0b9b1'),shorts=new T.Color('#496c80'),hot=new T.Color('#ff4730')
+  function zoneAt(key,z,x,y){
+    if(key==='thigh'&&Math.abs(x)<.051)return y>.646?'proximal':'inner'
     if(key==='thigh')return z>=.089?'front':'back'
     if(key==='shin')return z>=.055?'front':'back'
     if(key==='shoulder')return z>.091?'front':z<.041?'back':'outer'
@@ -17,7 +18,7 @@ function createSurface(scene,geo) {
   const groinBase=x=>.704+.31*x
   function colorStrength(key,zone,x,y,z){
     let margin=.024
-    if(key==='thigh')margin=Math.min(y-.45,.743-y,Math.abs(z-.089))
+    if(key==='thigh')margin=Math.min(y-.45,.743-y,zone==='inner'||zone==='proximal'?.03:Math.abs(z-.089))
     if(key==='shin')margin=Math.min(y-.057,.312-y,Math.abs(z-.055))
     if(key==='shoulder'){
       margin=Math.min(y-1.196,x-shoulderEdge(y))
@@ -28,6 +29,10 @@ function createSurface(scene,geo) {
     if(key==='groin')margin=Math.min(.12-x,groinEdge(x)-y,y-groinBase(x))
     if(key==='abdomen')margin=Math.min(1.084-y,y-groinEdge(x))
     return .8*Math.min(1,Math.max(0,margin/.024))
+  }
+  function matches(mark,key,zone,x,y,z){
+    if(mark.zone==='crease')return key==='groin'&&Math.abs(x)>.048&&y>.742&&z>.1
+    return mark.key===key&&(!mark.zone||mark.zone===zone)
   }
   function makeShorts(tone) {
     const pos=[],faces=[],segments=128
@@ -60,7 +65,7 @@ function createSurface(scene,geo) {
           const i=pos.length/3,other=j===segments-1?i-segments+1:i+1
           pos.push(sign*x,y,z)
           const key=classify(x,y,z)
-          area.push({side:sign,key,zone:zoneAt(key,z),x,y,z})
+          area.push({side:sign,key,zone:zoneAt(key,z,x,y),x,y,z})
           if(row&&(j<segments/4||j>=3*segments/4||split>0)){
             const pair=[i-segments,other-segments,i,other-segments,other,i]
             faces.push(...(sign===1?pair:pair.reverse()))
@@ -74,11 +79,11 @@ function createSurface(scene,geo) {
     shape.setAttribute('color',colors)
     shape.setIndex(new T.BufferAttribute(new Uint16Array(faces),1))
     shape.computeVertexNormals()
-    const obj=new T.Mesh(shape,new T.MeshStandardMaterial({vertexColors:true,roughness:.96,side:T.DoubleSide}))
+    const obj=new T.Mesh(shape,studioMaterial('fabric',{vertexColors:true}))
     const band=tone.clone().multiplyScalar(.65),tint=new T.Color()
     obj.tint=mark=>{
       area.forEach(({key,side,x,y,z,zone},i)=>{
-        const active=mark?.key===key&&(!mark.zone||mark.zone===zone)&&(mark.side==='가운데'||side===sideOf(mark))
+        const active=mark&&matches(mark,key,zone,x,y,z)&&(mark.side==='가운데'||side===sideOf(mark))
         tint.copy(y>=.917?band:tone)
         if(active)tint.lerp(hot,colorStrength(key,zone,x,y,z))
         tint.toArray(colors.array,i*3)
@@ -122,19 +127,61 @@ function createSurface(scene,geo) {
   const fabric=makeShorts(shorts)
   scene.add(fabric)
   const baseColors=colors.slice()
-  const material=new T.MeshStandardMaterial({vertexColors:true,roughness:.88})
+  const material=studioMaterial('skin',{vertexColors:true})
+  const shell=studioMaterial('shell',{opacity:.95})
   const model=new T.Mesh(geo,material)
+  const eyes=studioEyes(model,[.032,1.518,.155],[.017,.010,.009])
   scene.add(model)
   const anatomy=new T.Group()
   scene.add(anatomy)
   const sideOf=mark=>mark.side==='오른쪽'?-1:1
   const frames=new Map()
+  const context=studioMaterial('muscle',{color:0x64849a,opacity:.74})
+  const focus=studioMaterial('muscle',{overlay:'focus',color:0xff7038})
+  const peer=studioMaterial('muscle',{overlay:'related',color:0x23dcc7})
+  const band=studioMaterial('muscle',{overlay:'focus',vertexColors:true})
+  function projection(p,i,[x,y,z]){
+    return p.getX(i)*x+p.getY(i)*y+p.getZ(i)*z
+  }
+  function section(group,mark,index){
+    const {labels=[],axes}=bodyGuide.parts[group].route
+    if(!labels.length)return {labels}
+    if(index>=0)for(const part of anatomy.children){
+      const {side,group:key}=part.userData
+      if(key!==group||mark.side!=='가운데'&&side!==sideOf(mark))continue
+      const geo=part.geometry,position=geo.attributes.position
+      const [x,y,z,lo,hi]=axes[side]
+      const direction=[x,y,z]
+      const color=geo.attributes.color||new T.BufferAttribute(new Float32Array(3*position.count),3)
+      for(let i=0;i<position.count;i++){
+        const t=(projection(position,i,direction)-lo)/(hi-lo)
+        const on=(t<.28?0:t<.72?1:2)===index
+        if(on)color.setXYZ(i,1,.20,.035)
+        else color.setXYZ(i,.025,.30,.32)
+      }
+      geo.setAttribute('color',color)
+      color.needsUpdate=true
+      part.material=band
+    }
+    return {labels}
+  }
   function addDetails(parts){
-    const bone=new T.MeshStandardMaterial({color:0xdec8a5,roughness:.85,side:T.DoubleSide})
-    const muscle=new T.MeshStandardMaterial({color:0x00a68a,roughness:.78,side:T.DoubleSide})
+    const bone=studioMaterial('bone',{color:0xefdcbc})
     for(const {part:data,geometry} of parts){
-      const part=new T.Mesh(geometry,data.group==='bone'?bone:muscle)
+      if(data.group!=='bone')muscleFibers(geometry)
+      const part=new T.Mesh(geometry,data.group==='bone'?bone:context)
       part.userData={group:data.group,side:data.side}
+      if(['FJ3152','FJ3288'].includes(data.id)){
+        const pos=geometry.attributes.position
+        const color=new T.BufferAttribute(new Float32Array(pos.count*3),3)
+        for(let i=0;i<pos.count;i++){
+          const central=Math.abs(pos.getX(i))<.031&&pos.getZ(i)>.105&&pos.getY(i)<.841
+          if(central)color.setXYZ(i,1,.3,.04)
+          else color.setXYZ(i,.16,.62,.62)
+        }
+        geometry.setAttribute('color',color)
+        part.userData.pelvis={base:bone,marked:studioMaterial('bone',{vertexColors:true,overlay:'focus'})}
+      }
       anatomy.add(part)
       if(data.group==='bone')continue
       const key=data.group+data.side
@@ -147,34 +194,39 @@ function createSurface(scene,geo) {
     }
   }
   function frame(group,mark){
+    if(group==='pelvis')return {center:[0,.833,.092],span:.49}
     const {min,max}=frames.get(group+sideOf(mark))
     const center=min.map((v,i)=>(v+max[i])/2)
-    const width=max[0]-min[0],depth=max[2]-min[2]
+    const width=mark.side==='가운데'?Math.max(Math.abs(min[0]),Math.abs(max[0]))*2:max[0]-min[0],depth=max[2]-min[2]
     if(mark.side==='가운데')center[0]=0
     return {center,span:Math.max(.26,(max[1]-min[1])*1.53,Math.hypot(width,depth)*1.9)}
   }
-  function reveal(group,mark){
+  function reveal(group,mark,related=[]){
+    eyes.visible=!group
     anatomy.visible=!!group
     fabric.visible=!group&&model.visible
+    model.material=group?shell:material
+    model.renderOrder=group?2:0
+    if(!group)return
     for(const part of anatomy.children){
       const data=part.userData
-      part.visible=data.group==='bone'||(data.group===group&&(mark.side==='가운데'||data.side===sideOf(mark)))
+      if(data.pelvis)part.material=group==='pelvis'?data.pelvis.marked:data.pelvis.base
+      if(data.group==='bone')continue
+      if(group==='pelvis'){part.visible=false;continue}
+      part.visible=true
+      const show=mark.side==='가운데'||data.side===sideOf(mark)
+      part.material=!show?context:data.group===group?focus:related.includes(data.group)?peer:context
     }
-    material.transparent=!!group
-    material.depthWrite=!group
-    material.opacity=group?.14:1
-    material.needsUpdate=true
   }
   function paint(mark){
     colors.set(baseColors)
     if(mark){
       const tint=new T.Color()
       for(let i=0;i<points.count;i++){
-        if(regions[i]!==mark.key)continue
         const {x,y,z}=getPoint(i)
         const middle=mark.side==='가운데'
         if(!middle&&x*sideOf(mark)<0)continue
-        if(mark.zone&&zoneAt(mark.key,z)!==mark.zone)continue
+        if(!matches(mark,regions[i],zoneAt(mark.key,z,x,y),x,y,z))continue
         tint.fromArray(baseColors,3*i).lerp(hot,colorStrength(mark.key,mark.zone,Math.abs(x),y,z)).toArray(colors,i*3)
       }
     }
@@ -191,7 +243,7 @@ function createSurface(scene,geo) {
     const pos=hit.point,key=classify(Math.abs(pos.x),pos.y,pos.z)
     const center=['head','neck','upperback','chest','abdomen','groin','lumbar','hip'].includes(key)&&Math.abs(pos.x)<.033
     const side=center?'가운데':pos.x>0?'왼쪽':'오른쪽'
-    return {pos,key,side,angle,zone:zoneAt(key,pos.z)}
+    return {pos,key,side,angle,zone:zoneAt(key,pos.z,pos.x,pos.y)}
   }
-  return {show,locate,paint,reveal,addDetails,frame}
+  return {show,locate,paint,reveal,addDetails,frame,section}
 }

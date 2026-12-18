@@ -1,0 +1,1040 @@
+[
+  {
+    "id": "gluteus_maximus",
+    "name": "대둔근",
+    "stage": 1,
+    "regions": [
+      "hip"
+    ],
+    "bilateralMesh": true,
+    "existingLinks": [
+      "rise"
+    ],
+    "priority": 1,
+    "comparison": "일어서기, 두 발 브리지, 서서 다리 뒤로 보내기, 두 무릎 안기"
+  },
+  {
+    "id": "vastus_lateralis",
+    "name": "외측광근",
+    "stage": 1,
+    "regions": [
+      "thigh",
+      "knee"
+    ],
+    "bilateralMesh": true,
+    "existingLinks": [
+      "leg"
+    ],
+    "priority": 2,
+    "comparison": "앉아서 무릎 펴기와 일어서기 비교"
+  },
+  {
+    "id": "biceps_femoris",
+    "name": "대퇴이두근",
+    "stage": 1,
+    "regions": [
+      "thigh",
+      "knee"
+    ],
+    "bilateralMesh": true,
+    "existingLinks": [
+      "rise"
+    ],
+    "priority": 3,
+    "comparison": "일어서기와 브리지에서 허벅지 뒤쪽 비교"
+  },
+  {
+    "id": "deltoid",
+    "name": "삼각근",
+    "stage": 1,
+    "regions": [
+      "shoulder",
+      "chest"
+    ],
+    "bilateralMesh": true,
+    "existingLinks": [],
+    "priority": 4,
+    "comparison": "팔을 앞으로 들기와 옆으로 들기 비교"
+  },
+  {
+    "id": "pectoralis_major",
+    "name": "대흉근",
+    "stage": 1,
+    "regions": [
+      "shoulder",
+      "chest"
+    ],
+    "bilateralMesh": true,
+    "existingLinks": [],
+    "priority": 5,
+    "comparison": "팔을 벌릴 때와 가슴 쪽으로 모을 때 비교. 가슴 통증 경로와 분리"
+  },
+  {
+    "id": "gastrocnemius",
+    "name": "비복근",
+    "stage": 1,
+    "regions": [
+      "knee",
+      "shin",
+      "ankle"
+    ],
+    "bilateralMesh": true,
+    "existingLinks": [
+      "heelCalf"
+    ],
+    "priority": 6,
+    "comparison": "앉은 자세와 선 자세에서 뒤꿈치 들기 비교"
+  },
+  {
+    "id": "trapezius",
+    "name": "승모근",
+    "stage": 1,
+    "regions": [
+      "neck",
+      "shoulder",
+      "upperback"
+    ],
+    "bilateralMesh": true,
+    "existingLinks": [],
+    "priority": 7,
+    "comparison": "팔을 들 때 어깨뼈가 움직이는 방향 확인"
+  },
+  {
+    "id": "adductor_magnus",
+    "name": "대내전근",
+    "stage": 1,
+    "regions": [
+      "groin",
+      "thigh"
+    ],
+    "bilateralMesh": true,
+    "existingLinks": [],
+    "priority": 8,
+    "comparison": "허벅지 모으기와 엉덩관절 펴기 비교"
+  },
+  {
+    "id": "triceps_brachii",
+    "name": "상완삼두근",
+    "stage": 1,
+    "regions": [
+      "upperarm",
+      "elbow"
+    ],
+    "bilateralMesh": true,
+    "existingLinks": [
+      "curl"
+    ],
+    "priority": 9,
+    "comparison": "팔꿈치 펴기와 팔 위치 비교"
+  },
+  {
+    "id": "gluteus_medius",
+    "name": "중둔근",
+    "stage": 1,
+    "regions": [
+      "hip"
+    ],
+    "bilateralMesh": true,
+    "existingLinks": [],
+    "priority": 10,
+    "comparison": "옆으로 다리 들기와 한 발로 지지하는 자세 비교"
+  },
+  {
+    "id": "rectus_femoris",
+    "name": "대퇴직근",
+    "stage": 1,
+    "regions": [
+      "thigh",
+      "knee"
+    ],
+    "bilateralMesh": true,
+    "existingLinks": [
+      "leg",
+      "rise",
+      "march"
+    ],
+    "priority": 11,
+    "comparison": "무릎을 펼 때와 허벅지를 들어 올릴 때 비교"
+  },
+  {
+    "id": "soleus",
+    "name": "가자미근",
+    "stage": 1,
+    "regions": [
+      "shin",
+      "ankle"
+    ],
+    "bilateralMesh": true,
+    "existingLinks": [
+      "heelCalf"
+    ],
+    "priority": 12,
+    "comparison": "무릎을 굽힌 상태에서 뒤꿈치 들기 비교"
+  },
+  {
+    "id": "vastus_medialis",
+    "name": "내측광근",
+    "stage": 2,
+    "regions": [
+      "thigh",
+      "knee"
+    ],
+    "bilateralMesh": true,
+    "existingLinks": [
+      "leg",
+      "rise"
+    ]
+  },
+  {
+    "id": "vastus_intermedius",
+    "name": "중간광근",
+    "stage": 2,
+    "regions": [
+      "thigh",
+      "knee"
+    ],
+    "bilateralMesh": true,
+    "existingLinks": []
+  },
+  {
+    "id": "semitendinosus",
+    "name": "반건양근",
+    "stage": 2,
+    "regions": [
+      "thigh",
+      "knee"
+    ],
+    "bilateralMesh": true,
+    "existingLinks": []
+  },
+  {
+    "id": "semimembranosus",
+    "name": "반막양근",
+    "stage": 2,
+    "regions": [
+      "thigh",
+      "knee"
+    ],
+    "bilateralMesh": true,
+    "existingLinks": []
+  },
+  {
+    "id": "biceps_brachii",
+    "name": "상완이두근",
+    "stage": 2,
+    "regions": [
+      "upperarm",
+      "elbow",
+      "forearm"
+    ],
+    "bilateralMesh": true,
+    "existingLinks": [
+      "curl",
+      "roll"
+    ]
+  },
+  {
+    "id": "serratus_anterior",
+    "name": "전거근",
+    "stage": 2,
+    "regions": [
+      "shoulder",
+      "chest"
+    ],
+    "bilateralMesh": true,
+    "existingLinks": []
+  },
+  {
+    "id": "external_oblique",
+    "name": "외복사근",
+    "stage": 2,
+    "regions": [
+      "abdomen"
+    ],
+    "bilateralMesh": true,
+    "existingLinks": []
+  },
+  {
+    "id": "tibialis_anterior",
+    "name": "전경골근",
+    "stage": 2,
+    "regions": [
+      "shin",
+      "ankle"
+    ],
+    "bilateralMesh": true,
+    "existingLinks": [
+      "toe"
+    ]
+  },
+  {
+    "id": "longissimus_thoracis",
+    "name": "흉최장근",
+    "stage": 2,
+    "regions": [
+      "upperback",
+      "lumbar"
+    ],
+    "bilateralMesh": true,
+    "existingLinks": [
+      "twist"
+    ]
+  },
+  {
+    "id": "iliocostalis_thoracis",
+    "name": "흉장늑근",
+    "stage": 2,
+    "regions": [
+      "upperback"
+    ],
+    "bilateralMesh": true,
+    "existingLinks": []
+  },
+  {
+    "id": "iliocostalis_lumborum",
+    "name": "요장늑근",
+    "stage": 2,
+    "regions": [
+      "lumbar"
+    ],
+    "bilateralMesh": true,
+    "existingLinks": [
+      "bridge"
+    ]
+  },
+  {
+    "id": "adductor_longus",
+    "name": "장내전근",
+    "stage": 2,
+    "regions": [
+      "groin",
+      "thigh"
+    ],
+    "bilateralMesh": true,
+    "existingLinks": []
+  },
+  {
+    "id": "psoas_major",
+    "name": "대요근",
+    "stage": 2,
+    "regions": [
+      "groin",
+      "lumbar",
+      "hip"
+    ],
+    "bilateralMesh": true,
+    "existingLinks": [
+      "march"
+    ]
+  },
+  {
+    "id": "iliacus",
+    "name": "장골근",
+    "stage": 2,
+    "regions": [
+      "groin",
+      "hip"
+    ],
+    "bilateralMesh": true,
+    "existingLinks": [
+      "march"
+    ]
+  },
+  {
+    "id": "sartorius",
+    "name": "봉공근",
+    "stage": 2,
+    "regions": [
+      "thigh"
+    ],
+    "bilateralMesh": true,
+    "existingLinks": [
+      "march"
+    ]
+  },
+  {
+    "id": "digastric",
+    "name": "이복근",
+    "stage": 3,
+    "regions": [
+      "head"
+    ],
+    "bilateralMesh": true,
+    "existingLinks": []
+  },
+  {
+    "id": "sternocleidomastoid",
+    "name": "흉쇄유돌근",
+    "stage": 3,
+    "regions": [
+      "neck"
+    ],
+    "bilateralMesh": true,
+    "existingLinks": [
+      "turn"
+    ]
+  },
+  {
+    "id": "splenius_capitis",
+    "name": "두판상근",
+    "stage": 3,
+    "regions": [
+      "neck"
+    ],
+    "bilateralMesh": true,
+    "existingLinks": [
+      "turn"
+    ]
+  },
+  {
+    "id": "scalenus_medius",
+    "name": "중사각근",
+    "stage": 3,
+    "regions": [
+      "neck"
+    ],
+    "bilateralMesh": true,
+    "existingLinks": []
+  },
+  {
+    "id": "levator_scapulae",
+    "name": "견갑거근",
+    "stage": 3,
+    "regions": [
+      "neck",
+      "shoulder",
+      "upperback"
+    ],
+    "bilateralMesh": true,
+    "existingLinks": []
+  },
+  {
+    "id": "supraspinatus",
+    "name": "극상근",
+    "stage": 3,
+    "regions": [
+      "shoulder"
+    ],
+    "bilateralMesh": true,
+    "existingLinks": [
+      "raise",
+      "abduct"
+    ]
+  },
+  {
+    "id": "infraspinatus",
+    "name": "극하근",
+    "stage": 3,
+    "regions": [
+      "shoulder"
+    ],
+    "bilateralMesh": true,
+    "existingLinks": [
+      "raise",
+      "abduct",
+      "outward"
+    ]
+  },
+  {
+    "id": "subscapularis",
+    "name": "견갑하근",
+    "stage": 3,
+    "regions": [
+      "shoulder"
+    ],
+    "bilateralMesh": true,
+    "existingLinks": []
+  },
+  {
+    "id": "teres_minor",
+    "name": "소원근",
+    "stage": 3,
+    "regions": [
+      "shoulder"
+    ],
+    "bilateralMesh": true,
+    "existingLinks": [
+      "outward"
+    ]
+  },
+  {
+    "id": "pectoralis_minor",
+    "name": "소흉근",
+    "stage": 3,
+    "regions": [
+      "shoulder",
+      "chest"
+    ],
+    "bilateralMesh": true,
+    "existingLinks": []
+  },
+  {
+    "id": "external_intercostal",
+    "name": "외늑간근",
+    "stage": 3,
+    "regions": [
+      "chest"
+    ],
+    "bilateralMesh": true,
+    "existingLinks": []
+  },
+  {
+    "id": "internal_intercostal",
+    "name": "내늑간근",
+    "stage": 3,
+    "regions": [
+      "chest"
+    ],
+    "bilateralMesh": true,
+    "existingLinks": []
+  },
+  {
+    "id": "subclavius",
+    "name": "쇄골하근",
+    "stage": 3,
+    "regions": [
+      "chest"
+    ],
+    "bilateralMesh": true,
+    "existingLinks": []
+  },
+  {
+    "id": "brachialis",
+    "name": "상완근",
+    "stage": 3,
+    "regions": [
+      "upperarm",
+      "elbow"
+    ],
+    "bilateralMesh": true,
+    "existingLinks": []
+  },
+  {
+    "id": "coracobrachialis",
+    "name": "오훼완근",
+    "stage": 3,
+    "regions": [
+      "upperarm"
+    ],
+    "bilateralMesh": true,
+    "existingLinks": []
+  },
+  {
+    "id": "brachioradialis",
+    "name": "상완요골근",
+    "stage": 3,
+    "regions": [
+      "upperarm",
+      "elbow",
+      "forearm"
+    ],
+    "bilateralMesh": true,
+    "existingLinks": []
+  },
+  {
+    "id": "anconeus",
+    "name": "주근",
+    "stage": 3,
+    "regions": [
+      "elbow"
+    ],
+    "bilateralMesh": true,
+    "existingLinks": [
+      "curl"
+    ]
+  },
+  {
+    "id": "pronator_teres",
+    "name": "원회내근",
+    "stage": 3,
+    "regions": [
+      "elbow",
+      "forearm"
+    ],
+    "bilateralMesh": true,
+    "existingLinks": [
+      "roll"
+    ]
+  },
+  {
+    "id": "pronator_quadratus",
+    "name": "방형회내근",
+    "stage": 3,
+    "regions": [
+      "elbow",
+      "forearm"
+    ],
+    "bilateralMesh": true,
+    "existingLinks": [
+      "roll"
+    ]
+  },
+  {
+    "id": "supinator_muscle",
+    "name": "회외근",
+    "stage": 3,
+    "regions": [
+      "elbow",
+      "forearm"
+    ],
+    "bilateralMesh": true,
+    "existingLinks": [
+      "roll"
+    ]
+  },
+  {
+    "id": "flexor_carpi_radialis",
+    "name": "요측수근굴근",
+    "stage": 3,
+    "regions": [
+      "forearm",
+      "wrist"
+    ],
+    "bilateralMesh": true,
+    "existingLinks": [
+      "wrist"
+    ]
+  },
+  {
+    "id": "flexor_carpi_ulnaris",
+    "name": "척측수근굴근",
+    "stage": 3,
+    "regions": [
+      "forearm",
+      "wrist"
+    ],
+    "bilateralMesh": true,
+    "existingLinks": [
+      "wrist"
+    ]
+  },
+  {
+    "id": "extensor_carpi_radialis_longus",
+    "name": "장요측수근신근",
+    "stage": 3,
+    "regions": [
+      "forearm",
+      "wrist"
+    ],
+    "bilateralMesh": true,
+    "existingLinks": []
+  },
+  {
+    "id": "extensor_carpi_radialis_brevis",
+    "name": "단요측수근신근",
+    "stage": 3,
+    "regions": [
+      "elbow",
+      "forearm",
+      "wrist"
+    ],
+    "bilateralMesh": true,
+    "existingLinks": [
+      "wrist"
+    ]
+  },
+  {
+    "id": "extensor_carpi_ulnaris",
+    "name": "척측수근신근",
+    "stage": 3,
+    "regions": [
+      "forearm",
+      "wrist"
+    ],
+    "bilateralMesh": true,
+    "existingLinks": [
+      "wrist"
+    ]
+  },
+  {
+    "id": "flexor_digitorum_superficialis",
+    "name": "천지굴근",
+    "stage": 3,
+    "regions": [
+      "forearm",
+      "wrist",
+      "hand"
+    ],
+    "bilateralMesh": true,
+    "existingLinks": [
+      "grip"
+    ]
+  },
+  {
+    "id": "flexor_digitorum_profundus",
+    "name": "심지굴근",
+    "stage": 3,
+    "regions": [
+      "forearm",
+      "wrist",
+      "hand"
+    ],
+    "bilateralMesh": true,
+    "existingLinks": []
+  },
+  {
+    "id": "extensor_digitorum_communis",
+    "name": "총지신근",
+    "stage": 3,
+    "regions": [
+      "forearm",
+      "wrist",
+      "hand"
+    ],
+    "bilateralMesh": true,
+    "existingLinks": [
+      "grip"
+    ]
+  },
+  {
+    "id": "abductor_pollicis_brevis",
+    "name": "단무지외전근",
+    "stage": 3,
+    "regions": [
+      "hand"
+    ],
+    "bilateralMesh": true,
+    "existingLinks": []
+  },
+  {
+    "id": "opponens_pollicis",
+    "name": "무지대립근",
+    "stage": 3,
+    "regions": [
+      "hand"
+    ],
+    "bilateralMesh": true,
+    "existingLinks": []
+  },
+  {
+    "id": "abductor_digiti_minimi",
+    "name": "소지외전근(손)",
+    "stage": 3,
+    "regions": [
+      "hand"
+    ],
+    "bilateralMesh": true,
+    "existingLinks": [
+      "spread"
+    ]
+  },
+  {
+    "id": "rhomboid_major",
+    "name": "대능형근",
+    "stage": 3,
+    "regions": [
+      "shoulder",
+      "upperback"
+    ],
+    "bilateralMesh": true,
+    "existingLinks": []
+  },
+  {
+    "id": "rhomboid_minor",
+    "name": "소능형근",
+    "stage": 3,
+    "regions": [
+      "shoulder",
+      "upperback"
+    ],
+    "bilateralMesh": true,
+    "existingLinks": []
+  },
+  {
+    "id": "pectineus",
+    "name": "치골근",
+    "stage": 3,
+    "regions": [
+      "groin",
+      "thigh"
+    ],
+    "bilateralMesh": true,
+    "existingLinks": []
+  },
+  {
+    "id": "adductor_brevis",
+    "name": "단내전근",
+    "stage": 3,
+    "regions": [
+      "groin",
+      "thigh"
+    ],
+    "bilateralMesh": true,
+    "existingLinks": []
+  },
+  {
+    "id": "gracilis",
+    "name": "박근",
+    "stage": 3,
+    "regions": [
+      "groin",
+      "thigh"
+    ],
+    "bilateralMesh": true,
+    "existingLinks": []
+  },
+  {
+    "id": "gluteus_minimus",
+    "name": "소둔근",
+    "stage": 3,
+    "regions": [
+      "hip"
+    ],
+    "bilateralMesh": true,
+    "existingLinks": []
+  },
+  {
+    "id": "tensor_fasciae_latae",
+    "name": "대퇴근막장근",
+    "stage": 3,
+    "regions": [
+      "hip",
+      "thigh"
+    ],
+    "bilateralMesh": true,
+    "existingLinks": []
+  },
+  {
+    "id": "piriformis",
+    "name": "이상근",
+    "stage": 3,
+    "regions": [
+      "hip"
+    ],
+    "bilateralMesh": true,
+    "existingLinks": []
+  },
+  {
+    "id": "popliteus",
+    "name": "슬와근",
+    "stage": 3,
+    "regions": [
+      "knee"
+    ],
+    "bilateralMesh": true,
+    "existingLinks": []
+  },
+  {
+    "id": "tibialis_posterior",
+    "name": "후경골근",
+    "stage": 3,
+    "regions": [
+      "shin",
+      "ankle",
+      "foot"
+    ],
+    "bilateralMesh": true,
+    "existingLinks": [
+      "heel"
+    ]
+  },
+  {
+    "id": "fibularis_longus",
+    "name": "장비골근",
+    "stage": 3,
+    "regions": [
+      "shin",
+      "ankle",
+      "foot"
+    ],
+    "bilateralMesh": true,
+    "existingLinks": [
+      "heel"
+    ]
+  },
+  {
+    "id": "fibularis_brevis",
+    "name": "단비골근",
+    "stage": 3,
+    "regions": [
+      "shin",
+      "ankle"
+    ],
+    "bilateralMesh": true,
+    "existingLinks": []
+  },
+  {
+    "id": "extensor_digitorum_longus",
+    "name": "장지신근",
+    "stage": 3,
+    "regions": [
+      "shin",
+      "ankle",
+      "foot"
+    ],
+    "bilateralMesh": true,
+    "existingLinks": []
+  },
+  {
+    "id": "extensor_hallucis_longus",
+    "name": "장무지신근",
+    "stage": 3,
+    "regions": [
+      "shin",
+      "ankle",
+      "foot"
+    ],
+    "bilateralMesh": true,
+    "existingLinks": []
+  },
+  {
+    "id": "flexor_hallucis_longus",
+    "name": "장무지굴근",
+    "stage": 3,
+    "regions": [
+      "ankle",
+      "foot"
+    ],
+    "bilateralMesh": true,
+    "existingLinks": []
+  },
+  {
+    "id": "flexor_digitorum_longus",
+    "name": "장지굴근",
+    "stage": 3,
+    "regions": [
+      "ankle",
+      "foot"
+    ],
+    "bilateralMesh": true,
+    "existingLinks": [
+      "heel"
+    ]
+  },
+  {
+    "id": "abductor_hallucis",
+    "name": "무지외전근",
+    "stage": 3,
+    "regions": [
+      "foot"
+    ],
+    "bilateralMesh": true,
+    "existingLinks": []
+  },
+  {
+    "id": "flexor_hallucis_brevis",
+    "name": "단무지굴근",
+    "stage": 3,
+    "regions": [
+      "foot"
+    ],
+    "bilateralMesh": true,
+    "existingLinks": []
+  },
+  {
+    "id": "flexor_digitorum_brevis",
+    "name": "단지굴근",
+    "stage": 3,
+    "regions": [
+      "foot"
+    ],
+    "bilateralMesh": true,
+    "existingLinks": []
+  },
+  {
+    "id": "abductor_digiti_minimi_of_foot",
+    "name": "소지외전근(발)",
+    "stage": 3,
+    "regions": [
+      "foot"
+    ],
+    "bilateralMesh": true,
+    "existingLinks": []
+  },
+  {
+    "id": "masseter",
+    "name": "교근",
+    "stage": 4,
+    "regions": [
+      "head"
+    ],
+    "bilateralMesh": false,
+    "existingLinks": []
+  },
+  {
+    "id": "temporalis_muscle",
+    "name": "측두근",
+    "stage": 4,
+    "regions": [
+      "head"
+    ],
+    "bilateralMesh": false,
+    "existingLinks": []
+  },
+  {
+    "id": "first_dorsal_interosseous",
+    "name": "첫째 등쪽뼈사이근(손)",
+    "stage": 4,
+    "regions": [
+      "hand"
+    ],
+    "bilateralMesh": false,
+    "existingLinks": []
+  },
+  {
+    "id": "latissimus_dorsi",
+    "name": "광배근",
+    "stage": 4,
+    "regions": [
+      "upperback",
+      "lumbar"
+    ],
+    "bilateralMesh": false,
+    "existingLinks": []
+  },
+  {
+    "id": "lumbar_multifidus",
+    "name": "요추 다열근",
+    "stage": 4,
+    "regions": [
+      "lumbar"
+    ],
+    "bilateralMesh": false,
+    "existingLinks": [
+      "bridge",
+      "sit"
+    ]
+  },
+  {
+    "id": "quadratus_lumborum",
+    "name": "요방형근",
+    "stage": 4,
+    "regions": [
+      "lumbar"
+    ],
+    "bilateralMesh": false,
+    "existingLinks": [
+      "lean"
+    ]
+  },
+  {
+    "id": "rectus_abdominis",
+    "name": "복직근",
+    "stage": 4,
+    "regions": [
+      "abdomen"
+    ],
+    "bilateralMesh": false,
+    "existingLinks": []
+  },
+  {
+    "id": "internal_oblique",
+    "name": "내복사근",
+    "stage": 4,
+    "regions": [
+      "abdomen"
+    ],
+    "bilateralMesh": false,
+    "existingLinks": []
+  },
+  {
+    "id": "transversus_abdominis",
+    "name": "복횡근",
+    "stage": 4,
+    "regions": [
+      "abdomen"
+    ],
+    "bilateralMesh": false,
+    "existingLinks": []
+  }
+]

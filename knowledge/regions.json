@@ -102,7 +102,9 @@
     "phase": "C",
     "zones": {
       "front": "앞쪽",
-      "back": "뒤쪽"
+      "back": "뒤쪽",
+      "inner": "안쪽",
+      "proximal": "안쪽 맨 위"
     }
   },
   {

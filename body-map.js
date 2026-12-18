@@ -42,7 +42,7 @@ function createBodyMap(initial){
       const side=(rear?-s:s)>0?'왼쪽':'오른쪽'
       return '<g transform="scale('+s+' 1)">'+Object.entries(pieces).map(([id,d])=>{
         const key=swap[id]||id
-        const match=selected?.key===key&&(selected.side===side||selected.side==='가운데')
+        const match=(selected?.zone==='crease'?'groin':selected?.key)===key&&(selected.side===side||selected.side==='가운데')
         const label=side+' '+regions[key].label
         return '<path d="'+d+'" class="'+(match?'hot':'')+'" data-key="'+key+'" data-side="'+side+'" aria-label="'+label+'" '+(interactive?'role="button" tabindex="0"':'')+'/>'
       }).join('')+'</g>'

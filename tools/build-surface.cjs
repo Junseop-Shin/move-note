@@ -47,20 +47,39 @@ for(const {motion,group_id:group,right_file:right,left_file:left} of rows){
   groups.set(right,{group,side:-1})
   groups.set(left,{group,side:1})
 }
+const additional=new Map()
+for(const [id,muscle] of Object.entries(require('../knowledge/muscle_index.json'))){
+  for(const {file,side,side_basis,fma} of muscle.meshes){
+    if(groups.has(file)){
+      if(!muscle.app_groups.includes(groups.get(file).group))throw Error('Check group '+id)
+    }else additional.set(file,{group:id,side:side==='left'?1:-1,side_basis,fma})
+  }
+}
+const extra=[]
 for(const node of gltf.nodes.filter(n=>n.extras)) {
   const {file,name,layer}=node.extras
   const bone=layer==='bone'&&!/frontal bone|ethmoid|sphenoid|temporal bone|parietal bone|occipital bone|mandible|maxilla|vomer/.test(name)
-  const group=bone||layer==='cartilage' ? 'bone' : groups.get(file)?.group
+  const more=additional.get(file)
+  const jaw=layer==='bone'&&name.includes('mandible')
+  const group=bone||layer==='cartilage'||jaw ? 'bone' : groups.get(file)?.group||more?.group
   if(!group)continue
+  if(more){
+    const expected=more.side===1?'left':'right'
+    if(node.extras.sideReview||layer!=='muscle'||node.extras.id!==more.fma||
+       more.side_basis==='name_and_position'&&!name.includes(expected))throw Error('Check additional mesh '+file)
+    additional.delete(file)
+  }
   if(groups.has(file)){
     const expected=groups.get(file).side===1?'left':'right'
     if(node.extras.sideReview||layer!=='muscle'||!name.includes(expected))throw Error('Check muscle laterality '+file)
     groups.delete(file)
   }
   const mesh=gltf.meshes[node.mesh].primitives[0]
-  add(file,group,name.includes('left') ? 1 : name.includes('right') ? -1 : 0,
+  add(file,group,more?.side??(name.includes('left') ? 1 : name.includes('right') ? -1 : 0),
     read(mesh.attributes.POSITION),read(mesh.attributes.NORMAL),read(mesh.indices))
+  if(more||jaw)extra.push(parts.pop())
 }
 if(groups.size)throw Error('Missing anatomy parts '+[...groups.keys()])
-writeSurface(parts)
-console.log('Packed meshes:',parts.length)
+if(additional.size)throw Error('Missing additional meshes '+[...additional.keys()])
+writeSurface(parts,extra)
+console.log('Packed meshes:',parts.length+extra.length)

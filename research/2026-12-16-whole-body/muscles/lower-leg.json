@@ -1,0 +1,209 @@
+[
+  {
+    "id": "gastrocnemius",
+    "name": "비복근",
+    "english": "gastrocnemius",
+    "regions": [
+      "knee",
+      "shin",
+      "ankle"
+    ],
+    "mesh": "bilateral",
+    "anatomy": "os6",
+    "action": "발목을 아래로 미는 힘과 무릎 굽힘에 참여",
+    "landmark": "무릎 뒤 위쪽 두 갈래에서 아킬레스힘줄로 모이는 선",
+    "compare": "뒤꿈치 접촉을 유지한 채 무릎을 펴거나 굽힌 두 장면",
+    "observe": [
+      "calfStraight",
+      "calfBent"
+    ],
+    "movementOrStretch": [
+      "calfStraight"
+    ],
+    "strength": [
+      "heelRaise"
+    ],
+    "priorReviews": [
+      "39786921",
+      "27721087",
+      "31989955",
+      "3710323"
+    ],
+    "abstractReviews": [
+      "22100617",
+      "28251615"
+    ],
+    "searchCount": 42,
+    "notInPriorIndex": 38,
+    "limit": "editorial_only"
+  },
+  {
+    "id": "soleus",
+    "name": "가자미근",
+    "english": "soleus",
+    "regions": [
+      "shin",
+      "ankle"
+    ],
+    "mesh": "bilateral",
+    "anatomy": "os6",
+    "action": "무릎을 지나지 않고 발목을 아래로 미는 힘에 참여",
+    "landmark": "비복근 아래 정강이와 종아리뼈에서 뒤꿈치로 향하는 경로",
+    "compare": "무릎을 굽힌 채 정강이가 앞으로 이동할 때 뒤꿈치가 뜨는지",
+    "observe": [
+      "calfBent",
+      "calfStraight"
+    ],
+    "movementOrStretch": [
+      "calfBent"
+    ],
+    "strength": [
+      "heelRaise"
+    ],
+    "priorReviews": [
+      "39786921",
+      "3710323"
+    ],
+    "abstractReviews": [
+      "22100617",
+      "28251615"
+    ],
+    "searchCount": 42,
+    "notInPriorIndex": 39,
+    "limit": "editorial_only"
+  },
+  {
+    "id": "tibialis_anterior",
+    "name": "전경골근",
+    "english": "tibialis anterior",
+    "regions": [
+      "shin",
+      "ankle"
+    ],
+    "mesh": "bilateral",
+    "anatomy": "os6",
+    "action": "발등 들기와 발 안쪽 들기에 참여",
+    "landmark": "정강이 앞 바깥에서 발 안쪽 중간까지",
+    "compare": "발가락만 펼 때와 발목부터 발등을 들어 올리는 장면",
+    "observe": [
+      "ankleRange",
+      "toeMove"
+    ],
+    "movementOrStretch": [
+      "ankleRange"
+    ],
+    "strength": [
+      "toeUp"
+    ],
+    "priorReviews": [
+      "27721087",
+      "31989955",
+      "3710323"
+    ],
+    "abstractReviews": [],
+    "searchCount": 42,
+    "notInPriorIndex": 38,
+    "limit": "editorial_only"
+  },
+  {
+    "id": "tibialis_posterior",
+    "name": "후경골근",
+    "english": "tibialis posterior",
+    "regions": [
+      "shin",
+      "ankle",
+      "foot"
+    ],
+    "mesh": "bilateral",
+    "anatomy": "os6",
+    "action": "발 안쪽을 들고 발 아치를 지지하는 데 참여",
+    "landmark": "안쪽 복사뼈 뒤에서 안쪽 아치에 이르는 깊은 선",
+    "compare": "뒤꿈치가 올라갈 때 발 안쪽 아치와 뒤꿈치 방향을 뒤에서 비교",
+    "observe": [
+      "invert",
+      "heelRaise"
+    ],
+    "movementOrStretch": [
+      "ankleRange"
+    ],
+    "strength": [
+      "invert"
+    ],
+    "priorReviews": [
+      "27721087",
+      "3710323",
+      "37247509"
+    ],
+    "abstractReviews": [],
+    "searchCount": 42,
+    "notInPriorIndex": 28,
+    "limit": "editorial_only"
+  },
+  {
+    "id": "fibularis_longus",
+    "name": "장비골근",
+    "english": "fibularis longus",
+    "regions": [
+      "shin",
+      "ankle",
+      "foot"
+    ],
+    "mesh": "bilateral",
+    "anatomy": "os6",
+    "action": "발 바깥쪽 들기와 첫째 발허리뼈 쪽 지지에 참여",
+    "landmark": "바깥 복사뼈 뒤에서 발바닥을 가로질러 엄지 뿌리 쪽으로 향하는 힘줄",
+    "compare": "종아리 바깥 위쪽과 발바닥을 지나는 경로를 이어 표시",
+    "observe": [
+      "evert",
+      "ankleRange"
+    ],
+    "movementOrStretch": [
+      "ankleRange"
+    ],
+    "strength": [
+      "evert"
+    ],
+    "priorReviews": [
+      "27721087"
+    ],
+    "abstractReviews": [
+      "28251615",
+      "37711716"
+    ],
+    "searchCount": 42,
+    "notInPriorIndex": 35,
+    "limit": "editorial_only"
+  },
+  {
+    "id": "fibularis_brevis",
+    "name": "단비골근",
+    "english": "fibularis brevis",
+    "regions": [
+      "shin",
+      "ankle"
+    ],
+    "mesh": "bilateral",
+    "anatomy": "os6",
+    "action": "발 바깥쪽 들기에 참여",
+    "landmark": "종아리 바깥 아래에서 다섯째 발허리뼈 바닥까지",
+    "compare": "장비골근과 나란히 복사뼈 뒤를 지난 뒤 발 바깥에서 끝나는 경로",
+    "observe": [
+      "evert"
+    ],
+    "movementOrStretch": [
+      "ankleRange"
+    ],
+    "strength": [
+      "evert"
+    ],
+    "priorReviews": [
+      "31989955"
+    ],
+    "abstractReviews": [
+      "37711716"
+    ],
+    "searchCount": 42,
+    "notInPriorIndex": 33,
+    "limit": "editorial_only"
+  }
+]

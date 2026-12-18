@@ -3,6 +3,7 @@ const $=id=>document.getElementById(id)
 const trunkOptions={abdomen:'배',groin:'사타구니'}
 function areaLabel(value=pick){
   const {key,side,zone}=value
+  if(zone==='crease')return side+' 골반 앞쪽 접힘'
   if(key==='shin')return side+(zone==='front'?' 정강이':' 종아리 뒤쪽')
   const name=regions[key].label
   if(key in trunkOptions&&side==='가운데')return name+' 가운데'
@@ -20,8 +21,9 @@ function zoneOptions(options){
     option.textContent=title
     option.setAttribute('aria-pressed',key===(trunk?pick.key:pick.zone))
     option.onclick=()=>{
-      if(trunk)pick.key=key
-      else pick.zone=key
+      if(trunk)return viewer.select(bodyPoint({key,side:pick.side}))
+      if(key==='proximal'||pick.zone==='proximal'||key==='inner'||pick.zone==='inner')return viewer.select(bodyPoint({...pick,zone:key}))
+      pick.zone=key
       record.area=areaLabel()
       panel.querySelector('.spot').textContent=record.area
       for(const item of group.children)item.setAttribute('aria-pressed',item===option)
@@ -31,15 +33,26 @@ function zoneOptions(options){
   }
 }
 let answers=[]
+function locationRoute({key,zone}){
+  if(key==='thigh'&&['inner','proximal'].includes(zone))return {
+    first:'body_squeeze',second:'body_groinStretch',muscles:bodyZones['thigh.'+zone],
+    why:'다리를 모으는 방향과 비교해요. 양발을 벌리고 반대쪽으로 체중을 옮길 때 선택한 쪽 허벅지 안쪽이 어떻게 달라지는지 보세요.'}
+  if(key==='hip'&&zone==='crease')return {
+    first:'march',second:'body_squeeze',muscles:bodyZones['hip.crease'],
+    why:'무릎을 들어 올리는 동작과 허벅지를 안으로 모으는 동작을 구분해요.'}
+}
 function route(){
+  const local=locationRoute(pick)
+  if(local)return local
   const path=regions[pick.key].path
   const alternate=path.alternate&&path.alternate.phase===answers[0]?.phase?path.alternate:null
   return {...path,...(pick.zone==='back'?path.back:null),...alternate}
 }
-function compare(i=0){
+function compare(i=0,optional=false){
+  clearBodyChoice()
   answers.length=i
   record={area:record.area,note:record.note}
-  const path=route(),id=i?path.second:regions[pick.key].observe[0]
+  const path=route(),id=i?(optional?path.optional:path.second):path.first||regions[pick.key].observe[0]
   const clip=clips[id]
   const back=()=>i?compare():screenSafety()
   function next(value,phase){
@@ -47,7 +60,11 @@ function compare(i=0){
     if(!i)return compare(1)
     comparisonResult()
   }
-  render('compare',1,record.area+' · '+(i+1)+' / 2',clip.label,i?path.why:clip.description,id)
+  render('compare',1,record.area+' · '+(i+1)+' / 2',clip.label,i&&!optional?path.why:clip.description,id)
+  if(i&&path.optional){
+    const other=optional?path.second:path.optional
+    button('대신 보기 · '+clips[other].label,()=>compare(1,!optional),'lite swap-motion')
+  }
   if(i)note('앞선 동작  ·  '+clips[answers[0].id].label+' — '+answers[0].value)
   note('평소 이 동작은 어땠나요? 화면만 보고 기억나는 대로 답해 주세요.')
   button('편했어요',()=>next('편했어요'))
@@ -59,7 +76,7 @@ function compare(i=0){
       })
       button('← 순간 다시 고르기',discomfort,'lite')
     })
-    button('← 느낌 다시 고르기',()=>compare(i),'lite')
+    button('← 느낌 다시 고르기',()=>compare(i,optional),'lite')
   }
   button('잘 모르겠어요',()=>next('잘 모르겠어요'))
   if(i)button('첫 동작만 기록하기',()=>comparisonResult(),'lite')
@@ -68,14 +85,15 @@ function compare(i=0){
 function comparisonResult(active=answers.findIndex(a=>a.phase!==undefined)){
   if(active<0)active=0
   const selected=answers[active]
-  render('comparison',1,record.area,answers.length===2?'두 동작을 비교했어요':'동작을 기록했어요','기록을 누르면 해당 시연을 다시 볼 수 있어요.',selected.id)
+  const guided=!!bodyGuide.activities[pick.key]
+  render('comparison',1,record.area,answers.length===2?'두 동작을 비교했어요':'동작을 기록했어요',guided?'동작을 선택하면 관련 근육을 볼 수 있어요. 통증의 원인을 판별할 수는 없어요.':'기록을 누르면 해당 시연을 다시 볼 수 있어요.',guided?'':selected.id)
   const list=document.createElement('div')
-  list.className='replays'
+  list.className=guided?'replays body-replays':'replays'
   for(const [i,{id,value}] of answers.entries()){
     record[i?'second':'first']=clips[id].label+' · '+value
     const item=document.createElement('button')
     item.setAttribute('aria-pressed',i===active)
-    item.onclick=()=>comparisonResult(i)
+    item.onclick=()=>{if(guided)bodyRecordReset();comparisonResult(i)}
     const name=document.createElement('strong'),detail=document.createElement('span')
     name.textContent=clips[id].label
     detail.textContent=value
@@ -83,8 +101,14 @@ function comparisonResult(active=answers.findIndex(a=>a.phase!==undefined)){
     list.append(item)
   }
   panel.append(list)
-  const open=()=>inspectArea(route().muscles[0],active)
-  button(flat?'주변 근육 설명 보기':'주변 근육을 3D로 보기',flat?open:whenReady(prepareDetails,open),'choice')
+  if(guided){
+    bodyComparison(active)
+    if(!flat)button('선택한 동작 다시 보기',()=>{
+      render('compare',1,record.area,clips[selected.id].label,selected.value,selected.id)
+      button('← 근육과 상황으로 돌아가기',()=>comparisonResult(active),'primary')
+    },'lite')
+  }
+  anatomyButton(selected,active)
   nextSteps()
   button('← 답변 다시 고르기',()=>compare(),'lite')
 }
@@ -92,32 +116,166 @@ function examples(){
   return regions[pick.key].practice
 }
 function nextSteps(){
-  button('운동 살펴보기',()=>exerciseChoices(),'primary')
+  const guided=!!bodyGuide.activities[pick.key]
+  const available=!guided||bodyChoice.key&&bodyPlan().candidates.some(c=>c.role!=='observe')
+  if(!locationRoute(pick)&&available)button('전체 운동 살펴보기',()=>{
+    if(guided){bodyRecordReset();bodySaveChecks(bodyChoice)}
+    exerciseChoices()
+  },'choice')
   button('여기까지 메모하기',summary,'lite')
 }
-function inspectArea(id,active){
-  const {label,description}=muscles[id]
-  render('anatomy',1,record.area,'주변 근육 살펴보기',flat?'근육 이름을 눌러 위치를 확인해 보세요.':'청록색으로 표시한 근육의 위치를 살펴보세요. 몸을 돌려 다른 방향에서도 볼 수 있어요.')
-  if(!flat){viewer.inspect(id);$('view-title').textContent='해부 보기 · '+label}
-  const group=document.createElement('div')
-  group.className='options'
-  group.setAttribute('role','group')
-  group.setAttribute('aria-label','표시한 부위 주변의 근육')
-  panel.append(group)
-  for(const key of route().muscles){
-    const item=document.createElement('button')
-    item.textContent=muscles[key].label
-    item.setAttribute('aria-pressed',id===key)
-    item.onclick=()=>inspectArea(key,active)
-    group.append(item)
+function motionFocus(item){
+  const area=regions[pick.key]
+  const link=links[area.links?.[item?.id]]
+  if(!link)return
+  const phase=link.phases?.[item.phase]
+  const keys=(phase||link.focus).filter(key=>area.nearby.includes(key))
+  if(!keys.length)return
+  return {keys,link,phase:phase?item.phase:''}
+}
+function anatomyButton(item,active,practice){
+  const open=()=>inspectArea('',active,practice)
+  const info=motionFocus(item)
+  const label=info?'주변 근육 보기 · 연구에서 살펴본 '+info.keys.length+'개':'주변 근육 보기 · 위치 기준'
+  button(label,flat?open:whenReady(prepareDetails,open),'choice')
+}
+function studyLink(parent,pmid){
+  const a=document.createElement('a')
+  a.textContent='연구 초록 · PubMed '+pmid+' ↗'
+  a.href='https://pubmed.ncbi.nlm.nih.gov/'+pmid+'/'
+  a.target='_blank'
+  a.rel='noopener noreferrer'
+  parent.append(a)
+}
+function inspectArea(id,active,practice){
+  const region=regions[pick.key],education=!region.path
+  const item=practice||answers[active]
+  const info=motionFocus(item)
+  const nearby=[...new Set([...(education?[]:route().muscles),...region.nearby])]
+  const focus=info?.keys||[]
+  const options=focus.length?focus:nearby
+  id||=options.find(k=>muscles[k].modeled)||options[0]
+  const {label,description,alias,modeled,source}=muscles[id]
+  const focused=focus.includes(id)
+  const title=education?'주변 구조 알아보기':'주변 근육 살펴보기'
+  render('anatomy',practice?2:education?0:1,record.area,title,'')
+  const related=focused&&modeled&&!flat?focus.filter(key=>key!==id&&muscles[key].modeled):[]
+  if(!flat&&modeled){
+    viewer.inspect(id,related)
+    $('view-title').textContent='해부 보기 · '+label
+  }else $('view-title').textContent='위치 표시 · '+record.area
+  if(education){
+    const caution=document.createElement('p')
+    caution.className='anatomy-caution'
+    caution.textContent=region.caution+' 통증을 확인하려고 움직이지 마세요.'
+    panel.append(caution)
+  }else if(practice){
+    note('살펴본 운동 · '+clips[item.id].label)
+  }else{
+    const tabs=document.createElement('div')
+    tabs.className='filters anatomy-tabs'
+    tabs.setAttribute('role','group')
+    tabs.setAttribute('aria-label','기록한 동작 선택')
+    answers.forEach((a,i)=>{
+      const b=document.createElement('button')
+      b.textContent=clips[a.id].label
+      b.setAttribute('aria-pressed',i===active)
+      b.onclick=()=>inspectArea('',i)
+      tabs.append(b)
+    })
+    panel.append(tabs)
+    note(item.value)
   }
-  const intro=document.createElement('div')
-  intro.className='help'
-  intro.textContent=description
-  panel.append(intro)
-  note('주변 근육의 위치를 보여 주는 그림입니다. 불편한 원인은 알 수 없으며, 근육 이름은 메모에 넣지 않아요.')
-  nextSteps()
-  button('← 동작 기록으로',()=>comparisonResult(active),'lite')
+  const heading=document.createElement('h2')
+  heading.className='anatomy-heading'
+  heading.textContent=info?(info.phase?info.phase+' · ':'')+'연구에서 살펴본 근육':'표시한 부위 주변의 근육'
+  panel.append(heading)
+  if(!info&&!education)note('이 부위와 동작을 함께 설명할 자료가 부족해 위치를 기준으로 보여 드려요.')
+  const group=document.createElement('div')
+  group.className='options anatomy-options'
+  group.setAttribute('role','group')
+  group.setAttribute('aria-label','살펴볼 근육 선택')
+  panel.append(group)
+  function addMuscle(key){
+    const b=document.createElement('button')
+    b.textContent=muscles[key].label+(!muscles[key].modeled?' · 설명만':'')
+    b.setAttribute('aria-pressed',key===id)
+    if(key===id&&modeled&&!flat)b.dataset.tint='focus'
+    if(related.includes(key))b.dataset.tint='related'
+    b.onclick=()=>inspectArea(key,active,practice)
+    group.append(b)
+  }
+  const initial=focus.length?focus:nearby.slice(0,4)
+  initial.forEach(addMuscle)
+  const others=nearby.filter(k=>!initial.includes(k))
+  if(others.length){
+    const moreLabel='다른 주변 근육 '+others.length+'개 보기'
+    const reveal=button(moreLabel,()=>{
+      const expanded=reveal.getAttribute('aria-expanded')==='true'
+      if(expanded&&others.includes(id))return inspectArea('',active,practice)
+      if(expanded)while(group.childElementCount>initial.length)group.lastElementChild.remove()
+      else others.forEach(addMuscle)
+      reveal.setAttribute('aria-expanded',String(!expanded))
+      reveal.textContent=expanded?moreLabel:'목록 접기'
+      reveal.setAttribute('aria-label',reveal.textContent)
+    },'lite see-more')
+    reveal.setAttribute('aria-expanded','false')
+    if(others.includes(id)){
+      others.forEach(addMuscle)
+      reveal.setAttribute('aria-expanded','true')
+      reveal.textContent='목록 접기'
+      reveal.setAttribute('aria-label',reveal.textContent)
+    }
+  }
+  const card=document.createElement('div')
+  card.className='muscle-card'
+  const name=document.createElement('strong')
+  name.textContent=label+(alias?' · '+alias:'')
+  const location=document.createElement('p')
+  location.textContent=description+(modeled?'':' 개별 3D 조각이 없어 처음 표시한 위치를 보여 드려요.')
+  card.append(name,location)
+  const background=education&&Object.entries(region.studies).find(([,study])=>study.keys.includes(id))
+  const pmid=education?background?.[0]:focused?info.link.pmid:source
+  if(pmid){
+    const text=document.createElement('p')
+    text.textContent=education?background[1].note:focused?info.link.note:'이 근육을 다룬 다른 연구예요. 지금 본 동작과 실험 조건이 다를 수 있어요.'
+    card.append(text)
+    studyLink(card,pmid)
+  }
+  panel.append(card)
+  if(education){
+    function explore(index){
+      const block=document.createElement('div')
+      card.after(block)
+      bodyDetails(id,index,block,i=>{block.remove();explore(i)})
+      bodyText(block,'p','구조 비교 · '+bodyGuide.parts[id].compare,'note')
+      bodyEvidence(block,id)
+    }
+    explore(-1)
+    button('위치만 메모하기',summary,'primary')
+    button('안전 안내 보기',openAdvice,'lite stop')
+    button('← 위치 다시 확인',()=>choose(pick),'lite')
+    return
+  }
+  note((!flat&&modeled?'다른 조직에 가려진 근육도 보이도록 강조했어요. ':'')+'위치와 동작만으로 불편한 원인을 판단할 수는 없어요.')
+  const pin=button('',()=>{
+    if(record.interest===label&&!hidden.has('interest'))delete record.interest
+    else record.interest=label
+    hidden.delete('interest')
+    updatePin()
+  },'choice save-muscle')
+  function updatePin(){
+    const saved=hidden.has('interest')?'':record.interest
+    pin.textContent=saved===label?'✓ '+label+' · 메모에서 빼기':saved?'메모의 '+saved+' → '+label+' 변경':'함께 보고 싶은 근육으로 메모에 담기'
+    pin.setAttribute('aria-pressed',saved===label)
+    pin.setAttribute('aria-label',pin.textContent)
+  }
+  updatePin()
+  if(practice)button('← 운동 시연으로',()=>exercise(practice.id,practice.filter),'primary')
+  else{
+    nextSteps()
+    button('← 동작 기록으로',()=>comparisonResult(active),'lite')
+  }
 }
 function exerciseChoices(filter='전체'){
   for(const key of ['exercise','did','after','reference'])delete record[key]
@@ -148,6 +306,9 @@ function exerciseChoices(filter='전체'){
     const caption=document.createElement('span')
     const was=answers.find(a=>a.id===id)
     caption.textContent=guide.goal+'  ·  '+guide.position+(was?.phase?'  ·  불편했던 동작':was?'  ·  앞서 본 동작':'')
+    if(record.interest&&!hidden.has('interest')&&motionFocus({id})?.keys.some(key=>muscles[key].label===record.interest)){
+      caption.textContent+='  ·  '+record.interest+' 관련 연구'
+    }
     card.replaceChildren(caption,title)
     card.setAttribute('aria-label',title.textContent+' · '+caption.textContent)
   }
@@ -158,6 +319,8 @@ function exerciseChoices(filter='전체'){
 function exercise(id,filter){
   const {guide,label,description}=clips[id]
   const same=answers.find(a=>a.id===id)
+  const held=Object.entries(bodyGuide.overlap).some(([k,overlap])=>overlap.includes(id)&&bodyHeld(bodyChoice,k))
+  const excluded=held||(same&&same.value!=='편했어요')||[...bodyChoice.rejected].some(k=>bodyGuide.overlap[k]?.includes(id))
   render('example',2,guide.goal+' · '+guide.position,label.split(' · ').pop(),description,id)
   const steps=document.createElement('div')
   steps.className='steps'
@@ -175,7 +338,7 @@ function exercise(id,filter){
     steps.append(step)
   }
   panel.append(steps)
-  if(same?.phase)note('앞서 불편했다고 기록했어요. 이 동작은 눈으로만 보고 지나가세요.')
+  if(excluded)note('앞서 불편하거나 확실하지 않다고 답한 움직임과 겹쳐요. 이 동작은 눈으로만 보고 지나가세요.')
   else if(guide.position==='누워서')note('바닥에 눕고 일어나기 어렵거나 불편하면 이 동작은 건너뛰세요.')
   else if(id==='lateral')note('아령의 무게와 횟수는 개인마다 다릅니다. 화면만 보고 무게를 정하지 마세요.')
   else if(id==='rise')note('흔들리는 의자이거나 균형이 불안할 때는 건너뛰세요.')
@@ -193,12 +356,13 @@ function exercise(id,filter){
     button('비교하지 않았어요',()=>{record.after='비교하지 않았어요';summary()})
     button('← 운동 경험 수정',()=>exerciseChoices(),'lite')
   }
-  if(!same?.phase)button('방금 해 봤어요 · 전후 비교',()=>performed('방금 해 봤어요'),'primary')
+  if(!excluded)button('방금 해 봤어요 · 전후 비교',()=>performed('방금 해 봤어요'),'primary')
   button('전에 해 봤어요 · 경험 기록',()=>performed('전에 해 봤어요'))
   button(flat?'설명만 봤어요':'시연만 봤어요',()=>{log(flat?'설명만 봤어요':'시연만 봤어요');summary()})
+  anatomyButton({id},-1,{id,filter})
   button('← 다른 운동 보기',()=>exerciseChoices(filter),'lite')
 }
-function recheck({id,value}){
+function recheck({id,value},back=()=>exerciseChoices()){
   record.reference=clips[id].label
   motion('recheck',2,id,'같은 동작은 어땠나요?',['더 편했어요','비슷했어요','더 불편했어요','비교하지 않았어요'],answer=>{
     record.after=answer
@@ -207,11 +371,12 @@ function recheck({id,value}){
     if(answer==='더 불편했어요')openAdvice()
   })
   panel.querySelector('h1 + p').textContent=record.reference+' · 처음에는 ‘'+value+'’라고 답했어요. 운동 전후의 차이를 기록해 주세요.'
-  button('← 운동 경험 수정',()=>exerciseChoices(),'lite')
+  button('← 운동 경험 수정',back,'lite')
 }
 function followUp(saved,item){
   if(pick&&!confirm('현재 작성 중인 기록을 닫고 저장한 동작을 다시 기록할까요?'))return
   $('notes').close()
+  progress='idle'
   viewer.select(bodyPoint(saved.resume))
   screenSafety(()=>{
     const {id,value}=item
@@ -240,7 +405,7 @@ const button=(label,fn,kind='choice')=>{
   return b
 }
 function referenceFor(clip,role){
-  return references[[pick.key,role,clip].join('/')]
+  return pick&&references[[pick.key,role,clip].join('/')]
 }
 function showSources(id,clip){
   const section=$('sources'),list=$('source-list')
@@ -285,7 +450,8 @@ function showSources(id,clip){
     cite('뇌졸중 증상 · NHS','https://www.nhs.uk/conditions/stroke/symptoms/')
     cite('다리 부종과 심부정맥혈전증 · NHS','https://www.nhs.uk/conditions/deep-vein-thrombosis-dvt/','해외 공공 자료를 참고한 일반 안내입니다. 모든 위험 신호를 확인할 수는 없어요.')
   }
-  if(id==='anatomy'){
+  if(id==='anatomy'||id==='comparison'||id==='guided'){
+    if(regions[pick.key].safety)cite('이 부위의 안전 안내 · NHS',regions[pick.key].safety)
     cite('전신 해부 모델 · BodyParts3D','https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html','피부와 근육의 위치를 참고한 정적 모델입니다. 개인별 차이가 있을 수 있어요.')
     if(pick.key==='shoulder')cite('어깨 주변 근육 · StatPearls','https://www.ncbi.nlm.nih.gov/books/NBK537148/','팔을 옆으로 들 때 여러 근육이 함께 하는 일을 참고했습니다.')
   }
@@ -295,9 +461,13 @@ function showSources(id,clip){
   section.hidden=!list.childElementCount
 }
 function render(id,step,label,title,description,clip='',reset=false){
+  if(wristScene)leaveWrist()
+  const previousPage=current
   current=id
+  $('wrist-view').hidden=id!=='wrist'
+  panel.classList.toggle('wrist-panel',id==='wrist')
   $('stage').dataset.page=id
-  const inSession=['compare','phase','feeling','comparison','anatomy','examples','example','recheck','reference','follow'].includes(id)
+  const inSession=['compare','phase','feeling','comparison','anatomy','examples','example','recheck','reference','follow','guided'].includes(id)
   $('halt').hidden=!inSession
   $('quick-stop').hidden=!inSession||!clip
   showSources(id,clip)
@@ -317,18 +487,39 @@ function render(id,step,label,title,description,clip='',reset=false){
   $('view-title').textContent=clip?'시연 모델 · '+clips[clip].label.split(' · ').pop():reset?'전신 보기':'선택한 부위'
   const select=id==='start'||id==='location'
   viewer.show(clip,select,reset)
+  if(clip&&!['guided','study'].includes(id)&&pick?.key!=='wrist')viewer.guide?.()
   if(flat){
     $('view-title').textContent=clip?clips[clip].label:'그림 보기'
     if(clip&&id!=='example'&&description!==clips[clip].description)note(clips[clip].description)
   }
-  if(scrollY>40)window.scrollTo(0,matchMedia('(max-width:850px)').matches?document.querySelector('main').offsetTop:0)
+  if(scrollY>40&&!(id==='comparison'&&previousPage==='comparison'))window.scrollTo(0,matchMedia('(max-width:850px)').matches?document.querySelector('main').offsetTop:0)
   if(!select) {
     panel.querySelector('h1').tabIndex=-1
     panel.querySelector('h1').focus({preventScroll:true})
   }
 }
 function note(text){const p=document.createElement('p');p.textContent=text;p.className='note';panel.append(p)}
+const publicSite=location.origin==='https://move.xyle.co.kr'
+function countEvent(name){
+  if(!publicSite||!navigator.onLine||!['begin','complete','home','result'].includes(name))return
+  fetch('/metrics/'+name+'.txt',{
+    cache:'no-store',credentials:'omit',keepalive:true,mode:'same-origin',referrerPolicy:'no-referrer'
+  }).catch(()=>{})
+}
+function xyleLink(placement){
+  const link=document.createElement('a')
+  link.href='https://xyle.co.kr/'
+  link.target='_blank'
+  link.rel='noopener noreferrer'
+  link.referrerPolicy='no-referrer'
+  link.textContent=placement==='home'?'자일 홈페이지 ↗':'예약과 수업 기록을 관리하는 자일 알아보기 ↗'
+  link.addEventListener('click',()=>countEvent(placement))
+  link.addEventListener('auxclick',event=>{if(event.button===1)countEvent(placement)})
+  return link
+}
+let progress='idle'
 function start(){
+  progress='idle'
   pick=null;record={};answers=[];hidden.clear()
   render('start',0,'01 / 위치 표시','어디가 불편하세요?',flat?'그림에서 원하는 부위를 눌러 주세요. 뒤쪽은 ‘뒤’를 눌러 확인할 수 있어요.':'인체 모델에서 불편한 곳을 눌러 주세요. 뒤쪽은 모델을 돌리거나 ‘뒤’를 눌러 보세요.','',true)
   panel.insertAdjacentHTML('beforeend',`<ol class="intro">
@@ -338,20 +529,36 @@ function start(){
   </ol>`)
   if(flat)note('3D를 열 수 없어 그림과 설명을 표시합니다. 기록과 공유 기능은 그대로 사용할 수 있어요.')
   note('한 번에 한 곳씩 기록해요. 좌우는 모델의 몸을 기준으로 표시됩니다.')
+  const browse=()=>showBodyStudy('armRaise')
+  button((flat?'':'3D ')+'동작 '+Object.keys(bodyScenes).length+'종 둘러보기',flat?browse:whenReady(prepareRig,browse),'choice body-library')
   button('움직이기 전 안전 안내',openAdvice,'lite')
+  const home=document.createElement('div')
+  home.className='xyle-home no-print'
+  home.append('센터 예약과 수업 관리',xyleLink('home'))
+  panel.append(home)
 }
 function choose(m){
+  if(progress==='idle'){
+    progress='started'
+    countEvent('begin')
+  }
+  if(!flat){
+    prepareWristPack()
+    prepareArmPack()
+  }
   pick=m
+  clearBodyChoice()
   answers=[]
+  hidden.clear()
+  if(m.key==='wrist')return openWrist()
   const action=regions[m.key].observe[0]
   const options=regions[m.key].zones||(m.key in trunkOptions?trunkOptions:null)
   record={area:areaLabel()}
-  hidden.clear()
   render('location',0,'01 / 위치 확인','이 부위가 맞나요?',options?'누른 곳을 붉게 표시했어요. 범위가 다르면 아래에서 바꾸거나 모델을 다시 눌러 주세요.':'붉은 범위가 다르면 몸을 돌려 다시 눌러 주세요.')
   const spot=document.createElement('div')
   spot.textContent=record.area;spot.className='spot';spot.setAttribute('role','status');panel.append(spot)
   if(options)zoneOptions(options)
-  if(['head','neck','upperback','chest','abdomen','groin','lumbar','hip'].includes(m.key)){
+  if(m.zone!=='crease'&&['head','neck','upperback','chest','abdomen','groin','lumbar','hip'].includes(m.key)){
     const sides=document.createElement('div')
     sides.className='options sides'
     sides.setAttribute('role','group')
@@ -365,24 +572,45 @@ function choose(m){
     }
     panel.append(sides)
   }
+  if(m.key==='groin'||locationRoute(m)){
+    const center=()=>viewer.select(bodyPoint({key:'groin',side:'가운데'}))
+    if(m.key==='groin'){
+      bodyText(panel,'h2','어디에 더 가까운가요?')
+      if(m.side==='가운데')note('치골 중앙이거나 위치가 모호하면 운동을 건너뛰고 위치만 기록하세요. 한쪽 허벅지 쪽이라면 먼저 좌우를 골라 주세요.')
+      if(!flat)button('골반뼈와 중앙 경계 보기',()=>screenSafety(()=>{
+        render('anatomy',1,record.area,'골반뼈 앞쪽','청록색은 좌우 골반뼈, 주황색은 양쪽이 가까워지는 대략적인 범위예요. 눌러 확인하지 마세요.')
+        viewer.inspect('pelvis')
+        button('위치만 메모하기',summary,'primary')
+        button('← 위치 다시 확인',()=>choose(pick),'lite')
+      },true),'choice')
+    }
+    if(m.side!=='가운데'){
+      if(m.key!=='thigh')bodyButtons(panel,[['inner','허벅지 안쪽'],['proximal','허벅지 안쪽 맨 위']],null,zone=>viewer.select(bodyPoint({key:'thigh',zone,side:m.side})))
+      if(m.zone!=='crease')button('골반 앞쪽이 접히는 곳',()=>viewer.select(bodyPoint({key:'hip',zone:'crease',side:m.side})),'choice')
+      button('치골 중앙 · 위치가 모호해요',center,'choice')
+      if(m.zone==='proximal')note('붉은 표시가 다리 쪽에 있는지 확인하세요. 골반 한가운데에 가깝거나 헷갈리면 중앙을 선택하세요.')
+    }
+  }
   if(action)button('이 위치로 동작 확인하기',()=>screenSafety(),'primary')
   else{
-    note('이 부위는 위치만 기록할 수 있어요. 새로 생긴 통증은 의료진과 상담하세요. 갑작스러운 가슴 통증, 호흡 곤란, 마비가 있으면 즉시 119에 도움을 요청하세요.')
+    note('이 부위에서는 운동 안내 없이 위치만 기록해요. 새로 생긴 통증은 의료진과 상담하세요. 갑작스러운 가슴 통증, 호흡 곤란, 마비가 있으면 즉시 119에 도움을 요청하세요.')
     button('안전 안내 보기',openAdvice,'lite stop')
   }
   button('위치만 메모하기',summary,action?'choice':'primary')
+  if(!action)button('주변 구조 알아보기',()=>screenSafety(()=>inspectArea('',-1),true))
   button('← 전신에서 다시 표시',start,'lite')
 }
 // Request the same assets for every region. Only the browser knows which one is marked.
-let rigReady,detailsReady
+let rigReady,detailsReady,rigData
 function prepareRig(){
   return rigReady??=loadAsset('model.js').then(data=>{
     viewer.addRig(data)
+    rigData=data
     return true
   }).catch(()=>{rigReady=null;return false})
 }
 function prepareDetails(){
-  return detailsReady??=Promise.all(surfacePacks.detail.map(file=>readMeshes(file)))
+  return detailsReady??=Promise.all([...surfacePacks.detail,'detail-supplement-1.js'].map(file=>readMeshes(file)))
     .then(groups=>{viewer.addDetails(groups.flat());return true})
     .catch(()=>{detailsReady=null;return false})
 }
@@ -404,17 +632,25 @@ function whenReady(prepare,next){
     }
   }
 }
-function screenSafety(next=compare){
-  if(!flat)prepareRig()
-  render('safety',1,record.area,'먼저 확인해 주세요','성인을 위한 안내예요. 해당하는 증상이 있거나 판단하기 어렵다면 진행하지 마세요.')
+function safetyNotes(){
+  if(pick&&(pick.key==='groin'||locationRoute(pick))){
+    note('갑작스럽고 심한 골반·고환 통증, 실신이나 심한 출혈은 즉시 119 또는 응급실에 도움을 요청하세요. 새로 만져지는 덩이, 발열, 배뇨 이상, 임신 가능성이 있으면 운동을 건너뛰고 진료받으세요.')
+    bodyLink(panel,'골반 통증 안전 안내 · NHS','https://www.nhs.uk/symptoms/pelvic-pain/')
+  }
   panel.insertAdjacentHTML('beforeend',warning)
+}
+function screenSafety(next=compare,education=false){
+  const prepare=education?prepareDetails:prepareRig
+  if(!flat&&!education)prepareRig()
+  render('safety',education?0:1,record.area,'먼저 확인해 주세요',education?'구조의 위치만 보여 드려요. 아래에 해당하거나 판단하기 어렵다면 중단하세요.':'성인을 위한 안내예요. 해당하는 증상이 있거나 판단하기 어렵다면 진행하지 마세요.')
+  safetyNotes()
   button('해당돼요 / 잘 모르겠어요',stop,'choice danger')
-  button('해당하지 않아요 · 계속',flat?()=>next():whenReady(prepareRig,next),'primary')
+  button('해당하지 않아요 · 계속',flat?()=>next():whenReady(prepare,next),'primary')
   button('← 위치 다시 확인',()=>choose(pick),'lite')
 }
 function stop(){
   render('stop',1,'동작 중단','더 진행하지 마세요.','상황에 맞는 도움을 먼저 받으세요. 이 목록으로 모든 위험을 확인할 수는 없습니다.')
-  panel.insertAdjacentHTML('beforeend',warning)
+  safetyNotes()
   panel.insertAdjacentHTML('beforeend','<a class="emergency" href="tel:119">응급상황이면 119 전화</a>')
   button('위치만 메모하기',()=>{answers=[];record={area:record.area};summary()})
   button('처음으로',start,'lite')
@@ -424,11 +660,15 @@ function motion(id,step,action,question,answers,fn){
   note(id==='recheck'||id==='follow'?'같은 조건에서 비교한 경우에만 답해 주세요. 확인하려고 통증을 재현할 필요는 없어요.':'평소 경험을 떠올려 답해 주세요. 통증을 일부러 재현하지 마세요.')
   for(const answer of answers)button(answer,()=>fn(answer))
 }
-const fields={area:'표시한 위치',first:'첫 동작',second:'두 번째 동작',previous:'지난 기록',exercise:'살펴본 운동',did:'운동 경험',reference:'다시 비교한 동작',after:'비교한 느낌',note:'전할 말'}
+const fields={area:'표시한 위치',directions:'방향별 느낌',activity:'불편했던 상황',conditions:'자세별 추가 응답',relief:'이전에 편해졌던 곳',involved:'동작에 쓰이는 근육',targetArea:'선택한 근육과 구간',care:'살펴본 관리 방법',demo:'참고로 본 양손 시연',lessons:'참고로 본 동작과 부위',first:'첫 동작',second:'두 번째 동작',interest:'함께 보고 싶은 근육',previous:'지난 기록',exercise:'살펴본 운동',did:'운동 경험',reference:'다시 비교한 동작',after:'비교한 느낌',note:'전할 말'}
 function visible(){
   return Object.keys(fields).filter(k=>record[k]&&!hidden.has(k))
 }
-function summary(){
+function summary({onPreview,illustration}={}){
+  if(progress==='started'){
+    progress='finished'
+    countEvent('complete')
+  }
   render('result',3,'04 / 결과 공유','내 움직임 메모','필요한 내용만 남기고 트레이너나 가족에게 전달해 보세요.')
   const list=document.createElement('dl')
   list.className='result-list'
@@ -448,7 +688,7 @@ function summary(){
   const message=document.createElement('p')
   message.setAttribute('role','status')
   message.className='confirmation'
-  const setEnabled=shareActions(panel,rows,message)
+  const setEnabled=shareActions(panel,rows,message,illustration)
   const save=button('이 기기에 저장',()=>{
     try{
       const keys=visible()
@@ -464,16 +704,17 @@ function summary(){
   note('보이는 항목만 저장하고 공유해요. 공용 기기에서는 저장을 피하세요. 이 기록으로 진단이나 운동 처방을 할 수 없어요.')
   if(answers.length&&record.after!=='더 불편했어요'){
     button('← 동작과 운동 기록 수정',()=>{
+      if(bodyGuide.activities[pick.key])bodyRecordReset()
       for(const k of ['exercise','did','after','reference'])delete record[k]
       comparisonResult()
     },'lite')
   }
   button('새 기록 시작',reset,'lite')
   if(answers.length&&record.after!=='더 불편했어요'){
-    panel.insertAdjacentHTML('beforeend',`<aside class="xyle-link">
-      <span>트레이너와 센터 운영자를 위한 서비스</span>
-      <a href="https://xyle.co.kr/" target="_blank" rel="noopener noreferrer" referrerpolicy="no-referrer">예약과 수업 기록을 관리하는 자일 알아보기 ↗</a>
-    </aside>`)
+    const aside=document.createElement('aside')
+    aside.className='xyle-link'
+    aside.append('트레이너와 센터 운영자를 위한 서비스',xyleLink('result'))
+    panel.append(aside)
   }
   function update(){
     list.replaceChildren()
@@ -488,6 +729,7 @@ function summary(){
       const content=document.createElement('div');content.append(dt,dd);row.append(content,exclude);list.append(row)
     }
     message.textContent=keys.length?'':'남은 항목이 없어요. ‘뺀 항목 다시 넣기’를 눌러 주세요.'
+    onPreview?.(keys)
     save.disabled=!keys.length
     restore.hidden=!hidden.size
     setEnabled(!!keys.length)
@@ -497,6 +739,7 @@ function summary(){
 function reset(){if(!pick||confirm('현재 메모를 지우고 처음부터 시작할까요?'))start()}
 function openAdvice(){
   viewer?.pause()
+  wristModel?.pause()
   $('advice').innerHTML='<h2 id="info-title">움직임을 멈추고 확인하세요</h2>'+warning+'<a class="emergency" href="tel:119">응급상황이면 119 전화</a>'
   $('info').showModal()
 }
@@ -504,10 +747,12 @@ $('halt').onclick=stop
 $('quick-stop').onclick=stop
 $('privacy').onclick=()=>{
   viewer?.pause()
+  wristModel?.pause()
   $('advice').innerHTML='<h2 id="info-title">내 기록은 어디에 남나요?</h2><p>로그인 없이 사용합니다. 누른 위치와 답변은 무브노트 서버로 보내지 않아요. 저장하지 않은 내용은 새로고침하거나 탭을 닫으면 사라집니다.</p><p>‘이 기기에 저장’을 누르면 화면에 남긴 내용과 저장 시각을 이 브라우저에 보관해요. ‘저장한 기록’에서 삭제할 수 있습니다. 브라우저 설정이나 파일 위치가 바뀌면 기록이 사라질 수 있어요.</p><p>파일과 공유한 사본은 직접 관리해 주세요. 출처를 열면 외부 사이트로 이동합니다. 답변은 링크에 포함하지 않습니다.</p>'
+  if(publicSite)$('advice').insertAdjacentHTML('beforeend','<h2>이용 통계</h2><p>Cloudflare에서 방문과 유입 경로, 페이지 성능을 집계합니다. 기록 시작과 결과 화면 도달, 첫 화면과 결과에서 자일 링크를 누른 횟수도 셉니다. 통계에 신체 부위, 동작 답변, 메모, 공유 내용은 넣지 않아요. 자일 링크는 새 창에서 열립니다.</p>')
   $('info').showModal()
 }
-$('history').onclick=()=>{viewer?.pause();showNotes()}
+$('history').onclick=()=>{viewer?.pause();wristModel?.pause();showNotes()}
 $('close-notes').onclick=()=>$('notes').close()
 $('notes').onclose=()=>$('entries').replaceChildren()
 $('reset').onclick=reset
@@ -531,6 +776,8 @@ async function initialize(){
       switchToMap()
     }
     start()
+    if(location.hash==='#guide')panel.querySelector('.body-library').click()
+    if(location.hash==='#wrist')viewer.select(bodyPoint({key:'wrist',side:'오른쪽'}))
     $('reset').disabled=false
     $('history').disabled=false
   }catch(error){

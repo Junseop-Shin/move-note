@@ -1,0 +1,16 @@
+{
+  "source": "https://github.com/Charleeh/ecorche/blob/320805e06aee51e2e6f6b22533eb2a59d43f2d4d/model/ecorche.glb",
+  "sha256": "9744d3dffced835961104447d23a781ad469588289ce322d84d000e0d498326c",
+  "license": "CC-BY-SA-4.0",
+  "groups": {
+    "latissimus_dorsi": ["Right latissimus dorsi", "Left latissimus dorsi"],
+    "quadratus_lumborum": ["Right quadratus lumborum", "Left quadratus lumborum"],
+    "lumbar_multifidus": ["Right multifidus lumborum", "Left multifidus lumborum"],
+    "masseter": [["Right superficial part of masseter", "Right deep part of masseter"], ["Left superficial part of masseter", "Left deep part of masseter"]],
+    "temporalis_muscle": ["Right temporalis", "Left temporalis"],
+    "rectus_abdominis": ["Right rectus abdominis", "Left rectus abdominis"],
+    "internal_oblique": ["Right internal oblique", "Left internal oblique"],
+    "transversus_abdominis": ["Right transversus abdominis", "Left transversus abdominis"],
+    "first_dorsal_interosseous": ["FJ1509", "FJ1509M"]
+  }
+}

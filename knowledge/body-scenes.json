@@ -1,0 +1,91 @@
+{
+  "머리·목": {
+    "jawOpen":["digastric","chin","턱끝의 아래 이동","입을 과하게 벌리지 않는 범위의 턱끝 이동만 표현해요."],
+    "neckTurn":["sternocleidomastoid","upperarm","어깨선 유지","코끝이 옆으로 향해도 양어깨는 정면에 남아요."],
+    "neckTilt":["scalene","upperarm","어깨 높이","귀가 어깨에 가까워질 때 어깨가 따라 올라가는지 봐요."],
+    "neckBack":["splenius_capitis","nose","시선 높이","고개를 숙일 때와 달리 코끝이 수평으로 뒤로 가요."],
+    "neckIso":["sternocleidomastoid","hand","돌림 저항","손이 닿는 쪽과 얼굴이 향하는 쪽을 비교해요."]
+  },
+  "어깨·등": {
+    "armRaise":["deltoid","lowerarm","팔꿈치 각도","팔이 올라갈 때 어깨와 귀 사이 간격이 변하는지 봐요."],
+    "wallSlide":["serratus","hand","벽을 따라 위로","손이 벽을 떠나지 않는 동안 가슴만 앞으로 튀어나오지 않는지 봐요."],
+    "wallPress":["pectoralis_major","hand","손 지지","벽과 손의 위치는 그대로이고 팔꿈치가 굽었다 펴져요."],
+    "cross":["infraspinatus","upperarm","어깨선","팔이 가슴을 지나도 가슴은 정면에 남아요."],
+    "passiveIn":["supraspinatus","otherHand","반대 손이 도움","막대가 이동하는 동안 몸통이 같이 돌지 않는지 봐요."],
+    "passiveOut":["subscapularis","otherHand","반대 손이 도움","막대를 미는 손과 몸 옆에 남는 팔꿈치를 구분해요."],
+    "row":["latissimus_dorsi","lowerarm","팔꿈치 뒤로","팔꿈치가 뒤로 갈 때 몸통이 뒤로 누워 버리지 않는지 봐요."],
+    "external":["infraspinatus","lowerarm","팔꿈치 기준","손만 바깥으로 가고 팔꿈치는 옆구리 가까이 남아요."],
+    "internal":["subscapularis","lowerarm","팔꿈치 기준","아래팔이 배 앞에 가까워질 때 허리는 함께 돌지 않아요."],
+    "scap":["serratus","upperarm","어깨 앞 이동","팔꿈치를 굽히기보다 양 어깨가 앞으로 조금 더 움직여요."],
+    "pecStretch":["pectoralis_major","lowerarm","양팔 열기","양팔 사이가 벌어질 때 허리가 같이 젖혀지지 않는지 봐요."],
+    "reach":["rhomboid_major","spine_03","등 윗부분","어깨가 앞으로 움직이며 양쪽 날개뼈 사이가 넓어지는 방향이에요."]
+  },
+  "팔꿈치·아래팔": {
+    "elbowROM":["brachialis","upperarm","위팔 위치","어깨가 들리지 않는 동안 아래팔이 움직여요."],
+    "curl":["biceps","lowerarm","팔꿈치 축","손과 어깨의 거리가 줄어들 때 팔꿈치가 앞으로 밀리는지 봐요."],
+    "triceps":["triceps","lowerarm","팔꿈치 축","팔꿈치가 펴지는 동안 위팔이 몸 뒤로 따라가지 않아요."],
+    "tricepsStretch":["triceps","lowerarm","위팔 높이","손이 뒤로 내려가며 팔꿈치가 접혀요. 허리 젖힘과 구별해요."],
+    "palmUp":["supinator_muscle","hand","손바닥 위로","손목이 옆으로 꺾이지 않고 아래팔이 함께 돌아요."],
+    "palmDown":["pronator","hand","손바닥 아래로","손목을 굽혀 손끝만 내리는 것과 달라요."],
+    "rotateLoad":["pronator_quadratus","lowerarm","아래팔 받침","손잡이의 끝이 원을 그릴 때 아래팔이 받침에 남아요."]
+  },
+  "손목·손": {
+    "wristFlex":["extensor_carpi_ulnaris","hand","손바닥 방향","손가락만 오므리는지, 손목에서 손 전체가 꺾이는지 나눠 봐요."],
+    "wristExtend":["flexor","hand","손등 방향","손목이 젖혀질 때 아래팔까지 들리지 않아요."],
+    "wristSide":["flexor_carpi_ulnaris","hand","옆 기울임","손바닥이 향하는 면을 유지한 채 좌우로 움직여요."],
+    "wristCurl":["flexor_carpi_ulnaris","hand","손바닥 위","아래팔은 받침 위에 두고 손바닥이 올라오는 구간을 봐요."],
+    "reverseCurl":["extensor_carpi_radialis_brevis","hand","손등 위","손등을 위에 두고 손목이 돌아가는 축을 봐요."],
+    "wristHold":["extensor_carpi_ulnaris","otherHand","보조 손 접촉","반대 손이 손등에 닿을 때 손목 각도는 그대로예요. 화살표는 힘의 방향만 나타내요."],
+    "fingerGlide":["flexor_digitorum_profundus","middle_01","뿌리 유지","손가락 중간과 끝이 먼저 굽혀져요. 뿌리까지 접는 주먹과 비교해요."],
+    "fingerSpread":["first_dorsal_interosseous","middle_01","가운데 손가락","손 전체를 옆으로 보내는 대신 손가락 사이가 벌어져요."],
+    "grasp":["flexor_digitorum_superficialis","middle_01","뿌리도 굽힘","손목은 곧고 손가락 뿌리까지 함께 접혀요."],
+    "thumbAway":["thumb","thumb_01","엄지 뿌리","손목 전체의 움직임과 엄지를 손바닥에서 떼는 방향을 구분해요."],
+    "thumbOppose":["opponens_pollicis","thumb_03","엄지와 검지","엄지와 검지 사이 거리가 줄어요. 손끝에 가하는 힘은 표시하지 않아요."]
+  },
+  "몸통·허리": {
+    "breath":["external_intercostal","spine_03","갈비뼈 주변","숨을 들이고 내쉴 때 몸통 폭의 작은 변화를 확대해 보여 줘요. 호흡량은 알 수 없어요."],
+    "trunkTurn":["external_oblique","pelvis","골반 정면","양어깨가 도는 동안 양 무릎이 같은 방향에 남는지 봐요."],
+    "sideBend":["quadratus_lumborum","pelvis","골반 지지","한쪽 어깨가 낮아져도 엉덩이는 의자에 남아요."],
+    "pelvic":["lumbar_multifidus","pelvis","골반 기울기","엉덩이 전체를 드는 브리지보다 이동이 작아요."],
+    "birdDog":["lumbar_multifidus","pelvis","골반선","서로 반대인 팔과 다리가 길어져도 골반이 한쪽으로 돌지 않는지 봐요."],
+    "sidePlank":["quadratus_lumborum","lowerarm","아래팔 지지","아래팔과 굽힌 무릎이 바닥에 남을 때 골반이 들리는 모습을 봐요."],
+    "brace":["transversus_abdominis","spine_01","몸통 위치 유지","무릎을 세운 채 몸통을 유지해요. 화면에서는 근육의 힘이나 호흡 정지를 알 수 없어요."],
+    "crunch":["rectus_abdominis","spine_03","어깨만 들기","등 윗부분이 들리지만 골반은 바닥에 남아요. 몸 전체를 일으키는 동작과 구분해요."],
+    "kneeHug":["maximus","calf","양 무릎 접기","양발이 떨어져 두 무릎이 몸통에 가까워져요."]
+  },
+  "골반·허벅지": {
+    "hipMarch":["psoas_major","otherFoot","반대발 지지","한쪽 무릎이 올라가도 반대발과 엉덩이는 받침에 남아요."],
+    "legRaise":["rectus","calf","무릎 편 채","무릎이 먼저 접히지 않고 허벅지가 올라가요."],
+    "groinStretch":["adductor_longus","foot","발 위치 유지","체중이 반대쪽으로 옮겨 갈 때 선택한 쪽 허벅지 안쪽을 봐요."],
+    "squeeze":["adductor_longus","calf","무릎 사이","받침을 사이에 두고 두 무릎이 서로 가까워져요. 조이는 힘은 알 수 없어요."],
+    "adduct":["adductor_brevis","foot","아래 다리 들기","위 다리가 앞쪽에 남아 있을 때 아래쪽 다리만 바닥에서 떨어져요."],
+    "bridge":["maximus","foot","발바닥 지지","발이 움직이지 않고 골반과 허벅지가 함께 올라와요."],
+    "hipExtend":["maximus","calf","굽힌 무릎 유지","무릎을 굽힌 상태에서 허벅지가 올라가고 골반은 바닥에 남아요."],
+    "abduct":["medius","calf","위 무릎 펴기","골반이 뒤로 넘어가지 않고 위 다리 전체가 들려요. 무릎을 열 때와 비교해요."],
+    "clam":["medius","foot","두 발은 가까이","발을 가까이 둔 채 위 무릎이 열려요. 다리를 펴서 드는 경우와 달라요."],
+    "reverseClam":["tensor_fasciae_latae","calf","무릎 가까이","위쪽 발이 들릴 때 두 무릎은 가까이 있어요. 골반 회전과 구분해요."],
+    "piriformis":["piriformis","foot","발목 받치기","발목을 반대쪽 허벅지에 올릴 때 허벅지가 바깥으로 돌아요."],
+    "outerHip":["tensor_fasciae_latae","thigh","골반 옆 이동","두 발은 교차한 채 몸통과 골반의 이동을 나눠 봐요."],
+    "quadStretch":["rectus","thigh","골반 유지","뒤꿈치가 엉덩이에 가까워질 때 허벅지까지 바닥에서 떨어지지 않아요."],
+    "hamStretch":["semitendinosus","hand","허벅지 받침","허벅지를 받친 채 무릎이 펴져요. 골반을 더 당기는 동작과 구분해요."]
+  },
+  "무릎·종아리": {
+    "kneeExtend":["vastus","calf","무릎 축","허벅지가 의자에서 들리지 않고 종아리가 앞으로 움직여요."],
+    "squat":["vastus_lateralis","foot","발 지지","몸을 낮추는 구간과 다시 올라오는 구간의 무릎 방향을 비교해요."],
+    "sitStand":["maximus","pelvis","의자에서 분리","상체가 앞으로 기우는 구간과 엉덩이가 떨어지는 시점을 나눠 봐요."],
+    "hamCurl":["hamstring","calf","무릎 위치","뒤꿈치가 올라갈 때 허벅지 전체가 앞으로 나오는지 봐요."],
+    "calfStraight":["calf","calf","뒷무릎 폄","뒤꿈치가 바닥에 닿은 채 뒷무릎이 펴져 있어요."],
+    "calfBent":["soleus","calf","뒷무릎 굽힘","뒤꿈치가 바닥에 닿은 채 뒷무릎도 굽혀져요."],
+    "heelRaise":["calf","ball","앞발 지지","발 앞부분을 남겨 두고 양쪽 뒤꿈치가 올라가요."]
+  },
+  "발목·발": {
+    "ankleRange":["tibialis","foot","발목 기준","정강이 전체를 돌리는지 발끝이 원을 그리는지 구별해요."],
+    "toeUp":["tibialis","foot","발등 전체","뒤꿈치가 남아 있는 동안 발등 전체가 정강이 쪽으로 올라와요."],
+    "invert":["tibialis_posterior","innerFoot","안쪽 가장자리","무릎이 함께 돌지 않고 발 안쪽이 올라오는지 봐요."],
+    "evert":["fibularis","outerFoot","바깥 가장자리","정강이와 비교해 발 바깥쪽 가장자리가 들려요."],
+    "toeMove":["extensor_hallucis_longus","ball","발가락 뿌리","발목 각도와 발가락이 올라오는 방향을 따로 봐요."],
+    "toeStretch":["flexor_digitorum_brevis","toeTip","발가락 위로","발가락 뿌리가 젖혀져 발바닥 쪽이 길어지는 방향이에요."],
+    "towel":["flexor_digitorum_longus","toeTip","발가락 말기","발가락이 바닥 쪽으로 굽는 방향을 봐요. 각 마디를 분리해 그린 모형은 아니에요."],
+    "arch":["hallux","arch","발 안쪽 아치","뒤꿈치와 앞발이 닿은 채 안쪽 아치가 변하는 모습을 확대했어요. 발가락 말기와 구분해요."]
+  }
+}

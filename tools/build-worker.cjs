@@ -3,10 +3,10 @@ const fs = require('node:fs')
 const path = require('node:path')
 const {createHash} = require('node:crypto')
 
-const [site, home, atlas] = process.argv.slice(2)
+const [site, home, atlas, motions, principles] = process.argv.slice(2)
 const worker = fs.readFileSync(path.join(__dirname, 'site-worker.js'), 'utf8')
 process.chdir(site)
-const routes = {'index.html':home, 'anatomy.html':atlas}
+const routes = {'index.html':home, 'anatomy.html':atlas, 'motions.html':motions, 'principles.html':principles}
 const files = fs.readdirSync('.').filter(file=>file!=='assets')
   .concat(fs.readdirSync('assets').map(file=>'assets/'+file)).sort()
 const version = createHash('sha256').update(worker)

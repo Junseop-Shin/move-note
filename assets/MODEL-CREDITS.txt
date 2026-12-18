@@ -1,0 +1,23 @@
+Move Note · detail-supplement-1.js · CC BY-SA 4.0
+https://creativecommons.org/licenses/by-sa/4.0/
+Source and upstream modifications
+https://github.com/Charleeh/ecorche/blob/320805e06aee51e2e6f6b22533eb2a59d43f2d4d/ATTRIBUTION.md
+Écorché by Charleeh, model/ecorche.glb at that revision. The model includes
+simplification, mirroring, clipping, surface adjustment and quantization.
+Z-Anatomy by Gauthier Kervyn, https://www.z-anatomy.com/ · CC BY-SA 4.0
+https://github.com/Z-Anatomy/The-blend
+BodyExplorer glTF export by Johan Bellander, revision 7d04bf3
+https://github.com/JohanBellander/BodyExplorer
+BodyParts3D, © The Database Center for Life Science licensed under
+CC Attribution 4.0 International https://creativecommons.org/licenses/by/4.0/
+https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html
+
+Move Note selected both sides of latissimus dorsi, quadratus lumborum,
+multifidus lumborum, masseter, temporalis, rectus abdominis, internal oblique
+and transversus abdominis from Écorché. The two parts of each masseter were
+grouped per side. Move Note translated the models to the local atlas, removed
+vertex tints and re-encoded positions, normals and triangles.
+The hand pair was isolated from the thumb-side connected components of
+BodyParts3D FJ1509 and FJ1509M. All eighteen meshes are compressed for display.
+This notice covers the supplementary model file. Original data retain their
+respective licences. No endorsement by the original creators is implied.

@@ -1,6 +1,10 @@
 # 전신 시안의 출처와 사용 범위
 
+[3D 동작 73종의 구현과 부위별 연구 15편](docs/body-learning.md) · [동작별 비교 기준](knowledge/body-scenes.json) · [근육별 길이 변화와 임상 연구](knowledge/body-learning.json)
+
 [기획서](PLAN.md) · [연구 자료 수집](RESEARCH.md) · [전신 해부 모델](anatomy.html) · [기록·공유 시안](share.html)
+
+[근육별 PubMed 수집 기록](research/2026-12-14-muscles/README.md) · [동작과 기능에 관한 초록 48건](research/2026-12-14-muscles/studies.md) · [연구용 3D 모델](muscle-lab.html)
 
 ## 전신 해부 모델
 
@@ -41,7 +45,7 @@ node tools/build-anatomy.cjs ./bodyparts3d
 
 ### 출처와 기록 관리
 
-로그인이나 피드백 수집 기능은 없다. 화면을 둘러보는 동안 클릭과 답변을 전송하지 않는다. 참고 자료나 자일 소개 링크를 누르면 해당 사이트가 새 탭에서 열린다. 자일 링크는 동작에 답한 뒤 일반 결과에서만 표시하고 인쇄와 공유 메모에서 제외한다. 링크에는 입력한 위치나 답변을 넣지 않는다.
+로그인이나 피드백 수집 기능은 없다. 공개 주소에서 방문 및 성능, 기록 시작과 결과 도달, 자일 링크 클릭 횟수를 집계한다. 선택 부위, 답변, 메모는 집계에서 제외한다. 참고 자료나 자일 소개 링크를 누르면 해당 사이트가 새 탭에서 열린다. 자일 링크는 첫 화면과 동작에 답한 뒤 일반 결과에서 표시하고 인쇄와 공유 메모에서 제외한다. 링크에는 입력한 위치나 답변을 넣지 않는다.
 
 [동작별 참고 자료](knowledge/motions.json)의 URL과 시연에서 달라진 부분을 ‘참고 자료와 한계’에 표시한다. 자료를 고친 뒤 프로젝트 루트에서 `node tools/build-knowledge.cjs`를 실행하면 화면용 파일이 갱신된다. 시연 방향의 출처와 개인별 효과에 관한 연구를 구별한다. 어깨 비교 화면에서는 개별 검사에 관한 문헌고찰, 해부 보기에서는 해당 문헌과 팔 벌리기에 참여하는 근육에 관한 자료를 열 수 있다.
 
@@ -56,17 +60,63 @@ node tools/build-anatomy.cjs ./bodyparts3d
 - IS-A 원본 피부는 FMA7163 · BP9115 · FJ2810이다. 피부와 내부 구조의 축과 단위를 동일하게 맞췄다. 반바지를 모델링하고 옷 안쪽의 표면을 정리했다. 선택 영역은 피부 위치를 기준으로 정한 시안이며 의학적 경계가 아니다.
 - 편집용 GLB가 있는 상태에서 프로젝트 루트에서 `node tools/build-surface.cjs ./bodyparts3d/FJ2810.obj`를 실행한다. OBJ 경로는 준비한 자료에 맞춘다. [조각 대응표](knowledge/motion_structures.json)의 양쪽 파일을 확인하고 피부와 내부 구조를 각각 압축한 뒤 파일 목록을 assets/surface-data.js에 쓴다. 별도 전신 해부 화면의 모델 파일 14개는 기록 화면에서 읽지 않는다.
 - [추가 근육과 좌우 파일](knowledge/exploration.json)은 정적 GLB의 조각을 사용한다. `node tools/build-surface.cjs --details`로 기존 피부를 유지하고 내부 구조를 다시 만든다. [등](https://www.ncbi.nlm.nih.gov/sites/books/NBK537074/), [아래팔](https://www.ncbi.nlm.nih.gov/books/NBK536975/), [허벅지 뒤쪽](https://www.ncbi.nlm.nih.gov/sites/books/NBK554598/), [발](https://www.ncbi.nlm.nih.gov/sites/books/NBK539705/)의 해부학 자료와 모델상의 위치를 참고한다. 부위별로 보이는 근육은 주변 구조의 예시다.
-- 어깨를 고른 후 ‘팔 옆으로 벌리기’에서 확인하는 네 근육은 [팔 벌리기 해부학 자료](https://www.ncbi.nlm.nih.gov/books/NBK537148/)를 참고했다. 삼각근과 승모근은 여러 조각을 함께 칠한다. 근육별 역할을 간단히 설명하며, 조각별 활성도나 증상의 원인을 알 수 없다. [어깨 신체검사 체계적 문헌고찰](https://pubmed.ncbi.nlm.nih.gov/28122541/)은 개별 검사의 한계를 보고한다.
+- 어깨를 고른 후 ‘팔 옆으로 벌리기’의 초기 목록에 넣은 네 근육은 [팔 벌리기 해부학 자료](https://www.ncbi.nlm.nih.gov/books/NBK537148/)를 참고했다. 삼각근과 승모근은 여러 조각을 함께 칠한다. 근육별 역할을 간단히 설명하며, 조각별 활성도나 증상의 원인을 알 수 없다. [어깨 신체검사 체계적 문헌고찰](https://pubmed.ncbi.nlm.nih.gov/28122541/)은 개별 검사의 한계를 보고한다.
 - 원본 피부를 직접 구부린 시험에서는 겨드랑이 표면이 늘어졌다. 정적 피부와 해부 화면은 같은 모델을 쓰고 동작은 화면에 ‘시연 모델’이라고 표시한 별도 관절 모델을 쓴다. 시연에서도 불편한 쪽의 넓은 부위를 표시한다.
 
 ## 동작과 안전 안내
 
-[동작 24종의 참고 자료와 차이](knowledge/motions.json)에서 원자료를 확인할 수 있다. 관절 회전은 시각화 목적의 근사치다. 실제 움직임을 촬영해 측정하지 않았고 근육 활성·관절 가동 각도·통증 발생 조직을 계산하지 않는다. 원자료의 대상이나 보조 자세가 다를 수 있어 각도와 반복 횟수를 운동 목표로 제시하지 않는다.
+[동작 29종의 참고 자료와 차이](knowledge/motions.json)에서 원자료를 확인할 수 있다. 관절 회전은 시각화 목적의 근사치다. 실제 움직임을 촬영해 측정하지 않았고 근육 활성·관절 가동 각도·통증 발생 조직을 계산하지 않는다. 원자료의 대상이나 보조 자세가 다를 수 있어 각도와 반복 횟수를 운동 목표로 제시하지 않는다.
 
 - [Leeds의 아래팔 회전](https://www.leedsth.nhs.uk/patients/resources/elbow-exercises/)과 [손목 굽힘·폄](https://www.leedsth.nhs.uk/patients/resources/wrist-exercises/)을 구분했다. [North Tees 의자 운동](https://www.nth.nhs.uk/resources/chair-exercises/)에서 양쪽 뒤꿈치 들기와 한 발을 앞뒤로 미는 움직임을 참고했다. 시연에서는 미끄럼판을 생략했다. 비교 질문의 순서, 반복 수와 효과에 관한 근거로 사용하지 않는다.
 - 어깨는 [Royal Devon 팔 벌리기 8쪽](https://www.royaldevon.nhs.uk/media/hy4ei2og/1st-time-shoulder-dislocation-rd-e-25-826-001.pdf#page=8)의 움직임 방향, [AAOS 가슴 앞 스트레칭](https://www.orthoinfo.org/bodypart/shoulder/rotator-cuff-and-shoulder-conditioning-program/)과 [NHS 측면 들기 7쪽](https://northcheshireandmersey.nhs.uk/media/3aaixkhv/shoulder-strengthening-exercises-patient-advice-sheet.pdf#page=7)의 예를 참고했다. 탈구 후 자료의 적용 대상이나 횟수는 가져오지 않았다. 스트레칭에서는 반대 손의 보조를 생략했다. 아령의 무게와 운동량을 제안하지 않는다.
 - [NHS 앉아서 하는 운동](https://www.nhs.uk/live-well/exercise/sitting-exercises/)과 [근력 운동](https://www.nhs.uk/live-well/exercise/strength-exercises/), [Leeds 어깨 운동](https://www.leedsth.nhs.uk/patients/resources/shoulder-exercises/), [Frimley 팔꿈치·손목·손](https://www.fhft.nhs.uk/patients-and-visitors/patient-information-library/elbow-wrist-and-hand), [Royal Devon 의자 운동](https://www.royaldevon.nhs.uk/media/bsoft31p/seated-exercise-programme-rd-e-20-079-002.pdf), [CUH 허리 움직임](https://www.cuh.nhs.uk/patient-information/back-mobility-exercises/)을 참고했다.
 - 허리와 전신 공통 주의사항은 [NHS 허리 통증](https://www.nhs.uk/conditions/back-pain/), [관절 통증](https://www.nhs.uk/symptoms/joint-pain/), [가슴 통증](https://www.nhs.uk/symptoms/chest-pain/), [뇌졸중 신호](https://www.nhs.uk/conditions/stroke/symptoms/), [심부정맥혈전증](https://www.nhs.uk/conditions/deep-vein-thrombosis-dvt/), [NICE 척수 압박 지침](https://www.nice.org.uk/guidance/ng234/chapter/Recommendations)과 [소방청 119 안내](https://www.nfa.go.kr/nfa/safetyinfo/emergencyservice/119emergencydeclaration/)를 참고했다. 한국어·국내 의료 이용 상황에 맞춘 검토와 부위별 예외 확인 전이다.
+
+### 손목 상세 자료의 사용 범위
+
+[손목 자료와 출처](knowledge/wrist.json)의 안전 문구는 [NHS의 손목 통증 안내](https://www.nhs.uk/symptoms/hand-pain/wrist-pain/), [NHS inform의 찜질 주의사항](https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/arm-shoulder-and-hand-problems-and-conditions/wrist-hand-finger-and-thumb-problems), [Mayo Clinic의 새끼손가락 쪽 통증 설명](https://www.mayoclinic.org/diseases-conditions/ulnar-wrist-pain/symptoms-causes/syc-20355510)을 참고했다. 한국의 긴급 연락처를 사용하고 판단하기 어려우면 운동을 열지 않는다.
+
+- [NHS inform의 손목·손·손가락 운동 안내](https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/arm-shoulder-and-hand-problems-and-conditions/exercises-for-wrist-hand-and-finger-problems)에서 새 움직임을 시작할 때의 예시인 2~3회를 참고했다. 시안은 통증이 없는 범위의 가벼운 움직임만 제안한다. [케임브리지대병원의 손가락 운동 안내](https://www.cuh.nhs.uk/patient-information/hand-therapy-active-finger-exercises/)를 참고해 손가락 벌리기와 모으기도 추가했다. 시연에서는 엄지를 쉬게 두고 작은 범위에서 움직인다. 개인별 적정 횟수나 불편한 위치에 대한 치료 효과는 확인하지 않았다.
+- [케임브리지대병원 손목 동작](https://www.cuh.nhs.uk/patient-information/hand-therapy-active-wrist-exercises/)에서 움직임 방향을 참고했다. [스트레칭 자료](https://www.dynamichealth.nhs.uk/help-and-advice/wrist-hand-and-thumb-pain/)의 손 보조와 외부 하중은 생략했다. [등척성 운동](https://www.cuh.nhs.uk/patient-information/hand-therapy-isometric-wrist-exercises/)은 원리만 다룬다. 횟수와 유지 시간은 개인별로 권하지 않는다.
+- [해부학 표](https://anatomy.ttuhscep.edu/schemes/forearm_tables.html)와 [관절 움직임 설명](https://anatomy.ttuhscep.edu/modules/upper_limb_module/upper_limb_13.html)은 근육 경로와 기능을 설명하는 용도다. [촉진의 일치도 연구](https://pubmed.ncbi.nlm.nih.gov/28098584/)와 [팔꿈치 안쪽 신경 안내](https://www.nth.nhs.uk/resources/hand-therapy-cubital-tunnel-syndrome/)를 고려해 강한 압박이나 자극점 탐색을 지시하지 않는다.
+- [생활 상황과 추가 질문](knowledge/wrist-contexts.json)에 연결한 [조사표](research/2026-12-16-wrist-links/README.md)의 움직임 연구에서 출처를 추출한다. [손에 힘을 줄 때 손목폄근의 역할](https://pubmed.ncbi.nlm.nih.gov/34024262/), [자쪽 두 근육의 안정화 작용](https://pubmed.ncbi.nlm.nih.gov/37125755/), [받침 위치에 따른 어깨와 손목의 차이](https://pubmed.ncbi.nlm.nih.gov/24054504/)는 동작 설명에 쓴다. 각각의 생활 상황과 운동을 연결한 순서는 임상시험에서 비교한 결과가 아니다.
+- [East Kent NHS 손가락 운동](https://leaflets.ekhuft.nhs.uk/tendon-glide-exercises/html/)에서 손목을 곧게 두고 손가락 관절을 굽히는 자세를 참고했다. 화면에서는 물건을 들지 않고 네 손가락을 조금만 굽혔다 펴는 동작으로 단순화했다. 손가락 관절별 움직임과 근육의 길이를 실측하지 않았다.
+- [가공 도구](tools/build-wrist.cjs)는 BodyParts3D의 왼팔 피부와 뼈, 근육을 추출한다. 오른쪽은 좌우 반전한 모델이다. 손목 굽힘·폄과 기울임은 손목 부근의 정점에 회전량을 나누어 적용한다. 위에는 피부 모델을, 아래에는 같은 동작과 관련된 근육과 뼈를 표시한다. 손가락 벌리기는 피부 모델로만 시연한다. 색상은 참고 범위이며 개인의 실제 근육 변형이나 긴장도를 측정하지 않는다.
+
+### 추가 시연과 비교 조건
+
+두 번째 비교 동작을 바꿀 수 있는 10개 부위에 아래 다섯 동작을 추가했다. 출처의 대상과 자세가 다른 경우가 있어 시연은 방향을 이해하는 데만 사용한다.
+
+| 추가 시연 | 적용 부위 | 참고한 동작과 차이 |
+|---|---|---|
+| [앉아서 어깨 바깥 돌리기](docs/shoulder-rotation.png) | 어깨·위팔 | [CUH 어깨 가동 운동](https://www.cuh.nhs.uk/patient-information/shoulder-range-of-movement-exercises-active/)의 회전 방향. 팔꿈치를 몸에 붙이는 정도는 근사치다. |
+| 손가락 사이 벌리기 | 손 | [Royal Berkshire 손가락 운동](https://www.royalberkshire.nhs.uk/media/r3umes1s/finger-exercises_mar26.pdf#page=1)의 벌림과 모음. 받침 없이 보여 준다. |
+| 앉아서 몸통 옆으로 기울이기 | 등·허리 | [Royal Marsden 옆으로 기울이기](https://patientinfolibrary.royalmarsden.nhs.uk/sites/default/files/documents/RS-1116-04.pdf#page=4)에서 의자 옆으로 손이 내려가는 방향을 참고했다. |
+| 앉아서 발목으로 원 그리기 | 종아리·정강이, 발목, 발 | [East Lancashire 의자 운동](https://elht.nhs.uk/application/files/2516/9020/9500/Ankle_OA_-_Patient__Information_and_Exercises_-_v_1_5.2020_1.pdf#page=6)의 한 방향만 표현한다. |
+| 누워서 한쪽 무릎 옆으로 열기 | 골반·엉덩이, 허벅지 | [RNOH 수술 후 교육 자료](https://www.rnoh.nhs.uk/patients-and-visitors/patient-information-guides/total-hip-replacement-exercise-pack)에서 무릎이 움직이는 방향을 참고했다. 손 위치와 호흡은 생략했다. |
+
+[근육 사전](knowledge/muscle_index.json)에서 78개 근육의 191개 조각을 골랐다. 기록 앱에서 추가 9쌍과 합쳐 87개 근육을 표시한다. [동작별 문헌](knowledge/movement_links.json)과 [구간별 정보](knowledge/body-routes.json)는 관찰 방향과 해부학적 위치의 참고 자료다. 머리·가슴·배와 사타구니 중앙에서는 운동으로 바로 넘어가지 않는다.
+
+## 추가 모델과 구간 표시
+
+2026년 12월 17일 로컬 버전 · [모델 고지 전문](assets/MODEL-CREDITS.txt) · [선택한 원본과 SHA-256](knowledge/supplement.json) · [오른쪽](docs/models-right.jpg) · [왼쪽](docs/models-left.jpg)
+
+1. [Écorché 고정본](https://github.com/Charleeh/ecorche/tree/320805e06aee51e2e6f6b22533eb2a59d43f2d4d)에서 광배근·요방형근·요추 다열근·교근·측두근·복직근·내복사근·복횡근을 양쪽에서 선택했다. 교근은 각 측의 얕은 부분과 깊은 부분의 삼각형을 한 조각으로 묶었다. [오른쪽 추가 5개](docs/models-extra-right.jpg)와 [왼쪽 추가 5개](docs/models-extra-left.jpg)를 네 방향에서 확인했다. [원본 저자와 수정 이력](https://github.com/Charleeh/ecorche/blob/320805e06aee51e2e6f6b22533eb2a59d43f2d4d/ATTRIBUTION.md)에 BodyParts3D, Gauthier Kervyn의 Z-Anatomy, Johan Bellander의 BodyExplorer 변환, Charleeh의 Écorché가 명시되어 있다. 원본에 좌우 대칭 처리, 단순화와 표면 조정이 포함된다.
+2. 같은 FMA ID를 가진 골반뼈·위팔뼈·갈비뼈·허리뼈 33개의 경계 상자 중심을 맞췄다. 변환은 미터 단위 XYZ에 약 (−0.00000245, −0.078125, +0.079319)를 더한다. 최대 중심 오차는 0.124 mm 미만이다. 정점, 근육층, 실제 부착면의 해부학적 검증은 별개다.
+3. 기존 BodyParts3D FJ1509와 FJ1509M에서 연결 요소를 구분했다. 큰 네 덩어리 중 엄지 방향에 있고 첫째·둘째 손허리뼈 중심에 가까운 조각을 선택했다. 오른쪽 633개, 왼쪽 629개 정점이다. 원본의 모든 작은 섬이 포함되지는 않는다.
+4. 색상은 앱에서 지정한다. 정점과 법선, 삼각형을 변환하고 압축했다. 새 모델 파일은 [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)으로 표시했다. BodyParts3D 원본의 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 고지도 보존한다. 공개 재배포 전 앱과 파생 이미지에 대한 적용 범위를 별도 검토한다.
+5. 준비한 기본 GLB가 assets/anatomy.glb에 있을 때 프로젝트 루트에서 아래 명령으로 재현한다. 정적 앱 패키지는 이미 압축된 파일을 사용한다.
+
+~~~sh
+curl --fail --location https://raw.githubusercontent.com/Charleeh/ecorche/320805e06aee51e2e6f6b22533eb2a59d43f2d4d/model/ecorche.glb --output .package.ecorche.glb
+node tools/build-supplement.cjs .package.ecorche.glb
+node tools/build-knowledge.cjs
+node tools/build-body.cjs
+~~~
+
+[모델 검사](tools/check-models.cjs)는 25개 근육 양쪽에서 시작·끝에 대응하는 뼈의 표면점을 찾아 구간을 표시할 방향을 계산한다. 기시·정지 부위를 직접 분할한 자료는 없다. [OpenStax의 머리·목·등](https://openstax.org/books/anatomy-and-physiology-2e/pages/11-3-axial-muscles-of-the-head-neck-and-back), [배와 흉곽](https://openstax.org/books/anatomy-and-physiology-2e/pages/11-4-axial-muscles-of-the-abdominal-wall-and-thorax), [어깨와 팔](https://openstax.org/books/anatomy-and-physiology-2e/pages/11-5-muscles-of-the-pectoral-girdle-and-upper-limbs), [골반과 다리](https://openstax.org/books/anatomy-and-physiology-2e/pages/11-6-appendicular-muscles-of-the-pelvic-girdle-and-lower-limbs)는 부위별 참고 자료다. 모든 부착 지점이 개별 대조나 전문가 감수를 마쳤다는 의미는 없다.
+
+[24개 근육 검토표](docs/exercise-review.md)에 운동 동작과 관찰용 자료, 연결을 유보한 항목과 제한점을 적었다. 사타구니에서 [Berkshire Healthcare의 모으는 자세](https://www.berkshirehealthcare.nhs.uk/advice/groin-strain)와 [CUH의 고관절 스트레칭](https://www.cuh.nhs.uk/patient-information/stretches-for-the-hip/)을 참고했다. 자세와 받침은 화면에 맞춰 단순화했다. [NHS 골반 통증](https://www.nhs.uk/symptoms/pelvic-pain/)과 [고환 통증](https://www.nhs.uk/symptoms/testicle-pain/)을 참고해 위험 신호가 있거나 판단하기 어려우면 진행을 중단하도록 했다.
 
 ## 정적 앱 묶음
 
@@ -74,10 +124,10 @@ node tools/build-anatomy.cjs ./bodyparts3d
 
 [모델 압축 도구](tools/pack-meshes.cjs)는 인접한 정점과 삼각형 인덱스의 차를 저장하고 gzip으로 압축한다. [브라우저 로더](mesh-loader.js)는 DecompressionStream을 사용한다. 모델을 분할하기 전후로 피부와 내부 구조 92개, 별도 전신 해부 모델 707개의 좌표·법선·삼각형 인덱스가 모두 일치했다. 피부와 관절 모델의 해부학적 차이는 그대로 남아 있다.
 
-## 정적 앱 배포본 확인 기록
+## 이전 정적 앱 배포본 확인 기록
 
 - [CUH 허리 움직임 안내](https://www.cuh.nhs.uk/patient-information/back-mobility-exercises/)의 무릎 안기, 좌우 움직이기, 브리지, 골반 기울이기를 별도 시연 모델에 적용했다. 바닥의 높이, 발 위치, 어깨 위치를 기준으로 고관절과 무릎의 방향을 계산한다. 원본 그림을 복제하지 않았으며 개별 운동의 범위나 효과는 검증하지 않았다.
-- [회귀 검사](tools/check-app.py)에서 대표 좌표 22개, 중단, 기록에서 뺀 값의 비저장, 재확인과 삭제, 동작 24종의 다섯 시점, 3D를 사용할 수 없는 화면의 기록을 확인했다. 이미지 저장과 인쇄 미리보기, 복사 항목과 자세 필터도 확인했다.
+- [회귀 검사](tools/check-app.py)에서 대표 좌표 22개, 중단, 기록에서 뺀 값의 비저장, 재확인과 삭제, 동작 29종의 다섯 시점, 3D를 사용할 수 없는 화면의 기록을 확인했다. 이미지 저장과 인쇄 미리보기, 복사 항목과 자세 필터도 확인했다.
 - 로컬 정적 서버에서 사용자가 오프라인 저장을 선택한 상황을 시험했다. 캐시에 들어간 앱 파일 42개를 확인하고 서버와 브라우저 네트워크를 차단한 상태에서 다시 열어 위치·동작·주변 근육과 전신 해부 화면을 확인했다. 실제 스마트폰 설치와 외부 전송은 시험하지 않았다. [실행 안내](README.md)
 
 ## 2026-12-14 이전 시안 확인 기록
@@ -100,3 +150,10 @@ node tools/build-anatomy.cjs ./bodyparts3d
 - 동작이 있는 15개 부위는 ‘시연만 봤어요’로 진행했을 때 재확인이 들어가지 않았다. 허리 경로에서는 불확실 응답에 따른 중단, 운동 경험이 있는 경로의 재확인, 선택 항목 제외도 확인했다.
 - 너비 320·390·800·1080px의 브라우저 화면으로 시험했다. 실물 휴대폰에서 터치 오차, 속도, 기기 공유를 확인하는 단계는 남아 있다. 복사와 기기 공유는 실제 외부 발송 없이 테스트용 수신 함수로 전달되는 문자열을 비교했다.
 - 문헌 표본은 기획 검토용이다. 일부 병원은 자동 접근 시 403을 반환했다. Leeds와 Frimley의 안내는 공개 검색 자료에서 확인했다. 접근할 수 없다면 [Worcestershire 상지 자료 9쪽](https://www.worcsacute.nhs.uk/documents/documents/patient-information-leaflets-a-z/self-directed-rehabilitation-and-information-pack/?layout=file#page=9)에도 팔꿈치·손목·손가락 자세의 참고 예시가 있다.
+
+## 손목 자세와 힘의 방향
+
+[검토 기록](research/2026-12-17-wrist/README.md)에 기존 80건의 판정, 18건의 세부 근거, 고유 영상 13개의 표본 시점, 세 질문에 대한 보충 검색을 정리했다. [상황 연결표](knowledge/wrist-observation.json)의 문헌 번호가 동작 설명으로 분류됐는지 빌드에서 확인한다. 연구용 원본 영상과 초록은 배포 파일에 포함하지 않는다.
+
+- [Cambridge University Hospitals](https://www.cuh.nhs.uk/patient-information/hand-therapy-isometric-wrist-exercises/)의 폄 저항 예는 내 운동의 고정 동작과 연결했다. [Physitrack의 ECU 예](https://uk.physitrack.com/home-exercise-video/isometric-wrist-ulnar-deviation)는 폄과 새끼손가락 방향을 합친 참고 시연이다. 손목을 고정하는 모델을 공유하며 보조 손의 위치와 표시 방향이 다르다.
+- [Physitrack의 탁자 지지 덤벨 굽힘](https://na.physitrack.com/home-exercise-video/dumbbell-wrist-flexion)의 후반부를 참고해 반대 손이 닿는 위치를 표시했다. [벤치프레스 비교 연구](https://pubmed.ncbi.nlm.nih.gov/33555823/)는 그립 너비에 따른 팔꿈치·어깨의 관절 모멘트 설명에만 적용했다.

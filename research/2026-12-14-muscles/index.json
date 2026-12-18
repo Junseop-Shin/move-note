@@ -1,0 +1,135 @@
+{
+  "database": "PubMed",
+  "query_file": "search.json",
+  "queries": 174,
+  "muscles": 87,
+  "returned_ids": 3918,
+  "unique_pmids": 2929,
+  "previous_hits": 57,
+  "base_unique_with_gap_reviews": 2912,
+  "new_unique": 2872,
+  "combined_unique": 5784,
+  "book_documents": 37,
+  "with_abstract": 2929,
+  "empty_queries": [
+    "internal_intercostal.exercise",
+    "subclavius.exercise",
+    "iliocostalis_thoracis.exercise",
+    "pectineus.exercise",
+    "adductor_brevis.exercise"
+  ],
+  "excluded": [
+    "17431619",
+    "17702998",
+    "30779716",
+    "36135425",
+    "39764299",
+    "40827942",
+    "41226112"
+  ],
+  "check_notice": [
+    "11206820",
+    "12917959",
+    "16533350",
+    "20593204",
+    "22032998",
+    "23121477",
+    "27085996",
+    "27660368",
+    "28530448",
+    "31475359",
+    "31502142",
+    "31642203",
+    "31808555",
+    "32163325",
+    "32252103",
+    "33767255",
+    "33790400",
+    "33901247",
+    "34375990",
+    "35622675",
+    "36166431",
+    "37565891",
+    "37956135",
+    "37979641",
+    "38237263",
+    "38463996",
+    "38765985",
+    "38884172",
+    "39043949",
+    "39251643",
+    "39518383",
+    "39718525",
+    "40266553",
+    "40783763",
+    "41331647",
+    "42200270",
+    "42249474",
+    "42291380"
+  ],
+  "catalog": [
+    {
+      "file": "catalog/139137-15466722.json",
+      "records": 250
+    },
+    {
+      "file": "catalog/15523536-21886545.json",
+      "records": 250
+    },
+    {
+      "file": "catalog/21906316-25627150.json",
+      "records": 250
+    },
+    {
+      "file": "catalog/25636500-28714757.json",
+      "records": 250
+    },
+    {
+      "file": "catalog/28722874-31174188.json",
+      "records": 250
+    },
+    {
+      "file": "catalog/31177248-33040590.json",
+      "records": 250
+    },
+    {
+      "file": "catalog/33049982-35051713.json",
+      "records": 250
+    },
+    {
+      "file": "catalog/35056378-36934466.json",
+      "records": 250
+    },
+    {
+      "file": "catalog/36966740-38432824.json",
+      "records": 250
+    },
+    {
+      "file": "catalog/38432826-39919930.json",
+      "records": 250
+    },
+    {
+      "file": "catalog/39920812-41441403.json",
+      "records": 250
+    },
+    {
+      "file": "catalog/41450418-43174365.json",
+      "records": 179
+    }
+  ],
+  "abstract_review": {
+    "date": "2026-12-15",
+    "total": 48,
+    "from_queries": 41,
+    "supplemental_pmids": [
+      "539365",
+      "3710323",
+      "4050986",
+      "11208979",
+      "18849097",
+      "28943236",
+      "35093733"
+    ]
+  },
+  "combined_unique_including_supplemental": 5791
+}

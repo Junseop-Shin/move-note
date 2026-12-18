@@ -221,6 +221,52 @@
         "등 위쪽은 그대로 두고 골반이 살짝 들려요",
         "골반이 다시 내려와요"
       ]
+    },
+    "outward": {
+      "goal": "움직임",
+      "position": "앉아서",
+      "steps": [
+        "팔꿈치를 굽혀 손이 앞을 향해요",
+        "양손이 서로 멀어져요",
+        "천천히 가운데로 돌아와요"
+      ]
+    },
+    "spread": {
+      "goal": "움직임",
+      "position": "서서",
+      "steps": [
+        "팔꿈치를 굽히고 손을 펴요",
+        "네 손가락 사이가 벌어져요",
+        "손가락이 다시 모여요"
+      ]
+    },
+    "lean": {
+      "goal": "움직임",
+      "position": "앉아서",
+      "steps": [
+        "바로 앉아 양팔을 내려요",
+        "한쪽 손이 의자 옆으로 내려가요",
+        "반대쪽 손이 내려가요"
+      ],
+      "alternating": true
+    },
+    "circle": {
+      "goal": "움직임",
+      "position": "앉아서",
+      "steps": [
+        "한쪽 발을 살짝 들어요",
+        "발끝이 원의 반대편을 지나요",
+        "원이 완성되며 처음 위치로 돌아와요"
+      ]
+    },
+    "fallout": {
+      "goal": "움직임",
+      "position": "누워서",
+      "steps": [
+        "등을 대고 두 발을 바닥에 둬요",
+        "한쪽 무릎이 천천히 옆으로 열려요",
+        "무릎이 처음 위치로 돌아와요"
+      ]
     }
   },
   "library": {
@@ -228,10 +274,12 @@
       "turn"
     ],
     "shoulder": [
-      "raise"
+      "raise",
+      "outward"
     ],
     "upperarm": [
-      "reach"
+      "reach",
+      "outward"
     ],
     "elbow": [
       "curl",
@@ -246,37 +294,45 @@
       "roll"
     ],
     "hand": [
-      "grip"
+      "grip",
+      "spread"
     ],
     "upperback": [
-      "twist"
+      "twist",
+      "lean"
     ],
     "lumbar": [
       "pelvic",
       "sway",
       "hug",
       "bridge",
-      "rise"
+      "rise",
+      "lean"
     ],
     "hip": [
-      "march"
+      "march",
+      "fallout"
     ],
     "thigh": [
       "leg",
-      "slide"
+      "slide",
+      "fallout"
     ],
     "knee": [
       "slide"
     ],
     "shin": [
       "toe",
-      "heel"
+      "heel",
+      "circle"
     ],
     "ankle": [
-      "heel"
+      "heel",
+      "circle"
     ],
     "foot": [
-      "heel"
+      "heel",
+      "circle"
     ]
   }
 }

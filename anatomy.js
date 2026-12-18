@@ -7,29 +7,20 @@ async function loadAtlas() {
   renderer.setPixelRatio(Math.min(devicePixelRatio, 1.75))
   const scene = new T.Scene()
   const camera = new T.OrthographicCamera(-1,1,1,-1,.01,16)
-  scene.add(new T.HemisphereLight(0xfff9f2,0xbfc8d2,1.12))
-  const lights = [[-3,5,4,1.72,0xfffaf5],[3,1,3,.58,0xf3fbff],[1,2,-4,1.6,0xfff8f0]]
-  for (const [x,y,z,power,color] of lights) {
-    const light = new T.DirectionalLight(color,power)
-    light.position.set(x,y,z)
-    camera.add(light)
-  }
-  scene.add(camera)
   const materials = new Map()
-  const selectedMaterial = new T.MeshStandardMaterial({color:0x00b799,roughness:.63,side:T.DoubleSide})
-  const highlight = new T.Mesh(new T.BufferGeometry(),new T.MeshBasicMaterial({
-    color:0x00cbae,transparent:true,opacity:.34,depthTest:false,depthWrite:false
-  }))
-  highlight.renderOrder=10
-  scene.add(highlight)
+  const selectedMuscle = studioMaterial('muscle',{overlay:'focus',color:0xff7038})
+  const selectedBone = studioMaterial('bone',{overlay:'focus',color:0x38e8c7})
   const meshes=[]
   function addMesh({part,geometry:geom}) {
     const {color}=part
     geom.computeBoundingBox()
     geom.computeBoundingSphere()
-    if (!materials.has(color)) materials.set(color,new T.MeshStandardMaterial({
-      color:parseInt(color,16),roughness:.79,side:T.DoubleSide
-    }))
+    const isMuscle=part.layer==='muscle'
+    if (isMuscle) muscleFibers(geom)
+    if (!materials.has(color)) {
+      const tint=isMuscle ? new T.Color(0x51788f).multiplyScalar(.76+parseInt(color.slice(0,2),16)/750) : parseInt(color,16)
+      materials.set(color,studioMaterial(isMuscle?'muscle':'bone',{color:tint}))
+    }
     const mesh = new T.Mesh(geom, materials.get(color))
     mesh.name=part.file
     mesh.userData={...part,...labelPart(part)}
@@ -105,10 +96,8 @@ async function loadAtlas() {
         mat.needsUpdate=true
       }
       mesh.visible=active||(!single&&match&&!hidden.has(mesh)&&fade>0)
-      mesh.material=active ? selectedMaterial : mat
+      mesh.material=active ? (isMuscle ? selectedMuscle : selectedBone) : mat
     }
-    highlight.visible=!!selected&&!single
-    if (selected) highlight.geometry=selected.geometry
     el('empty').hidden=!!selected
     el('detail').hidden=!selected
     if (selected) {

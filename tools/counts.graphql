@@ -1,0 +1,21 @@
+query MoveNoteCounts($zone: string!, $from: Time!, $to: Time!) {
+  viewer {
+    zones(filter: {zoneTag: $zone}) {
+      httpRequestsAdaptiveGroups(
+        filter: {
+          datetime_geq: $from
+          datetime_lt: $to
+          clientRequestHTTPHost: "move.xyle.co.kr"
+          clientRequestPath_in: ["/metrics/begin.txt", "/metrics/complete.txt", "/metrics/home.txt", "/metrics/result.txt"]
+          clientRequestHTTPMethodName: "GET"
+          edgeResponseStatus: 200
+          requestSource: "eyeball"
+        }
+        limit: 4
+      ) {
+        count
+        dimensions { clientRequestPath }
+      }
+    }
+  }
+}
