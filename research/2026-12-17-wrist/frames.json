@@ -1,0 +1,207 @@
+{
+  "sampleHz": 5,
+  "duplicates": [
+    {
+      "id": "04",
+      "sameAs": "06",
+      "sha256": "e79e0b0d82420dfd0f3a7a9c2a914ac67c723633c695a99806127e20709c2460"
+    }
+  ],
+  "videos": [
+    {
+      "id": "03",
+      "provider": "Physitrack",
+      "url": "https://uk.physitrack.com/home-exercise-video/wrist-flexion%252fextension-version-1",
+      "sampleSeconds": [
+        0.0,
+        2.0,
+        4.0,
+        6.0,
+        8.0
+      ],
+      "support": "탁자 끝까지 아래팔이 닿고 손이 밖에 있다.",
+      "motion": "손가락이 펴질 때 손목이 굽고 돌아오며 손을 오므린다.",
+      "application": "손가락을 굽혀도 손목을 곧게 두는 빈손 동작과 구별한다."
+    },
+    {
+      "id": "05",
+      "provider": "Physitrack",
+      "url": "https://na.physitrack.com/home-exercise-video/arom-wrist-ulnar-deviation",
+      "sampleSeconds": [
+        0.0,
+        6.2,
+        12.4,
+        18.8,
+        25.0
+      ],
+      "support": "아래팔과 손을 탁자에 댄다.",
+      "motion": "새끼손가락 쪽 이동 후 돌아온다.",
+      "application": "손 전체가 미끄러지는 것과 손목을 축으로 기울이는 것을 구별한다."
+    },
+    {
+      "id": "06",
+      "provider": "Physitrack",
+      "url": "https://au.physitrack.com/home-exercise-video/arom-wrist-ulnar-and-radial-deviation",
+      "sampleSeconds": [
+        0.0,
+        7.8,
+        15.6,
+        23.4,
+        31.2
+      ],
+      "support": "손바닥과 아래팔이 탁자 위에 놓인다.",
+      "motion": "손가락을 편 채 양옆으로 오간다.",
+      "application": "새끼 쪽과 엄지 쪽을 각각 확인한다. 양쪽이 모두 편한지는 알 수 없다."
+    },
+    {
+      "id": "07",
+      "provider": "Physitrack",
+      "url": "https://us.physitrack.com/home-exercise-video/arom-forearm-pronation%252fsupination",
+      "sampleSeconds": [
+        0.0,
+        7.4,
+        14.8,
+        22.2,
+        29.6
+      ],
+      "support": "아래팔을 받치고 손을 편다.",
+      "motion": "손바닥이 위아래로 바뀐다.",
+      "application": "손목 자체를 굽히는 동작과 구분한다."
+    },
+    {
+      "id": "08",
+      "provider": "Physitrack",
+      "url": "https://na.physitrack.com/home-exercise-video/forearm-pronation%252fsupination",
+      "sampleSeconds": [
+        0.0,
+        3.2,
+        6.6,
+        10.0,
+        13.2
+      ],
+      "support": "팔꿈치를 받치고 반대 손이 팔꿈치 부근에 닿는다.",
+      "motion": "세운 아래팔과 주먹이 함께 돌아간다.",
+      "application": "07과 팔꿈치 자세도 다르다. 손 모양만의 효과로 볼 수 없다."
+    },
+    {
+      "id": "09",
+      "provider": "Physitrack",
+      "url": "https://us.physitrack.com/home-exercise-video/wrist-extensor-stretch",
+      "sampleSeconds": [
+        0.0,
+        4.4,
+        8.6,
+        12.8,
+        17.2
+      ],
+      "support": "두 손등을 마주 대고 손끝을 아래로 둔다.",
+      "motion": "손등을 맞댄 채 아래팔의 기울기가 바뀐다.",
+      "application": "손등의 접촉면과 아래팔 뒤쪽을 구별한다. 누르는 힘은 모른다."
+    },
+    {
+      "id": "10",
+      "provider": "Physitrack",
+      "url": "https://uk.physitrack.com/home-exercise-video/passive-wrist-extension-with-elbow-extended-%2528flexor-stretch%2529",
+      "sampleSeconds": [
+        0.0,
+        11.8,
+        23.6,
+        35.6,
+        47.4
+      ],
+      "support": "앉아서 팔을 뻗고 반대 손으로 손가락 쪽을 받친다.",
+      "motion": "손목이 손등 방향으로 젖혀진다.",
+      "application": "손을 받치는 곳과 길어지는 아래팔 앞쪽을 구별한다."
+    },
+    {
+      "id": "11",
+      "provider": "Physitrack",
+      "url": "https://uk.physitrack.com/home-exercise-video/isometric-wrist-ulnar-deviation",
+      "sampleSeconds": [
+        0.0,
+        11.2,
+        22.2,
+        33.2,
+        44.4
+      ],
+      "support": "아래팔을 받친 채 손을 모서리 밖에 두고 반대 손을 손등에 댄다.",
+      "motion": "접촉 후 손목은 거의 그대로다. 원문 지시는 폄과 새끼 쪽 기울임을 함께 저항한다.",
+      "application": "힘 방향은 영상 설명에서 확인했다. 단순 폄 고정은 CUH의 별도 예다."
+    },
+    {
+      "id": "12",
+      "provider": "Physitrack",
+      "url": "https://us.physitrack.com/home-exercise-video/wrist-flexion---with-dumbell",
+      "sampleSeconds": [
+        0.0,
+        8.0,
+        16.0,
+        24.0,
+        32.0
+      ],
+      "support": "무릎 위에 아래팔을 두고 손바닥을 위로 향한다.",
+      "motion": "덤벨이 손바닥 방향으로 올라간다.",
+      "application": "굽힘과 되돌리는 구간을 구분한다."
+    },
+    {
+      "id": "13",
+      "provider": "Physitrack",
+      "url": "https://us.physitrack.com/home-exercise-video/wrist-extension---with-dumbbell",
+      "sampleSeconds": [
+        0.0,
+        8.0,
+        16.0,
+        24.0,
+        32.0
+      ],
+      "support": "무릎 위에 아래팔을 두고 손등을 위로 향한다.",
+      "motion": "덤벨이 손등 방향으로 올라간다.",
+      "application": "12와 비교할 때 손바닥의 방향을 먼저 본다."
+    },
+    {
+      "id": "14",
+      "provider": "Physitrack",
+      "url": "https://na.physitrack.com/home-exercise-video/dumbbell-wrist-flexion",
+      "sampleSeconds": [
+        0.0,
+        3.6,
+        7.2,
+        10.6,
+        14.2
+      ],
+      "support": "탁자 위에 아래팔을 두고 손목을 밖으로 뺀다.",
+      "motion": "손바닥을 위로 향해 굽힌다. 10.6초와 14.2초에는 반대 손이 아래팔에 닿아 있다.",
+      "application": "받치는 위치를 표시한다. 누르는 힘이나 통증 완화 효과는 알 수 없다."
+    },
+    {
+      "id": "15",
+      "provider": "StrengthLog",
+      "url": "https://www.strengthlog.com/dumbbell-wrist-curl/",
+      "sampleSeconds": [
+        0.0,
+        1.6,
+        3.2,
+        4.8,
+        6.4
+      ],
+      "support": "아래팔은 허벅지 위에, 손은 무릎 밖에 둔다.",
+      "motion": "손바닥을 위로 향해 굽힌다.",
+      "application": "손목의 축과 손잡이 궤적을 구별한다."
+    },
+    {
+      "id": "16",
+      "provider": "StrengthLog",
+      "url": "https://www.strengthlog.com/dumbbell-wrist-extension/",
+      "sampleSeconds": [
+        0.0,
+        1.2,
+        2.4,
+        3.8,
+        5.0
+      ],
+      "support": "아래팔은 허벅지 위에, 손은 무릎 밖에 둔다.",
+      "motion": "손등이 위를 향한 상태에서 편다.",
+      "application": "15와 반대 방향의 예다. 운동 강도는 추정하지 않는다."
+    }
+  ]
+}

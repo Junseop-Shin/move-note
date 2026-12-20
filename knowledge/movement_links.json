@@ -1,0 +1,198 @@
+{
+  "turn": {
+    "pmid": "16193272",
+    "focus": [
+      "sternocleidomastoid",
+      "splenius_capitis"
+    ],
+    "note": "시선과 회전 방향에 따라 양쪽 목 근육이 함께 활동했어요. 모델은 처음 표시한 쪽의 위치를 보여 줘요."
+  },
+  "raise": {
+    "pmid": "30580126",
+    "focus": [
+      "infraspinatus",
+      "supraspinatus"
+    ],
+    "note": "앞으로 들기와 옆으로 들기에서 두 근육의 활동을 비교했어요. 연구에서는 팔을 고정하고 힘을 줬어요."
+  },
+  "abduct": {
+    "pmid": "30580126",
+    "focus": [
+      "supraspinatus",
+      "infraspinatus"
+    ],
+    "note": "팔을 벌린 각도와 방향에 따라 어깨 근육 안에서도 활동 양상이 달랐어요. 연구에서는 팔을 고정했어요."
+  },
+  "outward": {
+    "pmid": "35141685",
+    "focus": [
+      "infraspinatus",
+      "teres_minor"
+    ],
+    "note": "야구 선수가 엎드려 저항을 받은 연구예요. 바깥 돌림이라는 방향만 같아요."
+  },
+  "curl": {
+    "pmid": "1806846",
+    "focus": [
+      "biceps",
+      "triceps",
+      "anconeus"
+    ],
+    "note": "팔꿈치 굽힘과 폄을 비교한 소규모 연구예요. 개인에 따라 여러 근육의 신호가 달랐어요.",
+    "phases": {
+      "굽힐 때": [
+        "biceps"
+      ],
+      "다시 펼 때": [
+        "triceps",
+        "anconeus"
+      ]
+    }
+  },
+  "roll": {
+    "pmid": "14656682",
+    "focus": [
+      "pronator",
+      "pronator_quadratus",
+      "supinator_muscle",
+      "biceps"
+    ],
+    "note": "연구에서는 움직이지 않고 회전하는 힘을 줬어요. 방형회내근 일부는 두 방향 모두에서 활동했어요.",
+    "phases": {
+      "손바닥을 위로 돌릴 때": [
+        "supinator_muscle",
+        "biceps",
+        "pronator_quadratus"
+      ],
+      "손바닥을 아래로 돌릴 때": [
+        "pronator",
+        "pronator_quadratus"
+      ]
+    }
+  },
+  "wrist": {
+    "pmid": "39819577",
+    "focus": [
+      "flexor",
+      "flexor_carpi_ulnaris",
+      "extensor_carpi_radialis_brevis",
+      "extensor_carpi_ulnaris"
+    ],
+    "note": "손목을 굽히고 펴는 연구에서 아래팔의 방향에 따라 일부 근육의 활동이 달랐어요. 실험에서는 일정한 힘을 줬어요.",
+    "phases": {
+      "손바닥 쪽으로 굽힐 때": [
+        "flexor",
+        "flexor_carpi_ulnaris"
+      ],
+      "손등 쪽으로 젖힐 때": [
+        "extensor_carpi_radialis_brevis",
+        "extensor_carpi_ulnaris"
+      ]
+    }
+  },
+  "grip": {
+    "pmid": "28279574",
+    "focus": [
+      "flexor_digitorum_superficialis",
+      "extensor_digitorum_communis"
+    ],
+    "note": "손가락 한 개만 굽힌 실험에서도 다른 손가락과 연결된 근육이 함께 활동했어요. 화면은 여러 손가락을 움직여요."
+  },
+  "spread": {
+    "pmid": "4050986",
+    "focus": [
+      "little"
+    ],
+    "note": "작은 저항을 주고 새끼손가락을 벌리거나 모은 연구예요. 다른 손가락의 움직임까지 설명하지는 않아요."
+  },
+  "twist": {
+    "pmid": "15834328",
+    "focus": [
+      "longissimus"
+    ],
+    "note": "앉아서 몸통을 돌릴 때 척추의 높이와 회전 방향에 따라 활동이 달랐어요."
+  },
+  "leg": {
+    "pmid": "36232225",
+    "focus": [
+      "rectus",
+      "vastus",
+      "vastus_lateralis"
+    ],
+    "note": "앉아서 무릎을 펴는 과제를 다른 과제와 비교했어요. 엉덩관절 자세와 하중도 함께 봐야 해요."
+  },
+  "toe": {
+    "pmid": "27721087",
+    "focus": [
+      "tibialis"
+    ],
+    "note": "발등을 정강이 쪽으로 드는 방향을 참고했어요. 연구에서는 발에 저항을 줬어요."
+  },
+  "heel": {
+    "pmid": "28950148",
+    "focus": [
+      "tibialis_posterior",
+      "fibularis",
+      "flexor_digitorum_longus"
+    ],
+    "note": "뒤꿈치를 들 때 발 방향에 따라 일부 근육의 활동이 달랐어요. 시연과 같은 자세와 하중인지는 확인되지 않았어요.",
+    "regions": [
+      "foot"
+    ]
+  },
+  "lean": {
+    "pmid": "22960605",
+    "focus": [
+      "quadratus_lumborum"
+    ],
+    "note": "몸통을 옆으로 기울이는 힘을 낼 때 요방형근의 여러 층을 살펴봤어요. 앉아서 가볍게 움직이는 시연과 조건이 달라요."
+  },
+  "bridge": {
+    "pmid": "37624139",
+    "focus": [
+      "lumbar",
+      "lumbar_multifidus"
+    ],
+    "note": "브리지 등 세 자세에서 몸통에 힘을 주는 방식에 따라 측정값이 달랐어요. 운동 경험이 있는 집단의 결과예요."
+  },
+  "rise": {
+    "pmid": "1622314",
+    "focus": [
+      "maximus",
+      "rectus",
+      "vastus",
+      "hamstring"
+    ],
+    "note": "고령자 10명이 의자에서 일어날 때 여러 근육이 서로 다른 시점에 활동했어요. 다시 앉는 과정은 이 연구의 범위 밖이에요."
+  },
+  "sit": {
+    "pmid": "16924220",
+    "focus": [
+      "lumbar_multifidus"
+    ],
+    "note": "통증이 없는 성인이 앉아서 등을 굽힐 때 허리 근육의 표면 신호를 관찰했어요. 등을 다시 펴는 과정을 따로 평가하지 않았어요."
+  },
+  "march": {
+    "pmid": "32789254",
+    "focus": [
+      "psoas_major",
+      "iliacus",
+      "sartorius",
+      "rectus"
+    ],
+    "note": "엉덩관절을 굽히는 방향을 참고했어요. 연구에서는 무릎을 편 채 다리를 들어 앉은 시연과 자세가 달라요."
+  },
+  "heelCalf": {
+    "motion": "heel",
+    "regions": [
+      "shin",
+      "ankle"
+    ],
+    "pmid": "39786921",
+    "focus": [
+      "calf",
+      "soleus"
+    ],
+    "note": "무릎을 굽힌 정도에 따라 발목을 아래로 미는 힘이 달랐어요. 연구에서는 장비를 사용했어요."
+  }
+}

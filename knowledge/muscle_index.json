@@ -1,0 +1,2419 @@
+{
+  "masseter": {
+    "ko": "교근",
+    "en": "masseter",
+    "aliases": [],
+    "app_groups": [],
+    "meshes": [],
+    "yaw": 1.2,
+    "description": "귀 앞에서 아래턱의 모서리로 이어지는 볼 쪽 근육이에요."
+  },
+  "temporalis_muscle": {
+    "ko": "측두근",
+    "en": "temporalis muscle",
+    "aliases": [
+      "temporalis"
+    ],
+    "app_groups": [],
+    "meshes": [],
+    "yaw": 1.3,
+    "description": "관자놀이에서 아래턱으로 이어지는 부채꼴 근육이에요."
+  },
+  "digastric": {
+    "ko": "이복근",
+    "en": "digastric",
+    "aliases": [],
+    "app_groups": [],
+    "meshes": [
+      {
+        "side": "left",
+        "file": "FJ1555",
+        "fma": "FMA46293",
+        "bp": "BP7579",
+        "part": "digastric",
+        "side_basis": "name_and_position"
+      },
+      {
+        "side": "right",
+        "file": "FJ1556",
+        "fma": "FMA46292",
+        "bp": "BP7592",
+        "part": "digastric",
+        "side_basis": "name_and_position"
+      },
+      {
+        "side": "left",
+        "file": "FJ1560",
+        "fma": "FMA46293",
+        "bp": "BP7579",
+        "part": "digastric",
+        "side_basis": "name_and_position"
+      },
+      {
+        "side": "left",
+        "file": "FJ1578",
+        "fma": "FMA46293",
+        "bp": "BP7579",
+        "part": "digastric",
+        "side_basis": "name_and_position"
+      },
+      {
+        "side": "right",
+        "file": "FJ1579",
+        "fma": "FMA46292",
+        "bp": "BP7592",
+        "part": "digastric",
+        "side_basis": "name_and_position"
+      }
+    ],
+    "yaw": 0.8,
+    "description": "아래턱 밑에서 목 앞쪽의 작은 뼈 주변으로 이어져요. 모델의 좌우 조각 수가 달라요."
+  },
+  "sternocleidomastoid": {
+    "ko": "흉쇄유돌근",
+    "en": "sternocleidomastoid",
+    "aliases": [],
+    "app_groups": [],
+    "meshes": [
+      {
+        "side": "left",
+        "file": "FJ1573",
+        "fma": "FMA13409",
+        "bp": "BP4910",
+        "part": "sternocleidomastoid",
+        "side_basis": "name_and_position"
+      },
+      {
+        "side": "right",
+        "file": "FJ1595",
+        "fma": "FMA13408",
+        "bp": "BP4909",
+        "part": "sternocleidomastoid",
+        "side_basis": "name_and_position"
+      }
+    ],
+    "yaw": 0.61,
+    "description": "귀 뒤에서 쇄골과 가슴 중앙의 뼈로 비스듬히 이어져요."
+  },
+  "splenius_capitis": {
+    "ko": "두판상근",
+    "en": "splenius capitis",
+    "aliases": [],
+    "app_groups": [],
+    "meshes": [
+      {
+        "side": "right",
+        "file": "FJ1545",
+        "fma": "FMA22728",
+        "bp": "BP4758",
+        "part": "splenius capitis",
+        "side_basis": "name_and_position"
+      },
+      {
+        "side": "left",
+        "file": "FJ1545M",
+        "fma": "FMA22729",
+        "bp": "BP8022",
+        "part": "splenius capitis",
+        "side_basis": "name_and_position"
+      }
+    ],
+    "yaw": 2.6,
+    "description": "목 뒤에서 귀 뒤쪽으로 비스듬히 이어져요."
+  },
+  "scalenus_medius": {
+    "ko": "중사각근",
+    "en": "scalenus medius",
+    "aliases": [
+      "middle scalene"
+    ],
+    "app_groups": [
+      "scalene"
+    ],
+    "meshes": [
+      {
+        "side": "left",
+        "file": "FJ1571",
+        "fma": "FMA13391",
+        "bp": "BP7591",
+        "part": "scalenus medius",
+        "side_basis": "name_and_position"
+      },
+      {
+        "side": "right",
+        "file": "FJ1593",
+        "fma": "FMA13390",
+        "bp": "BP4878",
+        "part": "scalenus medius",
+        "side_basis": "name_and_position"
+      }
+    ]
+  },
+  "levator_scapulae": {
+    "ko": "견갑거근",
+    "en": "levator scapulae",
+    "aliases": [],
+    "app_groups": [],
+    "meshes": [
+      {
+        "side": "right",
+        "file": "FJ1532",
+        "fma": "FMA32540",
+        "bp": "BP4786",
+        "part": "levator scapulae",
+        "side_basis": "name_and_position"
+      },
+      {
+        "side": "left",
+        "file": "FJ1532M",
+        "fma": "FMA32541",
+        "bp": "BP8746",
+        "part": "levator scapulae",
+        "side_basis": "name_and_position"
+      }
+    ],
+    "yaw": 2.61,
+    "description": "목뼈 위쪽과 날개뼈 위 안쪽 모서리를 이어요."
+  },
+  "trapezius": {
+    "ko": "승모근",
+    "en": "trapezius",
+    "aliases": [],
+    "app_groups": [
+      "trapezius"
+    ],
+    "meshes": [
+      {
+        "side": "right",
+        "file": "FJ1520",
+        "fma": "FMA33581",
+        "bp": "BP5638",
+        "part": "ascending part of trapezius",
+        "side_basis": "name_and_position"
+      },
+      {
+        "side": "left",
+        "file": "FJ1520M",
+        "fma": "FMA33583",
+        "bp": "BP8225",
+        "part": "ascending part of trapezius",
+        "side_basis": "name_and_position"
+      },
+      {
+        "side": "right",
+        "file": "FJ1521",
+        "fma": "FMA33586",
+        "bp": "BP5636",
+        "part": "descending part of trapezius",
+        "side_basis": "name_and_position"
+      },
+      {
+        "side": "left",
+        "file": "FJ1521M",
+        "fma": "FMA33587",
+        "bp": "BP8267",
+        "part": "descending part of trapezius",
+        "side_basis": "name_and_position"
+      },
+      {
+        "side": "right",
+        "file": "FJ1554",
+        "fma": "FMA33584",
+        "bp": "BP5610",
+        "part": "transverse part of trapezius",
+        "side_basis": "name_and_position"
+      },
+      {
+        "side": "left",
+        "file": "FJ1554M",
+        "fma": "FMA33585",
+        "bp": "BP8252",
+        "part": "transverse part of trapezius",
+        "side_basis": "name_and_position"
+      }
+    ]
+  },
+  "deltoid": {
+    "ko": "삼각근",
+    "en": "deltoid",
+    "aliases": [],
+    "app_groups": [
+      "deltoid"
+    ],
+    "meshes": [
+      {
+        "side": "right",
+        "file": "FJ1467",
+        "fma": "FMA34682",
+        "bp": "BP7571",
+        "part": "acromial part of deltoid",
+        "side_basis": "name_and_position"
+      },
+      {
+        "side": "left",
+        "file": "FJ1467M",
+        "fma": "FMA34683",
+        "bp": "BP9075",
+        "part": "acromial part of deltoid",
+        "side_basis": "name_and_position"
+      },
+      {
+        "side": "right",
+        "file": "FJ1468",
+        "fma": "FMA34680",
+        "bp": "BP7573",
+        "part": "clavicular part of deltoid",
+        "side_basis": "name_and_position"
+      },
+      {
+        "side": "left",
+        "file": "FJ1468M",
+        "fma": "FMA34681",
+        "bp": "BP8259",
+        "part": "clavicular part of deltoid",
+        "side_basis": "name_and_position"
+      },
+      {
+        "side": "right",
+        "file": "FJ1513",
+        "fma": "FMA34684",
+        "bp": "BP5607",
+        "part": "spinal part of deltoid",
+        "side_basis": "name_and_position"
+      },
+      {
+        "side": "left",
+        "file": "FJ1513M",
+        "fma": "FMA34685",
+        "bp": "BP8151",
+        "part": "spinal part of deltoid",
+        "side_basis": "name_and_position"
+      }
+    ]
+  },
+  "supraspinatus": {
+    "ko": "극상근",
+    "en": "supraspinatus",
+    "aliases": [],
+    "app_groups": [
+      "supraspinatus"
+    ],
+    "meshes": [
+      {
+        "side": "right",
+        "file": "FJ1506",
+        "fma": "FMA32544",
+        "bp": "BP4791",
+        "part": "supraspinatus",
+        "side_basis": "name_and_position"
+      },
+      {
+        "side": "left",
+        "file": "FJ1506M",
+        "fma": "FMA32545",
+        "bp": "BP8376",
+        "part": "supraspinatus",
+        "side_basis": "name_and_position"
+      }
+    ]
+  },
+  "infraspinatus": {
+    "ko": "극하근",
+    "en": "infraspinatus",
+    "aliases": [],
+    "app_groups": [],
+    "meshes": [
+      {
+        "side": "right",
+        "file": "FJ1500",
+        "fma": "FMA32547",
+        "bp": "BP4797",
+        "part": "infraspinatus muscle",
+        "side_basis": "name_and_position"
+      },
+      {
+        "side": "left",
+        "file": "FJ1500M",
+        "fma": "FMA32548",
+        "bp": "BP8965",
+        "part": "infraspinatus muscle",
+        "side_basis": "name_and_position"
+      }
+    ],
+    "yaw": 2.84,
+    "description": "날개뼈 뒤쪽에서 가로로 튀어나온 뼈 아래에 있어요."
+  },
+  "subscapularis": {
+    "ko": "견갑하근",
+    "en": "subscapularis",
+    "aliases": [],
+    "app_groups": [],
+    "meshes": [
+      {
+        "side": "right",
+        "file": "FJ1504",
+        "fma": "FMA13414",
+        "bp": "BP4795",
+        "part": "subscapularis",
+        "side_basis": "name_and_position"
+      },
+      {
+        "side": "left",
+        "file": "FJ1504M",
+        "fma": "FMA13415",
+        "bp": "BP8214",
+        "part": "subscapularis",
+        "side_basis": "name_and_position"
+      }
+    ],
+    "yaw": 1.04,
+    "description": "날개뼈와 갈비뼈 사이에 넓게 붙어 있어요."
+  },
+  "teres_minor": {
+    "ko": "소원근",
+    "en": "teres minor",
+    "aliases": [],
+    "app_groups": [],
+    "meshes": [
+      {
+        "side": "right",
+        "file": "FJ1508",
+        "fma": "FMA32553",
+        "bp": "BP4793",
+        "part": "teres minor",
+        "side_basis": "name_and_position"
+      },
+      {
+        "side": "left",
+        "file": "FJ1508M",
+        "fma": "FMA32554",
+        "bp": "BP9197",
+        "part": "teres minor",
+        "side_basis": "name_and_position"
+      }
+    ],
+    "yaw": 2.63,
+    "description": "날개뼈의 바깥쪽 가장자리에서 위팔뼈로 이어져요."
+  },
+  "serratus_anterior": {
+    "ko": "전거근",
+    "en": "serratus anterior",
+    "aliases": [],
+    "app_groups": [
+      "serratus"
+    ],
+    "meshes": [
+      {
+        "side": "right",
+        "file": "FJ1459",
+        "fma": "FMA13398",
+        "bp": "BP4782",
+        "part": "serratus anterior",
+        "side_basis": "name_and_position"
+      },
+      {
+        "side": "left",
+        "file": "FJ1459M",
+        "fma": "FMA13399",
+        "bp": "BP8760",
+        "part": "serratus anterior",
+        "side_basis": "name_and_position"
+      }
+    ]
+  },
+  "pectoralis_major": {
+    "ko": "대흉근",
+    "en": "pectoralis major",
+    "aliases": [],
+    "app_groups": [],
+    "meshes": [
+      {
+        "side": "right",
+        "file": "FJ1446",
+        "fma": "FMA45874",
+        "bp": "BP5615",
+        "part": "abdominal part of pectoralis major",
+        "side_basis": "name_and_position"
+      },
+      {
+        "side": "left",
+        "file": "FJ1446M",
+        "fma": "FMA45875",
+        "bp": "BP7862",
+        "part": "abdominal part of pectoralis major",
+        "side_basis": "name_and_position"
+      },
+      {
+        "side": "right",
+        "file": "FJ1447",
+        "fma": "FMA34690",
+        "bp": "BP5582",
+        "part": "clavicular part of pectoralis major",
+        "side_basis": "name_and_position"
+      },
+      {
+        "side": "left",
+        "file": "FJ1447M",
+        "fma": "FMA34691",
+        "bp": "BP9095",
+        "part": "clavicular part of pectoralis major",
+        "side_basis": "name_and_position"
+      },
+      {
+        "side": "right",
+        "file": "FJ1464",
+        "fma": "FMA79979",
+        "bp": "BP5613",
+        "part": "sternocostal part of pectoralis major",
+        "side_basis": "name_and_position"
+      },
+      {
+        "side": "left",
+        "file": "FJ1464M",
+        "fma": "FMA79980",
+        "bp": "BP8323",
+        "part": "sternocostal part of pectoralis major",
+        "side_basis": "name_and_position"
+      }
+    ],
+    "yaw": 0.23,
+    "description": "앞가슴을 넓게 덮고 위팔뼈 쪽으로 이어져요."
+  },
+  "pectoralis_minor": {
+    "ko": "소흉근",
+    "en": "pectoralis minor",
+    "aliases": [],
+    "app_groups": [],
+    "meshes": [
+      {
+        "side": "right",
+        "file": "FJ1456",
+        "fma": "FMA13375",
+        "bp": "BP4775",
+        "part": "pectoralis minor",
+        "side_basis": "name_and_position"
+      },
+      {
+        "side": "left",
+        "file": "FJ1456M",
+        "fma": "FMA13376",
+        "bp": "BP9038",
+        "part": "pectoralis minor",
+        "side_basis": "name_and_position"
+      }
+    ],
+    "yaw": 0.42,
+    "description": "대흉근 아래에서 갈비뼈와 날개뼈 앞쪽을 이어요."
+  },
+  "external_intercostal": {
+    "ko": "외늑간근",
+    "en": "external intercostal",
+    "aliases": [
+      "external intercostals"
+    ],
+    "app_groups": [],
+    "meshes": [
+      {
+        "side": "right",
+        "file": "FJ1451",
+        "fma": "FMA9756",
+        "bp": "BP8306",
+        "part": "external intercostal muscle",
+        "side_basis": "geometry_only"
+      },
+      {
+        "side": "left",
+        "file": "FJ1451M",
+        "fma": "FMA9756",
+        "bp": "BP8306",
+        "part": "external intercostal muscle",
+        "side_basis": "geometry_only"
+      }
+    ],
+    "yaw": 1.05,
+    "description": "갈비뼈 사이 바깥층에 있어요. 모델의 좌우는 조각 위치로 추정했어요."
+  },
+  "internal_intercostal": {
+    "ko": "내늑간근",
+    "en": "internal intercostal",
+    "aliases": [
+      "internal intercostals"
+    ],
+    "app_groups": [],
+    "meshes": [
+      {
+        "side": "right",
+        "file": "FJ1455",
+        "fma": "FMA9757",
+        "bp": "BP8018",
+        "part": "internal intercostal muscle",
+        "side_basis": "geometry_only"
+      },
+      {
+        "side": "left",
+        "file": "FJ1455M",
+        "fma": "FMA9757",
+        "bp": "BP8018",
+        "part": "internal intercostal muscle",
+        "side_basis": "geometry_only"
+      }
+    ],
+    "yaw": 1.09,
+    "description": "갈비뼈 사이에서 외늑간근보다 깊은 층에 있어요. 좌우는 조각 위치로 추정했어요."
+  },
+  "subclavius": {
+    "ko": "쇄골하근",
+    "en": "subclavius",
+    "aliases": [],
+    "app_groups": [],
+    "meshes": [
+      {
+        "side": "right",
+        "file": "FJ1460",
+        "fma": "FMA13412",
+        "bp": "BP4773",
+        "part": "subclavius",
+        "side_basis": "name_and_position"
+      },
+      {
+        "side": "left",
+        "file": "FJ1460M",
+        "fma": "FMA13411",
+        "bp": "BP8460",
+        "part": "subclavius",
+        "side_basis": "name_and_position"
+      }
+    ],
+    "yaw": 0.14,
+    "description": "쇄골 바로 아래에서 첫째 갈비뼈 쪽으로 이어져요."
+  },
+  "biceps_brachii": {
+    "ko": "상완이두근",
+    "en": "biceps brachii",
+    "aliases": [],
+    "app_groups": [
+      "biceps"
+    ],
+    "meshes": [
+      {
+        "side": "right",
+        "file": "FJ1478",
+        "fma": "FMA37686",
+        "bp": "BP5566",
+        "part": "long head of biceps brachii",
+        "side_basis": "name_and_position"
+      },
+      {
+        "side": "left",
+        "file": "FJ1478M",
+        "fma": "FMA37687",
+        "bp": "BP8816",
+        "part": "long head of biceps brachii",
+        "side_basis": "name_and_position"
+      },
+      {
+        "side": "right",
+        "file": "FJ1512",
+        "fma": "FMA37684",
+        "bp": "BP5558",
+        "part": "short head of biceps brachii",
+        "side_basis": "name_and_position"
+      },
+      {
+        "side": "left",
+        "file": "FJ1512M",
+        "fma": "FMA37685",
+        "bp": "BP9153",
+        "part": "short head of biceps brachii",
+        "side_basis": "name_and_position"
+      }
+    ]
+  },
+  "triceps_brachii": {
+    "ko": "상완삼두근",
+    "en": "triceps brachii",
+    "aliases": [],
+    "app_groups": [
+      "triceps"
+    ],
+    "meshes": [
+      {
+        "side": "right",
+        "file": "FJ1477",
+        "fma": "FMA37697",
+        "bp": "BP5550",
+        "part": "lateral head of triceps brachii",
+        "side_basis": "name_and_position"
+      },
+      {
+        "side": "left",
+        "file": "FJ1477M",
+        "fma": "FMA37698",
+        "bp": "BP8525",
+        "part": "lateral head of triceps brachii",
+        "side_basis": "name_and_position"
+      },
+      {
+        "side": "right",
+        "file": "FJ1479",
+        "fma": "FMA37699",
+        "bp": "BP5564",
+        "part": "long head of triceps brachii",
+        "side_basis": "name_and_position"
+      },
+      {
+        "side": "left",
+        "file": "FJ1479M",
+        "fma": "FMA37700",
+        "bp": "BP8344",
+        "part": "long head of triceps brachii",
+        "side_basis": "name_and_position"
+      },
+      {
+        "side": "right",
+        "file": "FJ1480",
+        "fma": "FMA37695",
+        "bp": "BP5562",
+        "part": "medial head of triceps brachii",
+        "side_basis": "name_and_position"
+      },
+      {
+        "side": "left",
+        "file": "FJ1480M",
+        "fma": "FMA37696",
+        "bp": "BP8257",
+        "part": "medial head of triceps brachii",
+        "side_basis": "name_and_position"
+      }
+    ]
+  },
+  "brachialis": {
+    "ko": "상완근",
+    "en": "brachialis",
+    "aliases": [],
+    "app_groups": [],
+    "meshes": [
+      {
+        "side": "right",
+        "file": "FJ1486",
+        "fma": "FMA37668",
+        "bp": "BP4807",
+        "part": "brachialis",
+        "side_basis": "name_and_position"
+      },
+      {
+        "side": "left",
+        "file": "FJ1486M",
+        "fma": "FMA37669",
+        "bp": "BP8684",
+        "part": "brachialis",
+        "side_basis": "name_and_position"
+      }
+    ],
+    "yaw": 0.39,
+    "description": "위팔 앞쪽에서 위팔두갈래근 아래에 자리해요."
+  },
+  "coracobrachialis": {
+    "ko": "오훼완근",
+    "en": "coracobrachialis",
+    "aliases": [],
+    "app_groups": [],
+    "meshes": [
+      {
+        "side": "right",
+        "file": "FJ1488",
+        "fma": "FMA37665",
+        "bp": "BP4805",
+        "part": "coracobrachialis",
+        "side_basis": "name_and_position"
+      },
+      {
+        "side": "left",
+        "file": "FJ1488M",
+        "fma": "FMA37666",
+        "bp": "BP9055",
+        "part": "coracobrachialis",
+        "side_basis": "name_and_position"
+      }
+    ],
+    "yaw": 0.47,
+    "description": "어깨 앞쪽에서 위팔뼈 안쪽으로 이어져요."
+  },
+  "brachioradialis": {
+    "ko": "상완요골근",
+    "en": "brachioradialis",
+    "aliases": [],
+    "app_groups": [
+      "brachioradialis"
+    ],
+    "meshes": [
+      {
+        "side": "right",
+        "file": "FJ1487",
+        "fma": "FMA38486",
+        "bp": "BP4833",
+        "part": "brachioradialis",
+        "side_basis": "name_and_position"
+      },
+      {
+        "side": "left",
+        "file": "FJ1487M",
+        "fma": "FMA38487",
+        "bp": "BP8244",
+        "part": "brachioradialis",
+        "side_basis": "name_and_position"
+      }
+    ]
+  },
+  "anconeus": {
+    "ko": "주근",
+    "en": "anconeus",
+    "aliases": [],
+    "app_groups": [],
+    "meshes": [
+      {
+        "side": "right",
+        "file": "FJ1485",
+        "fma": "FMA37705",
+        "bp": "BP4802",
+        "part": "anconeus",
+        "side_basis": "name_and_position"
+      },
+      {
+        "side": "left",
+        "file": "FJ1485M",
+        "fma": "FMA37706",
+        "bp": "BP8962",
+        "part": "anconeus",
+        "side_basis": "name_and_position"
+      }
+    ],
+    "yaw": 2.7,
+    "description": "팔꿈치 뒤 바깥쪽에 작은 삼각형으로 놓여 있어요."
+  },
+  "pronator_teres": {
+    "ko": "원회내근",
+    "en": "pronator teres",
+    "aliases": [],
+    "app_groups": [
+      "pronator"
+    ],
+    "meshes": [
+      {
+        "side": "right",
+        "file": "FJ1474",
+        "fma": "FMA38560",
+        "bp": "BP5568",
+        "part": "humeral head of pronator teres",
+        "side_basis": "name_and_position"
+      },
+      {
+        "side": "left",
+        "file": "FJ1474M",
+        "fma": "FMA38561",
+        "bp": "BP8015",
+        "part": "humeral head of pronator teres",
+        "side_basis": "name_and_position"
+      },
+      {
+        "side": "right",
+        "file": "FJ1516",
+        "fma": "FMA38562",
+        "bp": "BP5552",
+        "part": "ulnar head of pronator teres",
+        "side_basis": "name_and_position"
+      },
+      {
+        "side": "left",
+        "file": "FJ1516M",
+        "fma": "FMA38563",
+        "bp": "BP9043",
+        "part": "ulnar head of pronator teres",
+        "side_basis": "name_and_position"
+      }
+    ]
+  },
+  "pronator_quadratus": {
+    "ko": "방형회내근",
+    "en": "pronator quadratus",
+    "aliases": [],
+    "app_groups": [],
+    "meshes": [
+      {
+        "side": "right",
+        "file": "FJ1503",
+        "fma": "FMA38454",
+        "bp": "BP4846",
+        "part": "pronator quadratus",
+        "side_basis": "name_and_position"
+      },
+      {
+        "side": "left",
+        "file": "FJ1503M",
+        "fma": "FMA38455",
+        "bp": "BP7957",
+        "part": "pronator quadratus",
+        "side_basis": "name_and_position"
+      }
+    ],
+    "yaw": 0.25,
+    "description": "손목 가까이에서 아래팔의 두 뼈를 가로질러요."
+  },
+  "supinator_muscle": {
+    "ko": "회외근",
+    "en": "supinator muscle",
+    "aliases": [
+      "supinator"
+    ],
+    "app_groups": [],
+    "meshes": [
+      {
+        "side": "right",
+        "file": "FJ1505",
+        "fma": "FMA38513",
+        "bp": "BP4814",
+        "part": "supinator",
+        "side_basis": "name_and_position"
+      },
+      {
+        "side": "left",
+        "file": "FJ1505M",
+        "fma": "FMA38514",
+        "bp": "BP8499",
+        "part": "supinator",
+        "side_basis": "name_and_position"
+      }
+    ],
+    "yaw": 1.93,
+    "description": "팔꿈치 바깥쪽에서 아래팔의 노뼈 윗부분을 감싸요."
+  },
+  "flexor_carpi_radialis": {
+    "ko": "요측수근굴근",
+    "en": "flexor carpi radialis",
+    "aliases": [],
+    "app_groups": [
+      "flexor"
+    ],
+    "meshes": [
+      {
+        "side": "right",
+        "file": "FJ1496",
+        "fma": "FMA38460",
+        "bp": "BP4841",
+        "part": "flexor carpi radialis",
+        "side_basis": "name_and_position"
+      },
+      {
+        "side": "left",
+        "file": "FJ1496M",
+        "fma": "FMA38461",
+        "bp": "BP8940",
+        "part": "flexor carpi radialis",
+        "side_basis": "name_and_position"
+      }
+    ]
+  },
+  "flexor_carpi_ulnaris": {
+    "ko": "척측수근굴근",
+    "en": "flexor carpi ulnaris",
+    "aliases": [],
+    "app_groups": [],
+    "meshes": [
+      {
+        "side": "right",
+        "file": "FJ1473",
+        "fma": "FMA38617",
+        "bp": "BP5570",
+        "part": "humeral head of flexor carpi ulnaris",
+        "side_basis": "name_and_position"
+      },
+      {
+        "side": "left",
+        "file": "FJ1473M",
+        "fma": "FMA38618",
+        "bp": "BP8144",
+        "part": "humeral head of flexor carpi ulnaris",
+        "side_basis": "name_and_position"
+      },
+      {
+        "side": "right",
+        "file": "FJ1518",
+        "fma": "FMA38619",
+        "bp": "BP5554",
+        "part": "ulnar head of flexor carpi ulnaris",
+        "side_basis": "name_and_position"
+      },
+      {
+        "side": "left",
+        "file": "FJ1518M",
+        "fma": "FMA38620",
+        "bp": "BP8540",
+        "part": "ulnar head of flexor carpi ulnaris",
+        "side_basis": "name_and_position"
+      }
+    ],
+    "yaw": -0.45,
+    "description": "아래팔 앞쪽에서 새끼손가락 쪽 손목으로 이어져요."
+  },
+  "extensor_carpi_radialis_longus": {
+    "ko": "장요측수근신근",
+    "en": "extensor carpi radialis longus",
+    "aliases": [],
+    "app_groups": [
+      "extensor"
+    ],
+    "meshes": [
+      {
+        "side": "right",
+        "file": "FJ1490",
+        "fma": "FMA38495",
+        "bp": "BP4831",
+        "part": "extensor carpi radialis longus",
+        "side_basis": "name_and_position"
+      },
+      {
+        "side": "left",
+        "file": "FJ1490M",
+        "fma": "FMA38496",
+        "bp": "BP9280",
+        "part": "extensor carpi radialis longus",
+        "side_basis": "name_and_position"
+      }
+    ]
+  },
+  "extensor_carpi_radialis_brevis": {
+    "ko": "단요측수근신근",
+    "en": "extensor carpi radialis brevis",
+    "aliases": [],
+    "app_groups": [],
+    "meshes": [
+      {
+        "side": "right",
+        "file": "FJ1489",
+        "fma": "FMA38498",
+        "bp": "BP4823",
+        "part": "extensor carpi radialis brevis",
+        "side_basis": "name_and_position"
+      },
+      {
+        "side": "left",
+        "file": "FJ1489M",
+        "fma": "FMA38499",
+        "bp": "BP9287",
+        "part": "extensor carpi radialis brevis",
+        "side_basis": "name_and_position"
+      }
+    ],
+    "yaw": 2.05,
+    "description": "팔꿈치 바깥에서 손등 쪽으로 이어지는 손목 폄근이에요."
+  },
+  "extensor_carpi_ulnaris": {
+    "ko": "척측수근신근",
+    "en": "extensor carpi ulnaris",
+    "aliases": [],
+    "app_groups": [],
+    "meshes": [
+      {
+        "side": "right",
+        "file": "FJ1472",
+        "fma": "FMA38507",
+        "bp": "BP4829",
+        "part": "extensor carpi ulnaris",
+        "side_basis": "name_and_position"
+      },
+      {
+        "side": "left",
+        "file": "FJ1472M",
+        "fma": "FMA38508",
+        "bp": "BP7970",
+        "part": "extensor carpi ulnaris",
+        "side_basis": "name_and_position"
+      },
+      {
+        "side": "right",
+        "file": "FJ1517",
+        "fma": "FMA38507",
+        "bp": "BP4829",
+        "part": "extensor carpi ulnaris",
+        "side_basis": "name_and_position"
+      },
+      {
+        "side": "left",
+        "file": "FJ1517M",
+        "fma": "FMA38508",
+        "bp": "BP7970",
+        "part": "extensor carpi ulnaris",
+        "side_basis": "name_and_position"
+      }
+    ],
+    "yaw": 2.93,
+    "description": "아래팔 뒤쪽에서 새끼손가락 쪽 손목으로 이어져요."
+  },
+  "flexor_digitorum_superficialis": {
+    "ko": "천지굴근",
+    "en": "flexor digitorum superficialis",
+    "aliases": [],
+    "app_groups": [],
+    "meshes": [
+      {
+        "side": "right",
+        "file": "FJ1475",
+        "fma": "FMA38470",
+        "bp": "BP4837",
+        "part": "flexor digitorum superficialis",
+        "side_basis": "name_and_position"
+      },
+      {
+        "side": "left",
+        "file": "FJ1475M",
+        "fma": "FMA38471",
+        "bp": "BP8284",
+        "part": "flexor digitorum superficialis",
+        "side_basis": "name_and_position"
+      },
+      {
+        "side": "right",
+        "file": "FJ1499",
+        "fma": "FMA38470",
+        "bp": "BP4837",
+        "part": "flexor digitorum superficialis",
+        "side_basis": "name_and_position"
+      },
+      {
+        "side": "left",
+        "file": "FJ1499M",
+        "fma": "FMA38471",
+        "bp": "BP8284",
+        "part": "flexor digitorum superficialis",
+        "side_basis": "name_and_position"
+      }
+    ],
+    "yaw": 0.2,
+    "description": "아래팔 앞쪽에서 손바닥을 지나 네 손가락으로 이어져요."
+  },
+  "flexor_digitorum_profundus": {
+    "ko": "심지굴근",
+    "en": "flexor digitorum profundus",
+    "aliases": [],
+    "app_groups": [],
+    "meshes": [
+      {
+        "side": "right",
+        "file": "FJ1497",
+        "fma": "FMA38479",
+        "bp": "BP4848",
+        "part": "flexor digitorum profundus",
+        "side_basis": "name_and_position"
+      },
+      {
+        "side": "left",
+        "file": "FJ1497M",
+        "fma": "FMA38480",
+        "bp": "BP7826",
+        "part": "flexor digitorum profundus",
+        "side_basis": "name_and_position"
+      }
+    ],
+    "yaw": 0.2,
+    "description": "천지굴근보다 깊은 곳에서 손가락 끝마디 쪽으로 이어져요."
+  },
+  "extensor_digitorum_communis": {
+    "ko": "총지신근",
+    "en": "extensor digitorum communis",
+    "aliases": [
+      "extensor digitorum"
+    ],
+    "app_groups": [],
+    "meshes": [
+      {
+        "side": "right",
+        "file": "FJ1492",
+        "fma": "FMA38501",
+        "bp": "BP4827",
+        "part": "extensor digitorum",
+        "side_basis": "name_and_position"
+      },
+      {
+        "side": "left",
+        "file": "FJ1492M",
+        "fma": "FMA38502",
+        "bp": "BP8560",
+        "part": "extensor digitorum",
+        "side_basis": "name_and_position"
+      }
+    ],
+    "yaw": 2.98,
+    "description": "아래팔 뒤쪽에서 여러 손가락의 손등 쪽으로 이어져요."
+  },
+  "abductor_pollicis_brevis": {
+    "ko": "단무지외전근",
+    "en": "abductor pollicis brevis",
+    "aliases": [],
+    "app_groups": [
+      "thumb"
+    ],
+    "meshes": [
+      {
+        "side": "right",
+        "file": "FJ1483",
+        "fma": "FMA37386",
+        "bp": "BP4855",
+        "part": "abductor pollicis brevis",
+        "side_basis": "name_and_position"
+      },
+      {
+        "side": "left",
+        "file": "FJ1483M",
+        "fma": "FMA37387",
+        "bp": "BP8706",
+        "part": "abductor pollicis brevis",
+        "side_basis": "name_and_position"
+      }
+    ]
+  },
+  "opponens_pollicis": {
+    "ko": "무지대립근",
+    "en": "opponens pollicis",
+    "aliases": [],
+    "app_groups": [],
+    "meshes": [
+      {
+        "side": "right",
+        "file": "FJ1501",
+        "fma": "FMA37390",
+        "bp": "BP4853",
+        "part": "opponens pollicis",
+        "side_basis": "name_and_position"
+      },
+      {
+        "side": "left",
+        "file": "FJ1501M",
+        "fma": "FMA37391",
+        "bp": "BP8596",
+        "part": "opponens pollicis",
+        "side_basis": "name_and_position"
+      }
+    ],
+    "yaw": 0.2,
+    "description": "손바닥에서 엄지 아래 도톰한 부위 깊은 곳에 있어요."
+  },
+  "abductor_digiti_minimi": {
+    "ko": "소지외전근(손)",
+    "en": "abductor digiti minimi",
+    "aliases": [],
+    "app_groups": [
+      "little"
+    ],
+    "meshes": [
+      {
+        "side": "right",
+        "file": "FJ1466",
+        "fma": "FMA37396",
+        "bp": "BP7569",
+        "part": "abductor digiti minimi of hand",
+        "side_basis": "name_and_position"
+      },
+      {
+        "side": "left",
+        "file": "FJ1466M",
+        "fma": "FMA37397",
+        "bp": "BP8737",
+        "part": "abductor digiti minimi of hand",
+        "side_basis": "name_and_position"
+      }
+    ]
+  },
+  "first_dorsal_interosseous": {
+    "ko": "첫째 등쪽뼈사이근(손)",
+    "en": "first dorsal interosseous",
+    "aliases": [],
+    "app_groups": [],
+    "meshes": [],
+    "yaw": 2.99,
+    "description": "손등에서 엄지와 검지의 손허리뼈 사이에 있어요."
+  },
+  "rhomboid_major": {
+    "ko": "대능형근",
+    "en": "rhomboid major",
+    "aliases": [],
+    "app_groups": [],
+    "meshes": [
+      {
+        "side": "right",
+        "file": "FJ1536",
+        "fma": "FMA13381",
+        "bp": "BP4780",
+        "part": "rhomboid major",
+        "side_basis": "name_and_position"
+      },
+      {
+        "side": "left",
+        "file": "FJ1536M",
+        "fma": "FMA13382",
+        "bp": "BP9245",
+        "part": "rhomboid major",
+        "side_basis": "name_and_position"
+      }
+    ],
+    "yaw": 2.99,
+    "description": "등뼈에서 날개뼈의 안쪽 가장자리로 이어져요."
+  },
+  "rhomboid_minor": {
+    "ko": "소능형근",
+    "en": "rhomboid minor",
+    "aliases": [],
+    "app_groups": [],
+    "meshes": [
+      {
+        "side": "right",
+        "file": "FJ1537",
+        "fma": "FMA13383",
+        "bp": "BP4784",
+        "part": "rhomboid minor",
+        "side_basis": "name_and_position"
+      },
+      {
+        "side": "left",
+        "file": "FJ1537M",
+        "fma": "FMA13384",
+        "bp": "BP8585",
+        "part": "rhomboid minor",
+        "side_basis": "name_and_position"
+      }
+    ],
+    "yaw": 2.99,
+    "description": "날개뼈 안쪽에서 대능형근보다 위에 있어요."
+  },
+  "latissimus_dorsi": {
+    "ko": "광배근",
+    "en": "latissimus dorsi",
+    "aliases": [],
+    "app_groups": [],
+    "meshes": [],
+    "yaw": 2.75,
+    "description": "등 아래쪽을 넓게 덮으며 겨드랑이 뒤를 지나 위팔로 이어져요."
+  },
+  "iliocostalis_thoracis": {
+    "ko": "흉장늑근",
+    "en": "iliocostalis thoracis",
+    "aliases": [],
+    "app_groups": [
+      "thoracic"
+    ],
+    "meshes": [
+      {
+        "side": "right",
+        "file": "FJ1528",
+        "fma": "FMA22742",
+        "bp": "BP4751",
+        "part": "iliocostalis thoracis",
+        "side_basis": "name_and_position"
+      },
+      {
+        "side": "left",
+        "file": "FJ1528M",
+        "fma": "FMA22743",
+        "bp": "BP8748",
+        "part": "iliocostalis thoracis",
+        "side_basis": "name_and_position"
+      }
+    ]
+  },
+  "longissimus_thoracis": {
+    "ko": "흉최장근",
+    "en": "longissimus thoracis",
+    "aliases": [],
+    "app_groups": [
+      "longissimus"
+    ],
+    "meshes": [
+      {
+        "side": "right",
+        "file": "FJ1535",
+        "fma": "FMA22751",
+        "bp": "BP4744",
+        "part": "longissimus thoracis",
+        "side_basis": "name_and_position"
+      },
+      {
+        "side": "left",
+        "file": "FJ1535M",
+        "fma": "FMA22753",
+        "bp": "BP8985",
+        "part": "longissimus thoracis",
+        "side_basis": "name_and_position"
+      }
+    ]
+  },
+  "iliocostalis_lumborum": {
+    "ko": "요장늑근",
+    "en": "iliocostalis lumborum",
+    "aliases": [],
+    "app_groups": [
+      "lumbar"
+    ],
+    "meshes": [
+      {
+        "side": "right",
+        "file": "FJ1527",
+        "fma": "FMA22740",
+        "bp": "BP4753",
+        "part": "iliocostalis lumborum",
+        "side_basis": "name_and_position"
+      },
+      {
+        "side": "left",
+        "file": "FJ1527M",
+        "fma": "FMA22741",
+        "bp": "BP8937",
+        "part": "iliocostalis lumborum",
+        "side_basis": "name_and_position"
+      }
+    ]
+  },
+  "lumbar_multifidus": {
+    "ko": "요추 다열근",
+    "en": "lumbar multifidus",
+    "aliases": [
+      "multifidus"
+    ],
+    "app_groups": [],
+    "meshes": [],
+    "yaw": 3.12,
+    "description": "허리뼈 뒤쪽 가까이에 여러 층으로 놓여 있어요."
+  },
+  "quadratus_lumborum": {
+    "ko": "요방형근",
+    "en": "quadratus lumborum",
+    "aliases": [],
+    "app_groups": [],
+    "meshes": [],
+    "yaw": 2.57,
+    "description": "허리 옆 깊은 곳에서 골반 위와 맨 아래 갈비뼈 사이에 있어요."
+  },
+  "rectus_abdominis": {
+    "ko": "복직근",
+    "en": "rectus abdominis",
+    "aliases": [],
+    "app_groups": [],
+    "meshes": [],
+    "yaw": 0.0,
+    "description": "배 앞쪽 가운데에서 세로 방향으로 길게 놓여 있어요."
+  },
+  "external_oblique": {
+    "ko": "외복사근",
+    "en": "external oblique",
+    "aliases": [
+      "obliquus externus abdominis"
+    ],
+    "app_groups": [],
+    "meshes": [
+      {
+        "side": "right",
+        "file": "FJ1452",
+        "fma": "FMA13336",
+        "bp": "BP4967",
+        "part": "external oblique",
+        "side_basis": "name_and_position"
+      },
+      {
+        "side": "left",
+        "file": "FJ1452M",
+        "fma": "FMA13337",
+        "bp": "BP8154",
+        "part": "external oblique",
+        "side_basis": "name_and_position"
+      }
+    ],
+    "yaw": 0.85,
+    "description": "옆구리에서 배 앞쪽으로 비스듬히 이어져요."
+  },
+  "internal_oblique": {
+    "ko": "내복사근",
+    "en": "internal oblique",
+    "aliases": [
+      "obliquus internus abdominis"
+    ],
+    "app_groups": [],
+    "meshes": [],
+    "yaw": 0.84,
+    "description": "배 옆쪽에서 외복사근 안쪽에 놓여 있어요."
+  },
+  "transversus_abdominis": {
+    "ko": "복횡근",
+    "en": "transversus abdominis",
+    "aliases": [
+      "transverse abdominis"
+    ],
+    "app_groups": [],
+    "meshes": [],
+    "yaw": 0.83,
+    "description": "배를 가로로 두르는 깊은 근육이에요."
+  },
+  "psoas_major": {
+    "ko": "대요근",
+    "en": "psoas major",
+    "aliases": [],
+    "app_groups": [],
+    "meshes": [
+      {
+        "side": "right",
+        "file": "FJ1431",
+        "fma": "FMA22342",
+        "bp": "BP4701",
+        "part": "psoas major",
+        "side_basis": "name_and_position"
+      },
+      {
+        "side": "left",
+        "file": "FJ1431M",
+        "fma": "FMA22343",
+        "bp": "BP8373",
+        "part": "psoas major",
+        "side_basis": "name_and_position"
+      }
+    ],
+    "yaw": 0.41,
+    "description": "허리뼈 옆에서 골반 안쪽을 지나 넓적다리뼈로 이어져요."
+  },
+  "iliacus": {
+    "ko": "장골근",
+    "en": "iliacus",
+    "aliases": [],
+    "app_groups": [],
+    "meshes": [
+      {
+        "side": "right",
+        "file": "FJ1422",
+        "fma": "FMA22322",
+        "bp": "BP5085",
+        "part": "iliacus",
+        "side_basis": "name_and_position"
+      },
+      {
+        "side": "left",
+        "file": "FJ1422M",
+        "fma": "FMA22323",
+        "bp": "BP8312",
+        "part": "iliacus",
+        "side_basis": "name_and_position"
+      }
+    ],
+    "yaw": 0.31,
+    "description": "골반뼈 안쪽의 오목한 면에서 허벅지 위쪽으로 이어져요."
+  },
+  "pectineus": {
+    "ko": "치골근",
+    "en": "pectineus",
+    "aliases": [],
+    "app_groups": [],
+    "meshes": [
+      {
+        "side": "right",
+        "file": "FJ1427",
+        "fma": "FMA22450",
+        "bp": "BP4978",
+        "part": "pectineus",
+        "side_basis": "name_and_position"
+      },
+      {
+        "side": "left",
+        "file": "FJ1427M",
+        "fma": "FMA22451",
+        "bp": "BP8998",
+        "part": "pectineus",
+        "side_basis": "name_and_position"
+      }
+    ],
+    "yaw": -0.36,
+    "description": "허벅지 앞쪽과 안쪽이 만나는 윗부분에 있어요."
+  },
+  "adductor_longus": {
+    "ko": "장내전근",
+    "en": "adductor longus",
+    "aliases": [],
+    "app_groups": [],
+    "meshes": [
+      {
+        "side": "right",
+        "file": "FJ1402",
+        "fma": "FMA22456",
+        "bp": "BP4984",
+        "part": "adductor longus",
+        "side_basis": "name_and_position"
+      },
+      {
+        "side": "left",
+        "file": "FJ1402M",
+        "fma": "FMA22457",
+        "bp": "BP8604",
+        "part": "adductor longus",
+        "side_basis": "name_and_position"
+      }
+    ],
+    "yaw": -0.35,
+    "description": "골반 앞쪽에서 허벅지 안쪽으로 길게 내려와요."
+  },
+  "adductor_brevis": {
+    "ko": "단내전근",
+    "en": "adductor brevis",
+    "aliases": [],
+    "app_groups": [],
+    "meshes": [
+      {
+        "side": "right",
+        "file": "FJ1401",
+        "fma": "FMA22452",
+        "bp": "BP4986",
+        "part": "adductor brevis",
+        "side_basis": "name_and_position"
+      },
+      {
+        "side": "left",
+        "file": "FJ1401M",
+        "fma": "FMA22454",
+        "bp": "BP9099",
+        "part": "adductor brevis",
+        "side_basis": "name_and_position"
+      }
+    ],
+    "yaw": -0.32,
+    "description": "허벅지 안쪽에서 장내전근보다 깊게 놓여 있어요."
+  },
+  "adductor_magnus": {
+    "ko": "대내전근",
+    "en": "adductor magnus",
+    "aliases": [],
+    "app_groups": [],
+    "meshes": [
+      {
+        "side": "right",
+        "file": "FJ1403",
+        "fma": "FMA22459",
+        "bp": "BP4982",
+        "part": "adductor magnus",
+        "side_basis": "name_and_position"
+      },
+      {
+        "side": "left",
+        "file": "FJ1403M",
+        "fma": "FMA22460",
+        "bp": "BP8972",
+        "part": "adductor magnus",
+        "side_basis": "name_and_position"
+      }
+    ],
+    "yaw": 2.92,
+    "description": "허벅지 안쪽과 뒤쪽에 넓게 걸쳐 있어요."
+  },
+  "gracilis": {
+    "ko": "박근",
+    "en": "gracilis",
+    "aliases": [],
+    "app_groups": [],
+    "meshes": [
+      {
+        "side": "right",
+        "file": "FJ1421",
+        "fma": "FMA43883",
+        "bp": "BP4976",
+        "part": "gracilis",
+        "side_basis": "name_and_position"
+      },
+      {
+        "side": "left",
+        "file": "FJ1421M",
+        "fma": "FMA43884",
+        "bp": "BP8926",
+        "part": "gracilis",
+        "side_basis": "name_and_position"
+      }
+    ],
+    "yaw": -0.41,
+    "description": "허벅지 안쪽에서 무릎 안쪽 아래로 길게 이어져요."
+  },
+  "gluteus_maximus": {
+    "ko": "대둔근",
+    "en": "gluteus maximus",
+    "aliases": [],
+    "app_groups": [
+      "maximus"
+    ],
+    "meshes": [
+      {
+        "side": "right",
+        "file": "FJ1418",
+        "fma": "FMA22328",
+        "bp": "BP5065",
+        "part": "gluteus maximus",
+        "side_basis": "name_and_position"
+      },
+      {
+        "side": "left",
+        "file": "FJ1418M",
+        "fma": "FMA22329",
+        "bp": "BP8401",
+        "part": "gluteus maximus",
+        "side_basis": "name_and_position"
+      }
+    ]
+  },
+  "gluteus_medius": {
+    "ko": "중둔근",
+    "en": "gluteus medius",
+    "aliases": [],
+    "app_groups": [
+      "medius"
+    ],
+    "meshes": [
+      {
+        "side": "right",
+        "file": "FJ1419",
+        "fma": "FMA22330",
+        "bp": "BP5063",
+        "part": "gluteus medius",
+        "side_basis": "name_and_position"
+      },
+      {
+        "side": "left",
+        "file": "FJ1419M",
+        "fma": "FMA22331",
+        "bp": "BP9213",
+        "part": "gluteus medius",
+        "side_basis": "name_and_position"
+      }
+    ]
+  },
+  "gluteus_minimus": {
+    "ko": "소둔근",
+    "en": "gluteus minimus",
+    "aliases": [],
+    "app_groups": [],
+    "meshes": [
+      {
+        "side": "right",
+        "file": "FJ1420",
+        "fma": "FMA22332",
+        "bp": "BP5083",
+        "part": "gluteus minimus",
+        "side_basis": "name_and_position"
+      },
+      {
+        "side": "left",
+        "file": "FJ1420M",
+        "fma": "FMA22333",
+        "bp": "BP8623",
+        "part": "gluteus minimus",
+        "side_basis": "name_and_position"
+      }
+    ],
+    "yaw": 1.75,
+    "description": "골반 옆쪽에서 중간볼기근 아래에 자리해요."
+  },
+  "tensor_fasciae_latae": {
+    "ko": "대퇴근막장근",
+    "en": "tensor fasciae latae",
+    "aliases": [
+      "tensor fascia lata"
+    ],
+    "app_groups": [],
+    "meshes": [
+      {
+        "side": "right",
+        "file": "FJ1438",
+        "fma": "FMA22425",
+        "bp": "BP5072",
+        "part": "tensor fasciae latae",
+        "side_basis": "name_and_position"
+      },
+      {
+        "side": "left",
+        "file": "FJ1438M",
+        "fma": "FMA22426",
+        "bp": "BP9184",
+        "part": "tensor fasciae latae",
+        "side_basis": "name_and_position"
+      }
+    ],
+    "yaw": 1.32,
+    "description": "골반 앞 바깥쪽에서 허벅지 옆의 두꺼운 띠로 이어져요."
+  },
+  "piriformis": {
+    "ko": "이상근",
+    "en": "piriformis",
+    "aliases": [],
+    "app_groups": [],
+    "meshes": [
+      {
+        "side": "right",
+        "file": "FJ1428",
+        "fma": "FMA22340",
+        "bp": "BP5076",
+        "part": "piriformis",
+        "side_basis": "name_and_position"
+      },
+      {
+        "side": "left",
+        "file": "FJ1428M",
+        "fma": "FMA22341",
+        "bp": "BP8131",
+        "part": "piriformis",
+        "side_basis": "name_and_position"
+      }
+    ],
+    "yaw": 2.74,
+    "description": "엉덩이 깊은 곳에서 엉치뼈와 넓적다리뼈 위쪽을 이어요."
+  },
+  "sartorius": {
+    "ko": "봉공근",
+    "en": "sartorius",
+    "aliases": [],
+    "app_groups": [],
+    "meshes": [
+      {
+        "side": "right",
+        "file": "FJ1434",
+        "fma": "FMA22354",
+        "bp": "BP4994",
+        "part": "sartorius",
+        "side_basis": "name_and_position"
+      },
+      {
+        "side": "left",
+        "file": "FJ1434M",
+        "fma": "FMA22355",
+        "bp": "BP8876",
+        "part": "sartorius",
+        "side_basis": "name_and_position"
+      }
+    ],
+    "yaw": 0.15,
+    "description": "허벅지 위 바깥쪽에서 무릎 안쪽으로 비스듬히 이어져요."
+  },
+  "rectus_femoris": {
+    "ko": "대퇴직근",
+    "en": "rectus femoris",
+    "aliases": [],
+    "app_groups": [
+      "rectus"
+    ],
+    "meshes": [
+      {
+        "side": "right",
+        "file": "FJ1433",
+        "fma": "FMA38928",
+        "bp": "BP5598",
+        "part": "rectus femoris",
+        "side_basis": "name_and_position"
+      },
+      {
+        "side": "left",
+        "file": "FJ1433M",
+        "fma": "FMA38929",
+        "bp": "BP8094",
+        "part": "rectus femoris",
+        "side_basis": "name_and_position"
+      }
+    ]
+  },
+  "vastus_medialis": {
+    "ko": "내측광근",
+    "en": "vastus medialis",
+    "aliases": [],
+    "app_groups": [
+      "vastus"
+    ],
+    "meshes": [
+      {
+        "side": "right",
+        "file": "FJ1443",
+        "fma": "FMA38932",
+        "bp": "BP5600",
+        "part": "vastus medialis",
+        "side_basis": "name_and_position"
+      },
+      {
+        "side": "left",
+        "file": "FJ1443M",
+        "fma": "FMA38933",
+        "bp": "BP9128",
+        "part": "vastus medialis",
+        "side_basis": "name_and_position"
+      }
+    ]
+  },
+  "vastus_lateralis": {
+    "ko": "외측광근",
+    "en": "vastus lateralis",
+    "aliases": [],
+    "app_groups": [],
+    "meshes": [
+      {
+        "side": "right",
+        "file": "FJ1442",
+        "fma": "FMA38930",
+        "bp": "BP5602",
+        "part": "vastus lateralis",
+        "side_basis": "name_and_position"
+      },
+      {
+        "side": "left",
+        "file": "FJ1442M",
+        "fma": "FMA38931",
+        "bp": "BP8754",
+        "part": "vastus lateralis",
+        "side_basis": "name_and_position"
+      }
+    ],
+    "yaw": 1.04,
+    "description": "허벅지 앞 바깥쪽에서 무릎뼈 방향으로 이어져요."
+  },
+  "vastus_intermedius": {
+    "ko": "중간광근",
+    "en": "vastus intermedius",
+    "aliases": [],
+    "app_groups": [],
+    "meshes": [
+      {
+        "side": "right",
+        "file": "FJ1441",
+        "fma": "FMA38934",
+        "bp": "BP5604",
+        "part": "vastus intermedius",
+        "side_basis": "name_and_position"
+      },
+      {
+        "side": "left",
+        "file": "FJ1441M",
+        "fma": "FMA38935",
+        "bp": "BP9207",
+        "part": "vastus intermedius",
+        "side_basis": "name_and_position"
+      }
+    ],
+    "yaw": 0.23,
+    "description": "허벅지 앞쪽의 넙다리곧은근 아래에 있어요."
+  },
+  "biceps_femoris": {
+    "ko": "대퇴이두근",
+    "en": "biceps femoris",
+    "aliases": [],
+    "app_groups": [
+      "hamstring"
+    ],
+    "meshes": [
+      {
+        "side": "right",
+        "file": "FJ1395",
+        "fma": "FMA45888",
+        "bp": "BP5575",
+        "part": "long head of biceps femoris",
+        "side_basis": "name_and_position"
+      },
+      {
+        "side": "left",
+        "file": "FJ1395M",
+        "fma": "FMA45889",
+        "bp": "BP8331",
+        "part": "long head of biceps femoris",
+        "side_basis": "name_and_position"
+      },
+      {
+        "side": "right",
+        "file": "FJ1444",
+        "fma": "FMA45891",
+        "bp": "BP5573",
+        "part": "short head of biceps femoris",
+        "side_basis": "name_and_position"
+      },
+      {
+        "side": "left",
+        "file": "FJ1444M",
+        "fma": "FMA45892",
+        "bp": "BP8616",
+        "part": "short head of biceps femoris",
+        "side_basis": "name_and_position"
+      }
+    ]
+  },
+  "semitendinosus": {
+    "ko": "반건양근",
+    "en": "semitendinosus",
+    "aliases": [],
+    "app_groups": [
+      "semitendinosus"
+    ],
+    "meshes": [
+      {
+        "side": "right",
+        "file": "FJ1436",
+        "fma": "FMA22358",
+        "bp": "BP4991",
+        "part": "semitendinosus",
+        "side_basis": "name_and_position"
+      },
+      {
+        "side": "left",
+        "file": "FJ1436M",
+        "fma": "FMA22359",
+        "bp": "BP9066",
+        "part": "semitendinosus",
+        "side_basis": "name_and_position"
+      }
+    ]
+  },
+  "semimembranosus": {
+    "ko": "반막양근",
+    "en": "semimembranosus",
+    "aliases": [],
+    "app_groups": [],
+    "meshes": [
+      {
+        "side": "right",
+        "file": "FJ1435",
+        "fma": "FMA22448",
+        "bp": "BP4989",
+        "part": "semimembranosus",
+        "side_basis": "name_and_position"
+      },
+      {
+        "side": "left",
+        "file": "FJ1435M",
+        "fma": "FMA22449",
+        "bp": "BP7829",
+        "part": "semimembranosus",
+        "side_basis": "name_and_position"
+      }
+    ],
+    "yaw": 3.0,
+    "description": "허벅지 뒤 안쪽에서 무릎 안쪽으로 이어져요."
+  },
+  "popliteus": {
+    "ko": "슬와근",
+    "en": "popliteus",
+    "aliases": [],
+    "app_groups": [],
+    "meshes": [
+      {
+        "side": "right",
+        "file": "FJ1430",
+        "fma": "FMA22591",
+        "bp": "BP5006",
+        "part": "popliteus",
+        "side_basis": "name_and_position"
+      },
+      {
+        "side": "left",
+        "file": "FJ1430M",
+        "fma": "FMA22592",
+        "bp": "BP9241",
+        "part": "popliteus",
+        "side_basis": "name_and_position"
+      }
+    ],
+    "yaw": 3.0,
+    "description": "무릎 뒤 깊은 곳에서 관절을 비스듬히 가로질러요."
+  },
+  "gastrocnemius": {
+    "ko": "비복근",
+    "en": "gastrocnemius",
+    "aliases": [],
+    "app_groups": [
+      "calf"
+    ],
+    "meshes": [
+      {
+        "side": "right",
+        "file": "FJ1394",
+        "fma": "FMA45960",
+        "bp": "BP5541",
+        "part": "lateral head of gastrocnemius",
+        "side_basis": "name_and_position"
+      },
+      {
+        "side": "left",
+        "file": "FJ1394M",
+        "fma": "FMA45961",
+        "bp": "BP7939",
+        "part": "lateral head of gastrocnemius",
+        "side_basis": "name_and_position"
+      },
+      {
+        "side": "right",
+        "file": "FJ1397",
+        "fma": "FMA45957",
+        "bp": "BP5539",
+        "part": "medial head of gastrocnemius",
+        "side_basis": "name_and_position"
+      },
+      {
+        "side": "left",
+        "file": "FJ1397M",
+        "fma": "FMA45958",
+        "bp": "BP9217",
+        "part": "medial head of gastrocnemius",
+        "side_basis": "name_and_position"
+      }
+    ]
+  },
+  "soleus": {
+    "ko": "가자미근",
+    "en": "soleus",
+    "aliases": [],
+    "app_groups": [
+      "soleus"
+    ],
+    "meshes": [
+      {
+        "side": "right",
+        "file": "FJ1437",
+        "fma": "FMA22558",
+        "bp": "BP4999",
+        "part": "soleus",
+        "side_basis": "name_and_position"
+      },
+      {
+        "side": "left",
+        "file": "FJ1437M",
+        "fma": "FMA22559",
+        "bp": "BP8819",
+        "part": "soleus",
+        "side_basis": "name_and_position"
+      }
+    ]
+  },
+  "tibialis_anterior": {
+    "ko": "전경골근",
+    "en": "tibialis anterior",
+    "aliases": [],
+    "app_groups": [
+      "tibialis"
+    ],
+    "meshes": [
+      {
+        "side": "right",
+        "file": "FJ1439",
+        "fma": "FMA22544",
+        "bp": "BP5018",
+        "part": "tibialis anterior",
+        "side_basis": "name_and_position"
+      },
+      {
+        "side": "left",
+        "file": "FJ1439M",
+        "fma": "FMA22545",
+        "bp": "BP8720",
+        "part": "tibialis anterior",
+        "side_basis": "name_and_position"
+      }
+    ]
+  },
+  "tibialis_posterior": {
+    "ko": "후경골근",
+    "en": "tibialis posterior",
+    "aliases": [],
+    "app_groups": [],
+    "meshes": [
+      {
+        "side": "right",
+        "file": "FJ1440",
+        "fma": "FMA65018",
+        "bp": "BP5004",
+        "part": "tibialis posterior",
+        "side_basis": "name_and_position"
+      },
+      {
+        "side": "left",
+        "file": "FJ1440M",
+        "fma": "FMA65019",
+        "bp": "BP9159",
+        "part": "tibialis posterior",
+        "side_basis": "name_and_position"
+      }
+    ],
+    "yaw": 2.91,
+    "description": "종아리 뒤 깊은 곳에서 발목 안쪽으로 이어져요."
+  },
+  "fibularis_longus": {
+    "ko": "장비골근",
+    "en": "fibularis longus",
+    "aliases": [
+      "peroneus longus"
+    ],
+    "app_groups": [
+      "fibularis"
+    ],
+    "meshes": [
+      {
+        "side": "right",
+        "file": "FJ1410",
+        "fma": "FMA22552",
+        "bp": "BP5013",
+        "part": "fibularis longus",
+        "side_basis": "name_and_position"
+      },
+      {
+        "side": "left",
+        "file": "FJ1410M",
+        "fma": "FMA22553",
+        "bp": "BP8846",
+        "part": "fibularis longus",
+        "side_basis": "name_and_position"
+      }
+    ]
+  },
+  "fibularis_brevis": {
+    "ko": "단비골근",
+    "en": "fibularis brevis",
+    "aliases": [
+      "peroneus brevis"
+    ],
+    "app_groups": [],
+    "meshes": [
+      {
+        "side": "right",
+        "file": "FJ1409",
+        "fma": "FMA22554",
+        "bp": "BP5015",
+        "part": "fibularis brevis",
+        "side_basis": "name_and_position"
+      },
+      {
+        "side": "left",
+        "file": "FJ1409M",
+        "fma": "FMA22555",
+        "bp": "BP8977",
+        "part": "fibularis brevis",
+        "side_basis": "name_and_position"
+      }
+    ],
+    "yaw": 1.67,
+    "description": "종아리 바깥쪽에서 발목 바깥 복사뼈 뒤로 이어져요."
+  },
+  "extensor_digitorum_longus": {
+    "ko": "장지신근",
+    "en": "extensor digitorum longus",
+    "aliases": [],
+    "app_groups": [],
+    "meshes": [
+      {
+        "side": "right",
+        "file": "FJ1406",
+        "fma": "FMA22548",
+        "bp": "BP5024",
+        "part": "extensor digitorum longus",
+        "side_basis": "name_and_position"
+      },
+      {
+        "side": "left",
+        "file": "FJ1406M",
+        "fma": "FMA22549",
+        "bp": "BP8162",
+        "part": "extensor digitorum longus",
+        "side_basis": "name_and_position"
+      }
+    ],
+    "yaw": 0.68,
+    "description": "정강이 앞 바깥쪽에서 발등을 지나 네 발가락 쪽으로 이어져요."
+  },
+  "extensor_hallucis_longus": {
+    "ko": "장무지신근",
+    "en": "extensor hallucis longus",
+    "aliases": [],
+    "app_groups": [],
+    "meshes": [
+      {
+        "side": "right",
+        "file": "FJ1408",
+        "fma": "FMA22546",
+        "bp": "BP5022",
+        "part": "extensor hallucis longus",
+        "side_basis": "name_and_position"
+      },
+      {
+        "side": "left",
+        "file": "FJ1408M",
+        "fma": "FMA22547",
+        "bp": "BP7858",
+        "part": "extensor hallucis longus",
+        "side_basis": "name_and_position"
+      }
+    ],
+    "yaw": 0.39,
+    "description": "정강이 앞쪽에서 발등을 지나 엄지발가락으로 이어져요."
+  },
+  "flexor_hallucis_longus": {
+    "ko": "장무지굴근",
+    "en": "flexor hallucis longus",
+    "aliases": [],
+    "app_groups": [],
+    "meshes": [
+      {
+        "side": "right",
+        "file": "FJ1415",
+        "fma": "FMA65014",
+        "bp": "BP5008",
+        "part": "flexor hallucis longus",
+        "side_basis": "name_and_position"
+      },
+      {
+        "side": "left",
+        "file": "FJ1415M",
+        "fma": "FMA65015",
+        "bp": "BP7949",
+        "part": "flexor hallucis longus",
+        "side_basis": "name_and_position"
+      }
+    ],
+    "yaw": 2.78,
+    "description": "종아리 깊은 곳에서 안쪽 복사뼈 뒤를 지나 엄지발가락으로 이어져요."
+  },
+  "flexor_digitorum_longus": {
+    "ko": "장지굴근",
+    "en": "flexor digitorum longus",
+    "aliases": [],
+    "app_groups": [],
+    "meshes": [
+      {
+        "side": "right",
+        "file": "FJ1414",
+        "fma": "FMA65016",
+        "bp": "BP5010",
+        "part": "flexor digitorum longus",
+        "side_basis": "name_and_position"
+      },
+      {
+        "side": "left",
+        "file": "FJ1414M",
+        "fma": "FMA65017",
+        "bp": "BP8888",
+        "part": "flexor digitorum longus",
+        "side_basis": "name_and_position"
+      }
+    ],
+    "yaw": 3.06,
+    "description": "종아리 뒤 안쪽에서 발바닥을 지나 네 발가락으로 이어져요."
+  },
+  "abductor_hallucis": {
+    "ko": "무지외전근",
+    "en": "abductor hallucis",
+    "aliases": [],
+    "app_groups": [
+      "hallux"
+    ],
+    "meshes": [
+      {
+        "side": "right",
+        "file": "FJ1400",
+        "fma": "FMA37459",
+        "bp": "BP5054",
+        "part": "abductor hallucis",
+        "side_basis": "name_and_position"
+      },
+      {
+        "side": "left",
+        "file": "FJ1400M",
+        "fma": "FMA37460",
+        "bp": "BP9193",
+        "part": "abductor hallucis",
+        "side_basis": "name_and_position"
+      }
+    ]
+  },
+  "flexor_hallucis_brevis": {
+    "ko": "단무지굴근",
+    "en": "flexor hallucis brevis",
+    "aliases": [],
+    "app_groups": [],
+    "meshes": [
+      {
+        "side": "right",
+        "file": "FJ1393",
+        "fma": "FMA45973",
+        "bp": "BP5548",
+        "part": "lateral head of flexor hallucis brevis",
+        "side_basis": "name_and_position"
+      },
+      {
+        "side": "left",
+        "file": "FJ1393M",
+        "fma": "FMA45974",
+        "bp": "BP8361",
+        "part": "lateral head of flexor hallucis brevis",
+        "side_basis": "name_and_position"
+      },
+      {
+        "side": "right",
+        "file": "FJ1396",
+        "fma": "FMA45971",
+        "bp": "BP5546",
+        "part": "medial head of flexor hallucis brevis",
+        "side_basis": "name_and_position"
+      },
+      {
+        "side": "left",
+        "file": "FJ1396M",
+        "fma": "FMA45972",
+        "bp": "BP8945",
+        "part": "medial head of flexor hallucis brevis",
+        "side_basis": "name_and_position"
+      }
+    ],
+    "yaw": -0.85,
+    "description": "발바닥에서 엄지발가락 뿌리 가까이에 있어요."
+  },
+  "flexor_digitorum_brevis": {
+    "ko": "단지굴근",
+    "en": "flexor digitorum brevis",
+    "aliases": [],
+    "app_groups": [],
+    "meshes": [
+      {
+        "side": "right",
+        "file": "FJ1413",
+        "fma": "FMA37461",
+        "bp": "BP5048",
+        "part": "flexor digitorum brevis",
+        "side_basis": "name_and_position"
+      },
+      {
+        "side": "left",
+        "file": "FJ1413M",
+        "fma": "FMA37462",
+        "bp": "BP9215",
+        "part": "flexor digitorum brevis",
+        "side_basis": "name_and_position"
+      }
+    ],
+    "yaw": 0.3,
+    "description": "발바닥 가운데에서 뒤꿈치와 네 발가락 쪽을 이어요."
+  },
+  "abductor_digiti_minimi_of_foot": {
+    "ko": "소지외전근(발)",
+    "en": "abductor digiti minimi of foot",
+    "aliases": [
+      "abductor digiti minimi"
+    ],
+    "app_groups": [
+      "littletoe"
+    ],
+    "meshes": [
+      {
+        "side": "right",
+        "file": "FJ1390",
+        "fma": "FMA37463",
+        "bp": "BP5056",
+        "part": "abductor digiti minimi of foot",
+        "side_basis": "name_and_position"
+      },
+      {
+        "side": "left",
+        "file": "FJ1390M",
+        "fma": "FMA37464",
+        "bp": "BP9182",
+        "part": "abductor digiti minimi of foot",
+        "side_basis": "name_and_position"
+      }
+    ]
+  }
+}

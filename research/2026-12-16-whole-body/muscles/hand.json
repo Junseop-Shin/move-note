@@ -1,0 +1,217 @@
+[
+  {
+    "id": "flexor_digitorum_superficialis",
+    "name": "천지굴근",
+    "english": "flexor digitorum superficialis",
+    "regions": [
+      "forearm",
+      "wrist",
+      "hand"
+    ],
+    "mesh": "bilateral",
+    "anatomy": "os5",
+    "action": "둘째부터 다섯째 손가락의 중간 관절 굽힘",
+    "landmark": "아래팔 앞에서 손가락 중간마디로 갈라지는 힘줄",
+    "compare": "중간 관절이 먼저 굽는지 끝 관절도 함께 굽는지",
+    "observe": [
+      "fingerGlide"
+    ],
+    "movementOrStretch": [
+      "fingerGlide"
+    ],
+    "strength": [
+      "grasp"
+    ],
+    "priorReviews": [
+      "1601807",
+      "28279574"
+    ],
+    "abstractReviews": [],
+    "searchCount": 42,
+    "notInPriorIndex": 36,
+    "limit": "editorial_only"
+  },
+  {
+    "id": "flexor_digitorum_profundus",
+    "name": "심지굴근",
+    "english": "flexor digitorum profundus",
+    "regions": [
+      "forearm",
+      "wrist",
+      "hand"
+    ],
+    "mesh": "bilateral",
+    "anatomy": "os5",
+    "action": "둘째부터 다섯째 손가락의 끝 관절 굽힘",
+    "landmark": "아래팔 깊은 층에서 손끝마디까지 이어지는 힘줄",
+    "compare": "중간 관절을 유지할 때 끝마디가 별도로 굽는 모습",
+    "observe": [
+      "fingerGlide"
+    ],
+    "movementOrStretch": [
+      "fingerGlide"
+    ],
+    "strength": [
+      "grasp"
+    ],
+    "priorReviews": [
+      "1601807"
+    ],
+    "abstractReviews": [],
+    "searchCount": 42,
+    "notInPriorIndex": 38,
+    "limit": "editorial_only"
+  },
+  {
+    "id": "extensor_digitorum_communis",
+    "name": "총지신근",
+    "english": "extensor digitorum communis",
+    "regions": [
+      "forearm",
+      "wrist",
+      "hand"
+    ],
+    "mesh": "bilateral",
+    "anatomy": "os5",
+    "action": "여러 손가락의 뿌리 관절 폄에 참여",
+    "landmark": "손목 뒤에서 손등을 따라 갈라지는 폄힘줄",
+    "compare": "한 손가락이 펴질 때 이웃 손가락과 손목도 움직이는지",
+    "observe": [
+      "fingerGlide"
+    ],
+    "movementOrStretch": [
+      "fingerGlide"
+    ],
+    "strength": [],
+    "priorReviews": [
+      "28279574"
+    ],
+    "abstractReviews": [
+      "30179209"
+    ],
+    "searchCount": 42,
+    "notInPriorIndex": 34,
+    "limit": "no_strength_candidate"
+  },
+  {
+    "id": "abductor_pollicis_brevis",
+    "name": "단무지외전근",
+    "english": "abductor pollicis brevis",
+    "regions": [
+      "hand"
+    ],
+    "mesh": "bilateral",
+    "anatomy": "os5",
+    "action": "엄지를 손바닥에 수직인 방향으로 벌림",
+    "landmark": "손바닥 엄지두덩의 얕은 층",
+    "compare": "엄지를 손바닥과 같은 평면으로 옮기는 경우와 면에서 들어 올리는 경우",
+    "observe": [
+      "thumbAway"
+    ],
+    "movementOrStretch": [
+      "thumbAway"
+    ],
+    "strength": [],
+    "priorReviews": [
+      "3980932"
+    ],
+    "abstractReviews": [
+      "10619102"
+    ],
+    "searchCount": 42,
+    "notInPriorIndex": 35,
+    "limit": "no_strength_candidate"
+  },
+  {
+    "id": "opponens_pollicis",
+    "name": "무지대립근",
+    "english": "opponens pollicis",
+    "regions": [
+      "hand"
+    ],
+    "mesh": "bilateral",
+    "anatomy": "os5",
+    "action": "엄지 손허리뼈를 돌려 다른 손가락과 마주 보게 함",
+    "landmark": "엄지두덩 깊은 층과 첫째 손허리뼈",
+    "compare": "엄지 끝만 구부릴 때와 엄지 뿌리부터 회전할 때의 손톱 방향",
+    "observe": [
+      "thumbOppose",
+      "thumbAway"
+    ],
+    "movementOrStretch": [
+      "thumbOppose"
+    ],
+    "strength": [
+      "grasp"
+    ],
+    "priorReviews": [
+      "3980932"
+    ],
+    "abstractReviews": [
+      "10619102"
+    ],
+    "searchCount": 30,
+    "notInPriorIndex": 24,
+    "limit": "editorial_only"
+  },
+  {
+    "id": "abductor_digiti_minimi",
+    "name": "소지외전근(손)",
+    "english": "abductor digiti minimi",
+    "regions": [
+      "hand"
+    ],
+    "mesh": "bilateral",
+    "anatomy": "os5",
+    "action": "새끼손가락을 벌림",
+    "landmark": "손바닥 새끼두덩과 새끼손가락 뿌리",
+    "compare": "손목은 그대로 두고 새끼손가락만 벌리는 모습과 손목 전체 기울임",
+    "observe": [
+      "fingerSpread",
+      "wristSide"
+    ],
+    "movementOrStretch": [
+      "fingerSpread"
+    ],
+    "strength": [],
+    "priorReviews": [
+      "4050986"
+    ],
+    "abstractReviews": [],
+    "searchCount": 42,
+    "notInPriorIndex": 30,
+    "limit": "no_strength_candidate"
+  },
+  {
+    "id": "first_dorsal_interosseous",
+    "name": "첫째 등쪽뼈사이근(손)",
+    "english": "first dorsal interosseous",
+    "regions": [
+      "hand"
+    ],
+    "mesh": "missing",
+    "anatomy": "fdi",
+    "action": "검지를 가운데손가락에서 멀어지게 벌림",
+    "landmark": "손등의 엄지와 검지 손허리뼈 사이",
+    "compare": "검지 뿌리의 벌림과 엄지가 벌어져 생긴 틈을 구별",
+    "observe": [
+      "fingerSpread",
+      "thumbAway"
+    ],
+    "movementOrStretch": [
+      "fingerSpread"
+    ],
+    "strength": [
+      "grasp"
+    ],
+    "priorReviews": [
+      "3980932"
+    ],
+    "abstractReviews": [
+      "30819410"
+    ],
+    "searchCount": 42,
+    "notInPriorIndex": 38,
+    "limit": "editorial_only"
+  }
+]

@@ -1,0 +1,23 @@
+{
+  "rise": {
+    "samples": 25,
+    "maxAnchorDriftMm": 0.0,
+    "modelExcursionMm": 411.8
+  },
+  "bridge": {
+    "samples": 23,
+    "maxAnchorDriftMm": 0.0,
+    "modelExcursionMm": 59.9
+  },
+  "extension": {
+    "samples": 20,
+    "maxAnchorDriftMm": 0,
+    "modelExcursionMm": 388.9,
+    "minMovingFootHeightMm": 0.53
+  },
+  "hug": {
+    "samples": 37,
+    "maxAnchorDriftMm": 0,
+    "modelExcursionMm": 318.6
+  }
+}

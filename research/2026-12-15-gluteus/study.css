@@ -1,0 +1,21 @@
+main{grid-template-columns:minmax(0,1.85fr) minmax(310px,1fr);gap:2vw}
+#choices,#steps{display:flex;gap:5px;margin:12px 0}
+#choices button,#steps button{flex:1;padding:9px 4px}
+h1 span{color:#607472;font-size:.64em;vertical-align:middle}
+#choices [aria-pressed=true]{background:#006956;color:white;border-color:transparent}
+#steps [aria-pressed=true]{background:#def4eb;border-color:#abddcb;color:#006956}
+.caption{color:#ffc893}
+canvas{mask-image:none}
+.frame{height:clamp(315px,46svh,520px)}
+aside{background:white;border:1px solid var(--line);border-radius:20px;padding:24px;margin-top:84px}
+aside h2{margin:6px 0 12px;font-size:23px;letter-spacing:-.04em}
+aside section{border-top:1px solid var(--line);padding-top:14px}
+aside section h2{font-size:17px}
+aside section p{font-size:15px}
+#limit{margin:10px 0 14px;font-size:14px}
+#layers button{flex:1;padding-inline:7px}
+.safety{margin-bottom:0}
+@media(max-width:950px){aside{margin-top:14px;padding:16px}.frame{height:clamp(240px,40svh,440px)}}
+@media(max-width:540px){#choices button,#steps button{font-size:12px;line-height:1.32}#choices{margin:7px 0}aside h2{font-size:18px;margin:4px 0 6px}.title{margin:5px 0}header .home{font-size:11px}}
+
+@media(max-width:650px){#choices{display:grid;grid-template-columns:1fr 1fr}}

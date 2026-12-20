@@ -1,0 +1,304 @@
+[
+  {
+    "motion": "turn",
+    "label": "고개 돌리기",
+    "source_url": "https://www.nhs.uk/live-well/exercise/sitting-exercises/",
+    "scope": "서 있는 자세로 변형",
+    "description": "고개가 왼쪽과 오른쪽을 향합니다.",
+    "phases": [
+      "왼쪽을 볼 때",
+      "오른쪽을 볼 때"
+    ]
+  },
+  {
+    "motion": "stretch",
+    "label": "목 옆 늘이기",
+    "source_url": "https://www.nhs.uk/live-well/exercise/sitting-exercises/",
+    "scope": "움직이는 방향만 참고해 주세요. 각도와 끝 자세는 개인마다 달라요.",
+    "description": "어깨는 가만히 두고 머리가 옆으로 조금 기웁니다.",
+    "phases": [
+      "왼쪽으로 기울 때",
+      "오른쪽으로 기울 때"
+    ]
+  },
+  {
+    "motion": "raise",
+    "label": "팔 앞으로 들기",
+    "source_url": "https://www.leedsth.nhs.uk/patients/resources/shoulder-exercises/",
+    "scope": "일반 방향 참고",
+    "description": "팔이 앞으로 올라갔다가 다시 옆으로 내려옵니다.",
+    "phases": [
+      "팔을 올릴 때",
+      "팔을 내릴 때"
+    ]
+  },
+  {
+    "motion": "open",
+    "label": "양팔 벌리기",
+    "source_url": "https://www.nhs.uk/live-well/exercise/sitting-exercises/",
+    "scope": "양팔 위치 참고·기립 자세는 시연",
+    "description": "양팔이 옆으로 벌어지고 몸 가까이 돌아옵니다.",
+    "phases": [
+      "벌릴 때",
+      "모을 때"
+    ]
+  },
+  {
+    "motion": "reach",
+    "label": "팔 앞으로 뻗기",
+    "source_url": "https://www.leedsth.nhs.uk/patients/resources/shoulder-exercises/",
+    "scope": "앞으로 뻗는 방향만 참고했습니다.",
+    "description": "팔이 몸 앞으로 움직였다가 제자리로 돌아옵니다.",
+    "phases": [
+      "뻗을 때",
+      "돌아올 때"
+    ]
+  },
+  {
+    "motion": "curl",
+    "label": "팔꿈치 굽혔다 펴기",
+    "source_url": "https://www.fhft.nhs.uk/patients-and-visitors/patient-information-library/elbow-wrist-and-hand",
+    "scope": "팔 지지 여부 다름",
+    "description": "팔꿈치가 굽혀지면서 손이 어깨 쪽으로 올라옵니다.",
+    "phases": [
+      "굽힐 때",
+      "다시 펼 때"
+    ]
+  },
+  {
+    "motion": "wrist",
+    "label": "손목 굽혔다 펴기",
+    "source_url": "https://www.leedsth.nhs.uk/patients/resources/wrist-exercises/",
+    "scope": "손목의 굽힘과 폄 방향을 참고했습니다. 모델은 손바닥이 몸을 향한 자세에서 시작해요.",
+    "description": "손목에서 손바닥 쪽으로 굽혔다가 손등 쪽으로 젖힙니다.",
+    "phases": [
+      "손바닥 쪽으로 굽힐 때",
+      "손등 쪽으로 젖힐 때"
+    ]
+  },
+  {
+    "motion": "grip",
+    "label": "손가락 굽혔다 펴기",
+    "source_url": "https://www.fhft.nhs.uk/patients-and-visitors/patient-information-library/elbow-wrist-and-hand",
+    "scope": "간략화한 손가락 모션",
+    "description": "손가락이 구부러졌다가 다시 펴집니다.",
+    "phases": [
+      "손을 오므릴 때",
+      "손을 펼 때"
+    ]
+  },
+  {
+    "motion": "twist",
+    "label": "앉아서 몸통 돌리기",
+    "source_url": "https://www.nhs.uk/live-well/exercise/sitting-exercises/",
+    "scope": "팔 자세가 다름",
+    "description": "의자에 앉아 상체를 양옆으로 조금씩 돌립니다.",
+    "phases": [
+      "왼쪽으로 돌릴 때",
+      "오른쪽으로 돌릴 때"
+    ]
+  },
+  {
+    "motion": "rise",
+    "label": "의자에서 일어서기",
+    "source_url": "https://www.nhs.uk/live-well/exercise/strength-exercises/",
+    "scope": "앉기와 일어서기",
+    "description": "의자에서 몸을 일으킨 뒤 다시 앉습니다.",
+    "phases": [
+      "일어나기 시작할 때",
+      "다 일어섰을 때",
+      "다시 앉을 때"
+    ]
+  },
+  {
+    "motion": "sit",
+    "label": "앉아서 등 굽혔다 펴기",
+    "source_url": "https://www.cuh.nhs.uk/patient-information/back-mobility-exercises/",
+    "scope": "변형한 작은 동작",
+    "description": "앉은 채 등이 약간 둥글어졌다가 다시 펴집니다.",
+    "phases": [
+      "등을 굽힐 때",
+      "등을 펼 때"
+    ]
+  },
+  {
+    "motion": "march",
+    "label": "앉아서 한쪽 무릎 들기",
+    "source_url": "https://www.nhs.uk/live-well/exercise/sitting-exercises/",
+    "scope": "한쪽만 묘사",
+    "description": "허벅지가 의자에서 살짝 올라왔다가 내려갑니다.",
+    "phases": [
+      "들 때",
+      "내릴 때"
+    ]
+  },
+  {
+    "motion": "leg",
+    "label": "앉아서 무릎 펴기",
+    "source_url": "https://www.royaldevon.nhs.uk/media/bsoft31p/seated-exercise-programme-rd-e-20-079-002.pdf",
+    "scope": "움직임만 참고",
+    "description": "종아리가 앞으로 움직였다가 돌아옵니다.",
+    "phases": [
+      "무릎을 펼 때",
+      "다시 굽힐 때"
+    ]
+  },
+  {
+    "motion": "toe",
+    "label": "앉아서 발끝 들기",
+    "source_url": "https://www.royaldevon.nhs.uk/media/bsoft31p/seated-exercise-programme-rd-e-20-079-002.pdf",
+    "scope": "발끝 동작만 발췌",
+    "description": "뒤꿈치를 바닥에 둔 채 발끝이 들렸다가 내려갑니다.",
+    "phases": [
+      "발끝을 들 때",
+      "다시 내릴 때"
+    ]
+  },
+  {
+    "motion": "abduct",
+    "label": "팔 옆으로 벌리기",
+    "source_url": "https://www.royaldevon.nhs.uk/media/hy4ei2og/1st-time-shoulder-dislocation-rd-e-25-826-001.pdf#page=8",
+    "scope": "탈구 후 자료의 방향만 참고, 시연 범위·손 모양은 근사",
+    "description": "선택한 쪽 팔이 옆으로 올라갔다가 천천히 내려옵니다.",
+    "phases": [
+      "옆으로 올릴 때",
+      "내릴 때"
+    ]
+  },
+  {
+    "motion": "across",
+    "label": "스트레칭 · 팔을 가슴 앞으로 모으기",
+    "source_url": "https://www.orthoinfo.org/bodypart/shoulder/rotator-cuff-and-shoulder-conditioning-program/",
+    "scope": "Crossover Arm Stretch 방향만 표현, 반대 손 보조 생략",
+    "description": "한쪽 팔이 가슴 앞을 지나 반대쪽 어깨 방향으로 움직입니다. 반대 손의 보조는 생략했어요.",
+    "phases": []
+  },
+  {
+    "motion": "lateral",
+    "label": "강화 · 팔을 옆으로 들기",
+    "source_url": "https://northcheshireandmersey.nhs.uk/media/3aaixkhv/shoulder-strengthening-exercises-patient-advice-sheet.pdf#page=7",
+    "scope": "측면 들기 동작 경로, 중량과 반복 수는 제시하지 않음",
+    "description": "아령을 든 한쪽 팔이 옆으로 올라갔다가 내려옵니다. 무게나 반복 횟수는 정하지 않아요.",
+    "phases": []
+  },
+  {
+    "motion": "roll",
+    "label": "아래팔 돌리기",
+    "source_url": "https://www.leedsth.nhs.uk/patients/resources/elbow-exercises/",
+    "scope": "아래팔 회전 방향을 참고했습니다. 반대 손의 보조는 표현하지 않았어요.",
+    "description": "팔꿈치를 몸 옆에 구부린 채 손바닥이 위아래를 향하도록 아래팔을 돌립니다.",
+    "phases": [
+      "손바닥을 위로 돌릴 때",
+      "손바닥을 아래로 돌릴 때"
+    ]
+  },
+  {
+    "motion": "heel",
+    "label": "앉아서 뒤꿈치 들기",
+    "source_url": "https://www.nth.nhs.uk/resources/chair-exercises/",
+    "scope": "의자 운동 중 뒤꿈치 들기의 방향만 참고했습니다.",
+    "description": "앞꿈치를 바닥에 둔 채 양쪽 뒤꿈치를 들었다 내립니다. 발끝 들기와 비교해 보세요.",
+    "phases": [
+      "뒤꿈치를 들 때",
+      "뒤꿈치를 내릴 때"
+    ]
+  },
+  {
+    "motion": "slide",
+    "label": "앉아서 발 밀고 당기기",
+    "source_url": "https://www.nth.nhs.uk/resources/chair-exercises/",
+    "scope": "의자에서 발을 앞뒤로 미는 동작입니다. 원자료의 미끄럼판은 생략했습니다.",
+    "description": "발을 바닥에 댄 채 앞으로 밀었다가 의자 쪽으로 천천히 가져옵니다.",
+    "phases": [
+      "앞으로 밀 때",
+      "다시 당길 때"
+    ]
+  },
+  {
+    "motion": "pelvic",
+    "label": "누워서 골반 기울이기",
+    "source_url": "https://www.cuh.nhs.uk/patient-information/back-mobility-exercises/",
+    "scope": "옆에서 본 골반 기울기를 표현합니다. 허리와 바닥 사이의 거리는 개인마다 달라요.",
+    "description": "양 무릎을 세운 채 골반을 조금 기울였다가 되돌립니다.",
+    "phases": []
+  },
+  {
+    "motion": "sway",
+    "label": "누워서 무릎 좌우로 움직이기",
+    "source_url": "https://www.cuh.nhs.uk/patient-information/back-mobility-exercises/",
+    "scope": "무릎이 좌우로 움직이는 방향을 표현합니다.",
+    "description": "등과 어깨는 바닥에 두고 구부린 양 무릎이 함께 좌우로 움직입니다.",
+    "phases": []
+  },
+  {
+    "motion": "hug",
+    "label": "누워서 무릎 안기",
+    "source_url": "https://www.cuh.nhs.uk/patient-information/back-mobility-exercises/",
+    "scope": "손은 무릎 쪽으로 다가갑니다. 실제로 당기는 힘은 표현하지 않아요.",
+    "description": "구부린 두 무릎을 몸 가까이 가져왔다가 발을 내려놓습니다.",
+    "phases": []
+  },
+  {
+    "motion": "bridge",
+    "label": "낮은 브리지",
+    "source_url": "https://www.cuh.nhs.uk/patient-information/back-mobility-exercises/",
+    "scope": "골반이 들리는 방향을 표현합니다. 화면의 높이는 목표가 아닙니다.",
+    "description": "양발을 바닥에 두고 엉덩이가 조금 들렸다가 다시 내려옵니다.",
+    "phases": []
+  },
+  {
+    "motion": "outward",
+    "label": "앉아서 어깨 바깥 돌리기",
+    "source_url": "https://www.cuh.nhs.uk/patient-information/shoulder-range-of-movement-exercises-active/",
+    "scope": "팔꿈치를 몸 가까이 두고 손을 바깥으로 움직이는 방향을 참고했어요.",
+    "description": "양쪽 팔꿈치를 옆구리 가까이 둔 채 아래팔이 바깥쪽으로 벌어집니다.",
+    "phases": [
+      "양손이 멀어질 때",
+      "가운데로 돌아올 때"
+    ]
+  },
+  {
+    "motion": "spread",
+    "label": "손가락 사이 벌리기",
+    "source_url": "https://www.royalberkshire.nhs.uk/media/r3umes1s/finger-exercises_mar26.pdf#page=1",
+    "scope": "손가락이 벌어졌다 모이는 방향을 참고했어요. 손목을 받치는 면은 생략했어요.",
+    "description": "손을 편 채 손가락 사이가 넓어졌다가 다시 모입니다.",
+    "phases": [
+      "손가락을 벌릴 때",
+      "손가락을 모을 때"
+    ]
+  },
+  {
+    "motion": "lean",
+    "label": "앉아서 몸통 옆으로 기울이기",
+    "source_url": "https://patientinfolibrary.royalmarsden.nhs.uk/sites/default/files/documents/RS-1116-04.pdf#page=4",
+    "scope": "의자에서 손이 옆으로 내려가는 방향을 참고했어요.",
+    "description": "엉덩이는 의자에 두고 몸통이 한쪽으로 조금씩 기웁니다.",
+    "phases": [
+      "왼쪽으로 기울 때",
+      "오른쪽으로 기울 때"
+    ]
+  },
+  {
+    "motion": "circle",
+    "label": "앉아서 발목으로 원 그리기",
+    "source_url": "https://elht.nhs.uk/application/files/2516/9020/9500/Ankle_OA_-_Patient__Information_and_Exercises_-_v_1_5.2020_1.pdf#page=6",
+    "scope": "앉아서 발목을 돌리는 경로를 참고했어요. 한쪽 발로 한 방향만 보여 줍니다.",
+    "description": "한쪽 발이 바닥에서 조금 떨어지고 발끝이 작은 원을 그립니다.",
+    "phases": [
+      "발을 들었을 때",
+      "원을 그릴 때"
+    ]
+  },
+  {
+    "motion": "fallout",
+    "label": "누워서 한쪽 무릎 옆으로 열기",
+    "source_url": "https://www.rnoh.nhs.uk/patients-and-visitors/patient-information-guides/total-hip-replacement-exercise-pack",
+    "scope": "수술 후 교육 자료에서 무릎을 바깥으로 여는 방향만 참고했어요. 수술 후 운동은 담당 의료진의 지침을 따르세요.",
+    "description": "양쪽 무릎을 세우고 누운 상태에서 한쪽 무릎이 바깥으로 조금 열립니다.",
+    "phases": [
+      "옆으로 열 때",
+      "다시 모을 때"
+    ]
+  }
+]

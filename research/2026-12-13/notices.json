@@ -1,0 +1,38 @@
+[
+  {
+    "pmid": "34709879",
+    "relation": "ErratumFor",
+    "notice_pmid": "38079489",
+    "notice_url": "https://pubmed.ncbi.nlm.nih.gov/38079489/"
+  },
+  {
+    "pmid": "37862616",
+    "relation": "ErratumFor",
+    "notice_pmid": "38484113",
+    "notice_url": "https://pubmed.ncbi.nlm.nih.gov/38484113/"
+  },
+  {
+    "pmid": "37203806",
+    "relation": "ExpressionOfConcernFor",
+    "notice_pmid": "41636290",
+    "notice_url": "https://pubmed.ncbi.nlm.nih.gov/41636290/"
+  },
+  {
+    "pmid": "30777064",
+    "relation": "ExpressionOfConcernFor",
+    "notice_pmid": "41162926",
+    "notice_url": "https://pubmed.ncbi.nlm.nih.gov/41162926/"
+  },
+  {
+    "pmid": "39233046",
+    "relation": "ExpressionOfConcernFor",
+    "notice_pmid": "39461807",
+    "notice_url": "https://pubmed.ncbi.nlm.nih.gov/39461807/"
+  },
+  {
+    "pmid": "35774272",
+    "relation": "RetractionOf",
+    "notice_pmid": "37388359",
+    "notice_url": "https://pubmed.ncbi.nlm.nih.gov/37388359/"
+  }
+]

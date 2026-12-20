@@ -1,0 +1,29 @@
+[
+  {
+    "question": "손가락과 팔꿈치 자세가 손목 스트레칭의 작용을 바꾸는가?",
+    "query": "wrist extensor strain stretching finger flexion forearm position extensor carpi ulnaris flexor carpi ulnaris",
+    "studies": [
+      ["28826010","표본 실험에서 짧은노쪽손목폄근 기시부의 변형률이 손목과 손가락을 견인하는 조건에 따라 달랐다."],
+      ["23123149","삼각섬유연골복합체를 절단한 실험 모델에서 자쪽손목폄근의 안정화 작용을 아래팔 회전 자세별로 관찰했다."]
+    ],
+    "decision": "손목 각도와 손가락 모양을 분리해서 본다. 다른 근육이나 손상 모델의 결과로 ECU·FCU 구간별 스트레칭 순서, 견인, 각도를 지정하지 않는다."
+  },
+  {
+    "question": "아래팔 중간을 누르는 위치와 압력을 지정할 수 있는가?",
+    "query": "extensor carpi ulnaris muscle belly pressure self massage forearm ulnar wrist pain myofascial trial",
+    "studies": [
+      ["17449997","가쪽 팔꿈치 통증이 있는 집단의 압통과 연관통 양상을 대조군과 비교했다. 자가 압박 중재의 효과를 시험하지 않았다."],
+      ["36250572","운동선수의 ECU 건병증 관련 문헌 검토와 복합 중재 사례다."]
+    ],
+    "decision": "과거에 닿은 곳을 기록한다. 압박 방법과 세기는 정하지 않는다. 영상 14의 보조 손도 지지 위치만 표시한다."
+  },
+  {
+    "question": "손목의 불편한 방향에 따라 벤치프레스 그립이나 바 경로를 정할 수 있는가?",
+    "query": "bench press wrist pain grip width wrist joint load kinematics bar path effects",
+    "studies": [
+      ["33555823","벤치프레스에서 그립 너비에 따라 팔꿈치와 어깨의 관절 모멘트 및 근전도에 차이가 있었다."],
+      ["38974522","그립 너비와 어깨뼈 자세, 바에 가하는 힘을 바꿀 때 어깨 부하를 분석했다."]
+    ],
+    "decision": "그립 비교에 팔꿈치와 어깨의 차이를 설명한다. 손목 통증을 줄이는 특정 간격이나 바의 하강 지점을 선택하는 규칙은 두지 않는다."
+  }
+]

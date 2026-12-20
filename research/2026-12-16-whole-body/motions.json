@@ -1,0 +1,855 @@
+{
+  "jawOpen": {
+    "kind": "control",
+    "label": "거울 앞에서 턱 여닫기",
+    "watch": "턱끝의 세로 경로와 좌우 이동",
+    "guides": [
+      "jaw"
+    ],
+    "videoLeads": [
+      "jawvid4"
+    ]
+  },
+  "breath": {
+    "kind": "observe",
+    "label": "앉은 자세와 누운 자세의 호흡",
+    "watch": "가슴 앞과 아래 갈비뼈가 움직이는 시점",
+    "guides": [
+      "breathing"
+    ],
+    "videoLeads": [
+      "west0",
+      "west4"
+    ]
+  },
+  "neckTurn": {
+    "kind": "mobility",
+    "label": "고개 좌우 돌리기",
+    "watch": "코끝 방향과 양 어깨선",
+    "guides": [
+      "neck"
+    ],
+    "videoLeads": [
+      "cervical3"
+    ]
+  },
+  "neckTilt": {
+    "kind": "stretch",
+    "label": "고개 옆으로 기울이기",
+    "watch": "귀와 어깨 간격, 어깨가 들리는 시점",
+    "guides": [
+      "neck"
+    ],
+    "videoLeads": [
+      "cervical4",
+      "cervical6"
+    ]
+  },
+  "neckBack": {
+    "kind": "control",
+    "label": "앉아서 턱을 뒤로 당기는 모습",
+    "watch": "턱의 수평 이동과 고개 숙임을 구분",
+    "guides": [
+      "cervical"
+    ],
+    "videoLeads": [
+      "cervical10"
+    ]
+  },
+  "neckIso": {
+    "kind": "strength",
+    "label": "머리 위치를 유지하며 돌림 방향으로 힘주는 장면",
+    "watch": "고개 각도가 유지되는 동안의 힘 방향만 표시",
+    "guides": [
+      "cervical"
+    ],
+    "videoLeads": [
+      "cervical8"
+    ]
+  },
+  "armRaise": {
+    "kind": "mobility",
+    "label": "팔꿈치를 굽혀 들기와 펴서 들기",
+    "watch": "팔꿈치 각도가 바뀔 때 손이 그리는 호",
+    "guides": [
+      "ouh",
+      "hand"
+    ],
+    "videoLeads": [
+      "ouh1",
+      "hand3"
+    ]
+  },
+  "wallSlide": {
+    "kind": "control",
+    "label": "벽을 따라 팔 올리기",
+    "watch": "손이 올라가는 동안 어깨뼈 아래각 이동",
+    "guides": [
+      "cuff"
+    ],
+    "videoLeads": [
+      "cuff2",
+      "cuff8"
+    ]
+  },
+  "wallPress": {
+    "kind": "strength",
+    "label": "벽 밀기",
+    "watch": "팔꿈치가 펴지는 시점과 날개뼈가 멀어지는 시점",
+    "guides": [
+      "stretch",
+      "cuff"
+    ],
+    "videoLeads": [
+      "cuff3",
+      "stretch2"
+    ]
+  },
+  "cross": {
+    "kind": "stretch",
+    "label": "팔을 반대쪽 어깨 앞으로 가져오기",
+    "watch": "위팔의 수평 이동과 견갑골의 동반 이동",
+    "guides": [
+      "shoulder"
+    ],
+    "videoLeads": [
+      "pt_armstr"
+    ]
+  },
+  "passiveIn": {
+    "kind": "stretch",
+    "label": "등 뒤에서 양손을 연결해 안으로 돌리기",
+    "watch": "몸통 돌림과 팔의 안쪽 돌림 구분",
+    "guides": [
+      "shoulder"
+    ],
+    "videoLeads": [
+      "pt_passiveIn"
+    ]
+  },
+  "passiveOut": {
+    "kind": "stretch",
+    "label": "보조 막대와 함께 어깨 바깥 돌림",
+    "watch": "팔꿈치와 몸통 사이 간격, 손의 이동",
+    "guides": [
+      "shoulder"
+    ],
+    "videoLeads": [
+      "pt_passiveOut"
+    ]
+  },
+  "row": {
+    "kind": "strength",
+    "label": "선 자세에서 양쪽 팔꿈치 뒤로 당기기",
+    "watch": "손을 당기는 거리와 날개뼈 사이 거리",
+    "guides": [
+      "shoulder"
+    ],
+    "videoLeads": [
+      "pt_rowvid"
+    ]
+  },
+  "external": {
+    "kind": "strength",
+    "label": "어깨 바깥 돌림",
+    "watch": "팔꿈치 위치와 아래팔의 부채꼴 궤적",
+    "guides": [
+      "shoulder",
+      "cuff"
+    ],
+    "videoLeads": [
+      "cuff4",
+      "cuff9"
+    ]
+  },
+  "internal": {
+    "kind": "strength",
+    "label": "어깨 안쪽 돌림",
+    "watch": "상완의 회전축과 몸통의 회전축",
+    "guides": [
+      "shoulder",
+      "cuff"
+    ],
+    "videoLeads": [
+      "cuff4",
+      "cuff10"
+    ]
+  },
+  "scap": {
+    "kind": "control",
+    "label": "날개뼈 모으기와 내밀기",
+    "watch": "양쪽 날개뼈 안쪽 가장자리 간격",
+    "guides": [
+      "shoulder"
+    ],
+    "videoLeads": [
+      "ouh2",
+      "ouh5"
+    ]
+  },
+  "pecStretch": {
+    "kind": "stretch",
+    "label": "가슴 앞 펴기",
+    "watch": "어깨선과 흉곽 앞면, 몸통의 돌아간 정도",
+    "guides": [
+      "general",
+      "stretch"
+    ],
+    "videoLeads": [
+      "stretch6"
+    ]
+  },
+  "reach": {
+    "kind": "stretch",
+    "label": "팔을 앞으로 뻗어 등 위쪽 늘리기",
+    "watch": "날개뼈 사이와 등 윗부분의 곡선",
+    "guides": [
+      "stretch",
+      "ouh"
+    ],
+    "videoLeads": [
+      "stretch7",
+      "ouh21"
+    ]
+  },
+  "elbowROM": {
+    "kind": "mobility",
+    "label": "팔꿈치 굽혔다 펴기",
+    "watch": "위팔 축과 아래팔 축이 이루는 각도",
+    "guides": [
+      "arm",
+      "hand"
+    ],
+    "videoLeads": [
+      "hand8"
+    ]
+  },
+  "curl": {
+    "kind": "strength",
+    "label": "팔꿈치 굽혀 들어 올리기",
+    "watch": "어깨에서 팔꿈치까지의 축과 손바닥 방향",
+    "guides": [
+      "shoulder"
+    ],
+    "videoLeads": [
+      "hand8"
+    ]
+  },
+  "triceps": {
+    "kind": "strength",
+    "label": "위팔을 유지하고 팔꿈치 펴기",
+    "watch": "위팔 높이와 팔꿈치가 펴지는 구간",
+    "guides": [
+      "shoulder"
+    ],
+    "videoLeads": [
+      "hand8"
+    ]
+  },
+  "tricepsStretch": {
+    "kind": "stretch",
+    "label": "팔을 위로 올리고 팔꿈치 접기",
+    "watch": "위팔이 올라간 높이와 굽힌 팔꿈치",
+    "guides": [
+      "stretch"
+    ],
+    "videoLeads": [
+      "stretch8"
+    ]
+  },
+  "palmUp": {
+    "kind": "mobility",
+    "label": "손바닥 위로 돌리기",
+    "watch": "팔꿈치가 옆에 있는 동안 엄지 쪽 뼈가 돌아가는 모습",
+    "guides": [
+      "forearmmov",
+      "wrist"
+    ],
+    "videoLeads": [
+      "hand2",
+      "hand8"
+    ]
+  },
+  "palmDown": {
+    "kind": "mobility",
+    "label": "손바닥 아래로 돌리기",
+    "watch": "어깨가 따라 돌아가는지와 손바닥 면",
+    "guides": [
+      "forearmmov"
+    ],
+    "videoLeads": [
+      "hand2",
+      "hand8"
+    ]
+  },
+  "rotateLoad": {
+    "kind": "strength",
+    "label": "아래팔을 지지한 채 회전 저항 비교",
+    "watch": "손목 굽힘 각도와 기구 회전축 분리",
+    "guides": [
+      "wrist"
+    ],
+    "videoLeads": [
+      "hand2"
+    ]
+  },
+  "wristFlex": {
+    "kind": "stretch",
+    "label": "손목을 손바닥 쪽으로 굽혀 아래팔 뒤쪽 늘리기",
+    "watch": "아래팔 받침선과 손등 쪽에서 길어지는 경로",
+    "guides": [
+      "wrist",
+      "forearmmov"
+    ],
+    "videoLeads": [
+      "hand2"
+    ]
+  },
+  "wristExtend": {
+    "kind": "stretch",
+    "label": "두 손바닥을 마주 대고 아래팔 앞쪽 늘리기",
+    "watch": "손바닥의 접촉면과 팔꿈치 높이",
+    "guides": [
+      "wrist",
+      "forearmmov"
+    ],
+    "videoLeads": [
+      "hand2"
+    ]
+  },
+  "wristSide": {
+    "kind": "mobility",
+    "label": "엄지 쪽과 새끼손가락 쪽으로 기울이기",
+    "watch": "가운데 손허리뼈 축과 아래팔 축",
+    "guides": [
+      "forearmmov"
+    ],
+    "videoLeads": [
+      "hand2"
+    ]
+  },
+  "wristCurl": {
+    "kind": "strength",
+    "label": "손바닥이 위인 손목 굽힘",
+    "watch": "아래팔 지지점과 손목 각도",
+    "guides": [
+      "wrist"
+    ],
+    "videoLeads": [
+      "hand2"
+    ]
+  },
+  "reverseCurl": {
+    "kind": "strength",
+    "label": "손등이 위인 손목 폄",
+    "watch": "주먹 쥠과 손목 자체의 각도 변화",
+    "guides": [
+      "wrist"
+    ],
+    "videoLeads": [
+      "hand2"
+    ]
+  },
+  "wristHold": {
+    "kind": "strength",
+    "label": "손목 각도를 유지하는 저항 동작",
+    "watch": "손목이 움직이지 않을 때 반대 손의 접촉면",
+    "guides": [
+      "isometric"
+    ],
+    "videoLeads": [
+      "pt_wristHold"
+    ]
+  },
+  "fingerGlide": {
+    "kind": "mobility",
+    "label": "갈고리 손과 가벼운 주먹 모양 비교",
+    "watch": "각 손가락의 뿌리·중간·끝 관절",
+    "guides": [
+      "fingers",
+      "hand"
+    ],
+    "videoLeads": [
+      "hand0",
+      "hand1"
+    ]
+  },
+  "fingerSpread": {
+    "kind": "mobility",
+    "label": "손가락 벌리기와 모으기",
+    "watch": "가운데손가락을 기준으로 손가락 사이 간격",
+    "guides": [
+      "fingers"
+    ],
+    "videoLeads": [
+      "pt_fingerSpread"
+    ]
+  },
+  "grasp": {
+    "kind": "strength",
+    "label": "쥐기와 집기 비교",
+    "watch": "손가락의 접촉면과 손목 각도",
+    "guides": [
+      "wrist",
+      "hand"
+    ],
+    "videoLeads": [
+      "hand10"
+    ]
+  },
+  "thumbAway": {
+    "kind": "mobility",
+    "label": "엄지를 손바닥 면에서 들어 올리기",
+    "watch": "엄지와 검지 사이가 열리는 평면",
+    "guides": [
+      "thumb"
+    ],
+    "videoLeads": [
+      "hand7"
+    ]
+  },
+  "thumbOppose": {
+    "kind": "mobility",
+    "label": "엄지와 손끝 마주 대기",
+    "watch": "엄지 끝이 향하는 방향과 엄지 뿌리의 회전",
+    "guides": [
+      "thumb"
+    ],
+    "videoLeads": [
+      "hand7"
+    ]
+  },
+  "trunkTurn": {
+    "kind": "mobility",
+    "label": "앉아서 가슴 돌리기",
+    "watch": "양쪽 어깨선과 골반선의 각도 차이",
+    "guides": [
+      "general",
+      "spine"
+    ],
+    "videoLeads": [
+      "ouh17",
+      "ouh18",
+      "back6"
+    ]
+  },
+  "sideBend": {
+    "kind": "stretch",
+    "label": "앉아서 몸통 옆으로 기울이기",
+    "watch": "아래 갈비뼈와 골반 위쪽의 간격",
+    "guides": [
+      "neck",
+      "ouh"
+    ],
+    "videoLeads": [
+      "ouh15",
+      "ouh16"
+    ]
+  },
+  "pelvic": {
+    "kind": "control",
+    "label": "누워서 골반 기울이기",
+    "watch": "골반 좌우 기준선과 허리 곡선",
+    "guides": [
+      "back"
+    ],
+    "videoLeads": [
+      "back5"
+    ]
+  },
+  "birdDog": {
+    "kind": "strength",
+    "label": "네발 자세에서 반대 팔과 다리 뻗기",
+    "watch": "지지 손·무릎과 골반 좌우 높이",
+    "guides": [
+      "spine"
+    ],
+    "videoLeads": [
+      "pt_bird"
+    ]
+  },
+  "sidePlank": {
+    "kind": "strength",
+    "label": "무릎을 받친 옆 지지",
+    "watch": "어깨·골반·무릎을 잇는 선",
+    "guides": [
+      "spine"
+    ],
+    "videoLeads": [
+      "pt_sidep"
+    ]
+  },
+  "brace": {
+    "kind": "control",
+    "label": "누워서 몸통을 안정시키는 모습",
+    "watch": "배가 움직이는 방향과 골반이 기울어지는지 구별",
+    "guides": [
+      "spine"
+    ],
+    "videoLeads": [
+      "pt_brace"
+    ]
+  },
+  "crunch": {
+    "kind": "strength",
+    "label": "누워서 윗몸 조금 들기",
+    "watch": "어깨뼈 아래쪽과 바닥 사이 거리",
+    "guides": [
+      "spine"
+    ],
+    "videoLeads": [
+      "pt_crunch"
+    ]
+  },
+  "kneeHug": {
+    "kind": "stretch",
+    "label": "누워서 무릎을 가슴 쪽으로 가져오기",
+    "watch": "엉덩관절 굽힘과 골반이 말리는 시점",
+    "guides": [
+      "hipstretch",
+      "spine"
+    ],
+    "videoLeads": [
+      "ouh19",
+      "back3"
+    ]
+  },
+  "hipMarch": {
+    "kind": "mobility",
+    "label": "앉아서 한쪽 무릎 들기",
+    "watch": "골반의 높이와 허벅지의 각도 변화",
+    "guides": [
+      "general"
+    ],
+    "videoLeads": [
+      "pt_march"
+    ]
+  },
+  "legRaise": {
+    "kind": "strength",
+    "label": "무릎을 펴고 다리 들기",
+    "watch": "무릎을 유지하는 동안 골반이 돌아가는지",
+    "guides": [
+      "knee"
+    ],
+    "videoLeads": [
+      "pt_slr"
+    ]
+  },
+  "groinStretch": {
+    "kind": "stretch",
+    "label": "양발을 벌리고 한쪽으로 체중 옮기기",
+    "watch": "무릎이 굽는 쪽과 반대쪽 허벅지 안쪽 선",
+    "guides": [
+      "hipstretch"
+    ],
+    "videoLeads": [
+      "pt_groinStretch"
+    ]
+  },
+  "squeeze": {
+    "kind": "strength",
+    "label": "양 무릎 사이에서 받침 모으기",
+    "watch": "양 무릎과 받침의 접촉면",
+    "guides": [
+      "adduct"
+    ],
+    "videoLeads": [
+      "pt_squeeze"
+    ]
+  },
+  "adduct": {
+    "kind": "strength",
+    "label": "옆으로 누워 아래쪽 다리 들기",
+    "watch": "윗다리 지지점과 아래쪽 다리의 높이",
+    "guides": [
+      "adduct",
+      "hip"
+    ],
+    "videoLeads": [
+      "pt_add"
+    ]
+  },
+  "bridge": {
+    "kind": "strength",
+    "label": "두 발로 바닥을 지지해 골반 들기",
+    "watch": "어깨·골반·무릎 선과 허리 곡선",
+    "guides": [
+      "spine"
+    ],
+    "videoLeads": [
+      "ouh22",
+      "back7"
+    ]
+  },
+  "hipExtend": {
+    "kind": "strength",
+    "label": "엎드려 무릎을 굽힌 채 허벅지 들기",
+    "watch": "골반이 뜨는 시점과 허벅지의 이동",
+    "guides": [
+      "hip"
+    ],
+    "videoLeads": [
+      "pt_hipExtend"
+    ]
+  },
+  "abduct": {
+    "kind": "strength",
+    "label": "옆으로 누워 위쪽 다리 벌리기",
+    "watch": "골반 위쪽의 뒤로 넘어감과 발끝 방향",
+    "guides": [
+      "hip"
+    ],
+    "videoLeads": [
+      "ouh12",
+      "ouh13"
+    ]
+  },
+  "clam": {
+    "kind": "strength",
+    "label": "옆으로 누워 발을 모으고 무릎 벌리기",
+    "watch": "발 접촉면을 유지하는 동안 골반과 대퇴골의 상대 회전",
+    "guides": [
+      "hip"
+    ],
+    "videoLeads": [
+      "pt_clam"
+    ]
+  },
+  "reverseClam": {
+    "kind": "strength",
+    "label": "옆으로 누워 위쪽 발을 들어 올리기",
+    "watch": "위쪽 무릎을 축으로 발이 그리는 호와 양 무릎 사이 간격",
+    "guides": [
+      "hip"
+    ],
+    "videoLeads": [
+      "pt_reverseClam"
+    ]
+  },
+  "piriformis": {
+    "kind": "stretch",
+    "label": "누워서 다리를 교차해 무릎 당기기",
+    "watch": "허벅지의 돌림과 골반 동반 이동",
+    "guides": [
+      "hipstretch"
+    ],
+    "videoLeads": [
+      "pt_pir"
+    ]
+  },
+  "outerHip": {
+    "kind": "stretch",
+    "label": "서서 다리를 교차해 몸통 옆으로 옮기기",
+    "watch": "골반 옆선과 교차한 무릎 위치",
+    "guides": [
+      "hip"
+    ],
+    "videoLeads": [
+      "pt_outerHip"
+    ]
+  },
+  "quadStretch": {
+    "kind": "stretch",
+    "label": "무릎을 굽혀 앞 허벅지 늘리기",
+    "watch": "두 무릎의 상대 위치와 골반 기울기",
+    "guides": [
+      "knee",
+      "hipstretch",
+      "stretch"
+    ],
+    "videoLeads": [
+      "stretch3"
+    ]
+  },
+  "kneeExtend": {
+    "kind": "strength",
+    "label": "앉아서 무릎 펴기",
+    "watch": "허벅지의 지지면과 정강이가 그리는 호",
+    "guides": [
+      "knee"
+    ],
+    "videoLeads": [
+      "pt_quad",
+      "early1",
+      "early2"
+    ]
+  },
+  "squat": {
+    "kind": "strength",
+    "label": "양발을 지지하는 반 스쿼트",
+    "watch": "무릎과 발끝 진행선, 뒤꿈치, 골반의 이동",
+    "guides": [
+      "knee",
+      "stretch"
+    ],
+    "videoLeads": [
+      "stretch4"
+    ]
+  },
+  "sitStand": {
+    "kind": "control",
+    "label": "의자에서 일어섰다가 앉기",
+    "watch": "몸통이 기울고 엉덩이가 의자에서 떨어지는 순서",
+    "guides": [
+      "nhs",
+      "stretch"
+    ],
+    "videoLeads": [
+      "stretch9"
+    ]
+  },
+  "hamStretch": {
+    "kind": "stretch",
+    "label": "누워서 허벅지를 받치고 무릎 펴기",
+    "watch": "엉덩관절이 굽은 상태에서 정강이와 허벅지 사이 각도",
+    "guides": [
+      "knee",
+      "hipstretch"
+    ],
+    "videoLeads": [
+      "pt_hamstr"
+    ]
+  },
+  "hamCurl": {
+    "kind": "strength",
+    "label": "서서 무릎 굽히기",
+    "watch": "양 무릎 위치와 뒤꿈치가 그리는 궤적",
+    "guides": [
+      "knee"
+    ],
+    "videoLeads": [
+      "pt_hamcurl"
+    ]
+  },
+  "calfStraight": {
+    "kind": "stretch",
+    "label": "뒤쪽 무릎을 펴고 종아리 늘리기",
+    "watch": "뒤꿈치 접촉과 무릎이 펴진 상태",
+    "guides": [
+      "aaos",
+      "neck"
+    ],
+    "videoLeads": [
+      "ouh10",
+      "torbay4"
+    ]
+  },
+  "calfBent": {
+    "kind": "stretch",
+    "label": "뒤쪽 무릎을 굽히고 종아리 늘리기",
+    "watch": "같은 뒤꿈치 접촉에서 달라지는 정강이 각도",
+    "guides": [
+      "aaos"
+    ],
+    "videoLeads": [
+      "ouh11",
+      "torbay5"
+    ]
+  },
+  "heelRaise": {
+    "kind": "strength",
+    "label": "발 앞부분을 지지해 뒤꿈치 들기",
+    "watch": "뒤꿈치 높이와 좌우 이동",
+    "guides": [
+      "aaos",
+      "knee"
+    ],
+    "videoLeads": [
+      "torbay2",
+      "toes3"
+    ]
+  },
+  "ankleRange": {
+    "kind": "mobility",
+    "label": "발목으로 여러 방향 그리기",
+    "watch": "정강이 축을 기준으로 발등과 발바닥 방향",
+    "guides": [
+      "aaos",
+      "general"
+    ],
+    "videoLeads": [
+      "pt_ankleRange"
+    ]
+  },
+  "toeUp": {
+    "kind": "strength",
+    "label": "발등을 정강이 쪽으로 당기기",
+    "watch": "발목 각도와 발가락 들림 구분",
+    "guides": [
+      "aaos",
+      "torbay"
+    ],
+    "videoLeads": [
+      "torbay0"
+    ]
+  },
+  "invert": {
+    "kind": "strength",
+    "label": "발 안쪽을 들어 올리는 모습",
+    "watch": "안쪽 복사뼈 뒤에서 안쪽 아치로 이어지는 선",
+    "guides": [
+      "torbay"
+    ],
+    "videoLeads": [
+      "torbay3"
+    ]
+  },
+  "evert": {
+    "kind": "strength",
+    "label": "발 바깥쪽을 들어 올리는 모습",
+    "watch": "종아리 바깥에서 복사뼈 뒤를 지나는 선",
+    "guides": [
+      "torbay"
+    ],
+    "videoLeads": [
+      "torbay1"
+    ]
+  },
+  "toeMove": {
+    "kind": "mobility",
+    "label": "발목을 두고 발가락 움직이기",
+    "watch": "엄지와 나머지 발가락의 뿌리·끝 관절",
+    "guides": [
+      "toes"
+    ],
+    "videoLeads": [
+      "toes0"
+    ]
+  },
+  "toeStretch": {
+    "kind": "stretch",
+    "label": "발가락을 젖혀 발바닥 경로 보기",
+    "watch": "뒤꿈치에서 발가락 뿌리까지 이어지는 선",
+    "guides": [
+      "plantar"
+    ],
+    "videoLeads": [
+      "toes4"
+    ]
+  },
+  "towel": {
+    "kind": "strength",
+    "label": "발가락으로 수건 모으기",
+    "watch": "발가락 뿌리와 끝 관절이 굽는 순서",
+    "guides": [
+      "aaos",
+      "toes"
+    ],
+    "videoLeads": [
+      "toes2"
+    ]
+  },
+  "arch": {
+    "kind": "control",
+    "label": "발가락을 편 채 발 아치 모양 비교",
+    "watch": "뒤꿈치와 엄지 뿌리 간 거리, 발가락이 말리는지",
+    "guides": [
+      "toes"
+    ],
+    "videoLeads": [
+      "toes1",
+      "toes6"
+    ]
+  }
+}

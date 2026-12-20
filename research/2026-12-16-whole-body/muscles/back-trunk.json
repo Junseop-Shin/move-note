@@ -1,0 +1,380 @@
+[
+  {
+    "id": "rhomboid_major",
+    "name": "대능형근",
+    "english": "rhomboid major",
+    "regions": [
+      "shoulder",
+      "upperback"
+    ],
+    "mesh": "bilateral",
+    "anatomy": "os5",
+    "action": "견갑골 모음과 아래쪽 돌림에 참여",
+    "landmark": "등뼈에서 견갑골 안쪽 가장자리 아래쪽까지",
+    "compare": "팔꿈치만 뒤로 가는 장면과 두 견갑골이 가까워지는 장면",
+    "observe": [
+      "scap",
+      "row"
+    ],
+    "movementOrStretch": [
+      "reach"
+    ],
+    "strength": [
+      "row"
+    ],
+    "priorReviews": [
+      "27504044",
+      "26491615"
+    ],
+    "abstractReviews": [
+      "26868896"
+    ],
+    "searchCount": 34,
+    "notInPriorIndex": 11,
+    "limit": "editorial_only"
+  },
+  {
+    "id": "rhomboid_minor",
+    "name": "소능형근",
+    "english": "rhomboid minor",
+    "regions": [
+      "shoulder",
+      "upperback"
+    ],
+    "mesh": "bilateral",
+    "anatomy": "os5",
+    "action": "견갑골 모음과 위치 유지에 참여",
+    "landmark": "견갑골 가시 뿌리 안쪽의 짧은 띠",
+    "compare": "견갑골 위쪽 안쪽 가장자리와 아래각의 이동을 구별",
+    "observe": [
+      "scap",
+      "wallSlide"
+    ],
+    "movementOrStretch": [
+      "reach"
+    ],
+    "strength": [
+      "row"
+    ],
+    "priorReviews": [
+      "26409400"
+    ],
+    "abstractReviews": [],
+    "searchCount": 23,
+    "notInPriorIndex": 17,
+    "limit": "editorial_only"
+  },
+  {
+    "id": "latissimus_dorsi",
+    "name": "광배근",
+    "english": "latissimus dorsi",
+    "regions": [
+      "upperback",
+      "lumbar"
+    ],
+    "mesh": "missing",
+    "anatomy": "os5",
+    "action": "위팔 폄·모음·안쪽 돌림에 참여",
+    "landmark": "등 아래에서 겨드랑이 뒤를 지나 위팔로 향하는 선",
+    "compare": "머리 위로 손을 뻗을 때 몸통이 뒤로 젖혀지는 시점",
+    "observe": [
+      "armRaise",
+      "row"
+    ],
+    "movementOrStretch": [
+      "reach"
+    ],
+    "strength": [
+      "row"
+    ],
+    "priorReviews": [
+      "24462394"
+    ],
+    "abstractReviews": [],
+    "searchCount": 42,
+    "notInPriorIndex": 35,
+    "limit": "editorial_only"
+  },
+  {
+    "id": "iliocostalis_thoracis",
+    "name": "흉장늑근",
+    "english": "iliocostalis thoracis",
+    "regions": [
+      "upperback"
+    ],
+    "mesh": "bilateral",
+    "anatomy": "os3",
+    "action": "등뼈를 펴거나 같은 쪽으로 기울이는 데 참여",
+    "landmark": "등 뒤 갈비뼈 모서리를 잇는 바깥 세로선",
+    "compare": "앉은 옆 기울임에서 위쪽 갈비뼈와 아래쪽 갈비뼈가 움직이는 범위",
+    "observe": [
+      "sideBend"
+    ],
+    "movementOrStretch": [
+      "sideBend"
+    ],
+    "strength": [
+      "birdDog"
+    ],
+    "priorReviews": [
+      "25736953"
+    ],
+    "abstractReviews": [],
+    "searchCount": 8,
+    "notInPriorIndex": 5,
+    "limit": "editorial_only"
+  },
+  {
+    "id": "longissimus_thoracis",
+    "name": "흉최장근",
+    "english": "longissimus thoracis",
+    "regions": [
+      "upperback",
+      "lumbar"
+    ],
+    "mesh": "bilateral",
+    "anatomy": "os3",
+    "action": "등과 허리 폄에 참여",
+    "landmark": "등뼈 주변에서 갈비뼈로 이어지는 긴 세로 띠",
+    "compare": "가슴이 들리는 시점과 허리의 오목한 곡선이 커지는 시점",
+    "observe": [
+      "birdDog",
+      "pelvic"
+    ],
+    "movementOrStretch": [
+      "reach"
+    ],
+    "strength": [
+      "birdDog"
+    ],
+    "priorReviews": [
+      "15834328",
+      "25736953"
+    ],
+    "abstractReviews": [
+      "25463688",
+      "18560185"
+    ],
+    "searchCount": 49,
+    "notInPriorIndex": 25,
+    "limit": "editorial_only"
+  },
+  {
+    "id": "iliocostalis_lumborum",
+    "name": "요장늑근",
+    "english": "iliocostalis lumborum",
+    "regions": [
+      "lumbar"
+    ],
+    "mesh": "bilateral",
+    "anatomy": "os3",
+    "action": "허리 폄과 옆 기울임에 참여",
+    "landmark": "골반 뒤 위쪽에서 아래 갈비뼈까지의 바깥쪽 띠",
+    "compare": "골반을 유지할 때와 골반도 같이 기울 때의 옆구리 변화",
+    "observe": [
+      "sideBend",
+      "pelvic"
+    ],
+    "movementOrStretch": [
+      "sideBend"
+    ],
+    "strength": [
+      "birdDog"
+    ],
+    "priorReviews": [
+      "26730390",
+      "37624139"
+    ],
+    "abstractReviews": [
+      "25463688",
+      "11931058"
+    ],
+    "searchCount": 42,
+    "notInPriorIndex": 20,
+    "limit": "editorial_only"
+  },
+  {
+    "id": "lumbar_multifidus",
+    "name": "요추 다열근",
+    "english": "lumbar multifidus",
+    "regions": [
+      "lumbar"
+    ],
+    "mesh": "missing",
+    "anatomy": "os3",
+    "action": "허리 분절의 조절과 폄에 참여",
+    "landmark": "허리뼈 양옆 여러 마디에 걸친 깊은 사선",
+    "compare": "팔다리가 움직일 때 허리와 골반이 회전하는지 관찰하며 마디 번호는 추정하지 않음",
+    "observe": [
+      "pelvic",
+      "birdDog"
+    ],
+    "movementOrStretch": [
+      "kneeHug"
+    ],
+    "strength": [
+      "birdDog"
+    ],
+    "priorReviews": [
+      "26730390",
+      "37624139"
+    ],
+    "abstractReviews": [
+      "11931058",
+      "18560185"
+    ],
+    "searchCount": 42,
+    "notInPriorIndex": 24,
+    "limit": "editorial_only"
+  },
+  {
+    "id": "quadratus_lumborum",
+    "name": "요방형근",
+    "english": "quadratus lumborum",
+    "regions": [
+      "lumbar"
+    ],
+    "mesh": "missing",
+    "anatomy": "os4",
+    "action": "몸통 옆 기울임과 한쪽 골반 올림에 참여",
+    "landmark": "맨 아래 갈비뼈와 골반 윗면 사이의 깊은 층",
+    "compare": "갈비뼈가 내려오는 장면과 골반이 올라오는 장면의 차이",
+    "observe": [
+      "sideBend"
+    ],
+    "movementOrStretch": [
+      "sideBend",
+      "kneeHug"
+    ],
+    "strength": [
+      "sidePlank"
+    ],
+    "priorReviews": [
+      "22960605"
+    ],
+    "abstractReviews": [],
+    "searchCount": 42,
+    "notInPriorIndex": 30,
+    "limit": "editorial_only"
+  },
+  {
+    "id": "rectus_abdominis",
+    "name": "복직근",
+    "english": "rectus abdominis",
+    "regions": [
+      "abdomen"
+    ],
+    "mesh": "missing",
+    "anatomy": "os4",
+    "action": "몸통 굽힘과 골반 뒤 기울임에 참여",
+    "landmark": "배 앞쪽 두 세로 띠와 골반 앞면",
+    "compare": "가슴이 골반에 가까워질 때와 골반이 뒤로 말릴 때",
+    "observe": [
+      "pelvic",
+      "brace"
+    ],
+    "movementOrStretch": [
+      "pelvic"
+    ],
+    "strength": [
+      "crunch"
+    ],
+    "priorReviews": [
+      "28796125",
+      "37624139"
+    ],
+    "abstractReviews": [
+      "18560185"
+    ],
+    "searchCount": 42,
+    "notInPriorIndex": 27,
+    "limit": "editorial_only"
+  },
+  {
+    "id": "external_oblique",
+    "name": "외복사근",
+    "english": "external oblique",
+    "regions": [
+      "abdomen"
+    ],
+    "mesh": "bilateral",
+    "anatomy": "os4",
+    "action": "몸통을 반대쪽으로 돌리는 데 참여",
+    "landmark": "바깥 갈비뼈에서 배 중앙 아래로 향하는 사선",
+    "compare": "오른쪽으로 돌 때 왼쪽 겉층과 오른쪽 속층을 짝지어 표시",
+    "observe": [
+      "trunkTurn"
+    ],
+    "movementOrStretch": [
+      "trunkTurn"
+    ],
+    "strength": [
+      "sidePlank"
+    ],
+    "priorReviews": [
+      "37624139"
+    ],
+    "abstractReviews": [
+      "18560185"
+    ],
+    "searchCount": 42,
+    "notInPriorIndex": 32,
+    "limit": "editorial_only"
+  },
+  {
+    "id": "internal_oblique",
+    "name": "내복사근",
+    "english": "internal oblique",
+    "regions": [
+      "abdomen"
+    ],
+    "mesh": "missing",
+    "anatomy": "os4",
+    "action": "몸통을 같은 쪽으로 돌리는 데 참여",
+    "landmark": "골반 옆에서 갈비뼈와 배 중앙으로 향하는 속층",
+    "compare": "오른쪽으로 돌 때 골반이 따라 움직이는지와 오른쪽 속층 위치",
+    "observe": [
+      "trunkTurn"
+    ],
+    "movementOrStretch": [
+      "trunkTurn"
+    ],
+    "strength": [
+      "sidePlank"
+    ],
+    "priorReviews": [
+      "28796125",
+      "37624139"
+    ],
+    "abstractReviews": [],
+    "searchCount": 42,
+    "notInPriorIndex": 31,
+    "limit": "editorial_only"
+  },
+  {
+    "id": "transversus_abdominis",
+    "name": "복횡근",
+    "english": "transversus abdominis",
+    "regions": [
+      "abdomen"
+    ],
+    "mesh": "missing",
+    "anatomy": "os4",
+    "action": "복벽의 긴장과 몸통 안정에 참여",
+    "landmark": "옆구리 안쪽에서 배 중앙으로 감싸는 가로 방향",
+    "compare": "호흡에 따른 배의 움직임과 골반 위치를 구분하고 활성도는 추정하지 않음",
+    "observe": [
+      "brace",
+      "breath"
+    ],
+    "movementOrStretch": [],
+    "strength": [],
+    "priorReviews": [
+      "37624139"
+    ],
+    "abstractReviews": [],
+    "searchCount": 42,
+    "notInPriorIndex": 23,
+    "limit": "observe_only"
+  }
+]

@@ -1,0 +1,76 @@
+'use strict'
+function createWristCues(canvas){
+  const c=canvas.getContext('2d')
+  const mint='#66ffe1',amber='#ffbf74',light='#f3fcff',ink='#091f31'
+  let width,height,small
+  function reset(w,h){
+    width=w;height=h;small=w<500
+    const ratio=Math.min(2,devicePixelRatio)
+    if(canvas.width!==Math.round(w*ratio)||canvas.height!==Math.round(h*ratio)){
+      canvas.width=Math.round(w*ratio);canvas.height=Math.round(h*ratio)
+    }
+    c.setTransform(ratio,0,0,ratio,0,0)
+    c.clearRect(0,0,w,h)
+    c.lineCap='round';c.lineJoin='round'
+  }
+  function project(camera,x,y,w,h){
+    return point=>{
+      const v=point.clone().project(camera)
+      return [x+(1+v.x)*w/2,y+(1-v.y)*h/2]
+    }
+  }
+  function line(a,b,color=mint,dash=false,weight=2){
+    c.beginPath()
+    c.moveTo(...a);c.lineTo(...b)
+    if(dash)c.setLineDash([4,5])
+    c.lineWidth=weight+2;c.strokeStyle='#03162485';c.stroke()
+    c.lineWidth=weight;c.strokeStyle=color;c.stroke()
+    c.setLineDash([])
+  }
+  function arrow(a,b,color=mint,both=false){
+    const len=Math.hypot(a[0]-b[0],a[1]-b[1])
+    if(len<4)return
+    const head=(from,to)=>{
+      const phi=Math.atan2(from[1]-to[1],from[0]-to[0])
+      const r=Math.min(len*.32,small?6:9)
+      for(const sign of [-1,1])line(to,[to[0]+r*Math.cos(phi+sign*.57),to[1]+r*Math.sin(phi+sign*.57)],color)
+    }
+    line(a,b,color)
+    head(a,b)
+    if(both)head(b,a)
+  }
+  function dot([x,y],color=mint,r=small?5:7){
+    c.beginPath();c.arc(x,y,r,0,Math.PI*2)
+    c.strokeStyle='#021924a8';c.lineWidth=4;c.stroke()
+    c.fillStyle=ink+'b5';c.fill()
+    c.strokeStyle=color;c.lineWidth=2;c.stroke()
+    c.beginPath();c.arc(x,y,1.7,0,Math.PI*2);c.fillStyle=color;c.fill()
+  }
+  function label(name,x,y,color=light){
+    const font=small?11:13
+    c.font='650 '+font+'px -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif'
+    const w=c.measureText(name).width+18,h=font+11
+    x=Math.max(w/2+5,Math.min(width-w/2-5,x))
+    y=Math.max(h/2+3,Math.min(height-h/2-3,y))
+    c.beginPath();c.roundRect(x-w/2,y-h/2,w,h,8)
+    c.fillStyle='#061d2eed';c.fill()
+    c.lineWidth=1;c.strokeStyle=color+'70';c.stroke()
+    c.textBaseline='middle';c.textAlign='center';c.fillStyle=color
+    c.fillText(name,x,y+.5)
+  }
+  function pointer(point,name,top,bottom,color=mint){
+    const toward=point[0]>width*.59?-1:1
+    const x=point[0]+toward*Math.min(94,width*.23)
+    const y=point[1]>(top+bottom)*.5?top+16:bottom-16
+    line(point,[x,y],color,false,1.5)
+    dot(point,color)
+    label(name,x,y,color)
+  }
+  function hinge(origin,start,end,color=mint){
+    line(origin,start,light,true,1.5)
+    line(origin,end,color,false,2.5)
+    arrow(start,end,color)
+    dot(origin,light,4)
+  }
+  return {reset,project,line,arrow,dot,label,pointer,hinge,mint,amber,light}
+}

@@ -1,0 +1,677 @@
+{
+  "reviewedOn": "2026-12-16",
+  "scope": "research_only",
+  "sources": {
+    "urgency": {
+      "title": "NHS 손목 통증과 진료 시점",
+      "kind": "guidance",
+      "url": "https://www.nhs.uk/symptoms/hand-pain/wrist-pain/"
+    },
+    "ulnar_safety": {
+      "title": "Mayo Clinic 새끼손가락 쪽 손목 통증",
+      "kind": "guidance",
+      "url": "https://www.mayoclinic.org/diseases-conditions/ulnar-wrist-pain/symptoms-causes/syc-20355510"
+    },
+    "cubital": {
+      "title": "NHS 팔꿈치와 자신경",
+      "kind": "guidance",
+      "url": "https://www.nth.nhs.uk/resources/hand-therapy-cubital-tunnel-syndrome/"
+    },
+    "carpal": {
+      "title": "NHS 손목굴과 감각 증상",
+      "kind": "guidance",
+      "url": "https://www.nhs.uk/conditions/carpal-tunnel-syndrome/"
+    },
+    "cervical": {
+      "title": "NHS Inform 목과 팔의 감각·근력",
+      "kind": "guidance",
+      "url": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/neck-and-back-problems-and-conditions/cervical-radiculopathy"
+    },
+    "action": {
+      "title": "Texas Tech 손목 근육의 공동 작용",
+      "kind": "anatomy",
+      "url": "https://anatomy.ttuhscep.edu/modules/upper_limb_module/upper_limb_13.html"
+    },
+    "cu_hand": {
+      "title": "Cambridge University Hospitals 손목 근육과 등척성 운동",
+      "kind": "guidance",
+      "url": "https://www.cuh.nhs.uk/patient-information/hand-therapy-isometric-wrist-exercises/"
+    },
+    "tenodesis": {
+      "title": "손목과 손가락의 수동 연동",
+      "kind": "kinematics",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15836936/"
+    },
+    "grip": {
+      "title": "쥐기와 손목 힘의 조합",
+      "kind": "emg",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34024262/"
+    },
+    "grip_posture": {
+      "title": "손목 자세와 쥐는 힘",
+      "kind": "emg",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12775491/"
+    },
+    "extension_aid": {
+      "title": "외부 지지와 손목폄근 활동",
+      "kind": "emg",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15189014/"
+    },
+    "phone": {
+      "title": "한 손과 두 손 휴대폰 사용",
+      "kind": "emg",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26180311/"
+    },
+    "thumb_anatomy": {
+      "title": "엄지 쪽 첫째 폄근칸의 두 힘줄",
+      "kind": "clinical_reference",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28723034/"
+    },
+    "thumb_trial": {
+      "title": "엄지 등척성 운동의 실행 가능성",
+      "kind": "randomized_feasibility",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37904860/"
+    },
+    "rotation": {
+      "title": "아래팔 방향을 바꾼 손목 근전도",
+      "kind": "emg",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39819577/"
+    },
+    "elbow_angle": {
+      "title": "팔꿈치 자세와 짧은노쪽손목폄근",
+      "kind": "elastography",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29564047/"
+    },
+    "arm": {
+      "title": "손목 힘과 위팔 근육 활동",
+      "kind": "emg",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39243691/"
+    },
+    "deviation": {
+      "title": "손목 기울임 중 방향·부하와 근전도",
+      "kind": "emg",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32636008/"
+    },
+    "ulnar_pair": {
+      "title": "자쪽 두 근육과 먼쪽노자관절",
+      "kind": "ultrasound_emg",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37125755/"
+    },
+    "variance": {
+      "title": "정상 손목의 회전과 쥐기",
+      "kind": "radiography",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11603517/"
+    },
+    "radius": {
+      "title": "강하게 쥘 때 팔꿈치와 손목의 뼈 위치",
+      "kind": "ct",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39259951/"
+    },
+    "tfcc_sensor": {
+      "title": "삼각섬유연골복합체 손상의 감각운동 훈련",
+      "kind": "uncontrolled_series",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37904835/"
+    },
+    "tfcc_program": {
+      "title": "외상 후 단계별 보존 치료",
+      "kind": "quasi_experiment",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37490953/"
+    },
+    "load": {
+      "title": "팔굽혀펴기와 손목 힘 분포",
+      "kind": "biomechanics",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28684196/"
+    },
+    "dorsal": {
+      "title": "손을 짚을 때 손등 통증이 있는 환자의 MRI",
+      "kind": "retrospective_imaging",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29085728/"
+    },
+    "taping": {
+      "title": "손등 쪽 통증에서 테이핑 조건 비교",
+      "kind": "randomized_trial",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30871958/"
+    },
+    "shoulder_rotation": {
+      "title": "아래팔 회전 제한과 어깨 움직임",
+      "kind": "kinematics",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21908894/"
+    },
+    "shoulder_splint": {
+      "title": "손목 보조기와 위팔 들림",
+      "kind": "kinematics",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16084823/"
+    },
+    "support": {
+      "title": "마우스 작업 중 지지 위치 비교",
+      "kind": "ergonomics",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24054504/"
+    },
+    "office": {
+      "title": "Cochrane 사무직 근골격 문제 예방",
+      "kind": "systematic_review",
+      "url": "https://www.cochrane.org/evidence/CD008570_ergonomic-interventions-preventing-work-related-musculoskeletal-disorders-upper-limb-and-neck-among"
+    },
+    "scapula_trial": {
+      "title": "노뼈 골절 후 어깨뼈 운동 추가",
+      "kind": "randomized_trial",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31353941/"
+    },
+    "scapula_review": {
+      "title": "어깨뼈 운동 추가 효과 종합",
+      "kind": "meta_analysis",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39755484/"
+    },
+    "grip_trial": {
+      "title": "만성 손목 통증과 쥐기·안정화 훈련 원문",
+      "kind": "controlled_trial",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11278657/"
+    },
+    "smoc": {
+      "title": "손목 감각운동 훈련의 단계 설계",
+      "kind": "protocol",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30905496/"
+    },
+    "tendon_review": {
+      "title": "손과 손목 힘줄 질환 운동 연구 검토",
+      "kind": "systematic_review",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37802688/"
+    },
+    "elbow_massage": {
+      "title": "RJAH 테니스엘보 환자 안내",
+      "kind": "guidance",
+      "url": "https://www.rjah.nhs.uk/our-services/therapy/supported-self-care/tennis-elbow/"
+    },
+    "wrap": {
+      "title": "벤치프레스 중 손목 랩과 수행 능력",
+      "kind": "performance",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39808814/"
+    }
+  },
+  "links": [
+    {
+      "id": "stop",
+      "role": "safety",
+      "connection": "손목과 손 전체",
+      "taskIds": [],
+      "directionIds": [],
+      "muscleIds": [],
+      "question": "최근 외상, 심한 통증, 감각 소실, 변형이나 색 변화, 손을 움직이거나 물건을 잡기 어려운 변화가 있었나요?",
+      "finding": "손목 통증의 긴급 진료 기준에 해당하는 신호가 섞여 있다. 갑자기 감각을 잃거나 변형·색 변화, 심한 통증, 사용 불가가 있으면 즉시 진료가 필요하다.",
+      "limit": "모든 상황에서 먼저 확인한다. 최근 부상, 아픈 걸림, 악화 또는 판단이 어려울 때도 운동을 보류하고 진료 안내를 우선한다.",
+      "sourceIds": [
+        "urgency",
+        "ulnar_safety"
+      ]
+    },
+    {
+      "id": "hand_sensation",
+      "role": "safety",
+      "connection": "손가락 ↔ 손목·팔꿈치",
+      "taskIds": [],
+      "directionIds": [],
+      "muscleIds": [],
+      "question": "밤에 깨는 저림이나 약지·새끼손가락 감각 변화, 쥐는 힘이 떨어지는 일이 있었나요?",
+      "finding": "손목의 신경 압박은 야간 증상과 연관될 수 있고, 팔꿈치 안쪽의 신경 자극도 약지와 새끼손가락에 나타날 수 있다.",
+      "limit": "증상 분포로 신경 위치를 진단하지 않는다. 팔꿈치 안쪽을 누르거나 저림을 재현하지 않고 진료로 연결한다.",
+      "sourceIds": [
+        "cubital",
+        "carpal",
+        "urgency"
+      ]
+    },
+    {
+      "id": "neck_hand",
+      "role": "safety",
+      "connection": "목 ↔ 팔·손",
+      "taskIds": [],
+      "directionIds": [],
+      "muscleIds": [],
+      "question": "목에서 팔로 뻗치는 느낌과 손의 저림이나 힘 빠짐이 함께 있나요?",
+      "finding": "목 신경뿌리 문제에서도 팔과 손에 통증, 저림, 근력 변화가 생길 수 있다.",
+      "limit": "목 가동성이나 압박으로 원인을 가리지 않는다. 새 신경 증상은 운동을 멈추고 평가를 받도록 한다.",
+      "sourceIds": [
+        "cervical",
+        "urgency"
+      ]
+    },
+    {
+      "id": "finger_position",
+      "role": "movement",
+      "connection": "손가락 ↔ 아래팔의 긴 힘줄",
+      "taskIds": [
+        "stiff",
+        "grasp"
+      ],
+      "directionIds": [
+        "extend",
+        "flex"
+      ],
+      "muscleIds": [
+        "flexor_digitorum_superficialis",
+        "flexor_digitorum_profundus",
+        "extensor_digitorum_communis"
+      ],
+      "question": "손목을 움직일 때 손가락을 편 상태였나요, 힘을 빼고 있었나요?",
+      "finding": "손목을 펴면 손가락이 수동적으로 굽혀질 수 있다. 손목과 손가락을 함께 지나는 구조의 길이가 두 관절 자세에 영향을 받는다.",
+      "limit": "손가락을 강제로 펴지 않는다. 개별 힘줄의 단축 여부는 이 응답으로 알 수 없다.",
+      "sourceIds": [
+        "tenodesis",
+        "cu_hand"
+      ]
+    },
+    {
+      "id": "gripping",
+      "role": "movement",
+      "connection": "손가락으로 쥐기 ↔ 손목 지지",
+      "taskIds": [
+        "grasp",
+        "twist"
+      ],
+      "directionIds": [
+        "extend",
+        "flex"
+      ],
+      "muscleIds": [
+        "extensor_carpi_radialis_brevis",
+        "extensor_carpi_ulnaris",
+        "extensor_digitorum_communis"
+      ],
+      "question": "빈손으로 움직일 때와 컵을 쥔 채 들 때 중 언제 더 불편했나요?",
+      "finding": "쥐면서 손목에 힘을 주는 실험에서 손목폄근이 활발히 작용했다. 손목 자세도 쥘 수 있는 힘에 영향을 줬다. 같은 쥐기에서 외부 지지가 일부 폄근의 활동을 낮춘 실험도 있다.",
+      "limit": "무게, 손잡이 크기, 쥐는 힘은 각각 다르다. 최대 악력 검사나 손으로 특정 부위를 누르는 방법을 권하지 않는다.",
+      "sourceIds": [
+        "grip",
+        "grip_posture",
+        "extension_aid"
+      ]
+    },
+    {
+      "id": "phone_thumb",
+      "role": "movement",
+      "connection": "엄지 ↔ 손목 엄지 쪽·어깨",
+      "taskIds": [
+        "thumb",
+        "grasp"
+      ],
+      "directionIds": [
+        "radial",
+        "ulnar"
+      ],
+      "muscleIds": [
+        "trapezius"
+      ],
+      "question": "휴대폰을 한 손으로 들고 같은 손 엄지로 누를 때였나요, 한 손으로 받치고 반대 손으로 누를 때였나요?",
+      "finding": "한 손 사용 실험에서 엄지 근육과 위등세모근의 활동이 더 컸다. 엄지 쪽 손목을 지나는 긴엄지벌림근과 짧은엄지폄근의 힘줄은 별도로 구분해야 한다.",
+      "limit": "휴대폰 실험이 두 힘줄의 질환을 검증한 것은 아니다. 현재 모델에 없는 힘줄을 손바닥의 짧은엄지벌림근으로 대체하지 않는다.",
+      "sourceIds": [
+        "phone",
+        "thumb_anatomy"
+      ]
+    },
+    {
+      "id": "forearm_rotation",
+      "role": "movement",
+      "connection": "아래팔 회전 ↔ 손목 굽힘·폄",
+      "taskIds": [
+        "twist",
+        "grasp",
+        "desk"
+      ],
+      "directionIds": [
+        "down",
+        "up",
+        "flex",
+        "extend"
+      ],
+      "muscleIds": [
+        "pronator_teres",
+        "pronator_quadratus",
+        "supinator_muscle",
+        "extensor_carpi_radialis_brevis",
+        "extensor_carpi_ulnaris",
+        "flexor_carpi_radialis",
+        "flexor_carpi_ulnaris"
+      ],
+      "question": "손바닥이 위를 향했나요, 아래를 향했나요, 악수하는 방향이었나요?",
+      "finding": "같은 손목 회전력을 내는 실험에서 손등 쪽으로 펼 때 엎침 자세에서 짧은노쪽손목폄근 활동이 컸다. 자쪽손목폄근은 자세 간 차이가 뚜렷하지 않았다. 굽힘에서는 뒤침 때 노쪽손목굽힘근의 활동이 컸다.",
+      "limit": "손바닥을 돌리는 동작과 이미 돌린 자세에서 손목에 힘을 주는 상황을 따로 기록한다. 근전도 차이를 통증 순위로 쓰지 않는다.",
+      "sourceIds": [
+        "rotation",
+        "action"
+      ]
+    },
+    {
+      "id": "elbow_position",
+      "role": "movement",
+      "connection": "팔꿈치 각도 ↔ 아래팔 뒤쪽",
+      "taskIds": [
+        "stiff",
+        "desk",
+        "grasp"
+      ],
+      "directionIds": [
+        "flex",
+        "extend",
+        "down"
+      ],
+      "muscleIds": [
+        "extensor_carpi_radialis_brevis",
+        "biceps_brachii",
+        "triceps_brachii"
+      ],
+      "question": "팔꿈치를 몸 가까이 굽히고 있었나요, 팔을 뻗고 있었나요?",
+      "finding": "건강한 남성 20명의 8가지 자세 중 팔꿈치 폄·아래팔 엎침·손목 굽힘에서 짧은노쪽손목폄근의 초음파 탄성 지표가 가장 컸다. 별도 실험에서 손목의 힘 방향에 따라 위팔 근육 활동도 달라졌다.",
+      "limit": "가장 많이 늘어나는 자세를 권장 각도로 삼지 않는다. 이 결과를 자쪽손목폄근이나 손목 통증 완화에 그대로 적용할 수 없다.",
+      "sourceIds": [
+        "elbow_angle",
+        "arm"
+      ]
+    },
+    {
+      "id": "side_bend",
+      "role": "movement",
+      "connection": "손목 양쪽 ↔ 기울임과 제동",
+      "taskIds": [
+        "grasp",
+        "twist",
+        "thumb"
+      ],
+      "directionIds": [
+        "radial",
+        "ulnar"
+      ],
+      "muscleIds": [
+        "flexor_carpi_radialis",
+        "extensor_carpi_radialis_longus",
+        "extensor_carpi_radialis_brevis",
+        "flexor_carpi_ulnaris",
+        "extensor_carpi_ulnaris"
+      ],
+      "question": "엄지 쪽과 새끼손가락 쪽 중 어느 방향이었나요? 기울이는 중이었나요, 돌아오면서 버틸 때였나요?",
+      "finding": "엄지 방향은 노쪽손목굽힘근과 긴·짧은노쪽손목폄근, 새끼 방향은 자쪽손목굽힘근과 자쪽손목폄근이 함께 만든다. 저항을 건 실험에서는 힘의 방향과 근육이 짧아지는지 길어지는지에 따라 근전도가 달라졌다.",
+      "limit": "힘을 주는 쪽과 늘어나는 쪽을 모두 보여 준다. 편한 반대 방향을 확인해도 특정 근육을 늘리라는 결론은 나오지 않는다.",
+      "sourceIds": [
+        "action",
+        "deviation"
+      ]
+    },
+    {
+      "id": "ulnar_stability",
+      "role": "movement",
+      "connection": "새끼손가락 쪽 앞뒤 근육 ↔ 먼쪽노자관절",
+      "taskIds": [
+        "load",
+        "twist",
+        "grasp"
+      ],
+      "directionIds": [
+        "ulnar",
+        "flex",
+        "extend"
+      ],
+      "muscleIds": [
+        "flexor_carpi_ulnaris",
+        "extensor_carpi_ulnaris"
+      ],
+      "question": "새끼손가락 쪽으로 기울일 때였나요, 손바닥으로 몸을 지탱할 때였나요?",
+      "finding": "자쪽손목굽힘근과 자쪽손목폄근은 굽힘·폄에서 역할이 다르지만 새끼 방향 기울임에는 함께 참여한다. 건강한 40명의 실험에서 두 근육을 의식적으로 활성화한 조건에서 자뼈머리의 평균 앞뒤 이동이 1.2 mm로, 의식적으로 힘을 주지 않은 조건의 4.1 mm보다 작았다.",
+      "limit": "실험 중 관절 이동을 비교한 수치다. 개인의 불안정성, 근육 손상, 운동 후 통증 감소를 보여 주지 않는다. 집에서 짚고 누르는 검사로 바꾸지 않는다.",
+      "sourceIds": [
+        "action",
+        "ulnar_pair",
+        "ulnar_safety"
+      ]
+    },
+    {
+      "id": "rotation_grip",
+      "role": "movement",
+      "connection": "노뼈·자뼈 ↔ 손목·팔꿈치",
+      "taskIds": [
+        "twist",
+        "grasp"
+      ],
+      "directionIds": [
+        "up",
+        "down"
+      ],
+      "muscleIds": [],
+      "question": "빈손으로 손바닥 방향을 바꿀 때도 불편했나요, 단단한 뚜껑을 쥐고 돌릴 때만 그랬나요?",
+      "finding": "건강한 120명의 영상에서 회전과 쥐기 조건에 따라 손목의 노뼈와 자뼈 끝의 상대 위치가 달랐다. 별도 CT 연구는 쥘 때 노뼈의 위치 변화를 팔꿈치와 손목 양쪽에서 확인했다.",
+      "limit": "평소 경험에서 두 조건을 구분한다. 정상인에게도 있는 위치 변화로 연골 손상이나 관절 문제를 추정하지 않는다.",
+      "sourceIds": [
+        "variance",
+        "radius",
+        "ulnar_safety"
+      ]
+    },
+    {
+      "id": "dorsal_load",
+      "role": "movement",
+      "connection": "손바닥 지지 ↔ 손등 쪽 손목",
+      "taskIds": [
+        "load"
+      ],
+      "directionIds": [
+        "extend"
+      ],
+      "muscleIds": [],
+      "question": "손을 공중에서 젖힐 때도 그랬나요, 바닥이나 의자를 밀고 일어날 때였나요?",
+      "finding": "손목을 젖힌 자세와 중립 자세에서 팔굽혀펴기의 힘 전달이 달랐다. 짚을 때 손등이 아파 검사받은 환자군에서는 근육 외에도 여러 구조의 영상 소견이 보고됐다.",
+      "limit": "맨손으로 젖히는 동작과 체중을 싣는 동작을 분리한다. 영상을 개인 진단에 대입하거나 팔굽혀펴기로 재현시키지 않는다.",
+      "sourceIds": [
+        "load",
+        "dorsal"
+      ]
+    },
+    {
+      "id": "rotation_shoulder",
+      "role": "movement",
+      "connection": "아래팔 회전 ↔ 어깨",
+      "taskIds": [
+        "twist"
+      ],
+      "directionIds": [
+        "up",
+        "down"
+      ],
+      "muscleIds": [],
+      "question": "문손잡이를 돌릴 때 팔꿈치가 몸에서 벌어지거나 어깨까지 같이 돌았나요?",
+      "finding": "건강한 6명에서 아래팔 회전을 제한하자 드라이버나 문손잡이를 돌릴 때 어깨의 움직임이 증가했다. 증가량은 하던 일에 따라 달랐다.",
+      "limit": "아래팔 제한이 어깨 움직임을 바꾼 방향의 실험이다. 어깨가 움직였다고 해서 어깨가 손목 통증의 원인이라고 볼 수 없다.",
+      "sourceIds": [
+        "shoulder_rotation"
+      ]
+    },
+    {
+      "id": "splint_shoulder",
+      "role": "movement",
+      "connection": "손목 움직임 제한 ↔ 위팔 들기",
+      "taskIds": [
+        "grasp",
+        "stiff"
+      ],
+      "directionIds": [
+        "extend",
+        "flex"
+      ],
+      "muscleIds": [],
+      "question": "물건을 꺼낼 때 손목 보호대를 차고 있었나요? 팔도 평소보다 높이 들었나요?",
+      "finding": "건강한 10명이 상자에서 물건을 꺼내는 실험에서 손목 보조기를 착용한 조건은 최대 위팔 들림 각도가 평균 6.8도 더 컸다.",
+      "limit": "일시적인 제한 실험이다. 보조기 사용 중단이나 어깨 교정 지시의 근거로 쓰지 않는다.",
+      "sourceIds": [
+        "shoulder_splint"
+      ]
+    },
+    {
+      "id": "desk_support",
+      "role": "movement",
+      "connection": "아래팔 받침 ↔ 어깨·손목",
+      "taskIds": [
+        "desk"
+      ],
+      "directionIds": [
+        "extend"
+      ],
+      "muscleIds": [],
+      "question": "마우스를 쓸 때 아래팔, 손바닥 중 어디를 받쳤나요? 책상 모서리가 닿았나요?",
+      "finding": "16명의 마우스 작업 실험에서 아래팔 받침은 어깨 근육 활동과 회전력을 줄였고 높은 손바닥 받침은 손목이 젖혀지는 각도를 줄였다.",
+      "limit": "단시간에 바뀐 변수다. 장기간 통증 예방 효과나 개인별 받침 높이를 확정하지 않는다.",
+      "sourceIds": [
+        "support",
+        "office"
+      ]
+    },
+    {
+      "id": "grip_training",
+      "role": "clinical",
+      "connection": "손가락으로 쥐기 ↔ 손목 안정화",
+      "taskIds": [
+        "grasp",
+        "twist"
+      ],
+      "directionIds": [
+        "flex",
+        "extend",
+        "radial",
+        "ulnar"
+      ],
+      "muscleIds": [],
+      "question": "어떤 일상 동작이 더 쉬워지기를 원하나요? 같은 컵을 들 때의 느낌도 달라졌나요?",
+      "finding": "비특이적 만성 손목 통증 환자 31명의 4주 비교에서 쥐기·손목 안정화 훈련을 포함한 군의 통증 평균은 4.23에서 1.87로, 대조군은 3.99에서 2.67로 감소했다. 통증·기능·악력의 변화 폭이 군 간에 달랐다.",
+      "limit": "두 군 모두 마사지 등을 받았다. 작은 표본, 짧은 추적, 복합 중재다. 특정 근육의 효과나 자가 운동 횟수로 환산하지 않는다. 손목 감각운동 프로그램 논문은 별도의 설계 자료다.",
+      "sourceIds": [
+        "grip_trial",
+        "smoc",
+        "tendon_review"
+      ]
+    },
+    {
+      "id": "ulnar_rehab",
+      "role": "clinical",
+      "connection": "새끼손가락 쪽 지지 ↔ 감각운동 훈련",
+      "taskIds": [
+        "load",
+        "twist",
+        "grasp"
+      ],
+      "directionIds": [
+        "ulnar",
+        "down",
+        "up"
+      ],
+      "muscleIds": [],
+      "question": "외상이나 진단 후 치료 중인가요? 의료진에게 운동 제한을 안내받았나요?",
+      "finding": "삼각섬유연골복합체 손상에 대한 연구에서 10명이 마친 프로그램과 32명이 참여한 단계별 프로그램에서 통증·기능 개선이 관찰됐다. 관절 위치 감각, 지지, 근력 등 여러 요소를 다뤘다.",
+      "limit": "진단된 환자군의 프로그램이다. 개별 운동 효과를 분리하기 어렵다. 새끼 방향이 불편한 일반 사용자를 이 경로로 자동 연결하지 않는다.",
+      "sourceIds": [
+        "tfcc_sensor",
+        "tfcc_program",
+        "ulnar_safety"
+      ]
+    },
+    {
+      "id": "thumb_training",
+      "role": "clinical",
+      "connection": "엄지 폄 ↔ 엄지 쪽 손목",
+      "taskIds": [
+        "thumb"
+      ],
+      "directionIds": [
+        "radial",
+        "ulnar"
+      ],
+      "muscleIds": [],
+      "question": "엄지를 따로 움직일 때와 손목 전체를 기울일 때의 경험이 달랐나요?",
+      "finding": "드퀘르벵 질환의 실행 가능성 시험에서 보조기·교육·가동 운동에 이어 엄지 폄 등척성 운동의 두 부하를 비교했다. 시간에 따라 통증·기능이 좋아졌지만 두 군의 차이는 뚜렷하지 않았다.",
+      "limit": "무운동 대조군이 없었다. 엄지 쪽 통증만으로 진단하거나 고부하 운동을 추천하지 않는다.",
+      "sourceIds": [
+        "thumb_trial",
+        "thumb_anatomy"
+      ]
+    },
+    {
+      "id": "dorsal_training",
+      "role": "clinical",
+      "connection": "손목 젖힘 ↔ 부하와 외부 지지",
+      "taskIds": [
+        "load"
+      ],
+      "directionIds": [
+        "extend"
+      ],
+      "muscleIds": [],
+      "question": "짚을 때의 불편함 때문에 피하게 된 일은 무엇인가요?",
+      "finding": "손으로 짚을 때 손등 쪽이 아픈 30명의 1주 시험에서 같은 체중 지지 운동 중 단단한 안정화 테이프 사용군은 비교용 탄력 테이프군보다 통증과 젖힘 범위가 더 개선됐다.",
+      "limit": "테이핑 조건을 비교한 연구다. 체중 지지 운동 자체의 효과, 장기 효과나 자가 테이핑 방법을 입증하지 않는다.",
+      "sourceIds": [
+        "taping",
+        "dorsal"
+      ]
+    },
+    {
+      "id": "scapular_training",
+      "role": "clinical",
+      "connection": "어깨뼈 운동 ↔ 팔 전체와 손목 기능",
+      "taskIds": [
+        "grasp",
+        "stiff"
+      ],
+      "directionIds": [],
+      "muscleIds": [
+        "serratus_anterior",
+        "trapezius"
+      ],
+      "question": "팔 전체를 쓰는 일과 손목만 쓰는 일 중 어느 쪽이 달라졌나요?",
+      "finding": "60세 초과 노뼈 먼쪽 골절 환자 102명의 6주 시험에서 어깨뼈 운동을 추가하자 팔 전체 기능과 움직일 때 통증은 더 좋아졌다. 손목 특이 평가와 안정 시 통증의 군 간 차이는 뚜렷하지 않았다.",
+      "limit": "골절·팔꿈치 바깥 힘줄 질환 연구를 모은 분석에서도 대다수 차이는 임상적으로 중요한 최소 변화에 못 미쳤다. 일반 손목 불편감에 일괄 추천하지 않는다.",
+      "sourceIds": [
+        "scapula_trial",
+        "scapula_review"
+      ]
+    },
+    {
+      "id": "manual_contact",
+      "role": "boundary",
+      "connection": "반대 손 접촉 ↔ 아래팔",
+      "taskIds": [
+        "stiff",
+        "grasp"
+      ],
+      "directionIds": [
+        "extend",
+        "flex"
+      ],
+      "muscleIds": [],
+      "question": "이전에 편해졌을 때 다른 손으로 받치기만 했나요, 손목을 움직였나요, 아래팔을 눌렀나요?",
+      "finding": "손목을 지지하는 힘, 마사지를 더한 복합 중재, 팔꿈치 바깥 통증을 위한 가벼운 마사지는 각기 다른 상황이다. 쥘 때 외부 지지로 손목폄근의 활동이 감소한 실험도 있다.",
+      "limit": "과거에 편해진 위치는 주관적인 관찰로 남긴다. 피부·근막·근육 중 무엇이 바뀌었는지 판정하거나 팔꿈치 안쪽의 압박점·강도·시간을 지정하지 않는다.",
+      "sourceIds": [
+        "extension_aid",
+        "grip_trial",
+        "elbow_massage",
+        "cubital"
+      ]
+    },
+    {
+      "id": "bench_press",
+      "role": "boundary",
+      "connection": "바벨 쥐기 ↔ 손목 고정",
+      "taskIds": [
+        "load",
+        "grasp"
+      ],
+      "directionIds": [
+        "extend"
+      ],
+      "muscleIds": [],
+      "question": "운동 중에만 있었나요? 당시 무게나 손목 랩 사용 여부가 달랐나요?",
+      "finding": "저항 훈련 경험자에게 벤치프레스 시 손목 랩이 근력·파워·지구력에 미치는 영향을 비교한 연구에서 뚜렷한 수행 향상은 없었다.",
+      "limit": "무게를 드는 능력과 통증 완화는 서로 다른 결과다. 손목 중립을 설명하는 장면과 통증을 위한 운동 처방을 분리한다. 벤치프레스를 손목 재활 운동으로 제안하지 않는다.",
+      "sourceIds": [
+        "wrap",
+        "cu_hand"
+      ]
+    }
+  ]
+}

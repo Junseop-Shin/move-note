@@ -1,0 +1,17 @@
+{
+  "09": {
+    "samples": 13,
+    "minGapMm": 0.75,
+    "maxGapMm": 0.75
+  },
+  "10": {
+    "samples": 20,
+    "minGapMm": 2.4,
+    "maxGapMm": 2.4
+  },
+  "11": {
+    "samples": 14,
+    "minGapMm": 3.78,
+    "maxGapMm": 3.78
+  }
+}

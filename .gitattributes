@@ -1,0 +1,6 @@
+assets/three.min.js linguist-vendored -diff
+assets/atlas-*.js linguist-generated -diff
+assets/skin-*.js linguist-generated -diff
+assets/detail-*.js linguist-generated -diff
+assets/model.js linguist-generated -diff
+assets/knowledge.js linguist-generated -diff

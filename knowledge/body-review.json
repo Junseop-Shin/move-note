@@ -1,0 +1,34 @@
+{
+  "version": 1,
+  "sources": {
+    "neckIso": "https://dynamichealth.nhs.uk/help-and-advice/neck-pain/",
+    "rotateLoad": "https://plr.cht.nhs.uk/download/1064/Medial%20Elbow%20Pain%20A4#page=3"
+  },
+  "observationOnly": ["rotateLoad"],
+  "review": {
+    "sternocleidomastoid": ["new","neckIso","손과 얼굴에 작용하는 힘을 비교해요. 한쪽 목 근육만 쓰는 동작으로 해석할 수 없어요."],
+    "splenius_capitis": ["new","neckIso","실제로 고개를 돌릴 때와 구분해요. 힘의 크기나 목뼈 분절별 자극은 표시하지 않아요."],
+    "supraspinatus": ["new","passiveIn","AAOS의 양손 막대 동작을 참고했어요. 등 뒤로 팔을 보내기 어렵다면 건너뛰세요."],
+    "subscapularis": ["new","passiveOut","AAOS의 보조 바깥 돌림을 참고했어요. 팔꿈치를 붙이고 돕는 손의 방향만 봐요."],
+    "pronator": ["new","rotateLoad","손잡이는 회전축을 보는 관찰용이에요. 맨손으로 손바닥을 아래로 돌리는 방향을 따로 연결했어요.","palmDown"],
+    "pronator_quadratus": ["new","rotateLoad","두 엎침근이 함께 관여해요. 영상으로 한 근육의 힘을 나누어 볼 수 없어요.","palmDown"],
+    "supinator_muscle": ["new","rotateLoad","회전 저항은 관찰만 해요. 맨손으로 손바닥을 위로 돌릴 때 위팔두갈래근도 참여해요.","palmUp"],
+    "tensor_fasciae_latae": ["new","outerHip","벽을 짚고 골반을 옮기는 자세예요. 엉덩정강근막띠나 한 근육만 길어지는지 판단할 수 없어요."],
+    "scalene": ["hold","neckTilt","목 옆 기울임과 호흡의 역할이 달라 별도 저항 동작은 보류했어요."],
+    "levator_scapulae": ["observe","wallSlide","팔을 올릴 때 어깨뼈 위치를 비교해요. 견갑거근만을 위한 강화로 해석하지 않아요."],
+    "serratus": ["reuse","wallSlide","벽을 따라 팔을 올릴 때의 근전도 연구예요. 불편 완화 효과나 어깨뼈의 정확한 회전량은 알 수 없어요.","wallSlide","17193867"],
+    "pectoralis_minor": ["observe","scap","어깨를 내미는 움직임을 관찰해요. 소흉근을 다른 근육과 분리해 확인할 수 없어요."],
+    "coracobrachialis": ["observe","cross","팔을 모을 때 여러 근육이 함께 작용해요. 가슴 앞 가로지르기는 관찰만 해요."],
+    "extensor_digitorum_communis": ["hold","fingerGlide","손가락을 다시 펴는 단계까지만 연결해요. 별도 저항 운동은 보류했어요."],
+    "thumb": ["hold","thumbAway","엄지 벌림과 맞섬은 다른 동작이에요. 맞섬을 같은 운동으로 묶지 않았어요."],
+    "little": ["observe","wristSide","새끼손가락을 벌릴 때 손목도 기울어지는지 비교해요. 손목 기울임은 관찰용이에요."],
+    "gluteus_minimus": ["reuse","abduct","건강한 젊은 성인 10명의 옆으로 누운 다리 벌림에서 뒤쪽 근활동을 측정했어요. 부위별 치료 효과는 알 수 없어요.","abduct","29584533"],
+    "piriformis": ["observe","clam","고관절을 굽히는 정도에 따라 작용이 달라져 무릎 열기는 관찰만 해요."],
+    "sartorius": ["observe","clam","고관절과 무릎 각도를 함께 봐요. 봉공근만의 운동으로 분류할 근거가 부족해요."],
+    "popliteus": ["observe","squat","회전과 안정화에 관한 연구예요. 무릎을 비트는 별도 운동을 제시하지 않아요."],
+    "extensor_digitorum_longus": ["reuse","toeUp","발등을 들어 올리는 힘과 근전도를 측정한 연구예요. 시연과 실험의 수축 방식이 달라요.","toeUp","28324821"],
+    "extensor_hallucis_longus": ["reuse","toeUp","발목을 들어 올릴 때의 근활동을 비교해요. 엄지 하나의 움직임이나 통증에 대한 결과로 볼 수 없어요.","toeUp","28324821"],
+    "hallux": ["hold","toeMove","현재 모델에서는 발가락이 함께 움직여요. 엄지 벌림을 따로 재현하는 운동은 보류했어요."],
+    "littletoe": ["observe","evert","발 가쪽이 들리는 방향만 비교해요. 새끼발가락 하나의 움직임은 구분하지 않아요."]
+  }
+}

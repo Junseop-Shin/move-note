@@ -1,0 +1,286 @@
+{
+  "head": {
+    "label": "머리",
+    "recordOnly": true,
+    "boundary": "얼굴과 턱에 한정한 문헌이다. 두통 전반을 설명하지 않는다.",
+    "muscles": [
+      "masseter",
+      "temporalis_muscle",
+      "digastric"
+    ]
+  },
+  "neck": {
+    "label": "목",
+    "recordOnly": false,
+    "boundary": "머리를 돌리는 방향과 근육의 좌우는 다를 수 있다.",
+    "muscles": [
+      "sternocleidomastoid",
+      "splenius_capitis",
+      "scalenus_medius",
+      "levator_scapulae",
+      "trapezius"
+    ]
+  },
+  "shoulder": {
+    "label": "어깨",
+    "recordOnly": false,
+    "boundary": "어깨관절을 움직이는 근육과 날개뼈를 움직이는 근육을 구분한다.",
+    "muscles": [
+      "deltoid",
+      "supraspinatus",
+      "infraspinatus",
+      "subscapularis",
+      "teres_minor",
+      "trapezius",
+      "serratus_anterior",
+      "levator_scapulae",
+      "pectoralis_major",
+      "pectoralis_minor",
+      "rhomboid_major",
+      "rhomboid_minor"
+    ]
+  },
+  "upperarm": {
+    "label": "위팔",
+    "recordOnly": false,
+    "boundary": "팔꿈치가 굽혀지는 각도와 손바닥 방향을 따로 기록한다.",
+    "muscles": [
+      "biceps_brachii",
+      "triceps_brachii",
+      "brachialis",
+      "coracobrachialis",
+      "brachioradialis"
+    ]
+  },
+  "elbow": {
+    "label": "팔꿈치",
+    "recordOnly": false,
+    "boundary": "굽힘·폄과 아래팔 회전의 협력근을 함께 본다.",
+    "muscles": [
+      "biceps_brachii",
+      "triceps_brachii",
+      "brachialis",
+      "brachioradialis",
+      "anconeus",
+      "pronator_teres",
+      "pronator_quadratus",
+      "supinator_muscle",
+      "extensor_carpi_radialis_brevis"
+    ]
+  },
+  "forearm": {
+    "label": "아래팔",
+    "recordOnly": false,
+    "boundary": "팔꿈치와 손목을 지나는 근육이 섞여 있다.",
+    "muscles": [
+      "pronator_teres",
+      "pronator_quadratus",
+      "supinator_muscle",
+      "brachioradialis",
+      "flexor_carpi_radialis",
+      "flexor_carpi_ulnaris",
+      "extensor_carpi_radialis_longus",
+      "extensor_carpi_radialis_brevis",
+      "extensor_carpi_ulnaris",
+      "flexor_digitorum_superficialis",
+      "flexor_digitorum_profundus",
+      "extensor_digitorum_communis",
+      "biceps_brachii"
+    ]
+  },
+  "wrist": {
+    "label": "손목",
+    "recordOnly": false,
+    "boundary": "힘줄이 손목을 지나는 근육도 포함했다.",
+    "muscles": [
+      "flexor_carpi_radialis",
+      "flexor_carpi_ulnaris",
+      "extensor_carpi_radialis_longus",
+      "extensor_carpi_radialis_brevis",
+      "extensor_carpi_ulnaris",
+      "flexor_digitorum_superficialis",
+      "flexor_digitorum_profundus",
+      "extensor_digitorum_communis"
+    ]
+  },
+  "hand": {
+    "label": "손",
+    "recordOnly": false,
+    "boundary": "손바닥 안쪽 근육과 아래팔에서 이어지는 긴 근육을 함께 본다.",
+    "muscles": [
+      "abductor_pollicis_brevis",
+      "opponens_pollicis",
+      "abductor_digiti_minimi",
+      "first_dorsal_interosseous",
+      "flexor_digitorum_superficialis",
+      "flexor_digitorum_profundus",
+      "extensor_digitorum_communis"
+    ]
+  },
+  "upperback": {
+    "label": "등",
+    "recordOnly": false,
+    "boundary": "몸통의 회전과 날개뼈의 움직임을 구분한다.",
+    "muscles": [
+      "trapezius",
+      "rhomboid_major",
+      "rhomboid_minor",
+      "latissimus_dorsi",
+      "iliocostalis_thoracis",
+      "longissimus_thoracis",
+      "levator_scapulae"
+    ]
+  },
+  "chest": {
+    "label": "가슴",
+    "recordOnly": true,
+    "boundary": "가슴 통증은 움직임으로 안전 여부를 판단할 수 없다. 해부 구조를 공부하는 용도로만 본다.",
+    "muscles": [
+      "pectoralis_major",
+      "pectoralis_minor",
+      "serratus_anterior",
+      "external_intercostal",
+      "internal_intercostal",
+      "subclavius",
+      "deltoid"
+    ]
+  },
+  "abdomen": {
+    "label": "배",
+    "recordOnly": true,
+    "boundary": "배 근육의 역할로 복통의 원인을 판정할 수 없다.",
+    "muscles": [
+      "rectus_abdominis",
+      "external_oblique",
+      "internal_oblique",
+      "transversus_abdominis"
+    ]
+  },
+  "groin": {
+    "label": "사타구니",
+    "recordOnly": true,
+    "boundary": "선수의 근력 검사 결과를 일반인의 사타구니 통증에 그대로 적용할 수 없다.",
+    "muscles": [
+      "pectineus",
+      "adductor_longus",
+      "adductor_brevis",
+      "adductor_magnus",
+      "gracilis",
+      "psoas_major",
+      "iliacus"
+    ]
+  },
+  "lumbar": {
+    "label": "허리",
+    "recordOnly": false,
+    "boundary": "관절 위치와 몸통 고정 조건을 함께 기록한다.",
+    "muscles": [
+      "iliocostalis_lumborum",
+      "lumbar_multifidus",
+      "quadratus_lumborum",
+      "longissimus_thoracis",
+      "latissimus_dorsi",
+      "psoas_major"
+    ]
+  },
+  "hip": {
+    "label": "골반·엉덩이",
+    "recordOnly": false,
+    "boundary": "한 자세에서도 여러 볼기근이 같이 작용한다.",
+    "muscles": [
+      "gluteus_maximus",
+      "gluteus_medius",
+      "gluteus_minimus",
+      "tensor_fasciae_latae",
+      "piriformis",
+      "psoas_major",
+      "iliacus"
+    ]
+  },
+  "thigh": {
+    "label": "허벅지",
+    "recordOnly": false,
+    "boundary": "고관절과 무릎을 모두 지나는 근육과 하나만 지나는 근육을 구분한다.",
+    "muscles": [
+      "sartorius",
+      "rectus_femoris",
+      "vastus_medialis",
+      "vastus_lateralis",
+      "vastus_intermedius",
+      "biceps_femoris",
+      "semitendinosus",
+      "semimembranosus",
+      "pectineus",
+      "adductor_longus",
+      "adductor_brevis",
+      "adductor_magnus",
+      "gracilis",
+      "tensor_fasciae_latae"
+    ]
+  },
+  "knee": {
+    "label": "무릎",
+    "recordOnly": false,
+    "boundary": "앉아서 무릎을 펴는 것과 몸을 지탱하며 펴는 것은 다른 조건이다.",
+    "muscles": [
+      "rectus_femoris",
+      "vastus_medialis",
+      "vastus_lateralis",
+      "vastus_intermedius",
+      "biceps_femoris",
+      "semitendinosus",
+      "semimembranosus",
+      "popliteus",
+      "gastrocnemius"
+    ]
+  },
+  "shin": {
+    "label": "종아리·정강이",
+    "recordOnly": false,
+    "boundary": "무릎 각도와 발의 움직임 방향이 연구마다 다르다.",
+    "muscles": [
+      "gastrocnemius",
+      "soleus",
+      "tibialis_anterior",
+      "tibialis_posterior",
+      "fibularis_longus",
+      "fibularis_brevis",
+      "extensor_digitorum_longus",
+      "extensor_hallucis_longus"
+    ]
+  },
+  "ankle": {
+    "label": "발목",
+    "recordOnly": false,
+    "boundary": "발목 위아래 움직임과 발바닥 방향을 구분한다.",
+    "muscles": [
+      "gastrocnemius",
+      "soleus",
+      "tibialis_anterior",
+      "tibialis_posterior",
+      "fibularis_longus",
+      "fibularis_brevis",
+      "extensor_digitorum_longus",
+      "extensor_hallucis_longus",
+      "flexor_hallucis_longus",
+      "flexor_digitorum_longus"
+    ]
+  },
+  "foot": {
+    "label": "발",
+    "recordOnly": false,
+    "boundary": "발가락만 움직이는 과제와 발목까지 움직이는 과제를 구분한다.",
+    "muscles": [
+      "abductor_hallucis",
+      "flexor_hallucis_brevis",
+      "flexor_digitorum_brevis",
+      "abductor_digiti_minimi_of_foot",
+      "extensor_digitorum_longus",
+      "extensor_hallucis_longus",
+      "flexor_hallucis_longus",
+      "flexor_digitorum_longus",
+      "tibialis_posterior",
+      "fibularis_longus"
+    ]
+  }
+}

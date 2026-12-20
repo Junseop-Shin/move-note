@@ -1,0 +1,74 @@
+[
+  {
+    "motion": "abduct",
+    "region": "shoulder",
+    "group_id": "deltoid",
+    "fma": "FMA34677",
+    "right_file": "FJ1468",
+    "left_file": "FJ1468M",
+    "source_url": "https://www.ncbi.nlm.nih.gov/books/NBK537148/"
+  },
+  {
+    "motion": "abduct",
+    "region": "shoulder",
+    "group_id": "deltoid",
+    "fma": "FMA34678",
+    "right_file": "FJ1467",
+    "left_file": "FJ1467M",
+    "source_url": "https://www.ncbi.nlm.nih.gov/books/NBK537148/"
+  },
+  {
+    "motion": "abduct",
+    "region": "shoulder",
+    "group_id": "deltoid",
+    "fma": "FMA34679",
+    "right_file": "FJ1513",
+    "left_file": "FJ1513M",
+    "source_url": "https://www.ncbi.nlm.nih.gov/books/NBK537148/"
+  },
+  {
+    "motion": "abduct",
+    "region": "shoulder",
+    "group_id": "supraspinatus",
+    "fma": "FMA9629",
+    "right_file": "FJ1506",
+    "left_file": "FJ1506M",
+    "source_url": "https://www.ncbi.nlm.nih.gov/books/NBK537148/"
+  },
+  {
+    "motion": "abduct",
+    "region": "shoulder",
+    "group_id": "trapezius",
+    "fma": "FMA32555",
+    "right_file": "FJ1520",
+    "left_file": "FJ1520M",
+    "source_url": "https://www.ncbi.nlm.nih.gov/books/NBK537148/"
+  },
+  {
+    "motion": "abduct",
+    "region": "shoulder",
+    "group_id": "trapezius",
+    "fma": "FMA32556",
+    "right_file": "FJ1554",
+    "left_file": "FJ1554M",
+    "source_url": "https://www.ncbi.nlm.nih.gov/books/NBK537148/"
+  },
+  {
+    "motion": "abduct",
+    "region": "shoulder",
+    "group_id": "trapezius",
+    "fma": "FMA32557",
+    "right_file": "FJ1521",
+    "left_file": "FJ1521M",
+    "source_url": "https://www.ncbi.nlm.nih.gov/books/NBK537148/"
+  },
+  {
+    "motion": "abduct",
+    "region": "shoulder",
+    "group_id": "serratus",
+    "fma": "FMA13397",
+    "right_file": "FJ1459",
+    "left_file": "FJ1459M",
+    "source_url": "https://www.ncbi.nlm.nih.gov/books/NBK537148/"
+  }
+]

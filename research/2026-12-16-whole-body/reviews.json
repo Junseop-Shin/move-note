@@ -1,0 +1,321 @@
+{
+  "17288988": {
+    "muscles": [
+      "masseter",
+      "temporalis_muscle",
+      "digastric"
+    ],
+    "measure": "근전도",
+    "population": "건강한 남성 12명",
+    "finding": "실험용 바를 문 상태에서 입을 벌린 폭에 따라 교근의 최대 수축 신호와 반사 반응이 달랐다.",
+    "limit": "입을 벌린 폭을 표시한다. 이를 악무는 검사는 재현하지 않는다."
+  },
+  "25935795": {
+    "muscles": [
+      "splenius_capitis"
+    ],
+    "measure": "근전도",
+    "population": "건강한 성인 10명",
+    "finding": "목을 펴는 힘에 저항을 가한 위치에 따라 두판상근과 심부 근육의 상대 신호가 달랐다.",
+    "limit": "저항 위치는 실험 조건이다. 목뼈를 누를 곳으로 표시하지 않는다."
+  },
+  "34587575": {
+    "muscles": [
+      "supraspinatus",
+      "infraspinatus"
+    ],
+    "measure": "근전도",
+    "population": "건강한 참여자 22명",
+    "finding": "밴드와 공을 사용한 아홉 과제에서 회전근개 안에서도 신호가 가장 컸던 시점이 달랐다.",
+    "limit": "시작·중간·끝을 분리한다. 전체 근육을 동일한 강도로 칠할 근거는 없다."
+  },
+  "27847244": {
+    "muscles": [
+      "deltoid",
+      "infraspinatus",
+      "teres_minor"
+    ],
+    "measure": "탄성초음파",
+    "population": "건강한 남성 20명",
+    "finding": "팔을 가슴 앞으로 가로지르는 자세에서 견갑골을 고정한 조건에 극하근의 전단탄성률이 직후 감소했다.",
+    "limit": "견갑골 이동을 위팔과 따로 그린다. 다른 근육이나 통증의 장기 변화를 뜻하지 않는다."
+  },
+  "33894472": {
+    "muscles": [
+      "pectoralis_major"
+    ],
+    "measure": "탄성초음파",
+    "population": "남성 15명",
+    "finding": "팔 높이·돌림과 골반 회전을 조합한 12개 자세에서 대흉근 구역별로 전단탄성률이 큰 자세가 달랐다.",
+    "limit": "팔 높이와 몸통 회전을 하나씩 바꾼다. 특정 각도를 권장하지 않는다."
+  },
+  "26868896": {
+    "muscles": [
+      "levator_scapulae",
+      "trapezius",
+      "pectoralis_minor",
+      "rhomboid_major"
+    ],
+    "measure": "근전도",
+    "population": "건강한 참여자 21명",
+    "finding": "팔을 들어 올리는 방식과 외부 부하에 따라 견갑골 주위 근육의 신호가 달라졌다.",
+    "limit": "날개뼈와 위팔을 함께 표시하고 맨손과 부하 장면을 구분한다."
+  },
+  "30650399": {
+    "muscles": [
+      "internal_intercostal"
+    ],
+    "measure": "호흡 근전도",
+    "population": "건강한 성인 51명",
+    "finding": "앉기·기대기·눕기 사이에 흉골 옆 늑간근의 휴식 신호 차이가 뚜렷하지 않았다.",
+    "limit": "흉골 옆 부분의 측정이다. 내늑간근 전체나 흉통 원인으로 넓히지 않는다."
+  },
+  "35819335": {
+    "muscles": [
+      "triceps_brachii"
+    ],
+    "measure": "근육 크기",
+    "population": "성인 21명",
+    "finding": "케이블로 팔꿈치를 펴는 훈련에서 위팔을 머리 위에 둔 조건의 상완삼두근 비대가 몸 옆 조건보다 컸다.",
+    "limit": "위팔 각도와 팔꿈치 움직임을 분리한다. 통증 완화 비교는 없었다."
+  },
+  "29305049": {
+    "muscles": [
+      "biceps_brachii",
+      "brachioradialis",
+      "pronator_teres",
+      "pronator_quadratus",
+      "flexor_carpi_radialis"
+    ],
+    "measure": "근전도",
+    "population": "참여자 11명",
+    "finding": "강하게 쥔 채 아래팔 회전력을 낼 때 이두근은 뒤침에서, 두 회내근은 엎침에서 신호가 더 컸다. 여러 근육은 양방향에 참여했다.",
+    "limit": "쥐는 힘과 회전 방향을 구분한다. 최대 힘을 주는 조건은 시연용으로만 다룬다."
+  },
+  "37125755": {
+    "muscles": [
+      "flexor_carpi_ulnaris",
+      "extensor_carpi_ulnaris"
+    ],
+    "measure": "초음파와 근전도",
+    "population": "건강한 참여자 40명",
+    "finding": "새끼손가락 쪽 굽힘근과 폄근을 함께 활성화한 조건에서 자뼈 머리의 앞뒤 이동이 줄었다.",
+    "limit": "두 근육의 동시 참여를 표시한다. 벤치프레스 그립이나 손목 통증 개선을 검증하지 않았다."
+  },
+  "30179209": {
+    "muscles": [
+      "extensor_carpi_radialis_brevis",
+      "extensor_carpi_ulnaris",
+      "extensor_digitorum_communis"
+    ],
+    "measure": "근전도",
+    "population": "팔꿈치 바깥 통증군 11명과 대조군 11명",
+    "finding": "손목 자세와 쥐는 힘을 바꾼 실험에서 대조군의 자세별 신호 차이가 통증군에 그대로 나타나지 않았다.",
+    "limit": "질문에서 손목 각도와 쥐는 힘을 분리한다. 답변으로 특정 근육의 이상을 추론하지 않는다."
+  },
+  "10619102": {
+    "muscles": [
+      "abductor_pollicis_brevis",
+      "opponens_pollicis"
+    ],
+    "measure": "근전도와 힘",
+    "population": "건강한 참여자 5명",
+    "finding": "엄지로 힘을 내는 방향에 따라 여러 근육의 작용 범위가 겹쳤다.",
+    "limit": "엄지가 손바닥에서 떨어지는 동작과 마주 보는 동작을 나눈다. 실험의 신경 차단은 제외한다."
+  },
+  "30819410": {
+    "muscles": [
+      "first_dorsal_interosseous"
+    ],
+    "measure": "탄성초음파",
+    "population": "건강한 남성 18명",
+    "finding": "검지 뿌리 관절을 펴고 나머지 두 관절을 굽힌 자세에서 첫째 등쪽뼈사이근과 벌레근의 전단탄성률이 커졌다.",
+    "limit": "검지 관절 세 개를 분리한다. 수동 장력과 능동 수축을 구분한다."
+  },
+  "25463688": {
+    "muscles": [
+      "longissimus_thoracis",
+      "iliocostalis_lumborum"
+    ],
+    "measure": "표면 근전도와 각도",
+    "population": "흉추 굽음이 큰 집단 22명과 비교군 22명",
+    "finding": "엎드려 몸통을 펼 때 흉추·요추의 각도와 등 근육의 상대 신호가 집단에 따라 달랐다.",
+    "limit": "흉추와 허리 각도를 별도로 기록한다. 자세만으로 원인을 정할 수 없다."
+  },
+  "11931058": {
+    "muscles": [
+      "iliocostalis_lumborum",
+      "lumbar_multifidus"
+    ],
+    "measure": "표면 근전도",
+    "population": "건강한 참여자와 만성 허리 통증군",
+    "finding": "강한 과제에서 통증군의 다열근과 요장늑근 흉부 신호가 대조군보다 작았다.",
+    "limit": "요장늑근 흉부와 흉장늑근을 구별한다. 표면 신호로 특정 척추 마디를 고르지 않는다."
+  },
+  "18560185": {
+    "muscles": [
+      "longissimus_thoracis",
+      "lumbar_multifidus",
+      "rectus_abdominis",
+      "external_oblique",
+      "gluteus_maximus"
+    ],
+    "measure": "표면 근전도",
+    "population": "남성 19명과 여성 11명",
+    "finding": "브리지·옆 지지·네발 자세 등 아홉 과제에서 부위별 상대 근전도 수준이 달랐다.",
+    "limit": "지지면과 팔다리 움직임을 함께 기록한다. 근전도 순위를 임상 효과로 바꾸지 않는다."
+  },
+  "29287785": {
+    "muscles": [
+      "psoas_major",
+      "iliacus",
+      "gluteus_minimus"
+    ],
+    "measure": "운동 후 영상",
+    "population": "건강한 성인 남성 7명",
+    "finding": "무릎을 펴고 다리를 든 뒤 대요근과 장골근 등에서 방사성 추적자 섭취가 관찰됐다.",
+    "limit": "운동 직후의 대사 지표다. 프레임별 수축 강도로 쓰지 않는다."
+  },
+  "31232167": {
+    "muscles": [
+      "iliacus"
+    ],
+    "measure": "탄성초음파",
+    "population": "건강한 남성 26명",
+    "finding": "정적 스트레칭 후 장골근의 전단탄성률이 낮아졌고 측정 시점별 차이가 있었다.",
+    "limit": "대요근 전체나 증상 변화에 적용하지 않는다. 유지 시간을 처방하지 않는다."
+  },
+  "26576708": {
+    "muscles": [
+      "adductor_longus",
+      "adductor_magnus"
+    ],
+    "measure": "근전도",
+    "population": "건강한 참여자 20명",
+    "finding": "체중 부하를 모사한 과제에서 장내전근과 대내전근의 참여 양상이 달랐다.",
+    "limit": "발이 바닥에 닿은 상태와 자유롭게 움직이는 상태를 구분한다."
+  },
+  "26214739": {
+    "muscles": [
+      "gluteus_maximus",
+      "vastus_lateralis",
+      "biceps_femoris"
+    ],
+    "measure": "근전도",
+    "population": "훈련 경험이 있는 여성 13명",
+    "finding": "바벨 힙스러스트와 스쿼트에서 대둔근과 대퇴이두근 신호는 달랐고 외측광근 차이는 뚜렷하지 않았다.",
+    "limit": "맨몸 브리지와 중량 운동을 구별한다. 장기 훈련 효과는 측정하지 않았다."
+  },
+  "29034801": {
+    "muscles": [
+      "gluteus_medius",
+      "gluteus_minimus"
+    ],
+    "measure": "근육 내 근전도",
+    "population": "건강한 폐경 후 여성 10명",
+    "finding": "중둔근·소둔근 구간별로 일곱 과제를 비교했다. 한 발로 지지하며 골반 높이를 조절하는 과제에서 상대 신호가 컸다.",
+    "limit": "지지하는 다리와 움직이는 다리의 색을 나눈다. 모든 연령에 같은 순위를 적용하지 않는다."
+  },
+  "26388173": {
+    "muscles": [
+      "tensor_fasciae_latae"
+    ],
+    "measure": "탄성초음파",
+    "population": "건강한 남성 20명",
+    "finding": "엉덩관절을 모으고 편 조건에서 대퇴근막장근 전단탄성률은 무릎 각도에 따라 달랐다.",
+    "limit": "무릎 각도까지 표시한다. 장경인대의 길이 변화로 해석하지 않는다."
+  },
+  "38593993": {
+    "muscles": [
+      "piriformis"
+    ],
+    "measure": "탄성초음파",
+    "population": "건강한 젊은 남성 21명",
+    "finding": "엉덩관절을 굽힌 조건에서 모음과 돌림의 조합에 따라 이상근의 전단탄성률이 달랐다.",
+    "limit": "관절 각도를 설명하는 자료다. 최대 자세나 깊은 압박을 권하지 않는다."
+  },
+  "39699974": {
+    "muscles": [
+      "rectus_femoris",
+      "vastus_lateralis"
+    ],
+    "measure": "훈련 전후 초음파",
+    "population": "저항 훈련 경험이 없는 남성 22명",
+    "finding": "10주간 무릎 폄 훈련에서 고관절 굽힘 40도와 90도 사이에 대퇴직근 두께 변화는 차이가 있었고 외측광근은 차이가 뚜렷하지 않았다.",
+    "limit": "등받이에 따른 고관절 각도도 표시한다. 개인별 권장 각도는 정하지 않는다."
+  },
+  "22100617": {
+    "muscles": [
+      "vastus_medialis",
+      "vastus_lateralis",
+      "gastrocnemius",
+      "soleus"
+    ],
+    "measure": "동작 분석과 근전도",
+    "population": "건강한 참여자 30명",
+    "finding": "양발 스쿼트에서 앞발에 경사를 준 조건은 평지보다 무릎의 안쪽 이동과 가자미근 신호가 컸다.",
+    "limit": "발목과 무릎을 한 화면에 보인다. 경사판 실험으로 개인의 무릎 통증 원인을 확정할 수 없다."
+  },
+  "24149748": {
+    "muscles": [
+      "biceps_femoris",
+      "semitendinosus"
+    ],
+    "measure": "근전도",
+    "population": "근력 운동 경험이 있는 남성 12명",
+    "finding": "네 가지 햄스트링 운동에서 반건양근과 대퇴이두근의 상대 신호가 달랐다.",
+    "limit": "무릎을 굽히는 장면과 엉덩관절을 펴는 장면을 구별한다. 반막양근에는 확대하지 않는다."
+  },
+  "20807859": {
+    "muscles": [
+      "popliteus"
+    ],
+    "measure": "근전도",
+    "population": "주 실험 참여자 17명",
+    "finding": "스쿼트에서 내려가다 올라오는 전환 구간에 슬와근 활동이 관찰됐다.",
+    "limit": "전환 장면만 표시한다. 무릎 뒤를 누르거나 비틀어 확인하지 않는다."
+  },
+  "28251615": {
+    "muscles": [
+      "gastrocnemius",
+      "soleus",
+      "fibularis_longus"
+    ],
+    "measure": "탄성초음파",
+    "population": "무릎을 편 실험 22명과 굽힌 실험 20명",
+    "finding": "발목을 수동으로 젖힐 때 비복근 안쪽과 가자미근의 전단탄성률이 같은 근육 안에서도 측정 위치별로 달랐다.",
+    "limit": "표본과 무릎 자세를 함께 표시한다. 큰 수치가 압박 위치나 손상 지점이라는 뜻은 없다."
+  },
+  "37711716": {
+    "muscles": [
+      "fibularis_longus",
+      "fibularis_brevis"
+    ],
+    "measure": "운동 직후 초음파",
+    "population": "저항 위치가 다른 두 발 운동의 비교",
+    "finding": "밴드 접촉점에 따라 운동 직후 종아리 바깥쪽 위·아래 측정 지점의 단면적과 두께 변화가 달랐다.",
+    "limit": "밴드 위치를 표시한다. 일시적인 부피 변화를 장기 비대나 치료 효과로 해석하지 않는다."
+  },
+  "38314582": {
+    "muscles": [
+      "flexor_hallucis_longus",
+      "flexor_hallucis_brevis"
+    ],
+    "measure": "근육 내 근전도",
+    "population": "참여자 20명",
+    "finding": "엄지발가락 끝을 구부려 쥘 때와 끝을 편 채 밀 때 장무지굴근과 단무지굴근의 상대 기여가 달랐다.",
+    "limit": "엄지 뿌리와 끝 관절을 나누어 표시한다. 두 근육을 고립시키는 검사는 아니다."
+  },
+  "38427465": {
+    "muscles": [
+      "flexor_digitorum_longus",
+      "abductor_hallucis",
+      "flexor_hallucis_brevis",
+      "flexor_digitorum_brevis"
+    ],
+    "measure": "탄성초음파",
+    "population": "건강한 참여자 11명",
+    "finding": "발가락 뿌리를 굽히는 과제에서 짧은발 운동보다 장지굴근의 전단탄성률이 높았다.",
+    "limit": "발가락 굽힘과 아치 변화의 차이를 보인다. 나머지 근육의 우열을 표시하지 않는다."
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "planned_queries": 65,
+  "planned_empty": 7,
+  "planned_unique": 1608,
+  "additional_queries": 24,
+  "additional_empty": 0,
+  "returned_ids": 2965,
+  "unique_search_ids": 2584,
+  "extra_direct": 27,
+  "prior_only": 13,
+  "existing": 26,
+  "new_unique": 2598,
+  "records": 2624,
+  "book_documents": 14,
+  "with_abstract": 2595,
+  "blocked": [
+    "30777064",
+    "35774272",
+    "37203806",
+    "39233046"
+  ],
+  "corrected": 43,
+  "catalog": [
+    {
+      "file": "catalog/71760-19452139.json",
+      "records": 250
+    },
+    {
+      "file": "catalog/19453955-25227125.json",
+      "records": 250
+    },
+    {
+      "file": "catalog/25241041-28142369.json",
+      "records": 250
+    },
+    {
+      "file": "catalog/28217424-30589387.json",
+      "records": 250
+    },
+    {
+      "file": "catalog/30609278-32795623.json",
+      "records": 250
+    },
+    {
+      "file": "catalog/32800971-34844639.json",
+      "records": 250
+    },
+    {
+      "file": "catalog/34844922-36774828.json",
+      "records": 250
+    },
+    {
+      "file": "catalog/36775503-38295551.json",
+      "records": 250
+    },
+    {
+      "file": "catalog/38297452-39956442.json",
+      "records": 250
+    },
+    {
+      "file": "catalog/39968829-41706544.json",
+      "records": 250
+    },
+    {
+      "file": "catalog/41715005-43167888.json",
+      "records": 124
+    }
+  ]
+}

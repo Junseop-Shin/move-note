@@ -1,0 +1,206 @@
+[
+  {
+    "id": "masseter",
+    "name": "교근",
+    "english": "masseter",
+    "regions": [
+      "head"
+    ],
+    "mesh": "missing",
+    "anatomy": "os3",
+    "action": "턱 닫기에 참여",
+    "landmark": "귀 앞에서 아래턱 모서리로 향하는 선",
+    "compare": "턱을 작게 여닫을 때 턱끝이 중앙에 남는지 옆으로 움직이는지",
+    "observe": [
+      "jawOpen"
+    ],
+    "movementOrStretch": [],
+    "strength": [],
+    "priorReviews": [
+      "35261336"
+    ],
+    "abstractReviews": [
+      "17288988"
+    ],
+    "searchCount": 42,
+    "notInPriorIndex": 40,
+    "limit": "observe_only"
+  },
+  {
+    "id": "temporalis_muscle",
+    "name": "측두근",
+    "english": "temporalis muscle",
+    "regions": [
+      "head"
+    ],
+    "mesh": "missing",
+    "anatomy": "os3",
+    "action": "턱 닫기와 뒤로 당기기에 참여",
+    "landmark": "관자 부채꼴과 아래턱의 위쪽 돌기",
+    "compare": "아래턱이 닫힐 때 관자와 볼의 위치를 다른 색으로 구분",
+    "observe": [
+      "jawOpen"
+    ],
+    "movementOrStretch": [],
+    "strength": [],
+    "priorReviews": [
+      "35261336"
+    ],
+    "abstractReviews": [
+      "17288988"
+    ],
+    "searchCount": 42,
+    "notInPriorIndex": 39,
+    "limit": "observe_only"
+  },
+  {
+    "id": "digastric",
+    "name": "이복근",
+    "english": "digastric",
+    "regions": [
+      "head"
+    ],
+    "mesh": "bilateral",
+    "anatomy": "os3",
+    "action": "목뿔뼈가 고정되면 입 벌림을 도움",
+    "landmark": "턱 아래 앞갈래와 목뿔뼈 근처의 중간힘줄",
+    "compare": "아래턱이 내려오는 장면과 머리 전체가 뒤로 젖혀지는 장면",
+    "observe": [
+      "jawOpen"
+    ],
+    "movementOrStretch": [],
+    "strength": [],
+    "priorReviews": [
+      "35261336"
+    ],
+    "abstractReviews": [
+      "17288988"
+    ],
+    "searchCount": 42,
+    "notInPriorIndex": 34,
+    "limit": "observe_only"
+  },
+  {
+    "id": "sternocleidomastoid",
+    "name": "흉쇄유돌근",
+    "english": "sternocleidomastoid",
+    "regions": [
+      "neck"
+    ],
+    "mesh": "bilateral",
+    "anatomy": "os3",
+    "action": "한쪽 작용 시 얼굴을 반대로 돌리고 같은 쪽으로 기울임",
+    "landmark": "귀 뒤에서 복장뼈와 빗장뼈로 갈라지는 두 줄",
+    "compare": "얼굴이 오른쪽으로 돌 때 왼쪽 목 앞선과 오른쪽 목 뒷선을 함께 표시",
+    "observe": [
+      "neckTurn"
+    ],
+    "movementOrStretch": [
+      "neckTilt"
+    ],
+    "strength": [
+      "neckIso"
+    ],
+    "priorReviews": [
+      "16193272",
+      "15288449"
+    ],
+    "abstractReviews": [],
+    "searchCount": 42,
+    "notInPriorIndex": 34,
+    "limit": "editorial_only"
+  },
+  {
+    "id": "splenius_capitis",
+    "name": "두판상근",
+    "english": "splenius capitis",
+    "regions": [
+      "neck"
+    ],
+    "mesh": "bilateral",
+    "anatomy": "os3",
+    "action": "머리를 같은 쪽으로 돌리거나 뒤로 폄",
+    "landmark": "뒷목 중앙에서 같은 쪽 귀 뒤로 향하는 선",
+    "compare": "오른쪽 회전과 머리를 뒤로 젖히는 움직임을 옆면에서도 구분",
+    "observe": [
+      "neckTurn",
+      "neckBack"
+    ],
+    "movementOrStretch": [
+      "neckTurn"
+    ],
+    "strength": [
+      "neckIso"
+    ],
+    "priorReviews": [
+      "16193272",
+      "15288449"
+    ],
+    "abstractReviews": [
+      "25935795"
+    ],
+    "searchCount": 42,
+    "notInPriorIndex": 37,
+    "limit": "editorial_only"
+  },
+  {
+    "id": "scalenus_medius",
+    "name": "중사각근",
+    "english": "scalenus medius",
+    "regions": [
+      "neck"
+    ],
+    "mesh": "bilateral",
+    "anatomy": "os3",
+    "action": "목의 옆 기울임과 첫째 갈비뼈 들림에 참여",
+    "landmark": "목 옆 깊은 층에서 첫째 갈비뼈로 향하는 선",
+    "compare": "머리의 옆 기울기와 들숨에 따른 흉곽 이동을 따로 표시",
+    "observe": [
+      "neckTilt",
+      "breath"
+    ],
+    "movementOrStretch": [
+      "neckTilt"
+    ],
+    "strength": [],
+    "priorReviews": [
+      "15288449"
+    ],
+    "abstractReviews": [],
+    "searchCount": 33,
+    "notInPriorIndex": 32,
+    "limit": "no_strength_candidate"
+  },
+  {
+    "id": "levator_scapulae",
+    "name": "견갑거근",
+    "english": "levator scapulae",
+    "regions": [
+      "neck",
+      "shoulder",
+      "upperback"
+    ],
+    "mesh": "bilateral",
+    "anatomy": "levator",
+    "action": "날개뼈 올림과 아래쪽 돌림",
+    "landmark": "윗목 옆과 견갑골 안쪽 위 모서리",
+    "compare": "목을 기울이는 동안 견갑골 위 모서리도 들리는 경우와 유지되는 경우",
+    "observe": [
+      "neckTilt",
+      "wallSlide"
+    ],
+    "movementOrStretch": [
+      "neckTilt"
+    ],
+    "strength": [],
+    "priorReviews": [
+      "28578252"
+    ],
+    "abstractReviews": [
+      "26868896"
+    ],
+    "searchCount": 42,
+    "notInPriorIndex": 23,
+    "limit": "no_strength_candidate"
+  }
+]

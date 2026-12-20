@@ -1,0 +1,3263 @@
+{
+  "jawvid0": {
+    "title": "What to do about jaw pain",
+    "provider": "YouTube",
+    "url": "https://www.youtube.com/watch?v=IkpY37aMOMY",
+    "duration": 91.066667,
+    "sha256": "48fce9d0a0c6b0d61b2d931c761adefdd33bd861fbf6111b95b4952950bfd2ad",
+    "sampleSeconds": [
+      8.538,
+      19.921,
+      31.304,
+      42.688,
+      54.071,
+      65.454,
+      76.838,
+      88.221
+    ],
+    "category": "안내",
+    "observation": "턱을 표시한 그림과 일상 장면이 교차한다. 관절 각도를 읽을 수 없다.",
+    "links": {}
+  },
+  "jawvid1": {
+    "title": "Self-management for Temporomandibular Disorders",
+    "provider": "YouTube",
+    "url": "https://www.youtube.com/watch?v=dfjdyWoRwNw",
+    "duration": 70.066667,
+    "sha256": "5c29b8de0132191f12fbffe3729a6ed3273f3ba5de55a773633cfcfde2db1dc1",
+    "sampleSeconds": [
+      6.569,
+      15.327,
+      24.085,
+      32.844,
+      41.602,
+      50.36,
+      59.119,
+      67.877
+    ],
+    "category": "안내",
+    "observation": "식사와 생활 관리 그림을 보여 준다. 동작 시범이 아니다.",
+    "links": {}
+  },
+  "jawvid2": {
+    "title": "Thermal Modalities",
+    "provider": "YouTube",
+    "url": "https://www.youtube.com/watch?v=4wKv6juY4jg",
+    "duration": 116.249467,
+    "sha256": "a56b0db94115cbc5d21234919b3e7371e1ef6846ffb7717dc0bd54831baf7936",
+    "sampleSeconds": [
+      10.898,
+      25.43,
+      39.961,
+      54.492,
+      69.023,
+      83.554,
+      98.085,
+      112.617
+    ],
+    "category": "보류",
+    "observation": "볼에 천을 대고 받친다. 온도나 시간을 정할 수 없다.",
+    "links": {}
+  },
+  "jawvid3": {
+    "title": "Self Massage",
+    "provider": "YouTube",
+    "url": "https://www.youtube.com/watch?v=KfvfT_-jNqY",
+    "duration": 112.6125,
+    "sha256": "eb1c6b88e16f500927319557825caf68108d8692c39b99a6a1c8d742a590a3cf",
+    "sampleSeconds": [
+      10.557,
+      24.634,
+      38.711,
+      52.787,
+      66.864,
+      80.94,
+      95.017,
+      109.093
+    ],
+    "category": "보류",
+    "observation": "손끝을 볼과 관자 부위로 옮긴다. 압력과 구강 내 접촉은 추정하지 않는다.",
+    "links": {}
+  },
+  "jawvid4": {
+    "title": "Exercise 1 - N-stretch and N-stretch Combined",
+    "provider": "YouTube",
+    "url": "https://www.youtube.com/watch?v=yp6RgG8mryk",
+    "duration": 98.364933,
+    "sha256": "f8147156281cb3c4098d4fc2c2b986cc5cee96e51a19e688d98cf4c36514e9f3",
+    "sampleSeconds": [
+      9.222,
+      21.517,
+      33.813,
+      46.109,
+      58.404,
+      70.7,
+      82.995,
+      95.291
+    ],
+    "category": "변형",
+    "observation": "정면에서 입을 열고 닫다가 양손을 턱 아래에 댄다. 손의 도움 유무를 나눈다.",
+    "links": {
+      "jawOpen": "변형"
+    }
+  },
+  "jawvid5": {
+    "title": "Exercise 3 - Static Stretch",
+    "provider": "YouTube",
+    "url": "https://www.youtube.com/watch?v=0WvqL1gawag",
+    "duration": 114.6145,
+    "sha256": "575dd6a443d4fe66b639568d72921a72759c5c22db892eddeaf436a1ea9d0f75",
+    "sampleSeconds": [
+      10.745,
+      25.072,
+      39.399,
+      53.726,
+      68.052,
+      82.379,
+      96.706,
+      111.033
+    ],
+    "category": "보류",
+    "observation": "앞니 주변에 손가락을 댄다. 손으로 벌리는 범위는 모사하지 않는다.",
+    "links": {}
+  },
+  "jawvid6": {
+    "title": "Exercise 4 - Mobilisation",
+    "provider": "YouTube",
+    "url": "https://www.youtube.com/watch?v=Upa8G1oztpM",
+    "duration": 73.506767,
+    "sha256": "1c50e3563125e18ae8e1a834d612d777b604d7681b3ad568c3d210d08659de54",
+    "sampleSeconds": [
+      6.891,
+      16.08,
+      25.268,
+      34.456,
+      43.645,
+      52.833,
+      62.021,
+      71.21
+    ],
+    "category": "보류",
+    "observation": "입을 연 채 턱과 손 위치가 달라진다. 자가 관절 조작으로 연결하지 않는다.",
+    "links": {}
+  },
+  "jawvid7": {
+    "title": "Exercise 2 - Isometric Tension",
+    "provider": "YouTube",
+    "url": "https://www.youtube.com/watch?v=zVy5qGpbIr8",
+    "duration": 121.8217,
+    "sha256": "c9537f56ad780db2b2dc71747ca868a632d0bace3baa0bdd9d5f0019bbfecaa8",
+    "sampleSeconds": [
+      9.517,
+      24.745,
+      39.973,
+      55.2,
+      70.428,
+      85.656,
+      100.884,
+      116.111
+    ],
+    "category": "보류",
+    "observation": "손바닥을 턱밑과 옆으로 바꾼다. 손의 접촉 방향만 확인한다.",
+    "links": {}
+  },
+  "ouh0": {
+    "title": "Pendular Exercises For The Shoulder",
+    "provider": "YouTube",
+    "url": "https://www.youtube.com/watch?v=o3TGXyiu-v8",
+    "duration": 93.48,
+    "sha256": "15f6dfe148c9c8852dc4bfb6de2ed08d532ef27d6d0d00ff8364c9b03f3d9692",
+    "sampleSeconds": [
+      8.764,
+      20.449,
+      32.134,
+      43.819,
+      55.504,
+      67.189,
+      78.874,
+      90.559
+    ],
+    "category": "별도",
+    "observation": "한 손으로 탁자를 짚고 몸을 숙여 반대 팔을 늘어뜨린다. 팔을 들어 올리는 장면과 구별한다.",
+    "links": {}
+  },
+  "ouh1": {
+    "title": "Anterior Deltoid Short Lever and Long Lever",
+    "provider": "YouTube",
+    "url": "https://www.youtube.com/watch?v=uxHBVaYMs4k",
+    "duration": 69.76,
+    "sha256": "82fe021e01074b6583c2bb2ba4d93f6da85a4d9af2e398ad14be23fb618580f7",
+    "sampleSeconds": [
+      6.54,
+      15.26,
+      23.98,
+      32.7,
+      41.42,
+      50.14,
+      58.86,
+      67.58
+    ],
+    "category": "변형",
+    "observation": "누워서 팔꿈치를 굽힌 자세와 편 자세로 팔을 든다. 팔 길이와 소도구 유무가 달라진다.",
+    "links": {
+      "armRaise": "변형"
+    }
+  },
+  "ouh2": {
+    "title": "Shoulder blade and rotator cuff exercise in standing 1",
+    "provider": "YouTube",
+    "url": "https://www.youtube.com/watch?v=BYByzusYlk4",
+    "duration": 72.64,
+    "sha256": "c5f7a96d33e77c46ff6cec5e3e117e80469f7893dc770974d9896eb10f116224",
+    "sampleSeconds": [
+      6.81,
+      15.89,
+      24.97,
+      34.05,
+      43.13,
+      52.21,
+      61.29,
+      70.37
+    ],
+    "category": "변형",
+    "observation": "서서 앞쪽에 고정한 밴드를 양팔로 당긴다. 팔꿈치와 어깨가 함께 뒤로 간다.",
+    "links": {
+      "scap": "변형"
+    }
+  },
+  "ouh3": {
+    "title": "Shoulder blade and rotator cuff exercise in standing 2",
+    "provider": "YouTube",
+    "url": "https://www.youtube.com/watch?v=xs-SbGqtBP8",
+    "duration": 68.12,
+    "sha256": "042b388099a14f2aad9ebba60954611a18ba041692dd5bff31b24e2c6a225157",
+    "sampleSeconds": [
+      6.386,
+      14.901,
+      23.416,
+      31.931,
+      40.446,
+      48.961,
+      57.476,
+      65.991
+    ],
+    "category": "별도",
+    "observation": "벽 쪽으로 양손을 올렸다 내린다. 손과 벽의 접촉을 기준으로 본다.",
+    "links": {}
+  },
+  "ouh4": {
+    "title": "Shoulder blade and rotator cuff exercise in standing 3",
+    "provider": "YouTube",
+    "url": "https://www.youtube.com/watch?v=p3THUAeuI8g",
+    "duration": 88.36,
+    "sha256": "7b9ca9acd99bf7736e5e66515bcaa900276e716a8feefbba47ce7a3a1a6e3038",
+    "sampleSeconds": [
+      8.284,
+      19.329,
+      30.374,
+      41.419,
+      52.464,
+      63.509,
+      74.554,
+      85.599
+    ],
+    "category": "별도",
+    "observation": "벽을 향해 두 팔을 위로 뻗는다. 손 간격과 팔꿈치 경로를 따로 본다.",
+    "links": {}
+  },
+  "ouh5": {
+    "title": "Shoulder blade and rotator cuff exercise lying down 1",
+    "provider": "YouTube",
+    "url": "https://www.youtube.com/watch?v=OHIOkgygNkg",
+    "duration": 58.16,
+    "sha256": "681a63ec720431efa52adf71614552f030f76b75d2936769366510c29c5321aa",
+    "sampleSeconds": [
+      5.452,
+      12.723,
+      19.992,
+      27.262,
+      34.532,
+      41.802,
+      49.072,
+      56.342
+    ],
+    "category": "변형",
+    "observation": "엎드려 이마를 받치고 양팔을 몸 옆에 둔다. 머리와 어깨가 같이 들리는지 비교한다.",
+    "links": {
+      "scap": "변형"
+    }
+  },
+  "ouh6": {
+    "title": "Shoulder blade and rotator cuff exercise lying down 2",
+    "provider": "YouTube",
+    "url": "https://www.youtube.com/watch?v=trBFOwzZI98",
+    "duration": 88.68,
+    "sha256": "69888903b2313809b324f3b2433a1c774778cd073563de457fc94102b303cdfa",
+    "sampleSeconds": [
+      8.314,
+      19.399,
+      30.484,
+      41.569,
+      52.654,
+      63.739,
+      74.824,
+      85.909
+    ],
+    "category": "별도",
+    "observation": "엎드려 몸통 옆의 두 팔을 뒤로 든다. 뒤쪽에는 손에 도구가 보인다.",
+    "links": {}
+  },
+  "ouh7": {
+    "title": "Shoulder blade and rotator cuff exercise lying down 3",
+    "provider": "YouTube",
+    "url": "https://www.youtube.com/watch?v=7OxxnV4s3fU",
+    "duration": 36.64,
+    "sha256": "5b3438e756eca0b057c44494a083753a378eeea6571fbde136f9a7af12ba3a43",
+    "sampleSeconds": [
+      3.435,
+      8.015,
+      12.595,
+      17.175,
+      21.755,
+      26.335,
+      30.915,
+      35.495
+    ],
+    "category": "별도",
+    "observation": "엎드려 두 팔꿈치를 굽히고 손을 머리 가까이 모은다. 아래팔 회전을 구분한다.",
+    "links": {}
+  },
+  "ouh8": {
+    "title": "Shoulder blade and rotator cuff exercise lying down 4",
+    "provider": "YouTube",
+    "url": "https://www.youtube.com/watch?v=2qFNT0hIjNI",
+    "duration": 107.24,
+    "sha256": "3870e8952772f769e351f86edfb9915e593256926e9ce430200a879181a81813",
+    "sampleSeconds": [
+      10.054,
+      23.459,
+      36.864,
+      50.269,
+      63.674,
+      77.079,
+      90.484,
+      103.889
+    ],
+    "category": "별도",
+    "observation": "엎드려 이마를 받치고 머리 쪽으로 팔을 뻗는다. 팔꿈치가 펴지는 정도를 본다.",
+    "links": {}
+  },
+  "ouh9": {
+    "title": "Shoulder blade and rotator cuff exercise lying down 5",
+    "provider": "YouTube",
+    "url": "https://www.youtube.com/watch?v=BF-M0QZf9ys",
+    "duration": 68.08,
+    "sha256": "fb4b0515583907539a734021388b310081778dd870c4f4a42936f68091924d7f",
+    "sampleSeconds": [
+      6.383,
+      14.893,
+      23.402,
+      31.912,
+      40.422,
+      48.932,
+      57.442,
+      65.953
+    ],
+    "category": "별도",
+    "observation": "엎드려 양팔을 길게 뻗어 들어 올린다. 목과 몸통이 받침에 남는지 확인한다.",
+    "links": {}
+  },
+  "ouh10": {
+    "title": "Calf Stretch 1 - Gastrocnemius",
+    "provider": "YouTube",
+    "url": "https://www.youtube.com/watch?v=-IMZ90bI0Io",
+    "duration": 35.8,
+    "sha256": "24d496e4be6968e80e6b0d20d2c8b7545623e73a35dc2759522013145adaa9ac",
+    "sampleSeconds": [
+      3.356,
+      7.831,
+      12.306,
+      16.781,
+      21.256,
+      25.731,
+      30.206,
+      34.681
+    ],
+    "category": "일치",
+    "observation": "벽을 짚고 뒷무릎을 편 채 앞무릎을 굽힌다. 뒷발의 뒤꿈치와 발끝을 함께 본다.",
+    "links": {
+      "calfStraight": "일치"
+    }
+  },
+  "ouh11": {
+    "title": "Calf Stretch 2 - Soleus",
+    "provider": "YouTube",
+    "url": "https://www.youtube.com/watch?v=QIwCLJo1nSU",
+    "duration": 51.16,
+    "sha256": "ff3b462e68093a0745f1cea9e99aa0ffa1e09d963aefbdbdce58eda1c57558a2",
+    "sampleSeconds": [
+      4.796,
+      11.191,
+      17.586,
+      23.981,
+      30.376,
+      36.771,
+      43.166,
+      49.561
+    ],
+    "category": "일치",
+    "observation": "벽을 짚고 뒷무릎까지 굽힌다. 앞뒤 발 간격과 뒤꿈치가 바닥에 남는지 본다.",
+    "links": {
+      "calfBent": "일치"
+    }
+  },
+  "ouh12": {
+    "title": "Gluteus Medius Hip Strengthening Level 1",
+    "provider": "YouTube",
+    "url": "https://www.youtube.com/watch?v=00F9lhGJYko",
+    "duration": 78.48,
+    "sha256": "4096a13d071c29ce903fcc4336e01d044769078e3b84fa6e4f341ba3ea95ad9b",
+    "sampleSeconds": [
+      7.357,
+      17.168,
+      26.978,
+      36.788,
+      46.598,
+      56.408,
+      66.218,
+      76.028
+    ],
+    "category": "연결 제외",
+    "observation": "옆으로 누워 무릎을 굽힌 채 위 무릎을 연다. 다리를 길게 펴서 드는 동작과 구별한다.",
+    "links": {
+      "abduct": "제외"
+    }
+  },
+  "ouh13": {
+    "title": "Gluteus Medius Hip Strengthening Level 2",
+    "provider": "YouTube",
+    "url": "https://www.youtube.com/watch?v=rgzojBSakNE",
+    "duration": 49.08,
+    "sha256": "6334bb532df08d7c55b4a951b5a0f4a10dcd2c70e779d3e214ae7dc2531c3ec3",
+    "sampleSeconds": [
+      4.601,
+      10.736,
+      16.871,
+      23.006,
+      29.141,
+      35.276,
+      41.411,
+      47.546
+    ],
+    "category": "연결 제외",
+    "observation": "옆으로 누워 발을 들어 둔 상태에서 무릎 간격을 바꾼다. 발을 지지한 장면과 구별한다.",
+    "links": {
+      "abduct": "제외"
+    }
+  },
+  "ouh14": {
+    "title": "Gluteus Medius Hip Strengthening Level 3",
+    "provider": "YouTube",
+    "url": "https://www.youtube.com/watch?v=xuCO_OxbSRM",
+    "duration": 28.44,
+    "sha256": "78a6686f817ab1934c272ccad2a81c9b31b194891b2523d24523d584c3cadd25",
+    "sampleSeconds": [
+      2.666,
+      6.221,
+      9.776,
+      13.331,
+      16.886,
+      20.441,
+      23.996,
+      27.551
+    ],
+    "category": "별도",
+    "observation": "옆으로 누워 위쪽 다리를 굽혔다 뻗는다. 골반이 같이 굴러가는지 본다.",
+    "links": {}
+  },
+  "ouh15": {
+    "title": "Sitting Side Bend (Thoracic Lateral Flexion Lower)",
+    "provider": "YouTube",
+    "url": "https://www.youtube.com/watch?v=v4k1SY3POwc",
+    "duration": 30.8,
+    "sha256": "746fbe3cd64e78082cb2188e72fbf31704dc940a24b3ada3668b05ae149f28c8",
+    "sampleSeconds": [
+      2.888,
+      6.737,
+      10.588,
+      14.438,
+      18.288,
+      22.137,
+      25.988,
+      29.838
+    ],
+    "category": "일치",
+    "observation": "의자에 앉아 팔을 가슴에 포개고 몸통을 기울인다. 양쪽 엉덩이와 발 위치를 비교한다.",
+    "links": {
+      "sideBend": "일치"
+    }
+  },
+  "ouh16": {
+    "title": "Sitting Side Bend (Upper Thoracic Lateral Flexion)",
+    "provider": "YouTube",
+    "url": "https://www.youtube.com/watch?v=0gp1v70fhaY",
+    "duration": 47.24,
+    "sha256": "f6ab8c1927f99a1bcdfb97c71e4c3d64b1cd1055322ea25c1ce61a737b6bdc77",
+    "sampleSeconds": [
+      4.429,
+      10.334,
+      16.239,
+      22.144,
+      28.049,
+      33.954,
+      39.859,
+      45.764
+    ],
+    "category": "변형",
+    "observation": "손을 머리 옆에 두고 옆으로 기울인다. 팔꿈치 높이만으로 척추 마디를 특정할 수 없다.",
+    "links": {
+      "sideBend": "변형"
+    }
+  },
+  "ouh17": {
+    "title": "Sitting Rotations (Lower Thoracic Spine)",
+    "provider": "YouTube",
+    "url": "https://www.youtube.com/watch?v=hFXmb7wy_No",
+    "duration": 43.04,
+    "sha256": "925c0d4115f5c9940562b545d4a03b7dcf02d7cf27b5a895ffa179dadca77d5e",
+    "sampleSeconds": [
+      4.035,
+      9.415,
+      14.795,
+      20.175,
+      25.555,
+      30.935,
+      36.315,
+      41.695
+    ],
+    "category": "일치",
+    "observation": "가슴에 팔을 포개고 몸통을 돌린다. 무릎 방향과 양어깨 선을 대조한다.",
+    "links": {
+      "trunkTurn": "일치"
+    }
+  },
+  "ouh18": {
+    "title": "Sitting Rotations (Upper Thoracic Spine)",
+    "provider": "YouTube",
+    "url": "https://www.youtube.com/watch?v=Yme8L19kknA",
+    "duration": 30.08,
+    "sha256": "a374e1f3c4f59fe0b672be000d48b7095952c08df608031fad880198bc84559f",
+    "sampleSeconds": [
+      2.82,
+      6.58,
+      10.34,
+      14.1,
+      17.86,
+      21.62,
+      25.38,
+      29.14
+    ],
+    "category": "변형",
+    "observation": "손을 머리 뒤쪽에 놓고 팔꿈치를 벌린 채 돌린다. 손으로 목을 당기는 장면으로 해석하지 않는다.",
+    "links": {
+      "trunkTurn": "변형"
+    }
+  },
+  "ouh19": {
+    "title": "Knee Hug",
+    "provider": "YouTube",
+    "url": "https://www.youtube.com/watch?v=LQ76gxJAZlE",
+    "duration": 65.76,
+    "sha256": "83f0bb836a14bdaaaa5b0cadf523ad92790494ba44e70aa8a35a7406e51a814d",
+    "sampleSeconds": [
+      6.165,
+      14.385,
+      22.605,
+      30.825,
+      39.045,
+      47.265,
+      55.485,
+      63.705
+    ],
+    "category": "변형",
+    "observation": "누워 한 무릎을 양손으로 받친다. 반대 무릎과 발이 지지면에서 변하는 시점을 구분한다.",
+    "links": {
+      "kneeHug": "변형"
+    }
+  },
+  "ouh20": {
+    "title": "Knee Rolling Lower Back Stretch",
+    "provider": "YouTube",
+    "url": "https://www.youtube.com/watch?v=VCl1fln30e4",
+    "duration": 57.64,
+    "sha256": "b20368c5ab60e8b7ed053a152123c7bd667322751d7b89ad01cb5145274d7e14",
+    "sampleSeconds": [
+      5.404,
+      12.609,
+      19.814,
+      27.019,
+      34.224,
+      41.429,
+      48.634,
+      55.839
+    ],
+    "category": "별도",
+    "observation": "누워 무릎을 세운 뒤 양쪽을 함께 기울인다. 어깨가 받침에서 들리는지 본다.",
+    "links": {}
+  },
+  "ouh21": {
+    "title": "Child's Pose Upper Back Stretch",
+    "provider": "YouTube",
+    "url": "https://www.youtube.com/watch?v=PaO3kYxTiqE",
+    "duration": 51.64,
+    "sha256": "bbd03bc5eb440769c992a6ef161c4afb1d8d1148a7e0157f7752b91e3c5247c2",
+    "sampleSeconds": [
+      4.841,
+      11.296,
+      17.751,
+      24.206,
+      30.661,
+      37.116,
+      43.571,
+      50.026
+    ],
+    "category": "변형",
+    "observation": "네발 지지에서 엉덩이를 뒤로 옮긴다. 앉아서 손만 뻗는 경우와 지지점이 다르다.",
+    "links": {
+      "reach": "변형"
+    }
+  },
+  "ouh22": {
+    "title": "Bridging Level 1",
+    "provider": "YouTube",
+    "url": "https://www.youtube.com/watch?v=NhisKl88VOA",
+    "duration": 70.2,
+    "sha256": "bb75cc0fa2b94b49bda384d4939383d5cd1546cd3f9481e37782b1fe9704fb77",
+    "sampleSeconds": [
+      6.581,
+      15.356,
+      24.131,
+      32.906,
+      41.681,
+      50.456,
+      59.231,
+      68.006
+    ],
+    "category": "일치",
+    "observation": "누워 두 발과 어깨를 받치고 골반을 들었다 내린다. 무릎과 골반 높이를 비교한다.",
+    "links": {
+      "bridge": "일치"
+    }
+  },
+  "ouh23": {
+    "title": "Bridging Level 2",
+    "provider": "YouTube",
+    "url": "https://www.youtube.com/watch?v=tF7hO63AcKQ",
+    "duration": 36.36,
+    "sha256": "4f9530cd1a38ee175c15e3b5a9b23c578121d351ddf3b022e70f5dfad6830ad3",
+    "sampleSeconds": [
+      3.409,
+      7.954,
+      12.499,
+      17.044,
+      21.589,
+      26.134,
+      30.679,
+      35.224
+    ],
+    "category": "별도",
+    "observation": "골반을 든 뒤 한 발을 떼고 다리를 뻗는다. 두 발 지지와 한 발 지지를 구분한다.",
+    "links": {}
+  },
+  "hand0": {
+    "title": "Finger tendon gliding exercises",
+    "provider": "YouTube",
+    "url": "https://www.youtube.com/watch?v=0jJWmuSibTs",
+    "duration": 100.56,
+    "sha256": "556cd8b46953ae8ab436f2b8e5b9a72edc33a50df00ec851bf4421104dddba3a",
+    "sampleSeconds": [
+      9.428,
+      21.998,
+      34.568,
+      47.138,
+      59.708,
+      72.278,
+      84.847,
+      97.418
+    ],
+    "category": "일치",
+    "observation": "손가락을 편 자세와 갈고리, 주먹 자세를 옆에서 비교한다. 손가락 마디마다 굽힘이 다르다.",
+    "links": {
+      "fingerGlide": "일치"
+    }
+  },
+  "hand1": {
+    "title": "Finder tendon gliding blocking exercises",
+    "provider": "YouTube",
+    "url": "https://www.youtube.com/watch?v=Lc5CP4zR2eE",
+    "duration": 163.32,
+    "sha256": "a7473e3cbff18843c2b95af6bafdd4de3f9a9fda88078c45729412fa43d327e6",
+    "sampleSeconds": [
+      12.759,
+      33.174,
+      53.589,
+      74.004,
+      94.419,
+      114.834,
+      135.249,
+      155.664
+    ],
+    "category": "변형",
+    "observation": "반대 손이 한 마디를 받치고 그 위 마디를 움직인다. 자유롭게 주먹 쥐기와 분리한다.",
+    "links": {
+      "fingerGlide": "변형"
+    }
+  },
+  "hand2": {
+    "title": "Wrist range of movement",
+    "provider": "YouTube",
+    "url": "https://www.youtube.com/watch?v=dtwfwjMKWz4",
+    "duration": 144.92,
+    "sha256": "a111ef0b1e988069ef8eddca7392a2dec5895db9fec400de7f59ded8a1a204f8",
+    "sampleSeconds": [
+      11.322,
+      29.437,
+      47.552,
+      65.667,
+      83.782,
+      101.897,
+      120.012,
+      138.127
+    ],
+    "category": "일부 제외",
+    "observation": "아래팔을 받쳐 손목을 굽히고 돌린 뒤 양손을 잡는다. 맨손 시범으로 회전 저항이나 덤벨 컬을 검증할 수 없다.",
+    "links": {
+      "palmUp": "변형",
+      "palmDown": "변형",
+      "rotateLoad": "제외",
+      "wristFlex": "변형",
+      "wristExtend": "변형",
+      "wristSide": "변형",
+      "wristCurl": "제외",
+      "reverseCurl": "제외"
+    }
+  },
+  "hand3": {
+    "title": "Shoulder range of movement",
+    "provider": "YouTube",
+    "url": "https://www.youtube.com/watch?v=HWIx6x71Wbw",
+    "duration": 160.12,
+    "sha256": "7709b216c1fde909dfd27a28e754e6ffae3c6de1006f70dbd37fc6614d489610",
+    "sampleSeconds": [
+      12.509,
+      32.524,
+      52.539,
+      72.554,
+      92.569,
+      112.584,
+      132.599,
+      152.614
+    ],
+    "category": "변형",
+    "observation": "탁자 위에서 팔을 밀고 막대를 이용해 돌린다. 보조 기구와 스스로 드는 동작을 나눈다.",
+    "links": {
+      "armRaise": "변형"
+    }
+  },
+  "hand4": {
+    "title": "Mallet finger splint",
+    "provider": "YouTube",
+    "url": "https://www.youtube.com/watch?v=z6aBcO4g3Gc",
+    "duration": 99.16,
+    "sha256": "516cd776d573da8b9eda63dcbcd3af72285d7b1ae7d654156b9e307a4b8ed795",
+    "sampleSeconds": [
+      9.296,
+      21.691,
+      34.086,
+      46.481,
+      58.876,
+      71.271,
+      83.666,
+      96.061
+    ],
+    "category": "보류",
+    "observation": "손끝 부목과 피부 관리 장면이다. 고정한 손가락을 운동 범위로 옮기지 않는다.",
+    "links": {}
+  },
+  "hand5": {
+    "title": "Flexor tendon repair early stages",
+    "provider": "YouTube",
+    "url": "https://www.youtube.com/watch?v=YizbjoKgEn8",
+    "duration": 94.44,
+    "sha256": "ea63ea2b91f1a6d3ca3b040efa1ea3c688dddf22c9a1c40f3bf63035c2f7a899",
+    "sampleSeconds": [
+      8.854,
+      20.659,
+      32.464,
+      44.269,
+      56.074,
+      67.879,
+      79.684,
+      91.489
+    ],
+    "category": "보류",
+    "observation": "수술 뒤 부목 위에서 다른 손으로 손가락을 받친다. 일반 운동 경로에서 제외한다.",
+    "links": {}
+  },
+  "hand6": {
+    "title": "Extensor tendon repair early stages",
+    "provider": "YouTube",
+    "url": "https://www.youtube.com/watch?v=1uUfgenwJeY",
+    "duration": 90.92,
+    "sha256": "5497f37e8a3e4d5dfa8cbbb47727ae443d45f897609a1dea03bc1f7d6c99602b",
+    "sampleSeconds": [
+      8.524,
+      19.889,
+      31.254,
+      42.619,
+      53.984,
+      65.349,
+      76.714,
+      88.079
+    ],
+    "category": "보류",
+    "observation": "손등 힘줄 수술 후 부목 안에서 움직인다. 관절을 제한한 조건이다.",
+    "links": {}
+  },
+  "hand7": {
+    "title": "Thumb active range of movement exercises",
+    "provider": "YouTube",
+    "url": "https://www.youtube.com/watch?v=9bb6cLmKf1U",
+    "duration": 139.4,
+    "sha256": "19e746e12039122b47e90c8915cb053a95c8d3d93ed0371110196f246143e236",
+    "sampleSeconds": [
+      10.891,
+      28.316,
+      45.741,
+      63.166,
+      80.591,
+      98.016,
+      115.441,
+      132.866
+    ],
+    "category": "일치",
+    "observation": "엄지 마디를 굽히고 손가락 끝에 댄다. 손바닥 면에서 옆으로 벌리는 동작도 구분한다.",
+    "links": {
+      "thumbAway": "일치",
+      "thumbOppose": "일치"
+    }
+  },
+  "hand8": {
+    "title": "Elbow range of movement exercises",
+    "provider": "YouTube",
+    "url": "https://www.youtube.com/watch?v=LDwUepsdA04",
+    "duration": 111.4,
+    "sha256": "17ddf20d13158906da002791a9e19b27f6b91a13e1070e9f6ddadaba3afe3a1b",
+    "sampleSeconds": [
+      10.444,
+      24.369,
+      38.294,
+      52.219,
+      66.144,
+      80.069,
+      93.994,
+      107.919
+    ],
+    "category": "일부 제외",
+    "observation": "팔꿈치를 펴고 굽히거나 아래팔을 돌린다. 저항 없는 범위 시범을 중량 운동의 근거로 쓰지 않는다.",
+    "links": {
+      "elbowROM": "일치",
+      "curl": "제외",
+      "triceps": "제외",
+      "palmUp": "일치",
+      "palmDown": "일치"
+    }
+  },
+  "hand9": {
+    "title": "Exercises following metacarpal fracture",
+    "provider": "YouTube",
+    "url": "https://www.youtube.com/watch?v=kc3A0ZyHLkQ",
+    "duration": 92.28,
+    "sha256": "5156819540181da7232918bba7d1c79e41fc2da0d68ccc904b303cc8ae922f5d",
+    "sampleSeconds": [
+      8.651,
+      20.186,
+      31.721,
+      43.256,
+      54.791,
+      66.326,
+      77.861,
+      89.396
+    ],
+    "category": "보류",
+    "observation": "손허리뼈 골절 후 손가락 모양을 바꾼다. 손상 이후 시점이 전제된다.",
+    "links": {}
+  },
+  "hand10": {
+    "title": "Grip and pinch exercises",
+    "provider": "YouTube",
+    "url": "https://www.youtube.com/watch?v=nv5S0QwUYB4",
+    "duration": 96.28,
+    "sha256": "6f4792e202c08759357b71d44f2f9dd9128f50645e21856aa47fe8514dd7492d",
+    "sampleSeconds": [
+      9.026,
+      21.061,
+      33.096,
+      45.131,
+      57.166,
+      69.201,
+      81.236,
+      93.271
+    ],
+    "category": "변형",
+    "observation": "탁자에서 공을 쥐거나 손가락으로 누른다. 전체 쥐기와 손끝 집기를 구별한다.",
+    "links": {
+      "grasp": "변형"
+    }
+  },
+  "hand11": {
+    "title": "Carpal tunnel decompression exercises",
+    "provider": "YouTube",
+    "url": "https://www.youtube.com/watch?v=_wr11DeliSE",
+    "duration": 174.24,
+    "sha256": "3f16a9f8bd198801b22b74e511374fa42d2df45b10eec06041b02ef81bc1fca8",
+    "sampleSeconds": [
+      13.613,
+      35.392,
+      57.172,
+      78.953,
+      100.733,
+      122.513,
+      144.293,
+      166.073
+    ],
+    "category": "보류",
+    "observation": "손목터널 감압 후 힘줄과 신경 운동이 함께 나온다. 일반 손목 스트레칭에서 제외한다.",
+    "links": {}
+  },
+  "hand12": {
+    "title": "Ulnar nerve gliding exercises",
+    "provider": "YouTube",
+    "url": "https://www.youtube.com/watch?v=p5wqa6CkXgs",
+    "duration": 89.28,
+    "sha256": "d502178fbb6d527d131184150f46fab7166f53175196e9dddf9eaa24c1fd93ea",
+    "sampleSeconds": [
+      8.37,
+      19.53,
+      30.69,
+      41.85,
+      53.01,
+      64.17,
+      75.33,
+      86.49
+    ],
+    "category": "보류",
+    "observation": "팔꿈치와 손목을 함께 바꾸는 자신경 활주다. 단일 관절 운동으로 단순화하지 않는다.",
+    "links": {}
+  },
+  "hand13": {
+    "title": "Median nerve gliding exercises",
+    "provider": "YouTube",
+    "url": "https://www.youtube.com/watch?v=9A9HnWXa_JU",
+    "duration": 111.12,
+    "sha256": "8df64497c014d10b5137e9dd3b23392f5df0580db43d04aadd84e08f79c5234f",
+    "sampleSeconds": [
+      10.418,
+      24.308,
+      38.198,
+      52.088,
+      65.978,
+      79.868,
+      93.758,
+      107.648
+    ],
+    "category": "보류",
+    "observation": "공·벽·수건이 등장한다. 정중신경 활주를 손목 근육 강화로 분류하지 않는다.",
+    "links": {}
+  },
+  "hand14": {
+    "title": "Radial nerve gliding exercises",
+    "provider": "YouTube",
+    "url": "https://www.youtube.com/watch?v=o6HRd1UZGco",
+    "duration": 94.24,
+    "sha256": "fdd5ba2b7ff0f129b538c08eec3072ff75cb547c3d5f9488e8becbbf998c1c0b",
+    "sampleSeconds": [
+      8.835,
+      20.615,
+      32.395,
+      44.175,
+      55.955,
+      67.735,
+      79.515,
+      91.295
+    ],
+    "category": "보류",
+    "observation": "손과 팔의 방향을 바꾸는 노신경 활주다. 신경 자극을 근육 당김으로 해석하지 않는다.",
+    "links": {}
+  },
+  "cervical0": {
+    "title": "Postural Advice Video",
+    "provider": "YouTube",
+    "url": "https://www.youtube.com/watch?v=doxMAJchjv8",
+    "duration": 332.9159,
+    "sha256": "037ea157027587c6316beaa690092b7fbe361c593e2d9a9147f175ce85f54735",
+    "sampleSeconds": [
+      26.009,
+      67.624,
+      109.238,
+      150.853,
+      192.467,
+      234.081,
+      275.696,
+      317.31
+    ],
+    "category": "안내",
+    "observation": "서 있는 전신의 정면과 옆면, 팔 위치를 바꿔 보여 준다. 특정 정렬을 기준으로 정하지 않는다.",
+    "links": {}
+  },
+  "cervical1": {
+    "title": "Cervical Flexion Stretch | Physiotherapy",
+    "provider": "YouTube",
+    "url": "https://www.youtube.com/watch?v=TTf4Z259RK8",
+    "duration": 41.72,
+    "sha256": "613c48cbf4d937e9efd621ab54507012f2028805c5d31f03a9a82e0fbe6a156b",
+    "sampleSeconds": [
+      3.911,
+      9.126,
+      14.341,
+      19.556,
+      24.771,
+      29.986,
+      35.201,
+      40.416
+    ],
+    "category": "별도",
+    "observation": "옆에서 고개를 숙이는 자세와 손을 머리에 대는 장면을 나눈다.",
+    "links": {}
+  },
+  "cervical2": {
+    "title": "Cervical Extension Stretch | Physiotherapy",
+    "provider": "YouTube",
+    "url": "https://www.youtube.com/watch?v=C6CJM0dEffY",
+    "duration": 31.48,
+    "sha256": "1a4aab4e952aed58344f1cb2ca8dc99fac4acb1f001d0745834b77bbff427827",
+    "sampleSeconds": [
+      2.951,
+      6.886,
+      10.821,
+      14.756,
+      18.691,
+      22.626,
+      26.561,
+      30.496
+    ],
+    "category": "별도",
+    "observation": "옆에서 턱이 올라간다. 목을 뒤로 젖히는 동작과 턱을 뒤로 당기는 동작을 구별한다.",
+    "links": {}
+  },
+  "cervical3": {
+    "title": "Cervical Rotation Stretch | Physiotherapy",
+    "provider": "YouTube",
+    "url": "https://www.youtube.com/watch?v=OX1d3SBQ2ro",
+    "duration": 36.92,
+    "sha256": "947d484d93681709d2764d15a9d53b9b264cb2a2aa9566095e9c03a21452068e",
+    "sampleSeconds": [
+      3.461,
+      8.076,
+      12.691,
+      17.306,
+      21.921,
+      26.536,
+      31.151,
+      35.766
+    ],
+    "category": "변형",
+    "observation": "정면에서 고개를 돌린 뒤 손을 얼굴에 댄다. 보조 없이 회전한 구간만 비교한다.",
+    "links": {
+      "neckTurn": "변형"
+    }
+  },
+  "cervical4": {
+    "title": "Cervical Side Flexion Stretch | Physiotherapy",
+    "provider": "YouTube",
+    "url": "https://www.youtube.com/watch?v=elj0SWjTiPo",
+    "duration": 41.32,
+    "sha256": "1c5a559dfcf68eba6c7ec787671cce0385fbe924b394919f2695fd65a5213280",
+    "sampleSeconds": [
+      3.874,
+      9.039,
+      14.204,
+      19.369,
+      24.534,
+      29.699,
+      34.864,
+      40.029
+    ],
+    "category": "변형",
+    "observation": "머리를 옆으로 기울인 뒤 위로 손을 올린다. 손의 추가 압력을 추정하지 않는다.",
+    "links": {
+      "neckTilt": "변형"
+    }
+  },
+  "cervical5": {
+    "title": "Protraction Retraction Mobility Exercise  - Close the Drawer | Physiotherapy",
+    "provider": "YouTube",
+    "url": "https://www.youtube.com/watch?v=4OJclLtRwXQ",
+    "duration": 37.96,
+    "sha256": "bcbd4bcbf2c533d4351e6d7ee7f957338780e942afbc1ebd50fdb3d6adc1da45",
+    "sampleSeconds": [
+      3.559,
+      8.304,
+      13.049,
+      17.794,
+      22.539,
+      27.284,
+      32.029,
+      36.774
+    ],
+    "category": "별도",
+    "observation": "옆모습에서 턱이 앞뒤로 움직인다. 머리 기울기와 턱의 수평 이동을 구별한다.",
+    "links": {}
+  },
+  "cervical6": {
+    "title": "Upper Trapezius Stretch | Physiotherapy",
+    "provider": "YouTube",
+    "url": "https://www.youtube.com/watch?v=5O3cDQNgv4A",
+    "duration": 43.72,
+    "sha256": "70d5a31d38e2ccadc118c9c851a58acf5fc26bd78e4409d788de8ce902dd195a",
+    "sampleSeconds": [
+      4.099,
+      9.564,
+      15.029,
+      20.494,
+      25.959,
+      31.424,
+      36.889,
+      42.354
+    ],
+    "category": "변형",
+    "observation": "한쪽 어깨에 수건을 걸고 머리를 기울인다. 어깨가 함께 올라가는지 살핀다.",
+    "links": {
+      "neckTilt": "변형"
+    }
+  },
+  "cervical7": {
+    "title": "Cervical Flexion Strength",
+    "provider": "YouTube",
+    "url": "https://www.youtube.com/watch?v=Y0ok11JW08c",
+    "duration": 33.6,
+    "sha256": "6e1c398b5480d49cbfd7787f3e032512c14b3ddc8aefac357a85d5f196432fd3",
+    "sampleSeconds": [
+      3.15,
+      7.35,
+      11.55,
+      15.75,
+      19.95,
+      24.15,
+      28.35,
+      32.55
+    ],
+    "category": "별도",
+    "observation": "이마에 손을 댄 상태로 머리 위치를 유지한다. 굽힘 방향 고정이다.",
+    "links": {}
+  },
+  "cervical8": {
+    "title": "Cervical Rotation Strength Exercise | Physiotherapy",
+    "provider": "YouTube",
+    "url": "https://www.youtube.com/watch?v=bFFLySX3jIA",
+    "duration": 27.88,
+    "sha256": "d67d1e368748e685e8d2e61f06e9e9f502e7d00b08461f22e5c3f65551b88dae",
+    "sampleSeconds": [
+      2.614,
+      6.099,
+      9.584,
+      13.069,
+      16.554,
+      20.039,
+      23.524,
+      27.009
+    ],
+    "category": "일치",
+    "observation": "손이 얼굴 옆에 닿고 머리 각도는 거의 유지된다. 제목이 회전 저항을 명시한다. 영상만으로 힘은 알 수 없다.",
+    "links": {
+      "neckIso": "일치"
+    }
+  },
+  "cervical9": {
+    "title": "Cervical Side Flexion Strength Exercise | Physiotherapy",
+    "provider": "YouTube",
+    "url": "https://www.youtube.com/watch?v=cAs9m3wLOM0",
+    "duration": 25.64,
+    "sha256": "266f43830357478b4f65ae794ec2ba03d743e46cebc99cf9f89de924ddbf4cec",
+    "sampleSeconds": [
+      2.404,
+      5.609,
+      8.814,
+      12.019,
+      15.224,
+      18.429,
+      21.634,
+      24.839
+    ],
+    "category": "별도",
+    "observation": "머리 옆과 손바닥이 만난다. 옆 굽힘 저항과 돌림 저항은 접촉만으로 구별하기 어렵다.",
+    "links": {}
+  },
+  "cervical10": {
+    "title": "Cervical Retraction Strength Exercise - Sitting | Physiotherapy",
+    "provider": "YouTube",
+    "url": "https://www.youtube.com/watch?v=FHF4YzUWjBQ",
+    "duration": 26.32,
+    "sha256": "dffbd8354f3320cd5e402206f108a752e5cac70e020bcfae12b3b0857eb62366",
+    "sampleSeconds": [
+      2.468,
+      5.758,
+      9.047,
+      12.338,
+      15.627,
+      18.918,
+      22.207,
+      25.497
+    ],
+    "category": "변형",
+    "observation": "앉아 뒤통수에 손을 두고 턱을 당긴다. 손이 없는 장면과 구별한다.",
+    "links": {
+      "neckBack": "변형"
+    }
+  },
+  "cervical11": {
+    "title": "Cervical Retraction Strength Exercise - Chin Tuck at the Wall | Physiotherapy",
+    "provider": "YouTube",
+    "url": "https://www.youtube.com/watch?v=0eRHbhHsG1c",
+    "duration": 35.56,
+    "sha256": "f89d930c9ea571636c7aa145ee8af042f506f7c3a98a84d2ea3fde61d24a50ca",
+    "sampleSeconds": [
+      3.334,
+      7.779,
+      12.224,
+      16.669,
+      21.114,
+      25.559,
+      30.004,
+      34.449
+    ],
+    "category": "별도",
+    "observation": "벽을 등지고 뒤통수를 벽 방향으로 옮긴다. 몸통 기울기와 턱 움직임을 대조한다.",
+    "links": {}
+  },
+  "cervical12": {
+    "title": "Cervical Retraction Strength Exercise - Supine | Physiotherapy",
+    "provider": "YouTube",
+    "url": "https://www.youtube.com/watch?v=vfTUwgS-RPc",
+    "duration": 44.68,
+    "sha256": "4790cb63babc0f852ddd549963d9d02ce0e4b588c8eaed6c1360ac4695ed836b",
+    "sampleSeconds": [
+      4.189,
+      9.774,
+      15.359,
+      20.944,
+      26.529,
+      32.114,
+      37.699,
+      43.284
+    ],
+    "category": "별도",
+    "observation": "바로 누워 뒤통수를 수건으로 받친다. 앉았을 때와 지지면이 다르다.",
+    "links": {}
+  },
+  "cervical13": {
+    "title": "Cervical Retraction Strength Exercise - Prone | Physiotherapy",
+    "provider": "YouTube",
+    "url": "https://www.youtube.com/watch?v=rFVOyirMO3g",
+    "duration": 43.52,
+    "sha256": "ea98b82435497d4eff138de7fbdc379793c450e71c2ff44a63c45ca80ef1b6d5",
+    "sampleSeconds": [
+      4.08,
+      9.52,
+      14.96,
+      20.4,
+      25.84,
+      31.28,
+      36.72,
+      42.16
+    ],
+    "category": "별도",
+    "observation": "엎드려 이마를 받친다. 목과 바닥 간격을 관찰한다.",
+    "links": {}
+  },
+  "cervical14": {
+    "title": "Upper zone - prone hundreds",
+    "provider": "YouTube",
+    "url": "https://www.youtube.com/watch?v=WonnOPob6Zo",
+    "duration": 191.7749,
+    "sha256": "cfcde5aa86a37300ea697bd4f486018fe8dc009d1bf11d03079f39e2dce33823",
+    "sampleSeconds": [
+      14.982,
+      38.954,
+      62.926,
+      86.898,
+      110.87,
+      134.842,
+      158.814,
+      182.785
+    ],
+    "category": "별도",
+    "observation": "엎드려 양팔을 몸 옆에 둔다. 몸통과 팔이 받침대에서 떨어지는 시점을 본다.",
+    "links": {}
+  },
+  "cervical15": {
+    "title": "Upper zone - Swan Dive",
+    "provider": "YouTube",
+    "url": "https://www.youtube.com/watch?v=pbCWGJOIUYM",
+    "duration": 132.2154,
+    "sha256": "fb3a4145e1566d3a32bc5d9178b248d0718cc8a74e8f19b007147dabb6977ae4",
+    "sampleSeconds": [
+      10.329,
+      26.856,
+      43.383,
+      59.91,
+      76.437,
+      92.964,
+      109.491,
+      126.018
+    ],
+    "category": "별도",
+    "observation": "엎드려 손을 머리 쪽에 옮긴다. 목과 등 움직임을 분리해야 한다.",
+    "links": {}
+  },
+  "torbay0": {
+    "title": "3202.TSD Strengthening exercises Tibialis muscles",
+    "provider": "Vimeo",
+    "url": "https://vimeo.com/196741766",
+    "duration": 143.977167,
+    "sha256": "7ac1261be22d4672ccfbb20ecd50ceb714c005d2a5959eacbf226eb49aed0617",
+    "sampleSeconds": [
+      11.248,
+      29.245,
+      47.243,
+      65.24,
+      83.237,
+      101.234,
+      119.231,
+      137.228
+    ],
+    "category": "변형",
+    "observation": "앉아 발 앞쪽에 밴드를 건다. 발등을 들 때 밴드의 고정 방향을 함께 본다.",
+    "links": {
+      "toeUp": "변형"
+    }
+  },
+  "torbay1": {
+    "title": "3203.TSD Strengthening exercises for Peroneal muscles",
+    "provider": "Vimeo",
+    "url": "https://vimeo.com/196741765",
+    "duration": 197.363833,
+    "sha256": "a447c95f02459d697a803f8e411b92eb8fa4791041f6dc87de65d1d8e899336d",
+    "sampleSeconds": [
+      15.419,
+      40.09,
+      64.76,
+      89.43,
+      114.101,
+      138.771,
+      163.442,
+      188.112
+    ],
+    "category": "변형",
+    "observation": "의자에서 발 앞에 밴드를 걸고 바깥으로 움직인다. 무릎 회전과 발 방향을 구분한다.",
+    "links": {
+      "evert": "변형"
+    }
+  },
+  "torbay2": {
+    "title": "3204.TSD Strengthening exercises for calf muscles",
+    "provider": "Vimeo",
+    "url": "https://vimeo.com/196741841",
+    "duration": 113.696917,
+    "sha256": "91a01397f65f1f36f0ed942310ecb748538630f4aa1d2d6cd9dad1b327194a91",
+    "sampleSeconds": [
+      10.659,
+      24.871,
+      39.083,
+      53.295,
+      67.508,
+      81.72,
+      95.932,
+      110.144
+    ],
+    "category": "일치",
+    "observation": "앉은 자세와 선 자세에서 뒤꿈치가 들린다. 발 앞이 바닥에 남는지 비교한다.",
+    "links": {
+      "heelRaise": "일치"
+    }
+  },
+  "torbay3": {
+    "title": "3205.TSD Exercises to strengthen your posterior tibialis muscle and tendon",
+    "provider": "Vimeo",
+    "url": "https://vimeo.com/196741867",
+    "duration": 265.598667,
+    "sha256": "b88a90c7bc06a60d0b46aa5a7a9c62c788e52c73a2262cd892c7355167d5b4a4",
+    "sampleSeconds": [
+      20.75,
+      53.95,
+      87.15,
+      120.349,
+      153.549,
+      186.749,
+      219.949,
+      253.149
+    ],
+    "category": "변형",
+    "observation": "서서 뒤꿈치를 드는 장면과 앉아 밴드를 안쪽으로 당기는 장면이 섞여 있다.",
+    "links": {
+      "invert": "변형"
+    }
+  },
+  "torbay4": {
+    "title": "3206.TSD Stretches for tight gastrocnemius muscles",
+    "provider": "Vimeo",
+    "url": "https://vimeo.com/196741941",
+    "duration": 119.119,
+    "sha256": "c91eca9a5f86d6659c679a9ef337ea563eb98686c360e027518b56de1fe8fc9e",
+    "sampleSeconds": [
+      11.167,
+      26.057,
+      40.947,
+      55.837,
+      70.727,
+      85.617,
+      100.507,
+      115.397
+    ],
+    "category": "일치",
+    "observation": "벽을 향해 선 채 뒷다리를 뻗는다. 뒤꿈치와 발 끝 방향을 본다.",
+    "links": {
+      "calfStraight": "일치"
+    }
+  },
+  "torbay5": {
+    "title": "3207.TSD Stretches for tight Soleus muscles",
+    "provider": "Vimeo",
+    "url": "https://vimeo.com/196741973",
+    "duration": 125.37525,
+    "sha256": "bc739af1ac9ebfef652a94abd9ddb32ba995b85762d3e9334522921d0382633e",
+    "sampleSeconds": [
+      9.795,
+      25.467,
+      41.139,
+      56.811,
+      72.483,
+      88.154,
+      103.826,
+      119.498
+    ],
+    "category": "일치",
+    "observation": "벽을 짚고 양 무릎을 굽혀 몸을 낮춘다. 뒤꿈치가 닿은 조건을 유지한다.",
+    "links": {
+      "calfBent": "일치"
+    }
+  },
+  "torbay6": {
+    "title": "3208.TSD Rehabilitation exercises for non-insertional achilles teninopathy",
+    "provider": "Vimeo",
+    "url": "https://vimeo.com/197502325",
+    "duration": 289.706083,
+    "sha256": "420d8eaa3c5c038ffbab16fb04d103807b293b7dd5c6a03c63af56b087138c0a",
+    "sampleSeconds": [
+      22.633,
+      58.847,
+      95.06,
+      131.273,
+      167.486,
+      203.7,
+      239.913,
+      276.126
+    ],
+    "category": "보류",
+    "observation": "아킬레스힘줄의 특정 상태에 맞춘 의자 지지와 발판 시범이다. 일반 운동으로 옮기지 않는다.",
+    "links": {}
+  },
+  "torbay7": {
+    "title": "3209.TSD Rehabilitation exercises for insertional achilles teninopathy",
+    "provider": "Vimeo",
+    "url": "https://vimeo.com/197521400",
+    "duration": 284.7845,
+    "sha256": "d8d3f96dce824baba38079daa9b8d998bd338fcfd3dd61755845df662bd95a90",
+    "sampleSeconds": [
+      22.249,
+      57.847,
+      93.445,
+      129.043,
+      164.641,
+      200.239,
+      235.837,
+      271.435
+    ],
+    "category": "보류",
+    "observation": "힘줄 부착부 관련 별도 프로그램이다. 앞 자료의 발판 높이를 그대로 적용하지 않는다.",
+    "links": {}
+  },
+  "torbay8": {
+    "title": "3210.TSD Using balance boards to strengthen lower limb muscles",
+    "provider": "Vimeo",
+    "url": "https://vimeo.com/197399842",
+    "duration": 271.813208,
+    "sha256": "67c4d634d669b2e6210972d681a9d1ceab6ffaf21abed2c7cd770a13ab91f413",
+    "sampleSeconds": [
+      21.235,
+      55.212,
+      89.189,
+      123.165,
+      157.142,
+      191.119,
+      225.095,
+      259.072
+    ],
+    "category": "별도",
+    "observation": "흔들리는 판에서 두 발과 한 발 지지가 나온다. 고정된 바닥과 구별한다.",
+    "links": {}
+  },
+  "west0": {
+    "title": "Diaphragmatic breathing (seated) - women's health physiotherapy - West Herts Trust",
+    "provider": "YouTube",
+    "url": "https://www.youtube.com/watch?v=ocf459p5pMI",
+    "duration": 76.96,
+    "sha256": "e9711771fb12a0857baf4342305d43ea60ad55141321ca62b97c70f7791d86cf",
+    "sampleSeconds": [
+      7.215,
+      16.835,
+      26.455,
+      36.075,
+      45.695,
+      55.315,
+      64.935,
+      74.555
+    ],
+    "category": "일치",
+    "observation": "앉아서 손을 몸통에 댄다. 손 위치와 자세를 확인하되 호흡량은 측정할 수 없다.",
+    "links": {
+      "breath": "일치"
+    }
+  },
+  "west2": {
+    "title": "Bowel care massage - women's health physiotherapy - West Herts Trust",
+    "provider": "YouTube",
+    "url": "https://www.youtube.com/watch?v=E-fiqzh_Vts",
+    "duration": 67.28,
+    "sha256": "413cd0eac88114f2dc25019932a5113f97e9a7a65ed7d3bc22aec73a18391523",
+    "sampleSeconds": [
+      6.308,
+      14.718,
+      23.128,
+      31.538,
+      39.947,
+      48.358,
+      56.767,
+      65.177
+    ],
+    "category": "보류",
+    "observation": "누워 복부에 손을 대는 장 관리 시연이다. 복근 운동으로 분류하지 않는다.",
+    "links": {}
+  },
+  "west4": {
+    "title": "Diaphragmatic breathing (crook lying) - women's health physiotherapy - West Herts Trust",
+    "provider": "YouTube",
+    "url": "https://www.youtube.com/watch?v=nIuMH-ZGNX0",
+    "duration": 89.88,
+    "sha256": "c1088817668f55e96b8d437bd65c6cddfcda3a649589a3ab70b7128f5e0d2016",
+    "sampleSeconds": [
+      8.426,
+      19.661,
+      30.896,
+      42.131,
+      53.366,
+      64.601,
+      75.836,
+      87.071
+    ],
+    "category": "일치",
+    "observation": "바로 누워 무릎을 세우고 몸통에 손을 댄다. 앉은 호흡과 갈비뼈 부근을 비교한다.",
+    "links": {
+      "breath": "일치"
+    }
+  },
+  "west6": {
+    "title": "Scar management - women's health physiotherapy - West Herts Trust",
+    "provider": "YouTube",
+    "url": "https://www.youtube.com/watch?v=9xMKvFDEug8",
+    "duration": 138.32,
+    "sha256": "80305cd18d7c0bab6819f59758f47b664908989d899d1663ab6e85f4f9693f09",
+    "sampleSeconds": [
+      10.806,
+      28.096,
+      45.386,
+      62.676,
+      79.966,
+      97.256,
+      114.546,
+      131.836
+    ],
+    "category": "보류",
+    "observation": "흉터 관리 안내다. 일반인의 근육 자극 지침으로 옮기지 않는다.",
+    "links": {}
+  },
+  "jaw0": {
+    "title": "Understanding Pain What to do about it in less than five minutes",
+    "provider": "YouTube",
+    "url": "https://www.youtube.com/watch?v=RWMKucuejIs",
+    "duration": 300.0,
+    "sha256": "9ba5ac51574388e58820614af0fb8472722b964179e8639b0fbfc0ad76d25d26",
+    "sampleSeconds": [
+      23.438,
+      60.938,
+      98.438,
+      135.938,
+      173.438,
+      210.938,
+      248.438,
+      285.938
+    ],
+    "category": "안내",
+    "observation": "통증과 생활 요인을 그림으로 설명한다. 턱관절 운동의 동작 자료로 쓰지 않는다.",
+    "links": {}
+  },
+  "cuff0": {
+    "title": "Exercises for Shoulder Pain - Introduction",
+    "provider": "YouTube",
+    "url": "https://www.youtube.com/watch?v=s_BDnPssQFY",
+    "duration": 50.52,
+    "sha256": "29df36dcef76e995f5156ab2a84dda3cf303d056c0a071f3b02b9e02d0485d12",
+    "sampleSeconds": [
+      4.736,
+      11.051,
+      17.366,
+      23.681,
+      29.996,
+      36.311,
+      42.626,
+      48.941
+    ],
+    "category": "안내",
+    "observation": "진행자 설명과 글 위주다. 어깨 운동 자세로 변환하지 않는다.",
+    "links": {}
+  },
+  "cuff1": {
+    "title": "Exercises for Shoulder Pain - Getting the most out of your exercises",
+    "provider": "YouTube",
+    "url": "https://www.youtube.com/watch?v=e7j4Sd5B8tE",
+    "duration": 45.88,
+    "sha256": "fc981358f1e15ee445a6fe8b31d3cb63a77e15f3255a769f0de4671cd05a92a4",
+    "sampleSeconds": [
+      4.301,
+      10.036,
+      15.771,
+      21.506,
+      27.241,
+      32.976,
+      38.711,
+      44.446
+    ],
+    "category": "안내",
+    "observation": "운동 방법을 설명하는 장면이다. 운동량은 개별 동작에 전용하지 않는다.",
+    "links": {}
+  },
+  "cuff2": {
+    "title": "Exercises for Shoulder Pain: Wall Slides",
+    "provider": "YouTube",
+    "url": "https://www.youtube.com/watch?v=Eaj_NG5_hIo",
+    "duration": 48.4,
+    "sha256": "f0844b827d7bd7708565626ae58c89cbc5dd56e878783d6d4bf6cdfd6ecf9c36",
+    "sampleSeconds": [
+      4.537,
+      10.588,
+      16.637,
+      22.688,
+      28.738,
+      34.788,
+      40.837,
+      46.887
+    ],
+    "category": "일치",
+    "observation": "벽에 양쪽 아래팔을 대고 위로 민다. 벽과 손의 접촉과 몸통 이동을 따로 본다.",
+    "links": {
+      "wallSlide": "일치"
+    }
+  },
+  "cuff3": {
+    "title": "Exercises for Shoulder Pain:   Push-ups against a wall",
+    "provider": "YouTube",
+    "url": "https://www.youtube.com/watch?v=G_c3QztMZNQ",
+    "duration": 43.76,
+    "sha256": "2db4452ce50238f46587536180dcde4afb41b1d6440cbed7f676fce81c9b4139",
+    "sampleSeconds": [
+      4.103,
+      9.572,
+      15.042,
+      20.512,
+      25.982,
+      31.452,
+      36.922,
+      42.392
+    ],
+    "category": "일치",
+    "observation": "벽에 두 손을 대고 팔꿈치를 굽혔다 편다. 발 위치와 몸통 각도를 함께 본다.",
+    "links": {
+      "wallPress": "일치"
+    }
+  },
+  "cuff4": {
+    "title": "Exercises for Shoulder Pain: Shoulder Rotation",
+    "provider": "YouTube",
+    "url": "https://www.youtube.com/watch?v=VbtcHtJartc",
+    "duration": 44.64,
+    "sha256": "5cadf46a917b03884676316f6b1aed464e55ee57106c471ee1943e7416f42650",
+    "sampleSeconds": [
+      4.185,
+      9.765,
+      15.345,
+      20.925,
+      26.505,
+      32.085,
+      37.665,
+      43.245
+    ],
+    "category": "변형",
+    "observation": "앉아서 팔꿈치를 받치고 아래팔을 회전한다. 팔꿈치 높이와 소도구 유무가 달라진다.",
+    "links": {
+      "external": "변형",
+      "internal": "변형"
+    }
+  },
+  "cuff5": {
+    "title": "Correct Shoulder Posture",
+    "provider": "YouTube",
+    "url": "https://www.youtube.com/watch?v=Hk9nxNhGZcI",
+    "duration": 27.527489,
+    "sha256": "2c68292adda405cdd9b6b76190828e35abb8a268a21a9f286a37d2df66e33059",
+    "sampleSeconds": [
+      2.581,
+      6.022,
+      9.463,
+      12.904,
+      16.344,
+      19.785,
+      23.226,
+      26.667
+    ],
+    "category": "안내",
+    "observation": "선 자세를 옆에서 보여 준다. 단일 정상 자세의 근거로 쓰지 않는다.",
+    "links": {}
+  },
+  "cuff6": {
+    "title": "Shoulder isometrics",
+    "provider": "YouTube",
+    "url": "https://www.youtube.com/watch?v=OApHTa67H2w",
+    "duration": 49.048989,
+    "sha256": "82340a8aae1e1ab8f79ae5d614bf7a12b6c08158bd05cd343215b4e588fce663",
+    "sampleSeconds": [
+      4.598,
+      10.729,
+      16.861,
+      22.992,
+      29.123,
+      35.254,
+      41.385,
+      47.516
+    ],
+    "category": "별도",
+    "observation": "벽 가까이 서서 팔 위치를 바꾼다. 관절 이동이 작은 시범은 힘 방향이 추가로 필요하다.",
+    "links": {}
+  },
+  "cuff7": {
+    "title": "Table weight bearing",
+    "provider": "YouTube",
+    "url": "https://www.youtube.com/watch?v=0FQxGVTuSmo",
+    "duration": 69.402656,
+    "sha256": "af3e61262738664ac43f4d86b1d2f1877684475a0f317c24962266b061600f86",
+    "sampleSeconds": [
+      6.506,
+      15.182,
+      23.857,
+      32.532,
+      41.208,
+      49.883,
+      58.558,
+      67.234
+    ],
+    "category": "별도",
+    "observation": "탁자에 손을 대고 상체를 기울인다. 손목을 통해 힘을 받는 지지점이 다르다.",
+    "links": {}
+  },
+  "cuff8": {
+    "title": "Wall slide cuff activation",
+    "provider": "YouTube",
+    "url": "https://www.youtube.com/watch?v=X0qWYarElkA",
+    "duration": 44.377656,
+    "sha256": "7afdcc37c9fb1d20b5b518620ac389c72b27f916519f7a625d45053cad89bf5f",
+    "sampleSeconds": [
+      4.16,
+      9.708,
+      15.255,
+      20.802,
+      26.349,
+      31.896,
+      37.444,
+      42.991
+    ],
+    "category": "변형",
+    "observation": "벽에서 팔을 올리며 한쪽 다리를 들기도 한다. 서 있는 지지 조건이 바뀐다.",
+    "links": {
+      "wallSlide": "변형"
+    }
+  },
+  "cuff9": {
+    "title": "Lateral Rotation side lying",
+    "provider": "YouTube",
+    "url": "https://www.youtube.com/watch?v=qRvWQnT-jak",
+    "duration": 45.0867,
+    "sha256": "1350dc1d53c5ed88989419ae3598d7ce229e9bb4b59e85151e15445393e264c9",
+    "sampleSeconds": [
+      4.227,
+      9.863,
+      15.499,
+      21.134,
+      26.77,
+      32.406,
+      38.042,
+      43.678
+    ],
+    "category": "변형",
+    "observation": "옆으로 누워 위쪽 팔꿈치를 굽히고 아래팔을 든다. 선 자세의 밴드와 중력 방향이 다르다.",
+    "links": {
+      "external": "변형"
+    }
+  },
+  "cuff10": {
+    "title": "Shoulder rotation - supine lying",
+    "provider": "YouTube",
+    "url": "https://www.youtube.com/watch?v=T90pWk3Bo7A",
+    "duration": 51.6349,
+    "sha256": "6bf9c3408ad14084e6796e2b74cc59c272d221d778a7318dfd43d09fdf83124d",
+    "sampleSeconds": [
+      4.841,
+      11.295,
+      17.749,
+      24.204,
+      30.658,
+      37.113,
+      43.567,
+      50.021
+    ],
+    "category": "변형",
+    "observation": "바로 누워 위팔을 받치고 아래팔을 회전한다. 내회전 구간과 돌아오는 구간을 분리한다.",
+    "links": {
+      "internal": "변형"
+    }
+  },
+  "cuff11": {
+    "title": "Shoulder rotation - prone lying",
+    "provider": "YouTube",
+    "url": "https://www.youtube.com/watch?v=bBPx3JFPmb8",
+    "duration": 47.005278,
+    "sha256": "3666e601b4f84ce96f89efa9c7879b9a3ded989d8ad67f5a808d31262c1c0f1a",
+    "sampleSeconds": [
+      4.407,
+      10.282,
+      16.158,
+      22.034,
+      27.909,
+      33.785,
+      39.661,
+      45.536
+    ],
+    "category": "별도",
+    "observation": "엎드려 팔꿈치를 굽힌 채 침대 모서리에서 팔을 움직인다. 바로 누운 장면과 구별한다.",
+    "links": {}
+  },
+  "cuff12": {
+    "title": "Floor weight bearing",
+    "provider": "YouTube",
+    "url": "https://www.youtube.com/watch?v=o7X2clYA5iU",
+    "duration": 119.744611,
+    "sha256": "03aca41e92aba1dfc0f1cff21a547b210f4252c82c46a54b23bd68683b59b43c",
+    "sampleSeconds": [
+      11.226,
+      26.194,
+      41.162,
+      56.13,
+      71.098,
+      86.066,
+      101.035,
+      116.003
+    ],
+    "category": "별도",
+    "observation": "네발 자세에서 팔과 반대 다리가 들린다. 손·무릎의 지지 개수 변화를 본다.",
+    "links": {}
+  },
+  "cuff13": {
+    "title": "Why does my shoulder still hurt? | Physiotherapy",
+    "provider": "YouTube",
+    "url": "https://www.youtube.com/watch?v=bhmXEVBIxx8",
+    "duration": 398.765033,
+    "sha256": "f37dc8dffc1993af3f2129f0824f0afe65be7e523e18bf751c23dd6e0e36f84b",
+    "sampleSeconds": [
+      31.154,
+      80.999,
+      130.845,
+      180.69,
+      230.536,
+      280.382,
+      330.227,
+      380.073
+    ],
+    "category": "안내",
+    "observation": "어깨 불편이 지속되는 경우에 관한 설명이다. 운동 장면의 근거로 쓰지 않는다.",
+    "links": {}
+  },
+  "back0": {
+    "title": "Introduction",
+    "provider": "YouTube",
+    "url": "https://www.youtube.com/watch?v=NTGGoI7lRJQ",
+    "duration": 166.958444,
+    "sha256": "8eb4635f309278626e9d0d9bf2d319d5b645ea18042969c3585678e0f2555a2f",
+    "sampleSeconds": [
+      13.044,
+      33.913,
+      54.783,
+      75.653,
+      96.523,
+      117.393,
+      138.262,
+      159.132
+    ],
+    "category": "안내",
+    "observation": "앉은 사람 옆에서 소개한다. 시범 순서의 근거로 쓰지 않는다.",
+    "links": {}
+  },
+  "back1": {
+    "title": "Advice for the management of mechanical lower back pain",
+    "provider": "YouTube",
+    "url": "https://www.youtube.com/watch?v=xYS-JX2sXDc",
+    "duration": 173.633333,
+    "sha256": "b9f61473ea8c8a7117e096d017334bdf13a2a9288bc5630155eac4d3abfd5761",
+    "sampleSeconds": [
+      13.565,
+      35.269,
+      56.973,
+      78.678,
+      100.382,
+      122.086,
+      143.79,
+      165.494
+    ],
+    "category": "안내",
+    "observation": "일상 활동과 허리 불편에 대한 문답이 중심이다. 개별 관절 궤적을 추정하지 않는다.",
+    "links": {}
+  },
+  "back2": {
+    "title": "Advice - if your back pain doesn't improve",
+    "provider": "YouTube",
+    "url": "https://www.youtube.com/watch?v=a7EAx5B3FHY",
+    "duration": 47.756042,
+    "sha256": "01c466274df0eb993dd7439552174027d5a1e1dda4330308f0f5a4a0f0438898",
+    "sampleSeconds": [
+      4.477,
+      10.447,
+      16.416,
+      22.386,
+      28.355,
+      34.325,
+      40.294,
+      46.264
+    ],
+    "category": "안내",
+    "observation": "진행자가 앉아서 설명한다. 운동을 추가하는 근거로 쓰지 않는다.",
+    "links": {}
+  },
+  "back3": {
+    "title": "Knee Hugging",
+    "provider": "YouTube",
+    "url": "https://www.youtube.com/watch?v=X_FfXVctIhI",
+    "duration": 34.409367,
+    "sha256": "5d8c631eee69151418aa2cf7b8da35588008049f2517c5a738e7cc3f6224a588",
+    "sampleSeconds": [
+      3.226,
+      7.527,
+      11.828,
+      16.129,
+      20.431,
+      24.732,
+      29.033,
+      33.334
+    ],
+    "category": "변형",
+    "observation": "누워 양 무릎을 몸 쪽으로 가져온다. 스스로 받치는 때와 타인이 돕는 때를 구별한다.",
+    "links": {
+      "kneeHug": "변형"
+    }
+  },
+  "back4": {
+    "title": "Knee Rolling",
+    "provider": "YouTube",
+    "url": "https://www.youtube.com/watch?v=PeOPbajabWQ",
+    "duration": 36.161111,
+    "sha256": "6b49e9386d5b3f51d0f5c39c85ae9f57fe02da988e49642b79770f73886d0632",
+    "sampleSeconds": [
+      3.39,
+      7.91,
+      12.43,
+      16.951,
+      21.471,
+      25.991,
+      30.511,
+      35.031
+    ],
+    "category": "별도",
+    "observation": "무릎을 세우고 양옆으로 돌린다. 어깨와 골반이 움직이는 범위를 분리한다.",
+    "links": {}
+  },
+  "back5": {
+    "title": "Pelvic Tilting",
+    "provider": "YouTube",
+    "url": "https://www.youtube.com/watch?v=Y10Nla_WJvE",
+    "duration": 57.6409,
+    "sha256": "3427ae509cfef8c78cd559601b047a0d5009315eb94004d10c4dd48aa0cd2309",
+    "sampleSeconds": [
+      5.404,
+      12.609,
+      19.814,
+      27.019,
+      34.224,
+      41.429,
+      48.635,
+      55.84
+    ],
+    "category": "일치",
+    "observation": "앉을 때와 누울 때의 골반 기울임이 연이어 나온다. 허리 아래 지지면을 구별한다.",
+    "links": {
+      "pelvic": "일치"
+    }
+  },
+  "back6": {
+    "title": "Thoracic rotation",
+    "provider": "YouTube",
+    "url": "https://www.youtube.com/watch?v=PQA2UUqTAQU",
+    "duration": 29.904867,
+    "sha256": "10170d34c2ac7014a322a414435f18e64668c905b099ff43430e600078e690a5",
+    "sampleSeconds": [
+      2.804,
+      6.542,
+      10.28,
+      14.018,
+      17.756,
+      21.494,
+      25.232,
+      28.97
+    ],
+    "category": "일치",
+    "observation": "앉아서 팔을 가슴에 포개고 몸통을 돌린다. 양 무릎이 향하는 방향을 기준으로 삼는다.",
+    "links": {
+      "trunkTurn": "일치"
+    }
+  },
+  "back7": {
+    "title": "Bridging",
+    "provider": "YouTube",
+    "url": "https://www.youtube.com/watch?v=8U4BappCZqo",
+    "duration": 32.5742,
+    "sha256": "94753ed8b8d682528fd1d7d9e0e5827705b555b67d269b3239ee450ab95c9041",
+    "sampleSeconds": [
+      3.054,
+      7.126,
+      11.197,
+      15.269,
+      19.341,
+      23.413,
+      27.484,
+      31.556
+    ],
+    "category": "일치",
+    "observation": "바로 누워 무릎을 세우고 골반을 든다. 발 위치와 양쪽 골반 높이를 함께 본다.",
+    "links": {
+      "bridge": "일치"
+    }
+  },
+  "back8": {
+    "title": "CHFT Physio Reactivation Exercise Class sept",
+    "provider": "YouTube",
+    "url": "https://www.youtube.com/watch?v=qFXmD_nx4vg",
+    "duration": 2420.050967,
+    "sha256": "048add522062d958c7198106d2e18e32becca034a220bb300a7308f1e6401fff",
+    "sampleSeconds": [
+      189.066,
+      491.573,
+      794.079,
+      1096.586,
+      1399.092,
+      1701.598,
+      2004.105,
+      2306.611
+    ],
+    "category": "안내",
+    "observation": "서기·의자·매트·휴식을 포함한 긴 수업이다. 단일 반복 운동 영상에서 분리한다.",
+    "links": {}
+  },
+  "early0": {
+    "title": "Early knee exercises – introduction",
+    "provider": "YouTube",
+    "url": "https://www.youtube.com/watch?v=2iB8pcKzJgo",
+    "duration": 178.28,
+    "sha256": "5c36c8e85fe6934e54c238bdfd33f7eaa6ea84d49bfdc71335aaeb0806b0d0bc",
+    "sampleSeconds": [
+      13.928,
+      36.213,
+      58.498,
+      80.783,
+      103.068,
+      125.353,
+      147.638,
+      169.923
+    ],
+    "category": "안내",
+    "observation": "무릎 운동 프로그램 소개다. 동작별 분석 대상에서 분리한다.",
+    "links": {}
+  },
+  "early1": {
+    "title": "Early knee exercises – part 1",
+    "provider": "YouTube",
+    "url": "https://www.youtube.com/watch?v=AmpUL3sOz5g",
+    "duration": 231.72,
+    "sha256": "8fa21e0cd6472fab5f585f765e4cee04ab09cd3a5705751fc5f997a2ff2c3d91",
+    "sampleSeconds": [
+      18.103,
+      47.068,
+      76.033,
+      104.998,
+      133.963,
+      162.928,
+      191.893,
+      220.858
+    ],
+    "category": "변형",
+    "observation": "누운 자세에서 무릎 아래 받침을 사용하고 앉은 자세로 바뀐다. 받침의 위치를 구별한다.",
+    "links": {
+      "kneeExtend": "변형"
+    }
+  },
+  "early2": {
+    "title": "Early knee exercises - part 2",
+    "provider": "YouTube",
+    "url": "https://www.youtube.com/watch?v=rywp-fN_fsQ",
+    "duration": 367.32,
+    "sha256": "e1c5cb09a556fc9fd4a7ae2da52398ff3a7326fd65905a007e1612987508f09f",
+    "sampleSeconds": [
+      28.697,
+      74.612,
+      120.527,
+      166.442,
+      212.357,
+      258.272,
+      304.187,
+      350.102
+    ],
+    "category": "연결 제외",
+    "observation": "벽 가까이 서서 무릎을 굽히고 쿠션 위에 선다. 앉아서 무릎을 펴는 장면은 표본에서 확인되지 않는다.",
+    "links": {
+      "kneeExtend": "제외"
+    }
+  },
+  "toes0": {
+    "title": "Toe Motion Exercise",
+    "provider": "YouTube",
+    "url": "https://www.youtube.com/watch?v=R1gYl2sTdWs",
+    "duration": 62.312233,
+    "sha256": "6a8b12e27ec799c7e4cabdd226f4e5c080201204aa38506f863412c2853446c0",
+    "sampleSeconds": [
+      5.842,
+      13.631,
+      21.42,
+      29.209,
+      36.998,
+      44.787,
+      52.576,
+      60.365
+    ],
+    "category": "일치",
+    "observation": "발바닥을 대고 발가락 끝이 들리고 내려온다. 발목 전체가 들리는 경우와 나눈다.",
+    "links": {
+      "toeMove": "일치"
+    }
+  },
+  "toes1": {
+    "title": "Foot Arch Exercise",
+    "provider": "YouTube",
+    "url": "https://www.youtube.com/watch?v=GIVfpVxNyaY",
+    "duration": 51.6349,
+    "sha256": "c62b5fe0b692f1e3ba7843d7aacf465399e66da49db6915a54b32682e29c53b6",
+    "sampleSeconds": [
+      4.841,
+      11.295,
+      17.749,
+      24.204,
+      30.658,
+      37.113,
+      43.567,
+      50.021
+    ],
+    "category": "변형",
+    "observation": "작은 공을 발 앞쪽 아래에 놓고 발과 공을 움직인다. 맨발의 아치 운동과 접촉이 다르다.",
+    "links": {
+      "arch": "변형"
+    }
+  },
+  "toes2": {
+    "title": "Intrinsic Exercises   Towel",
+    "provider": "YouTube",
+    "url": "https://www.youtube.com/watch?v=XNy2hau7Qfw",
+    "duration": 38.805433,
+    "sha256": "3fa03c354f586eb17bbe7b2dd12123f89c0e9af2ef24fda58bac4b8b81349aeb",
+    "sampleSeconds": [
+      3.638,
+      8.489,
+      13.339,
+      18.19,
+      23.041,
+      27.891,
+      32.742,
+      37.593
+    ],
+    "category": "일치",
+    "observation": "의자에 앉아 발가락으로 수건을 당긴다. 발꿈치와 수건 주름을 함께 본다.",
+    "links": {
+      "towel": "일치"
+    }
+  },
+  "toes3": {
+    "title": "Standing Heel Raises",
+    "provider": "YouTube",
+    "url": "https://www.youtube.com/watch?v=MikhwO7lrLI",
+    "duration": 54.587911,
+    "sha256": "72f4999a7834fd4c927b174f558caef6f6b9894a16cc945d875cceee600b008e",
+    "sampleSeconds": [
+      5.118,
+      11.941,
+      18.765,
+      25.588,
+      32.412,
+      39.235,
+      46.059,
+      52.882
+    ],
+    "category": "일치",
+    "observation": "선 자세에서 뒤꿈치가 올라간다. 벽 쪽 손 위치와 발 앞 지지를 본다.",
+    "links": {
+      "heelRaise": "일치"
+    }
+  },
+  "toes4": {
+    "title": "Plantar Fascia Towel Stretch",
+    "provider": "YouTube",
+    "url": "https://www.youtube.com/watch?v=BOEkEDZm0pw",
+    "duration": 41.9753,
+    "sha256": "e8a0c9810bd06ef7a645c0e388dfafd1864a28079e6bbda0c20407e5ba55f4b3",
+    "sampleSeconds": [
+      3.935,
+      9.182,
+      14.429,
+      19.676,
+      24.923,
+      30.17,
+      35.417,
+      40.664
+    ],
+    "category": "변형",
+    "observation": "무릎을 펴고 발 앞에 수건을 걸어 당긴다. 엄지만 따로 움직이는 동작과 구별한다.",
+    "links": {
+      "toeStretch": "변형"
+    }
+  },
+  "toes6": {
+    "title": "Intrinsic Exercises   Theraband",
+    "provider": "YouTube",
+    "url": "https://www.youtube.com/watch?v=eBmGN2xhEJM",
+    "duration": 49.9499,
+    "sha256": "2ec5cf5aebbeb82d34cfd99b8d7a7ef75612932256d798ba73cfa19dfb18a757",
+    "sampleSeconds": [
+      4.683,
+      10.927,
+      17.17,
+      23.414,
+      29.658,
+      35.901,
+      42.145,
+      48.389
+    ],
+    "category": "변형",
+    "observation": "밴드를 발 앞에 걸고 앉거나 선다. 도구의 방향과 바닥 지지를 구별한다.",
+    "links": {
+      "arch": "변형"
+    }
+  },
+  "lateral0": {
+    "title": "Exercises to help your lateral hip pain",
+    "provider": "YouTube",
+    "url": "https://www.youtube.com/watch?v=n6HvASZlE8M",
+    "duration": 281.906611,
+    "sha256": "c926f9248499488853306ef0ce79553fece6a90b220fa61d25bfbc25653fe652",
+    "sampleSeconds": [
+      22.024,
+      57.262,
+      92.501,
+      127.739,
+      162.977,
+      198.216,
+      233.454,
+      268.692
+    ],
+    "category": "별도",
+    "observation": "옆으로 눕기와 의자·발판 사용이 혼합된다. 한 동작으로 판단하지 않는다.",
+    "links": {}
+  },
+  "lateral1": {
+    "title": "Advice -  How to manage your lateral hip pain",
+    "provider": "YouTube",
+    "url": "https://www.youtube.com/watch?v=dJo11IGJWeU",
+    "duration": 244.118867,
+    "sha256": "b2455fb91704f76eb21543e47cb009682b574c26db72a3cea6c4b7846570eee6",
+    "sampleSeconds": [
+      19.072,
+      49.587,
+      80.102,
+      110.616,
+      141.131,
+      171.646,
+      202.161,
+      232.676
+    ],
+    "category": "안내",
+    "observation": "고관절 바깥쪽 불편을 설명하는 해부 그림과 글이다. 부하 효과는 판단하지 않는다.",
+    "links": {}
+  },
+  "heels0": {
+    "title": "Plantar Fascia Pain Exercise: Level 1 | Physiotherapy - Outpatients",
+    "provider": "YouTube",
+    "url": "https://www.youtube.com/watch?v=6MDVl4jfmaM",
+    "duration": 210.56,
+    "sha256": "26fe0902effa259bf6ef55f1e2700f80d8651c9a273bea3466597a6f127f9ce0",
+    "sampleSeconds": [
+      16.45,
+      42.77,
+      69.09,
+      95.41,
+      121.73,
+      148.05,
+      174.37,
+      200.69
+    ],
+    "category": "보류",
+    "observation": "손잡이를 잡고 발 앞을 받친 채 뒤꿈치를 바꾼다. 특정 재활 단계의 발판 동작이다.",
+    "links": {}
+  },
+  "heels1": {
+    "title": "Plantar Fascia Pain Exercise: Level 2 | Physiotherapy - Outpatients",
+    "provider": "YouTube",
+    "url": "https://www.youtube.com/watch?v=oHBIwjBI6KA",
+    "duration": 104.8,
+    "sha256": "725f8ddcdfe64e21741d4ba24173d66d729bb097649a77e43d139f5082ad81ea",
+    "sampleSeconds": [
+      9.825,
+      22.925,
+      36.025,
+      49.125,
+      62.225,
+      75.325,
+      88.425,
+      101.525
+    ],
+    "category": "보류",
+    "observation": "발판에 한 발과 두 발이 놓이는 구간을 나눈다. 단계 번호를 일반 난이도로 옮기지 않는다.",
+    "links": {}
+  },
+  "heels2": {
+    "title": "Plantar Fascia Pain Exercise: Level 3 | Physiotherapy - Outpatients",
+    "provider": "YouTube",
+    "url": "https://www.youtube.com/watch?v=VqYiNH4rF9A",
+    "duration": 83.76,
+    "sha256": "3d9f8d54f5da6b4ef9d94a668f2c979e4f4048e440c5c166beca76b23070bf84",
+    "sampleSeconds": [
+      7.853,
+      18.323,
+      28.793,
+      39.263,
+      49.733,
+      60.203,
+      70.672,
+      81.142
+    ],
+    "category": "보류",
+    "observation": "발판 끝에서 한 발로 버티는 장면이 있다. 기본 뒤꿈치 들기와 구별한다.",
+    "links": {}
+  },
+  "heels3": {
+    "title": "Plantar Fascia Pain Exercise: Stretches and Foam Roller | Physiotherapy - Outpatients",
+    "provider": "YouTube",
+    "url": "https://www.youtube.com/watch?v=hlUziah6ZlE",
+    "duration": 108.96,
+    "sha256": "327638b94716b19b30e0784651d20aeb1a906b650631ec5a0836cb3627f1d09a",
+    "sampleSeconds": [
+      10.215,
+      23.835,
+      37.455,
+      51.075,
+      64.695,
+      78.315,
+      91.935,
+      105.555
+    ],
+    "category": "보류",
+    "observation": "앉아서 발을 만지거나 공을 굴리고 벽 쪽에서 발을 뻗는다. 압력이나 강도는 알 수 없다.",
+    "links": {}
+  },
+  "stretch0": {
+    "title": "warm-up",
+    "provider": "Brightcove",
+    "url": "https://www.nhs.uk/live-well/exercise/strength-and-flex-exercise-plan-how-to-videos/#1763945815001",
+    "duration": 80.76,
+    "sha256": "1964680dbe231ade0459e2bf4c79e269159fb31f0523d4af334790b1a942adb3",
+    "sampleSeconds": [
+      7.571,
+      17.666,
+      27.761,
+      37.856,
+      47.951,
+      58.046,
+      68.141,
+      78.236
+    ],
+    "category": "별도",
+    "observation": "서서 팔을 움직이고 무릎을 굽히는 준비 동작 묶음이다.",
+    "links": {}
+  },
+  "stretch1": {
+    "title": "posture",
+    "provider": "Brightcove",
+    "url": "https://www.nhs.uk/live-well/exercise/strength-and-flex-exercise-plan-how-to-videos/#1763467654001",
+    "duration": 43.44,
+    "sha256": "94180620bacfc6948ed3f76ba6f932f854c6fc5f6f27d63c62122832768240cf",
+    "sampleSeconds": [
+      4.072,
+      9.502,
+      14.932,
+      20.362,
+      25.792,
+      31.222,
+      36.652,
+      42.082
+    ],
+    "category": "안내",
+    "observation": "옆에서 선 자세의 차이를 기호로 보여 준다. 일반인의 정상 범위를 정하지 않는다.",
+    "links": {}
+  },
+  "stretch2": {
+    "title": "standing press-up",
+    "provider": "Brightcove",
+    "url": "https://www.nhs.uk/live-well/exercise/strength-and-flex-exercise-plan-how-to-videos/#1763919379001",
+    "duration": 42.08,
+    "sha256": "dc976a4a6346d90d88982967724178ff0169ca07d3e91c3536b8ebc943f85525",
+    "sampleSeconds": [
+      3.945,
+      9.205,
+      14.465,
+      19.725,
+      24.985,
+      30.245,
+      35.505,
+      40.765
+    ],
+    "category": "변형",
+    "observation": "나무와 벤치에 손을 대는 높이가 달라진다. 몸통 기울기와 팔꿈치를 함께 본다.",
+    "links": {
+      "wallPress": "변형"
+    }
+  },
+  "stretch3": {
+    "title": "thigh stretch",
+    "provider": "Brightcove",
+    "url": "https://www.nhs.uk/live-well/exercise/strength-and-flex-exercise-plan-how-to-videos/#1763945841001",
+    "duration": 54.6,
+    "sha256": "98b3055c062250d67f831c8dbab678473fd9a0b3f634d9271c87070c4545a497",
+    "sampleSeconds": [
+      5.119,
+      11.944,
+      18.769,
+      25.594,
+      32.419,
+      39.244,
+      46.069,
+      52.894
+    ],
+    "category": "일치",
+    "observation": "서서 한쪽 무릎을 굽히고 벤치를 짚는다. 앉은 변형은 지지면이 다르다.",
+    "links": {
+      "quadStretch": "일치"
+    }
+  },
+  "stretch4": {
+    "title": "squat",
+    "provider": "Brightcove",
+    "url": "https://www.nhs.uk/live-well/exercise/strength-and-flex-exercise-plan-how-to-videos/#1763919389001",
+    "duration": 45.52,
+    "sha256": "396c7fd4095c7fa36afbb6a1370bed3c41ec6f87bf1f86937bdeb9c42fd8850d",
+    "sampleSeconds": [
+      4.268,
+      9.958,
+      15.648,
+      21.338,
+      27.028,
+      32.718,
+      38.408,
+      44.098
+    ],
+    "category": "일치",
+    "observation": "벤치 앞에서 팔을 뻗고 앉듯이 낮춘다. 무릎과 발을 함께 보는 화면이 있다.",
+    "links": {
+      "squat": "일치"
+    }
+  },
+  "stretch5": {
+    "title": "calf stretch",
+    "provider": "Brightcove",
+    "url": "https://www.nhs.uk/live-well/exercise/strength-and-flex-exercise-plan-how-to-videos/#1763467667001",
+    "duration": 42.8,
+    "sha256": "2744f1ef10dde9fb455754c7972a8f80b6847a08f3f3641048de3aec240e49cb",
+    "sampleSeconds": [
+      4.012,
+      9.362,
+      14.712,
+      20.062,
+      25.412,
+      30.762,
+      36.112,
+      41.462
+    ],
+    "category": "별도",
+    "observation": "앞뒤로 발을 벌리고 몸을 기울인다. 뒤꿈치와 뒷무릎을 동시에 보여 준다.",
+    "links": {}
+  },
+  "stretch6": {
+    "title": "chest stretch",
+    "provider": "Brightcove",
+    "url": "https://www.nhs.uk/live-well/exercise/strength-and-flex-exercise-plan-how-to-videos/#1763467661001",
+    "duration": 29.8,
+    "sha256": "8b799708e104c3aa9c81d53c732da8bf39621f76825b889ad27f998b47a0159e",
+    "sampleSeconds": [
+      2.794,
+      6.519,
+      10.244,
+      13.969,
+      17.694,
+      21.419,
+      25.144,
+      28.869
+    ],
+    "category": "일치",
+    "observation": "서서 두 팔을 몸 뒤로 옮긴다. 어깨와 몸통의 기울기를 함께 본다.",
+    "links": {
+      "pecStretch": "일치"
+    }
+  },
+  "stretch7": {
+    "title": "upper back stretch",
+    "provider": "Brightcove",
+    "url": "https://www.nhs.uk/live-well/exercise/strength-and-flex-exercise-plan-how-to-videos/#1763945821001",
+    "duration": 35.24,
+    "sha256": "4a9ed2a7f643c4a39adb73a32ed3e1249d58651b9579e62edcbfa0064692c02b",
+    "sampleSeconds": [
+      3.304,
+      7.709,
+      12.114,
+      16.519,
+      20.924,
+      25.329,
+      29.734,
+      34.139
+    ],
+    "category": "일치",
+    "observation": "손을 앞으로 모아 뻗는다. 팔꿈치 각도와 등 윗부분의 움직임을 비교한다.",
+    "links": {
+      "reach": "일치"
+    }
+  },
+  "stretch8": {
+    "title": "tricep stretch",
+    "provider": "Brightcove",
+    "url": "https://www.nhs.uk/live-well/exercise/strength-and-flex-exercise-plan-how-to-videos/#1763945833001",
+    "duration": 30.44,
+    "sha256": "a190e2b126fa6ef44023024b97c77a8d9f424d1b13e5f4d7061d59d9e26faf47",
+    "sampleSeconds": [
+      2.854,
+      6.659,
+      10.464,
+      14.269,
+      18.074,
+      21.879,
+      25.684,
+      29.489
+    ],
+    "category": "일치",
+    "observation": "한쪽 팔꿈치를 머리 위로 굽히고 다른 손을 댄다. 팔꿈치에 가한 힘은 알 수 없다.",
+    "links": {
+      "tricepsStretch": "일치"
+    }
+  },
+  "stretch9": {
+    "title": "sit to stand",
+    "provider": "Brightcove",
+    "url": "https://www.nhs.uk/live-well/exercise/strength-and-flex-exercise-plan-how-to-videos/#1763916272001",
+    "duration": 34.92,
+    "sha256": "51a88af9affd52d9e856f17b7676839c8ca4b730f9b316cf3be0b569334e4f4c",
+    "sampleSeconds": [
+      3.274,
+      7.639,
+      12.004,
+      16.369,
+      20.734,
+      25.099,
+      29.464,
+      33.829
+    ],
+    "category": "일치",
+    "observation": "벤치에서 팔을 앞으로 뻗으며 일어선다. 몸통이 움직이고 엉덩이가 떨어지는 순서를 본다.",
+    "links": {
+      "sitStand": "일치"
+    }
+  },
+  "stretch10": {
+    "title": "wide squat",
+    "provider": "Brightcove",
+    "url": "https://www.nhs.uk/live-well/exercise/strength-and-flex-exercise-plan-how-to-videos/#1763919441001",
+    "duration": 65.4,
+    "sha256": "f1f39e0be930c56289a757ce8ca45c1a852d6b77f1eaaf8430b833fd2c85c25d",
+    "sampleSeconds": [
+      6.131,
+      14.306,
+      22.481,
+      30.656,
+      38.831,
+      47.006,
+      55.181,
+      63.356
+    ],
+    "category": "별도",
+    "observation": "발 간격을 넓혀 앉는다. 어깨 너비 자세와 지지면이 다르다.",
+    "links": {}
+  },
+  "stretch11": {
+    "title": "pull-up",
+    "provider": "Brightcove",
+    "url": "https://www.nhs.uk/live-well/exercise/strength-and-flex-exercise-plan-how-to-videos/#1763919425001",
+    "duration": 54.56,
+    "sha256": "265e66e110319df16dc54a9374f683c27e08df15555f7e0b74c595575799f04b",
+    "sampleSeconds": [
+      5.115,
+      11.935,
+      18.755,
+      25.575,
+      32.395,
+      39.215,
+      46.035,
+      52.855
+    ],
+    "category": "별도",
+    "observation": "가로 지지대를 잡고 몸을 당긴다. 발이 바닥에 있는 기울임 동작이다.",
+    "links": {}
+  },
+  "stretch12": {
+    "title": "bench dip",
+    "provider": "Brightcove",
+    "url": "https://www.nhs.uk/live-well/exercise/strength-and-flex-exercise-plan-how-to-videos/#1763916229001",
+    "duration": 55.28,
+    "sha256": "d35de522859fbf236ff6b34b9667835b6adb0a1026e3b659df49e4c9838c2f64",
+    "sampleSeconds": [
+      5.183,
+      12.093,
+      19.003,
+      25.913,
+      32.822,
+      39.733,
+      46.642,
+      53.553
+    ],
+    "category": "별도",
+    "observation": "벤치 뒤에 손을 놓고 팔꿈치를 굽힌다. 무릎 각도에 따른 손 지지를 구별한다.",
+    "links": {}
+  },
+  "stretch13": {
+    "title": "wide pull-up",
+    "provider": "Brightcove",
+    "url": "https://www.nhs.uk/live-well/exercise/strength-and-flex-exercise-plan-how-to-videos/#1763940675001",
+    "duration": 59.48,
+    "sha256": "ae94f840b7bcaeeb65458f790f96fc3de29977e10f833747e6dd997eb36aa103",
+    "sampleSeconds": [
+      5.576,
+      13.011,
+      20.446,
+      27.881,
+      35.316,
+      42.751,
+      50.186,
+      57.621
+    ],
+    "category": "별도",
+    "observation": "가로 지지대를 넓게 잡고 몸을 당긴다. 손 간격과 팔꿈치 위치가 달라진다.",
+    "links": {}
+  },
+  "stretch14": {
+    "title": "sit to stand with calf raise",
+    "provider": "Brightcove",
+    "url": "https://www.nhs.uk/live-well/exercise/strength-and-flex-exercise-plan-how-to-videos/#1763919414001",
+    "duration": 45.28,
+    "sha256": "d0357f69425a35f92fc4f0e0ae44cfbc87ee213c86a3078c5fc23bc4fc26c613",
+    "sampleSeconds": [
+      4.245,
+      9.905,
+      15.565,
+      21.225,
+      26.885,
+      32.545,
+      38.205,
+      43.865
+    ],
+    "category": "별도",
+    "observation": "벤치에서 일어선 뒤 뒤꿈치를 든다. 두 동작의 순서와 전환점을 나눈다.",
+    "links": {}
+  },
+  "pt_march": {
+    "title": "Marching in Place While Sitting (exercise video)",
+    "provider": "Physitrack",
+    "url": "https://us.physitrack.com/home-exercise-video/marching-in-sitting",
+    "duration": 12.12,
+    "sha256": "e488bbb74a3a96d1c833bbc92ad087143ee87daf1df7b412e21ea2927c154b65",
+    "sampleSeconds": [
+      1.136,
+      2.651,
+      4.166,
+      5.681,
+      7.196,
+      8.711,
+      10.226,
+      11.741
+    ],
+    "category": "일치",
+    "observation": "의자에 앉아 한쪽 발이 들릴 때 반대 발이 남는다. 몸통과 무릎 이동을 분리한다.",
+    "links": {
+      "hipMarch": "일치"
+    }
+  },
+  "pt_squeeze": {
+    "title": "Adductor strength (exercise video)",
+    "provider": "Physitrack",
+    "url": "https://ie.physitrack.com/home-exercise-video/adductor-strength",
+    "duration": 11.04,
+    "sha256": "9ab3c3303c15282607e9bd07fd3c4de70294a6631067a54e46e3cf3e5ad27a53",
+    "sampleSeconds": [
+      1.035,
+      2.415,
+      3.795,
+      5.175,
+      6.555,
+      7.935,
+      9.315,
+      10.695
+    ],
+    "category": "변형",
+    "observation": "바로 누워 양 무릎을 세우고 사이에 물체를 둔다. 압력이나 근육별 수축량은 볼 수 없다.",
+    "links": {
+      "squeeze": "변형"
+    }
+  },
+  "pt_add": {
+    "title": "Active hip adduction in side lying (Hip adduction strengthening, lifting straight leg, side lying (top leg in front); 01) (exercise video)",
+    "provider": "Physitrack",
+    "url": "https://us.physitrack.com/home-exercise-video/hip-adduction-in-side-lying",
+    "duration": 61.481995,
+    "sha256": "ebcca2f87f0104e7aade18959a3a6049d8fab533a4599dcd16f23228e2eb920b",
+    "sampleSeconds": [
+      5.764,
+      13.449,
+      21.134,
+      28.82,
+      36.505,
+      44.19,
+      51.875,
+      59.561
+    ],
+    "category": "일치",
+    "observation": "옆으로 누워 위 발을 앞에 짚고 아래 다리를 든다. 위아래 다리의 역할을 나눈다.",
+    "links": {
+      "adduct": "일치"
+    }
+  },
+  "pt_pir": {
+    "title": "Supine piriformis stretch (exercise video)",
+    "provider": "Physitrack",
+    "url": "https://uk.physitrack.com/home-exercise-video/supine-piriformis-stretch",
+    "duration": 35.925011,
+    "sha256": "e542d197a599beb15946aa997c1eb27d7b94e9cdb6a10b8df59c0ffbc24492b9",
+    "sampleSeconds": [
+      3.368,
+      7.859,
+      12.349,
+      16.84,
+      21.33,
+      25.821,
+      30.312,
+      34.802
+    ],
+    "category": "일치",
+    "observation": "발목을 반대쪽 무릎 위에 얹고 아래쪽 다리를 손으로 받친다. 골반과 무릎 사이 거리를 본다.",
+    "links": {
+      "piriformis": "일치"
+    }
+  },
+  "pt_hamcurl": {
+    "title": "Active knee flexion in standing (Knee flexion AROM, standing behind chair) (exercise video)",
+    "provider": "Physitrack",
+    "url": "https://us.physitrack.com/home-exercise-video/active-knee-flexion-in-standing",
+    "duration": 43.456009,
+    "sha256": "8642efbfd0d4cb518dd010e7c2f9b39df23db86979d7edeff61e4644b26e9fa6",
+    "sampleSeconds": [
+      4.074,
+      9.506,
+      14.938,
+      20.37,
+      25.802,
+      31.234,
+      36.666,
+      42.098
+    ],
+    "category": "일치",
+    "observation": "등받이를 잡고 한쪽 뒤꿈치를 뒤로 보낸다. 무릎이 앞쪽으로 이동하는지 본다.",
+    "links": {
+      "hamCurl": "일치"
+    }
+  },
+  "pt_hamstr": {
+    "title": "Supine Hamstring Stretch - version 1 (exercise video)",
+    "provider": "Physitrack",
+    "url": "https://us.physitrack.com/home-exercise-video/supine-hamstring-stretch---version-1",
+    "duration": 22.8,
+    "sha256": "fa9ecb786a65a6b1e4f4714717fb21dcebcd4d9959e475f4d1a7f6506bdd94de",
+    "sampleSeconds": [
+      2.138,
+      4.987,
+      7.838,
+      10.688,
+      13.537,
+      16.387,
+      19.238,
+      22.088
+    ],
+    "category": "변형",
+    "observation": "바로 누워 한쪽 넓적다리를 받치고 무릎을 편다. 다른 다리의 받침을 확인한다.",
+    "links": {
+      "hamStretch": "변형"
+    }
+  },
+  "pt_slr": {
+    "title": "SLR (legs straight) (\"Straight leg raise\" Core/quadriceps strengthening, supine) (exercise video)",
+    "provider": "Physitrack",
+    "url": "https://us.physitrack.com/home-exercise-video/slr-%2528legs-straight%2529",
+    "duration": 30.121995,
+    "sha256": "c9ef82b383acef7bcedf2c060884b25e77f3d08755f4c513ab160c6e3ae2f58e",
+    "sampleSeconds": [
+      2.824,
+      6.589,
+      10.354,
+      14.12,
+      17.885,
+      21.65,
+      25.415,
+      29.181
+    ],
+    "category": "일치",
+    "observation": "누워 한쪽 다리를 편 채 들어 올린다. 반대 다리와 지지면이 만나는 위치를 확인한다.",
+    "links": {
+      "legRaise": "일치"
+    }
+  },
+  "pt_rowvid": {
+    "title": "Resisted low rows in standing (exercise video)",
+    "provider": "Physitrack",
+    "url": "https://us.physitrack.com/home-exercise-video/resisted-row-in-standing",
+    "duration": 57.066009,
+    "sha256": "fc5592cfcfa5c7b4e42009b2180d2831bc3bd3b4cabe211caf61387d95da225d",
+    "sampleSeconds": [
+      5.35,
+      12.483,
+      19.616,
+      26.75,
+      33.883,
+      41.016,
+      48.149,
+      55.283
+    ],
+    "category": "일치",
+    "observation": "양손으로 앞쪽 밴드를 당긴다. 어깨와 팔꿈치가 움직이는 순서를 본다.",
+    "links": {
+      "row": "일치"
+    }
+  },
+  "pt_quad": {
+    "title": "Active knee extension in sitting (Knee extension strengthening isometric, sitting) (exercise video)",
+    "provider": "Physitrack",
+    "url": "https://us.physitrack.com/home-exercise-video/active-knee-extension-in-sitting",
+    "duration": 23.252993,
+    "sha256": "c2285fc5afad94a82f5ce0649438c6ccbddd7cebe551ee70c82d614aef1cf8fe",
+    "sampleSeconds": [
+      2.18,
+      5.087,
+      7.993,
+      10.9,
+      13.806,
+      16.713,
+      19.62,
+      22.526
+    ],
+    "category": "일치",
+    "observation": "앉아 넓적다리를 받치고 종아리만 들어 올린다. 발끝과 무릎의 축을 본다.",
+    "links": {
+      "kneeExtend": "일치"
+    }
+  },
+  "pt_bird": {
+    "title": "Bird dog - v2 (exercise video)",
+    "provider": "Physitrack",
+    "url": "https://na.physitrack.com/home-exercise-video/bird-dog---v2",
+    "duration": 18.88,
+    "sha256": "09f0b14cfc9c31d4287abca825f2ae55d0aeaecb17bfc1956806a97840b157ab",
+    "sampleSeconds": [
+      1.77,
+      4.13,
+      6.49,
+      8.85,
+      11.21,
+      13.57,
+      15.93,
+      18.29
+    ],
+    "category": "일치",
+    "observation": "네발 자세에서 반대편 팔과 다리를 뻗는다. 골반과 양어깨 선이 기우는지 비교한다.",
+    "links": {
+      "birdDog": "일치"
+    }
+  },
+  "pt_armstr": {
+    "title": "Cross Body Shoulder Stretch (exercise video)",
+    "provider": "Physitrack",
+    "url": "https://us.physitrack.com/home-exercise-video/cross-body-shoulder-stretch",
+    "duration": 14.64,
+    "sha256": "3ec5579e79d3a3bec4bfb59c83229aed6bb6d8613d0d6e05fcdce937549ab7dd",
+    "sampleSeconds": [
+      1.373,
+      3.203,
+      5.033,
+      6.863,
+      8.693,
+      10.523,
+      12.353,
+      14.183
+    ],
+    "category": "일치",
+    "observation": "한쪽 팔을 몸 앞쪽으로 넘기고 반대 손이 위팔을 받친다. 손의 위치와 어깨 이동을 구분한다.",
+    "links": {
+      "cross": "일치"
+    }
+  },
+  "pt_sidep": {
+    "title": "Side plank on knees - version 2 (exercise video)",
+    "provider": "Physitrack",
+    "url": "https://uk.physitrack.com/home-exercise-video/side-plank-on-knees---version-2",
+    "duration": 15.88,
+    "sha256": "cc477274e519800865acfee7a79c21a68c245e3f46818d764c96ecc419332036",
+    "sampleSeconds": [
+      1.489,
+      3.474,
+      5.459,
+      7.444,
+      9.429,
+      11.414,
+      13.399,
+      15.384
+    ],
+    "category": "일치",
+    "observation": "아래팔과 굽힌 무릎으로 받친다. 양발로 받친 자세보다 지지 길이가 짧다.",
+    "links": {
+      "sidePlank": "일치"
+    }
+  },
+  "pt_ankleRange": {
+    "title": "Ankle circles seated (Ankle circles AROM, CW CCW, sitting) (exercise video)",
+    "provider": "Physitrack",
+    "url": "https://us.physitrack.com/home-exercise-video/ankle-circles-seated",
+    "duration": 62.612993,
+    "sha256": "69b4a5f4309ee145981a4d205776a456008353422d8bd7169879b7fca4358d05",
+    "sampleSeconds": [
+      5.87,
+      13.697,
+      21.523,
+      29.35,
+      37.176,
+      45.003,
+      52.83,
+      60.656
+    ],
+    "category": "일치",
+    "observation": "앉아서 다리를 들어 발끝으로 원을 그린다. 정강이와 발의 방향을 비교한다.",
+    "links": {
+      "ankleRange": "일치"
+    }
+  },
+  "pt_brace": {
+    "title": "Lumbar stabilization in Supine (exercise video)",
+    "provider": "Physitrack",
+    "url": "https://us.physitrack.com/home-exercise-video/lumbar-stabilization-in-supine",
+    "duration": 14.4,
+    "sha256": "7759b4260271f482aee7b875f3890134c26c39e6ed68430141941ca12f9ce6c2",
+    "sampleSeconds": [
+      1.35,
+      3.15,
+      4.95,
+      6.75,
+      8.55,
+      10.35,
+      12.15,
+      13.95
+    ],
+    "category": "변형",
+    "observation": "바로 누워 무릎을 세우고 몸통은 거의 그대로다. 복부의 힘과 숨을 멈췄는지는 보이지 않는다.",
+    "links": {
+      "brace": "변형"
+    }
+  },
+  "pt_clam": {
+    "title": "Clam shells (\"Clamshell\" Hip external rotation strengthening; 01) (exercise video)",
+    "provider": "Physitrack",
+    "url": "https://us.physitrack.com/home-exercise-video/clam-shells",
+    "duration": 37.93,
+    "sha256": "899727a07cf6b1c0c15b92b845dbc96d990d9f53de205a4c42cc6cc7bf819451",
+    "sampleSeconds": [
+      3.556,
+      8.297,
+      13.038,
+      17.78,
+      22.521,
+      27.262,
+      32.003,
+      36.745
+    ],
+    "category": "일치",
+    "observation": "옆으로 누워 무릎을 굽히고 발을 모아 위 무릎을 연다. 골반이 뒤로 넘어가는지 본다.",
+    "links": {
+      "clam": "일치"
+    }
+  },
+  "pt_crunch": {
+    "title": "Curl ups (\"Crunch\" Core/abdominal strengthening, arms crossed; 01) (exercise video)",
+    "provider": "Physitrack",
+    "url": "https://us.physitrack.com/home-exercise-video/curl-ups",
+    "duration": 47.936009,
+    "sha256": "9e6bffa8bcc8d0c4ba54b0e98a12b3a5af676fa69ac0911b4aae21207b08750f",
+    "sampleSeconds": [
+      4.494,
+      10.486,
+      16.478,
+      22.47,
+      28.462,
+      34.454,
+      40.446,
+      46.438
+    ],
+    "category": "일치",
+    "observation": "가슴에 팔을 포개고 머리와 어깨를 든다. 골반과 무릎이 남는지 본다.",
+    "links": {
+      "crunch": "일치"
+    }
+  },
+  "pt_fingerSpread": {
+    "title": "Finger abduction/adduction - palm down (exercise video)",
+    "provider": "Physitrack",
+    "url": "https://na.physitrack.com/home-exercise-video/finger-abduction%252fadduction",
+    "duration": 37.61,
+    "sha256": "522fcd3c4412bb3c9684e717df5bc10cff6e3d23d42eda2f8dacf02fa2c65ed9",
+    "sampleSeconds": [
+      3.526,
+      8.227,
+      12.928,
+      17.63,
+      22.331,
+      27.032,
+      31.733,
+      36.435
+    ],
+    "category": "일치",
+    "observation": "손을 탁자에 대고 손가락 사이를 벌렸다 모은다. 손목 전체의 옆 이동과 구별한다.",
+    "links": {
+      "fingerSpread": "일치"
+    }
+  },
+  "pt_groinStretch": {
+    "title": "Standing hip adductor stretch - version 2 (exercise video)",
+    "provider": "Physitrack",
+    "url": "https://us.physitrack.com/home-exercise-video/standing-hip-adductor-stretch---version-2",
+    "duration": 17.64,
+    "sha256": "d60bd13ef7248083298cdbf56a01e144b8befe5927c7570aed0ff1a065697c9f",
+    "sampleSeconds": [
+      1.654,
+      3.859,
+      6.064,
+      8.269,
+      10.474,
+      12.679,
+      14.884,
+      17.089
+    ],
+    "category": "일치",
+    "observation": "두 발을 벌린 채 한쪽 무릎을 굽히고 몸을 옆으로 옮긴다. 반대 무릎과 발 방향을 본다.",
+    "links": {
+      "groinStretch": "일치"
+    }
+  },
+  "pt_hipExtend": {
+    "title": "Prone hip extension with knee bent - Version 1 (Hip extension, leg bent in prone; 01) (exercise video)",
+    "provider": "Physitrack",
+    "url": "https://us.physitrack.com/home-exercise-video/prone-hip-extension-with-knee-bent---version-1",
+    "duration": 30.848005,
+    "sha256": "9045fdf238eaa9c45dc1b8a1d5eaa186510569e5f8202b1775bd1402784cdd8e",
+    "sampleSeconds": [
+      2.892,
+      6.748,
+      10.604,
+      14.46,
+      18.316,
+      22.172,
+      26.028,
+      29.884
+    ],
+    "category": "일치",
+    "observation": "엎드려 먼저 한 무릎을 굽히고 허벅지를 든다. 골반과 다리의 움직임을 나눈다.",
+    "links": {
+      "hipExtend": "일치"
+    }
+  },
+  "pt_outerHip": {
+    "title": "ITB/TFL stretch (Hip abductors iliotibial band stretch, legs crossed, standing; 02) (exercise video)",
+    "provider": "Physitrack",
+    "url": "https://us.physitrack.com/home-exercise-video/itb%252ftfl-stretch",
+    "duration": 19.69,
+    "sha256": "3d00807c333d447758d495617192e8bb1ac823a4b5e18a31a749bd07cc869ed5",
+    "sampleSeconds": [
+      1.846,
+      4.307,
+      6.768,
+      9.23,
+      11.691,
+      14.152,
+      16.613,
+      19.075
+    ],
+    "category": "일치",
+    "observation": "서서 발을 교차하고 몸통을 옆으로 옮긴다. 두 발의 앞뒤와 골반을 비교한다.",
+    "links": {
+      "outerHip": "일치"
+    }
+  },
+  "pt_passiveIn": {
+    "title": "Shoulder internal rotation with stick (exercise video)",
+    "provider": "Physitrack",
+    "url": "https://na.physitrack.com/home-exercise-video/shoulder-internal-rotation-with-stick",
+    "duration": 46.656009,
+    "sha256": "dbd822d7007cdf851f388da11578f4e22e487051ea7f145b0a781d9b4d611c96",
+    "sampleSeconds": [
+      4.374,
+      10.206,
+      16.038,
+      21.87,
+      27.702,
+      33.534,
+      39.366,
+      45.198
+    ],
+    "category": "변형",
+    "observation": "등 뒤의 막대를 양손으로 잡고 한쪽 손을 올린다. 보조 손과 관찰하는 손목 경로가 다르다.",
+    "links": {
+      "passiveIn": "변형"
+    }
+  },
+  "pt_passiveOut": {
+    "title": "GHjt ER(N) stretch in stand with stick (Shoulder internal rotators stretch, with stick, arm bent at side, standing) (exercise video)",
+    "provider": "Physitrack",
+    "url": "https://us.physitrack.com/home-exercise-video/ghjt-er%2528n%2529-stretch-in-stand-with-stick",
+    "duration": 54.848005,
+    "sha256": "ca95fea76000704e92d269622c6be89741101bb2a2e80e23eab76114f63ebbf0",
+    "sampleSeconds": [
+      5.142,
+      11.998,
+      18.854,
+      25.71,
+      32.566,
+      39.422,
+      46.278,
+      53.134
+    ],
+    "category": "일치",
+    "observation": "굽힌 팔꿈치를 몸 옆에 두고 막대를 가로로 민다. 앞과 옆에서 아래팔 이동을 비교한다.",
+    "links": {
+      "passiveOut": "일치"
+    }
+  },
+  "pt_reverseClam": {
+    "title": "Reverse clams (close gap) (\"Clamshell, reverse\" Hip internal rotation strengthening, leg lifted; 01) (exercise video)",
+    "provider": "Physitrack",
+    "url": "https://ca.physitrack.com/home-exercise-video/reverse-clams-%2528close-gap%2529",
+    "duration": 47.936009,
+    "sha256": "4a2bc0f5d92d63e531905038b959b4c7bc1520c9f29b1e0f34d04e1cf45106d5",
+    "sampleSeconds": [
+      4.494,
+      10.486,
+      16.478,
+      22.47,
+      28.462,
+      34.454,
+      40.446,
+      46.438
+    ],
+    "category": "변형",
+    "observation": "위 무릎이 아래 무릎과 떨어진 채 위쪽 발을 든다. 두 무릎이 닿는 형태와 구별한다.",
+    "links": {
+      "reverseClam": "변형"
+    }
+  },
+  "pt_wristHold": {
+    "title": "Isometric strengthening - wrist extension with fingers flexed (Wrist extension strengthening isometric, over edge, palm down - digits flexed) (exercise video)",
+    "provider": "Physitrack",
+    "url": "https://us.physitrack.com/home-exercise-video/isometric-wrist-extension",
+    "duration": 52.65,
+    "sha256": "2868a5bdce227f569599a72ada73c972888907801dbde7b9785127797049837a",
+    "sampleSeconds": [
+      4.936,
+      11.517,
+      18.098,
+      24.68,
+      31.261,
+      37.842,
+      44.423,
+      51.005
+    ],
+    "category": "일치",
+    "observation": "아래팔을 탁자에 두고 손등을 반대 손으로 덮는다. 단순 폄 저항의 방향은 원문에서 확인한다.",
+    "links": {
+      "wristHold": "일치"
+    }
+  }
+}

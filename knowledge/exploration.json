@@ -1,0 +1,520 @@
+{
+  "paths": {
+    "neck": {
+      "second": "stretch",
+      "muscles": [
+        "scalene",
+        "trapezius"
+      ],
+      "why": "고개를 돌릴 때와 옆으로 기울일 때를 구분해요."
+    },
+    "shoulder": {
+      "second": "abduct",
+      "muscles": [
+        "deltoid",
+        "supraspinatus",
+        "trapezius",
+        "serratus"
+      ],
+      "why": "앞으로 드는 동작과 옆으로 드는 동작을 비교해요.",
+      "back": {
+        "muscles": [
+          "trapezius",
+          "supraspinatus",
+          "deltoid",
+          "serratus"
+        ]
+      },
+      "optional": "outward"
+    },
+    "upperarm": {
+      "second": "curl",
+      "muscles": [
+        "biceps",
+        "triceps"
+      ],
+      "why": "팔을 뻗을 때와 팔꿈치를 굽힐 때의 느낌을 비교해요.",
+      "optional": "outward"
+    },
+    "elbow": {
+      "second": "roll",
+      "muscles": [
+        "triceps",
+        "brachioradialis",
+        "biceps"
+      ],
+      "why": "팔꿈치를 굽힌 상태에서 아래팔만 돌리는 모습이에요."
+    },
+    "forearm": {
+      "second": "roll",
+      "muscles": [
+        "brachioradialis",
+        "pronator",
+        "flexor"
+      ],
+      "why": "손목을 꺾는 움직임과 아래팔을 돌리는 움직임을 구분해요."
+    },
+    "wrist": {
+      "second": "roll",
+      "muscles": [
+        "flexor",
+        "extensor",
+        "pronator"
+      ],
+      "why": "손목은 곧게 둔 채 손바닥 방향만 바뀌는 모습이에요."
+    },
+    "hand": {
+      "second": "wrist",
+      "muscles": [
+        "thumb",
+        "little"
+      ],
+      "why": "손가락을 움직일 때와 손목을 움직일 때를 비교해요.",
+      "optional": "spread"
+    },
+    "upperback": {
+      "second": "sit",
+      "muscles": [
+        "trapezius",
+        "thoracic"
+      ],
+      "why": "상체를 회전할 때와 등을 굽힐 때를 비교해요.",
+      "optional": "lean"
+    },
+    "lumbar": {
+      "second": "sit",
+      "muscles": [
+        "lumbar",
+        "longissimus"
+      ],
+      "why": "일어설 때와 의자에 계속 앉아 등을 움직일 때를 비교해요.",
+      "alternate": {
+        "phase": "다시 앉을 때",
+        "second": "march",
+        "why": "다시 앉을 때와 앉은 채로 한쪽 무릎을 들 때를 비교해요."
+      },
+      "optional": "lean"
+    },
+    "hip": {
+      "second": "rise",
+      "muscles": [
+        "medius",
+        "maximus"
+      ],
+      "why": "한쪽 무릎을 들 때와 몸 전체를 일으킬 때를 비교해요.",
+      "optional": "fallout"
+    },
+    "thigh": {
+      "second": "march",
+      "muscles": [
+        "rectus",
+        "vastus",
+        "hamstring",
+        "semitendinosus"
+      ],
+      "why": "무릎을 펴는 동작과 허벅지가 의자에서 들리는 동작을 구분해요.",
+      "back": {
+        "second": "slide",
+        "muscles": [
+          "hamstring",
+          "semitendinosus",
+          "rectus",
+          "vastus"
+        ],
+        "why": "발이 공중에 들릴 때와 바닥을 따라 움직일 때를 비교해요."
+      },
+      "optional": "fallout"
+    },
+    "knee": {
+      "second": "leg",
+      "muscles": [
+        "vastus",
+        "rectus",
+        "calf"
+      ],
+      "why": "의자에서 일어날 때와 앉아서 무릎을 펼 때를 비교해요.",
+      "alternate": {
+        "phase": "다시 앉을 때",
+        "second": "slide",
+        "why": "다시 앉을 때와 앉은 채 발을 당겨 무릎을 굽힐 때를 비교해요."
+      }
+    },
+    "shin": {
+      "second": "heel",
+      "muscles": [
+        "tibialis",
+        "fibularis",
+        "calf",
+        "soleus"
+      ],
+      "why": "발끝이 들릴 때와 뒤꿈치가 들릴 때를 구분해요.",
+      "back": {
+        "muscles": [
+          "calf",
+          "soleus",
+          "tibialis",
+          "fibularis"
+        ]
+      },
+      "optional": "circle"
+    },
+    "ankle": {
+      "second": "heel",
+      "muscles": [
+        "tibialis",
+        "fibularis",
+        "soleus"
+      ],
+      "why": "발끝과 뒤꿈치가 번갈아 들리는 두 동작을 비교해요.",
+      "optional": "circle"
+    },
+    "foot": {
+      "second": "heel",
+      "muscles": [
+        "hallux",
+        "littletoe"
+      ],
+      "why": "바닥에 닿아 있는 부분이 어떻게 바뀌는지 살펴보세요.",
+      "optional": "circle"
+    }
+  },
+  "groups": {
+    "scalene": {
+      "label": "중간목갈비근",
+      "description": "목뼈 옆에서 첫 번째 갈비뼈 방향으로 내려갑니다.",
+      "yaw": 0.8,
+      "files": [
+        [
+          "FJ1593",
+          "FJ1571"
+        ]
+      ]
+    },
+    "trapezius": {
+      "label": "승모근",
+      "description": "목 뒤에서 등 위쪽까지 넓게 이어져 어깨뼈를 덮습니다.",
+      "yaw": 2.95
+    },
+    "deltoid": {
+      "label": "삼각근",
+      "description": "어깨 바깥을 둥글게 감싸며 앞쪽과 뒤쪽으로도 이어집니다.",
+      "yaw": 1.12
+    },
+    "supraspinatus": {
+      "label": "극상근",
+      "description": "어깨뼈의 위쪽에 자리해 위팔뼈 쪽으로 이어집니다.",
+      "yaw": 2.84
+    },
+    "serratus": {
+      "label": "전거근",
+      "description": "갈비뼈 옆면을 따라 어깨뼈 안쪽으로 이어집니다.",
+      "yaw": 1.48
+    },
+    "biceps": {
+      "label": "위팔두갈래근",
+      "description": "위팔 앞쪽에 있는 두 갈래의 근육입니다. 이두근이라고도 불러요.",
+      "yaw": 0.55,
+      "files": [
+        [
+          "FJ1478",
+          "FJ1478M"
+        ],
+        [
+          "FJ1512",
+          "FJ1512M"
+        ]
+      ]
+    },
+    "triceps": {
+      "label": "위팔세갈래근",
+      "description": "위팔 뒤쪽을 따라 팔꿈치까지 이어집니다. 삼두근이라고도 불러요.",
+      "yaw": 2.48,
+      "files": [
+        [
+          "FJ1479",
+          "FJ1479M"
+        ],
+        [
+          "FJ1477",
+          "FJ1477M"
+        ],
+        [
+          "FJ1480",
+          "FJ1480M"
+        ]
+      ]
+    },
+    "brachioradialis": {
+      "label": "위팔노근",
+      "description": "팔꿈치 바깥쪽을 지나 엄지 쪽 아래팔을 따라 내려갑니다.",
+      "yaw": 1.07,
+      "files": [
+        [
+          "FJ1487",
+          "FJ1487M"
+        ]
+      ]
+    },
+    "pronator": {
+      "label": "원엎침근",
+      "description": "팔꿈치 안쪽에서 아래팔의 엄지 방향으로 비스듬히 이어집니다.",
+      "yaw": 0.45,
+      "files": [
+        [
+          "FJ1474",
+          "FJ1474M"
+        ],
+        [
+          "FJ1516",
+          "FJ1516M"
+        ]
+      ]
+    },
+    "flexor": {
+      "label": "노쪽손목굽힘근",
+      "description": "아래팔의 손바닥 쪽에서 엄지 쪽 손목으로 이어집니다.",
+      "yaw": 0.12,
+      "files": [
+        [
+          "FJ1496",
+          "FJ1496M"
+        ]
+      ]
+    },
+    "extensor": {
+      "label": "긴노쪽손목폄근",
+      "description": "팔꿈치 바깥에서 시작해 엄지 쪽 손등 방향으로 이어집니다.",
+      "yaw": 2.12,
+      "files": [
+        [
+          "FJ1490",
+          "FJ1490M"
+        ]
+      ]
+    },
+    "thumb": {
+      "label": "짧은엄지벌림근",
+      "description": "손바닥에서 엄지 아래 도톰한 부분에 있습니다.",
+      "yaw": 0.08,
+      "files": [
+        [
+          "FJ1483",
+          "FJ1483M"
+        ]
+      ]
+    },
+    "little": {
+      "label": "새끼벌림근(손)",
+      "description": "손바닥 새끼손가락 쪽 가장자리에 있습니다.",
+      "yaw": 0.08,
+      "files": [
+        [
+          "FJ1466",
+          "FJ1466M"
+        ]
+      ]
+    },
+    "thoracic": {
+      "label": "등엉덩갈비근",
+      "description": "척추 양옆에서 갈비뼈 뒤쪽을 따라 길게 놓여 있습니다.",
+      "yaw": 2.92,
+      "files": [
+        [
+          "FJ1528",
+          "FJ1528M"
+        ]
+      ]
+    },
+    "lumbar": {
+      "label": "허리엉덩갈비근",
+      "description": "허리 뒤쪽에서 골반 위와 아래쪽 갈비뼈 사이에 놓여 있습니다.",
+      "yaw": 2.89,
+      "files": [
+        [
+          "FJ1527",
+          "FJ1527M"
+        ]
+      ]
+    },
+    "longissimus": {
+      "label": "등가장긴근",
+      "description": "척추 가까이에서 허리와 등 뒤쪽을 따라 길게 이어집니다.",
+      "yaw": 2.98,
+      "files": [
+        [
+          "FJ1535",
+          "FJ1535M"
+        ]
+      ]
+    },
+    "maximus": {
+      "label": "큰볼기근",
+      "description": "엉덩이 뒤쪽을 넓게 덮고 있습니다.",
+      "yaw": 2.71,
+      "files": [
+        [
+          "FJ1418",
+          "FJ1418M"
+        ]
+      ]
+    },
+    "medius": {
+      "label": "중간볼기근",
+      "description": "골반 옆쪽에서 넓적다리뼈 위쪽으로 이어집니다.",
+      "yaw": 1.85,
+      "files": [
+        [
+          "FJ1419",
+          "FJ1419M"
+        ]
+      ]
+    },
+    "rectus": {
+      "label": "넙다리곧은근",
+      "description": "허벅지 앞쪽 가운데에서 무릎뼈 방향으로 이어집니다.",
+      "yaw": 0.26,
+      "files": [
+        [
+          "FJ1433",
+          "FJ1433M"
+        ]
+      ]
+    },
+    "vastus": {
+      "label": "안쪽넓은근",
+      "description": "허벅지 앞쪽에서 무릎 안쪽 바로 위까지 이어집니다.",
+      "yaw": 0.04,
+      "files": [
+        [
+          "FJ1443",
+          "FJ1443M"
+        ]
+      ]
+    },
+    "hamstring": {
+      "label": "넙다리두갈래근",
+      "description": "허벅지 뒤쪽에서 무릎 바깥을 향해 내려갑니다.",
+      "yaw": 2.81,
+      "files": [
+        [
+          "FJ1395",
+          "FJ1395M"
+        ],
+        [
+          "FJ1444",
+          "FJ1444M"
+        ]
+      ]
+    },
+    "semitendinosus": {
+      "label": "반힘줄근",
+      "description": "허벅지 뒤쪽에서 무릎 안쪽을 향해 내려갑니다.",
+      "yaw": 3.1,
+      "files": [
+        [
+          "FJ1436",
+          "FJ1436M"
+        ]
+      ]
+    },
+    "tibialis": {
+      "label": "앞정강근",
+      "description": "정강이뼈 바로 바깥에서 발등 방향으로 이어집니다.",
+      "yaw": 0.56,
+      "files": [
+        [
+          "FJ1439",
+          "FJ1439M"
+        ]
+      ]
+    },
+    "calf": {
+      "label": "장딴지근",
+      "description": "종아리 뒤에서 두 갈래로 시작해 아래쪽으로 모입니다.",
+      "yaw": 2.98,
+      "files": [
+        [
+          "FJ1394",
+          "FJ1394M"
+        ],
+        [
+          "FJ1397",
+          "FJ1397M"
+        ]
+      ]
+    },
+    "soleus": {
+      "label": "가자미근",
+      "description": "장딴지근 아래에 넓게 자리합니다.",
+      "yaw": 2.83,
+      "files": [
+        [
+          "FJ1437",
+          "FJ1437M"
+        ]
+      ]
+    },
+    "fibularis": {
+      "label": "긴종아리근",
+      "description": "종아리 바깥쪽에서 바깥 복사뼈 뒤쪽 방향으로 내려갑니다.",
+      "yaw": 1.65,
+      "files": [
+        [
+          "FJ1410",
+          "FJ1410M"
+        ]
+      ]
+    },
+    "hallux": {
+      "label": "엄지벌림근",
+      "description": "발바닥의 엄지발가락 쪽 가장자리에 자리합니다.",
+      "yaw": -1.15,
+      "files": [
+        [
+          "FJ1400",
+          "FJ1400M"
+        ]
+      ]
+    },
+    "littletoe": {
+      "label": "새끼벌림근(발)",
+      "description": "발바닥의 새끼발가락 쪽 가장자리에 자리합니다.",
+      "yaw": 1.35,
+      "files": [
+        [
+          "FJ1390",
+          "FJ1390M"
+        ]
+      ]
+    }
+  },
+  "anatomy_only": {
+    "head": {
+      "caution": "턱 주변의 위치를 보여 드려요. 두통의 원인은 알 수 없어요.",
+      "studies": {
+        "35261336": "건강한 성인의 턱 움직임 연구에서 씹는 근육과 턱밑 근육의 활동을 함께 측정했어요."
+      }
+    },
+    "chest": {
+      "caution": "가슴 통증은 움직임으로 안전한지 판단할 수 없어요. 갑작스러운 가슴 통증이나 호흡 곤란이 있으면 즉시 119에 도움을 요청하세요.",
+      "studies": {
+        "28943236": "팔을 가슴 앞으로 모으는 힘을 연구했을 때 대흉근의 두 부분을 완전히 따로 움직이게 할 수 없었고, 앞쪽 삼각근도 함께 활동했어요.",
+        "26749459": "건강한 성인 26명의 날개뼈 움직임을 살펴본 연구에서 전거근과 소흉근이 함께 활동했어요.",
+        "539365": "팔 움직임을 관찰한 소규모 연구에서 쇄골하근이 쇄골과 가슴뼈 사이 관절을 지지하는 역할을 살펴봤어요."
+      }
+    },
+    "abdomen": {
+      "caution": "배 근육의 위치로 복통의 원인을 알 수 없어요.",
+      "studies": {
+        "37624139": "건강한 운동 참여자를 대상으로 배에 힘을 주는 방식에 따른 차이를 살펴봤어요. 근육마다 측정 방법이 달랐어요."
+      }
+    },
+    "groin": {
+      "caution": "이 화면은 골반과 허벅지 주변의 위치만 설명해요. 사타구니 통증을 평가할 수 없어요.",
+      "studies": {
+        "41931009": "허벅지 안쪽 근육들이 내는 힘을 모형으로 추정한 연구예요. 실제 근육의 힘을 직접 측정하지는 않았어요.",
+        "32789254": "연구자들은 다리를 드는 높이에 따라 대요근과 장골근에서 나타나는 활동 차이를 관찰했어요."
+      }
+    }
+  }
+}

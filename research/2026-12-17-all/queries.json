@@ -1,0 +1,1877 @@
+{
+  "2026-12-13:1": {
+    "muscle": null,
+    "area": "all",
+    "track": "observation"
+  },
+  "2026-12-13:2": {
+    "muscle": null,
+    "area": "head",
+    "track": "safety"
+  },
+  "2026-12-13:3": {
+    "muscle": null,
+    "area": "neck",
+    "track": "safety"
+  },
+  "2026-12-13:4": {
+    "muscle": null,
+    "area": "neck",
+    "track": "observation"
+  },
+  "2026-12-13:5": {
+    "muscle": null,
+    "area": "neck",
+    "track": "program"
+  },
+  "2026-12-13:6": {
+    "muscle": null,
+    "area": "neck",
+    "track": "chiropractic"
+  },
+  "2026-12-13:7": {
+    "muscle": null,
+    "area": "shoulder",
+    "track": "safety"
+  },
+  "2026-12-13:8": {
+    "muscle": null,
+    "area": "shoulder",
+    "track": "observation"
+  },
+  "2026-12-13:9": {
+    "muscle": null,
+    "area": "shoulder",
+    "track": "program"
+  },
+  "2026-12-13:10": {
+    "muscle": null,
+    "area": "shoulder",
+    "track": "chiropractic"
+  },
+  "2026-12-13:11": {
+    "muscle": null,
+    "area": "upperarm",
+    "track": "safety"
+  },
+  "2026-12-13:12": {
+    "muscle": null,
+    "area": "upperarm",
+    "track": "observation"
+  },
+  "2026-12-13:13": {
+    "muscle": null,
+    "area": "upperarm",
+    "track": "program"
+  },
+  "2026-12-13:14": {
+    "muscle": null,
+    "area": "upperarm",
+    "track": "chiropractic"
+  },
+  "2026-12-13:15": {
+    "muscle": null,
+    "area": "elbow",
+    "track": "safety"
+  },
+  "2026-12-13:16": {
+    "muscle": null,
+    "area": "elbow",
+    "track": "observation"
+  },
+  "2026-12-13:17": {
+    "muscle": null,
+    "area": "elbow",
+    "track": "program"
+  },
+  "2026-12-13:18": {
+    "muscle": null,
+    "area": "elbow",
+    "track": "chiropractic"
+  },
+  "2026-12-13:19": {
+    "muscle": null,
+    "area": "forearm",
+    "track": "safety"
+  },
+  "2026-12-13:20": {
+    "muscle": null,
+    "area": "forearm",
+    "track": "observation"
+  },
+  "2026-12-13:21": {
+    "muscle": null,
+    "area": "forearm",
+    "track": "program"
+  },
+  "2026-12-13:22": {
+    "muscle": null,
+    "area": "forearm",
+    "track": "chiropractic"
+  },
+  "2026-12-13:23": {
+    "muscle": null,
+    "area": "wrist",
+    "track": "safety"
+  },
+  "2026-12-13:24": {
+    "muscle": null,
+    "area": "wrist",
+    "track": "observation"
+  },
+  "2026-12-13:25": {
+    "muscle": null,
+    "area": "wrist",
+    "track": "program"
+  },
+  "2026-12-13:26": {
+    "muscle": null,
+    "area": "wrist",
+    "track": "chiropractic"
+  },
+  "2026-12-13:27": {
+    "muscle": null,
+    "area": "hand",
+    "track": "safety"
+  },
+  "2026-12-13:28": {
+    "muscle": null,
+    "area": "hand",
+    "track": "observation"
+  },
+  "2026-12-13:29": {
+    "muscle": null,
+    "area": "hand",
+    "track": "program"
+  },
+  "2026-12-13:30": {
+    "muscle": null,
+    "area": "hand",
+    "track": "chiropractic"
+  },
+  "2026-12-13:31": {
+    "muscle": null,
+    "area": "upperback",
+    "track": "safety"
+  },
+  "2026-12-13:32": {
+    "muscle": null,
+    "area": "upperback",
+    "track": "observation"
+  },
+  "2026-12-13:33": {
+    "muscle": null,
+    "area": "upperback",
+    "track": "program"
+  },
+  "2026-12-13:34": {
+    "muscle": null,
+    "area": "upperback",
+    "track": "chiropractic"
+  },
+  "2026-12-13:35": {
+    "muscle": null,
+    "area": "chest",
+    "track": "safety"
+  },
+  "2026-12-13:36": {
+    "muscle": null,
+    "area": "abdomen",
+    "track": "safety"
+  },
+  "2026-12-13:37": {
+    "muscle": null,
+    "area": "groin",
+    "track": "safety"
+  },
+  "2026-12-13:38": {
+    "muscle": null,
+    "area": "lumbar",
+    "track": "safety"
+  },
+  "2026-12-13:39": {
+    "muscle": null,
+    "area": "lumbar",
+    "track": "observation"
+  },
+  "2026-12-13:40": {
+    "muscle": null,
+    "area": "lumbar",
+    "track": "program"
+  },
+  "2026-12-13:41": {
+    "muscle": null,
+    "area": "lumbar",
+    "track": "chiropractic"
+  },
+  "2026-12-13:42": {
+    "muscle": null,
+    "area": "hip",
+    "track": "safety"
+  },
+  "2026-12-13:43": {
+    "muscle": null,
+    "area": "hip",
+    "track": "observation"
+  },
+  "2026-12-13:44": {
+    "muscle": null,
+    "area": "hip",
+    "track": "program"
+  },
+  "2026-12-13:45": {
+    "muscle": null,
+    "area": "hip",
+    "track": "chiropractic"
+  },
+  "2026-12-13:46": {
+    "muscle": null,
+    "area": "thigh",
+    "track": "safety"
+  },
+  "2026-12-13:47": {
+    "muscle": null,
+    "area": "thigh",
+    "track": "observation"
+  },
+  "2026-12-13:48": {
+    "muscle": null,
+    "area": "thigh",
+    "track": "program"
+  },
+  "2026-12-13:49": {
+    "muscle": null,
+    "area": "thigh",
+    "track": "chiropractic"
+  },
+  "2026-12-13:50": {
+    "muscle": null,
+    "area": "knee",
+    "track": "safety"
+  },
+  "2026-12-13:51": {
+    "muscle": null,
+    "area": "knee",
+    "track": "observation"
+  },
+  "2026-12-13:52": {
+    "muscle": null,
+    "area": "knee",
+    "track": "program"
+  },
+  "2026-12-13:53": {
+    "muscle": null,
+    "area": "knee",
+    "track": "chiropractic"
+  },
+  "2026-12-13:54": {
+    "muscle": null,
+    "area": "shin",
+    "track": "safety"
+  },
+  "2026-12-13:55": {
+    "muscle": null,
+    "area": "shin",
+    "track": "observation"
+  },
+  "2026-12-13:56": {
+    "muscle": null,
+    "area": "shin",
+    "track": "program"
+  },
+  "2026-12-13:57": {
+    "muscle": null,
+    "area": "shin",
+    "track": "chiropractic"
+  },
+  "2026-12-13:58": {
+    "muscle": null,
+    "area": "ankle",
+    "track": "safety"
+  },
+  "2026-12-13:59": {
+    "muscle": null,
+    "area": "ankle",
+    "track": "observation"
+  },
+  "2026-12-13:60": {
+    "muscle": null,
+    "area": "ankle",
+    "track": "program"
+  },
+  "2026-12-13:61": {
+    "muscle": null,
+    "area": "ankle",
+    "track": "chiropractic"
+  },
+  "2026-12-13:62": {
+    "muscle": null,
+    "area": "foot",
+    "track": "safety"
+  },
+  "2026-12-13:63": {
+    "muscle": null,
+    "area": "foot",
+    "track": "observation"
+  },
+  "2026-12-13:64": {
+    "muscle": null,
+    "area": "foot",
+    "track": "program"
+  },
+  "2026-12-13:65": {
+    "muscle": null,
+    "area": "foot",
+    "track": "chiropractic"
+  },
+  "2026-12-13:66": {
+    "muscle": null,
+    "area": "all",
+    "track": "assessment"
+  },
+  "2026-12-13:67": {
+    "muscle": null,
+    "area": "ankle",
+    "track": "assessment"
+  },
+  "2026-12-13:68": {
+    "muscle": null,
+    "area": "elbow",
+    "track": "assessment"
+  },
+  "2026-12-13:69": {
+    "muscle": null,
+    "area": "elbow",
+    "track": "exercise"
+  },
+  "2026-12-13:70": {
+    "muscle": null,
+    "area": "foot",
+    "track": "assessment"
+  },
+  "2026-12-13:71": {
+    "muscle": null,
+    "area": "foot",
+    "track": "exercise"
+  },
+  "2026-12-13:72": {
+    "muscle": null,
+    "area": "forearm",
+    "track": "chiropractic"
+  },
+  "2026-12-13:73": {
+    "muscle": null,
+    "area": "forearm",
+    "track": "safety"
+  },
+  "2026-12-13:74": {
+    "muscle": null,
+    "area": "groin",
+    "track": "safety"
+  },
+  "2026-12-13:75": {
+    "muscle": null,
+    "area": "hand",
+    "track": "assessment"
+  },
+  "2026-12-13:76": {
+    "muscle": null,
+    "area": "hand",
+    "track": "exercise"
+  },
+  "2026-12-13:77": {
+    "muscle": null,
+    "area": "hip",
+    "track": "assessment"
+  },
+  "2026-12-13:78": {
+    "muscle": null,
+    "area": "hip",
+    "track": "exercise"
+  },
+  "2026-12-13:79": {
+    "muscle": null,
+    "area": "knee",
+    "track": "assessment"
+  },
+  "2026-12-13:80": {
+    "muscle": null,
+    "area": "knee",
+    "track": "exercise"
+  },
+  "2026-12-13:81": {
+    "muscle": null,
+    "area": "lumbar",
+    "track": "assessment"
+  },
+  "2026-12-13:82": {
+    "muscle": null,
+    "area": "neck",
+    "track": "assessment"
+  },
+  "2026-12-13:83": {
+    "muscle": null,
+    "area": "shin",
+    "track": "exercise"
+  },
+  "2026-12-13:84": {
+    "muscle": null,
+    "area": "shin",
+    "track": "safety"
+  },
+  "2026-12-13:85": {
+    "muscle": null,
+    "area": "shoulder",
+    "track": "assessment"
+  },
+  "2026-12-13:86": {
+    "muscle": null,
+    "area": "shoulder",
+    "track": "exercise"
+  },
+  "2026-12-13:87": {
+    "muscle": null,
+    "area": "thigh",
+    "track": "safety"
+  },
+  "2026-12-13:88": {
+    "muscle": null,
+    "area": "upperarm",
+    "track": "safety"
+  },
+  "2026-12-13:89": {
+    "muscle": null,
+    "area": "upperback",
+    "track": "observation"
+  },
+  "2026-12-14:1": {
+    "muscle": null,
+    "area": "elbow",
+    "track": "reach"
+  },
+  "2026-12-14:2": {
+    "muscle": null,
+    "area": "foot",
+    "track": "toe"
+  },
+  "2026-12-14:3": {
+    "muscle": null,
+    "area": "hip",
+    "track": "march"
+  },
+  "2026-12-14:4": {
+    "muscle": null,
+    "area": "shin",
+    "track": "leg"
+  },
+  "2026-12-14:5": {
+    "muscle": null,
+    "area": "shoulder",
+    "track": "lateral"
+  },
+  "2026-12-14:6": {
+    "muscle": null,
+    "area": "thigh",
+    "track": "march"
+  },
+  "2026-12-14:7": {
+    "muscle": null,
+    "area": "upperarm",
+    "track": "reach"
+  },
+  "2026-12-14:8": {
+    "muscle": null,
+    "area": "upperback",
+    "track": "open"
+  },
+  "2026-12-14:9": {
+    "muscle": null,
+    "area": "upperback",
+    "track": "sit"
+  },
+  "2026-12-14:10": {
+    "muscle": null,
+    "area": "hip",
+    "track": "march"
+  },
+  "2026-12-14:11": {
+    "muscle": null,
+    "area": "shoulder",
+    "track": "lateral"
+  },
+  "2026-12-14:12": {
+    "muscle": null,
+    "area": "upperback",
+    "track": "open"
+  },
+  "2026-12-14-muscles:1": {
+    "muscle": "masseter",
+    "area": null,
+    "track": "activation"
+  },
+  "2026-12-14-muscles:2": {
+    "muscle": "masseter",
+    "area": null,
+    "track": "exercise"
+  },
+  "2026-12-14-muscles:3": {
+    "muscle": "temporalis_muscle",
+    "area": null,
+    "track": "activation"
+  },
+  "2026-12-14-muscles:4": {
+    "muscle": "temporalis_muscle",
+    "area": null,
+    "track": "exercise"
+  },
+  "2026-12-14-muscles:5": {
+    "muscle": "digastric",
+    "area": null,
+    "track": "activation"
+  },
+  "2026-12-14-muscles:6": {
+    "muscle": "digastric",
+    "area": null,
+    "track": "exercise"
+  },
+  "2026-12-14-muscles:7": {
+    "muscle": "sternocleidomastoid",
+    "area": null,
+    "track": "activation"
+  },
+  "2026-12-14-muscles:8": {
+    "muscle": "sternocleidomastoid",
+    "area": null,
+    "track": "exercise"
+  },
+  "2026-12-14-muscles:9": {
+    "muscle": "splenius_capitis",
+    "area": null,
+    "track": "activation"
+  },
+  "2026-12-14-muscles:10": {
+    "muscle": "splenius_capitis",
+    "area": null,
+    "track": "exercise"
+  },
+  "2026-12-14-muscles:11": {
+    "muscle": "scalenus_medius",
+    "area": null,
+    "track": "activation"
+  },
+  "2026-12-14-muscles:12": {
+    "muscle": "scalenus_medius",
+    "area": null,
+    "track": "exercise"
+  },
+  "2026-12-14-muscles:13": {
+    "muscle": "levator_scapulae",
+    "area": null,
+    "track": "activation"
+  },
+  "2026-12-14-muscles:14": {
+    "muscle": "levator_scapulae",
+    "area": null,
+    "track": "exercise"
+  },
+  "2026-12-14-muscles:15": {
+    "muscle": "trapezius",
+    "area": null,
+    "track": "activation"
+  },
+  "2026-12-14-muscles:16": {
+    "muscle": "trapezius",
+    "area": null,
+    "track": "exercise"
+  },
+  "2026-12-14-muscles:17": {
+    "muscle": "deltoid",
+    "area": null,
+    "track": "activation"
+  },
+  "2026-12-14-muscles:18": {
+    "muscle": "deltoid",
+    "area": null,
+    "track": "exercise"
+  },
+  "2026-12-14-muscles:19": {
+    "muscle": "supraspinatus",
+    "area": null,
+    "track": "activation"
+  },
+  "2026-12-14-muscles:20": {
+    "muscle": "supraspinatus",
+    "area": null,
+    "track": "exercise"
+  },
+  "2026-12-14-muscles:21": {
+    "muscle": "infraspinatus",
+    "area": null,
+    "track": "activation"
+  },
+  "2026-12-14-muscles:22": {
+    "muscle": "infraspinatus",
+    "area": null,
+    "track": "exercise"
+  },
+  "2026-12-14-muscles:23": {
+    "muscle": "subscapularis",
+    "area": null,
+    "track": "activation"
+  },
+  "2026-12-14-muscles:24": {
+    "muscle": "subscapularis",
+    "area": null,
+    "track": "exercise"
+  },
+  "2026-12-14-muscles:25": {
+    "muscle": "teres_minor",
+    "area": null,
+    "track": "activation"
+  },
+  "2026-12-14-muscles:26": {
+    "muscle": "teres_minor",
+    "area": null,
+    "track": "exercise"
+  },
+  "2026-12-14-muscles:27": {
+    "muscle": "serratus_anterior",
+    "area": null,
+    "track": "activation"
+  },
+  "2026-12-14-muscles:28": {
+    "muscle": "serratus_anterior",
+    "area": null,
+    "track": "exercise"
+  },
+  "2026-12-14-muscles:29": {
+    "muscle": "pectoralis_major",
+    "area": null,
+    "track": "activation"
+  },
+  "2026-12-14-muscles:30": {
+    "muscle": "pectoralis_major",
+    "area": null,
+    "track": "exercise"
+  },
+  "2026-12-14-muscles:31": {
+    "muscle": "pectoralis_minor",
+    "area": null,
+    "track": "activation"
+  },
+  "2026-12-14-muscles:32": {
+    "muscle": "pectoralis_minor",
+    "area": null,
+    "track": "exercise"
+  },
+  "2026-12-14-muscles:33": {
+    "muscle": "external_intercostal",
+    "area": null,
+    "track": "activation"
+  },
+  "2026-12-14-muscles:34": {
+    "muscle": "external_intercostal",
+    "area": null,
+    "track": "exercise"
+  },
+  "2026-12-14-muscles:35": {
+    "muscle": "internal_intercostal",
+    "area": null,
+    "track": "activation"
+  },
+  "2026-12-14-muscles:36": {
+    "muscle": "internal_intercostal",
+    "area": null,
+    "track": "exercise"
+  },
+  "2026-12-14-muscles:37": {
+    "muscle": "subclavius",
+    "area": null,
+    "track": "activation"
+  },
+  "2026-12-14-muscles:38": {
+    "muscle": "subclavius",
+    "area": null,
+    "track": "exercise"
+  },
+  "2026-12-14-muscles:39": {
+    "muscle": "biceps_brachii",
+    "area": null,
+    "track": "activation"
+  },
+  "2026-12-14-muscles:40": {
+    "muscle": "biceps_brachii",
+    "area": null,
+    "track": "exercise"
+  },
+  "2026-12-14-muscles:41": {
+    "muscle": "triceps_brachii",
+    "area": null,
+    "track": "activation"
+  },
+  "2026-12-14-muscles:42": {
+    "muscle": "triceps_brachii",
+    "area": null,
+    "track": "exercise"
+  },
+  "2026-12-14-muscles:43": {
+    "muscle": "brachialis",
+    "area": null,
+    "track": "activation"
+  },
+  "2026-12-14-muscles:44": {
+    "muscle": "brachialis",
+    "area": null,
+    "track": "exercise"
+  },
+  "2026-12-14-muscles:45": {
+    "muscle": "coracobrachialis",
+    "area": null,
+    "track": "activation"
+  },
+  "2026-12-14-muscles:46": {
+    "muscle": "coracobrachialis",
+    "area": null,
+    "track": "exercise"
+  },
+  "2026-12-14-muscles:47": {
+    "muscle": "brachioradialis",
+    "area": null,
+    "track": "activation"
+  },
+  "2026-12-14-muscles:48": {
+    "muscle": "brachioradialis",
+    "area": null,
+    "track": "exercise"
+  },
+  "2026-12-14-muscles:49": {
+    "muscle": "anconeus",
+    "area": null,
+    "track": "activation"
+  },
+  "2026-12-14-muscles:50": {
+    "muscle": "anconeus",
+    "area": null,
+    "track": "exercise"
+  },
+  "2026-12-14-muscles:51": {
+    "muscle": "pronator_teres",
+    "area": null,
+    "track": "activation"
+  },
+  "2026-12-14-muscles:52": {
+    "muscle": "pronator_teres",
+    "area": null,
+    "track": "exercise"
+  },
+  "2026-12-14-muscles:53": {
+    "muscle": "pronator_quadratus",
+    "area": null,
+    "track": "activation"
+  },
+  "2026-12-14-muscles:54": {
+    "muscle": "pronator_quadratus",
+    "area": null,
+    "track": "exercise"
+  },
+  "2026-12-14-muscles:55": {
+    "muscle": "supinator_muscle",
+    "area": null,
+    "track": "activation"
+  },
+  "2026-12-14-muscles:56": {
+    "muscle": "supinator_muscle",
+    "area": null,
+    "track": "exercise"
+  },
+  "2026-12-14-muscles:57": {
+    "muscle": "flexor_carpi_radialis",
+    "area": null,
+    "track": "activation"
+  },
+  "2026-12-14-muscles:58": {
+    "muscle": "flexor_carpi_radialis",
+    "area": null,
+    "track": "exercise"
+  },
+  "2026-12-14-muscles:59": {
+    "muscle": "flexor_carpi_ulnaris",
+    "area": null,
+    "track": "activation"
+  },
+  "2026-12-14-muscles:60": {
+    "muscle": "flexor_carpi_ulnaris",
+    "area": null,
+    "track": "exercise"
+  },
+  "2026-12-14-muscles:61": {
+    "muscle": "extensor_carpi_radialis_longus",
+    "area": null,
+    "track": "activation"
+  },
+  "2026-12-14-muscles:62": {
+    "muscle": "extensor_carpi_radialis_longus",
+    "area": null,
+    "track": "exercise"
+  },
+  "2026-12-14-muscles:63": {
+    "muscle": "extensor_carpi_radialis_brevis",
+    "area": null,
+    "track": "activation"
+  },
+  "2026-12-14-muscles:64": {
+    "muscle": "extensor_carpi_radialis_brevis",
+    "area": null,
+    "track": "exercise"
+  },
+  "2026-12-14-muscles:65": {
+    "muscle": "extensor_carpi_ulnaris",
+    "area": null,
+    "track": "activation"
+  },
+  "2026-12-14-muscles:66": {
+    "muscle": "extensor_carpi_ulnaris",
+    "area": null,
+    "track": "exercise"
+  },
+  "2026-12-14-muscles:67": {
+    "muscle": "flexor_digitorum_superficialis",
+    "area": null,
+    "track": "activation"
+  },
+  "2026-12-14-muscles:68": {
+    "muscle": "flexor_digitorum_superficialis",
+    "area": null,
+    "track": "exercise"
+  },
+  "2026-12-14-muscles:69": {
+    "muscle": "flexor_digitorum_profundus",
+    "area": null,
+    "track": "activation"
+  },
+  "2026-12-14-muscles:70": {
+    "muscle": "flexor_digitorum_profundus",
+    "area": null,
+    "track": "exercise"
+  },
+  "2026-12-14-muscles:71": {
+    "muscle": "extensor_digitorum_communis",
+    "area": null,
+    "track": "activation"
+  },
+  "2026-12-14-muscles:72": {
+    "muscle": "extensor_digitorum_communis",
+    "area": null,
+    "track": "exercise"
+  },
+  "2026-12-14-muscles:73": {
+    "muscle": "abductor_pollicis_brevis",
+    "area": null,
+    "track": "activation"
+  },
+  "2026-12-14-muscles:74": {
+    "muscle": "abductor_pollicis_brevis",
+    "area": null,
+    "track": "exercise"
+  },
+  "2026-12-14-muscles:75": {
+    "muscle": "opponens_pollicis",
+    "area": null,
+    "track": "activation"
+  },
+  "2026-12-14-muscles:76": {
+    "muscle": "opponens_pollicis",
+    "area": null,
+    "track": "exercise"
+  },
+  "2026-12-14-muscles:77": {
+    "muscle": "abductor_digiti_minimi",
+    "area": null,
+    "track": "activation"
+  },
+  "2026-12-14-muscles:78": {
+    "muscle": "abductor_digiti_minimi",
+    "area": null,
+    "track": "exercise"
+  },
+  "2026-12-14-muscles:79": {
+    "muscle": "first_dorsal_interosseous",
+    "area": null,
+    "track": "activation"
+  },
+  "2026-12-14-muscles:80": {
+    "muscle": "first_dorsal_interosseous",
+    "area": null,
+    "track": "exercise"
+  },
+  "2026-12-14-muscles:81": {
+    "muscle": "rhomboid_major",
+    "area": null,
+    "track": "activation"
+  },
+  "2026-12-14-muscles:82": {
+    "muscle": "rhomboid_major",
+    "area": null,
+    "track": "exercise"
+  },
+  "2026-12-14-muscles:83": {
+    "muscle": "rhomboid_minor",
+    "area": null,
+    "track": "activation"
+  },
+  "2026-12-14-muscles:84": {
+    "muscle": "rhomboid_minor",
+    "area": null,
+    "track": "exercise"
+  },
+  "2026-12-14-muscles:85": {
+    "muscle": "latissimus_dorsi",
+    "area": null,
+    "track": "activation"
+  },
+  "2026-12-14-muscles:86": {
+    "muscle": "latissimus_dorsi",
+    "area": null,
+    "track": "exercise"
+  },
+  "2026-12-14-muscles:87": {
+    "muscle": "iliocostalis_thoracis",
+    "area": null,
+    "track": "activation"
+  },
+  "2026-12-14-muscles:88": {
+    "muscle": "iliocostalis_thoracis",
+    "area": null,
+    "track": "exercise"
+  },
+  "2026-12-14-muscles:89": {
+    "muscle": "longissimus_thoracis",
+    "area": null,
+    "track": "activation"
+  },
+  "2026-12-14-muscles:90": {
+    "muscle": "longissimus_thoracis",
+    "area": null,
+    "track": "exercise"
+  },
+  "2026-12-14-muscles:91": {
+    "muscle": "iliocostalis_lumborum",
+    "area": null,
+    "track": "activation"
+  },
+  "2026-12-14-muscles:92": {
+    "muscle": "iliocostalis_lumborum",
+    "area": null,
+    "track": "exercise"
+  },
+  "2026-12-14-muscles:93": {
+    "muscle": "lumbar_multifidus",
+    "area": null,
+    "track": "activation"
+  },
+  "2026-12-14-muscles:94": {
+    "muscle": "lumbar_multifidus",
+    "area": null,
+    "track": "exercise"
+  },
+  "2026-12-14-muscles:95": {
+    "muscle": "quadratus_lumborum",
+    "area": null,
+    "track": "activation"
+  },
+  "2026-12-14-muscles:96": {
+    "muscle": "quadratus_lumborum",
+    "area": null,
+    "track": "exercise"
+  },
+  "2026-12-14-muscles:97": {
+    "muscle": "rectus_abdominis",
+    "area": null,
+    "track": "activation"
+  },
+  "2026-12-14-muscles:98": {
+    "muscle": "rectus_abdominis",
+    "area": null,
+    "track": "exercise"
+  },
+  "2026-12-14-muscles:99": {
+    "muscle": "external_oblique",
+    "area": null,
+    "track": "activation"
+  },
+  "2026-12-14-muscles:100": {
+    "muscle": "external_oblique",
+    "area": null,
+    "track": "exercise"
+  },
+  "2026-12-14-muscles:101": {
+    "muscle": "internal_oblique",
+    "area": null,
+    "track": "activation"
+  },
+  "2026-12-14-muscles:102": {
+    "muscle": "internal_oblique",
+    "area": null,
+    "track": "exercise"
+  },
+  "2026-12-14-muscles:103": {
+    "muscle": "transversus_abdominis",
+    "area": null,
+    "track": "activation"
+  },
+  "2026-12-14-muscles:104": {
+    "muscle": "transversus_abdominis",
+    "area": null,
+    "track": "exercise"
+  },
+  "2026-12-14-muscles:105": {
+    "muscle": "psoas_major",
+    "area": null,
+    "track": "activation"
+  },
+  "2026-12-14-muscles:106": {
+    "muscle": "psoas_major",
+    "area": null,
+    "track": "exercise"
+  },
+  "2026-12-14-muscles:107": {
+    "muscle": "iliacus",
+    "area": null,
+    "track": "activation"
+  },
+  "2026-12-14-muscles:108": {
+    "muscle": "iliacus",
+    "area": null,
+    "track": "exercise"
+  },
+  "2026-12-14-muscles:109": {
+    "muscle": "pectineus",
+    "area": null,
+    "track": "activation"
+  },
+  "2026-12-14-muscles:110": {
+    "muscle": "pectineus",
+    "area": null,
+    "track": "exercise"
+  },
+  "2026-12-14-muscles:111": {
+    "muscle": "adductor_longus",
+    "area": null,
+    "track": "activation"
+  },
+  "2026-12-14-muscles:112": {
+    "muscle": "adductor_longus",
+    "area": null,
+    "track": "exercise"
+  },
+  "2026-12-14-muscles:113": {
+    "muscle": "adductor_brevis",
+    "area": null,
+    "track": "activation"
+  },
+  "2026-12-14-muscles:114": {
+    "muscle": "adductor_brevis",
+    "area": null,
+    "track": "exercise"
+  },
+  "2026-12-14-muscles:115": {
+    "muscle": "adductor_magnus",
+    "area": null,
+    "track": "activation"
+  },
+  "2026-12-14-muscles:116": {
+    "muscle": "adductor_magnus",
+    "area": null,
+    "track": "exercise"
+  },
+  "2026-12-14-muscles:117": {
+    "muscle": "gracilis",
+    "area": null,
+    "track": "activation"
+  },
+  "2026-12-14-muscles:118": {
+    "muscle": "gracilis",
+    "area": null,
+    "track": "exercise"
+  },
+  "2026-12-14-muscles:119": {
+    "muscle": "gluteus_maximus",
+    "area": null,
+    "track": "activation"
+  },
+  "2026-12-14-muscles:120": {
+    "muscle": "gluteus_maximus",
+    "area": null,
+    "track": "exercise"
+  },
+  "2026-12-14-muscles:121": {
+    "muscle": "gluteus_medius",
+    "area": null,
+    "track": "activation"
+  },
+  "2026-12-14-muscles:122": {
+    "muscle": "gluteus_medius",
+    "area": null,
+    "track": "exercise"
+  },
+  "2026-12-14-muscles:123": {
+    "muscle": "gluteus_minimus",
+    "area": null,
+    "track": "activation"
+  },
+  "2026-12-14-muscles:124": {
+    "muscle": "gluteus_minimus",
+    "area": null,
+    "track": "exercise"
+  },
+  "2026-12-14-muscles:125": {
+    "muscle": "tensor_fasciae_latae",
+    "area": null,
+    "track": "activation"
+  },
+  "2026-12-14-muscles:126": {
+    "muscle": "tensor_fasciae_latae",
+    "area": null,
+    "track": "exercise"
+  },
+  "2026-12-14-muscles:127": {
+    "muscle": "piriformis",
+    "area": null,
+    "track": "activation"
+  },
+  "2026-12-14-muscles:128": {
+    "muscle": "piriformis",
+    "area": null,
+    "track": "exercise"
+  },
+  "2026-12-14-muscles:129": {
+    "muscle": "sartorius",
+    "area": null,
+    "track": "activation"
+  },
+  "2026-12-14-muscles:130": {
+    "muscle": "sartorius",
+    "area": null,
+    "track": "exercise"
+  },
+  "2026-12-14-muscles:131": {
+    "muscle": "rectus_femoris",
+    "area": null,
+    "track": "activation"
+  },
+  "2026-12-14-muscles:132": {
+    "muscle": "rectus_femoris",
+    "area": null,
+    "track": "exercise"
+  },
+  "2026-12-14-muscles:133": {
+    "muscle": "vastus_medialis",
+    "area": null,
+    "track": "activation"
+  },
+  "2026-12-14-muscles:134": {
+    "muscle": "vastus_medialis",
+    "area": null,
+    "track": "exercise"
+  },
+  "2026-12-14-muscles:135": {
+    "muscle": "vastus_lateralis",
+    "area": null,
+    "track": "activation"
+  },
+  "2026-12-14-muscles:136": {
+    "muscle": "vastus_lateralis",
+    "area": null,
+    "track": "exercise"
+  },
+  "2026-12-14-muscles:137": {
+    "muscle": "vastus_intermedius",
+    "area": null,
+    "track": "activation"
+  },
+  "2026-12-14-muscles:138": {
+    "muscle": "vastus_intermedius",
+    "area": null,
+    "track": "exercise"
+  },
+  "2026-12-14-muscles:139": {
+    "muscle": "biceps_femoris",
+    "area": null,
+    "track": "activation"
+  },
+  "2026-12-14-muscles:140": {
+    "muscle": "biceps_femoris",
+    "area": null,
+    "track": "exercise"
+  },
+  "2026-12-14-muscles:141": {
+    "muscle": "semitendinosus",
+    "area": null,
+    "track": "activation"
+  },
+  "2026-12-14-muscles:142": {
+    "muscle": "semitendinosus",
+    "area": null,
+    "track": "exercise"
+  },
+  "2026-12-14-muscles:143": {
+    "muscle": "semimembranosus",
+    "area": null,
+    "track": "activation"
+  },
+  "2026-12-14-muscles:144": {
+    "muscle": "semimembranosus",
+    "area": null,
+    "track": "exercise"
+  },
+  "2026-12-14-muscles:145": {
+    "muscle": "popliteus",
+    "area": null,
+    "track": "activation"
+  },
+  "2026-12-14-muscles:146": {
+    "muscle": "popliteus",
+    "area": null,
+    "track": "exercise"
+  },
+  "2026-12-14-muscles:147": {
+    "muscle": "gastrocnemius",
+    "area": null,
+    "track": "activation"
+  },
+  "2026-12-14-muscles:148": {
+    "muscle": "gastrocnemius",
+    "area": null,
+    "track": "exercise"
+  },
+  "2026-12-14-muscles:149": {
+    "muscle": "soleus",
+    "area": null,
+    "track": "activation"
+  },
+  "2026-12-14-muscles:150": {
+    "muscle": "soleus",
+    "area": null,
+    "track": "exercise"
+  },
+  "2026-12-14-muscles:151": {
+    "muscle": "tibialis_anterior",
+    "area": null,
+    "track": "activation"
+  },
+  "2026-12-14-muscles:152": {
+    "muscle": "tibialis_anterior",
+    "area": null,
+    "track": "exercise"
+  },
+  "2026-12-14-muscles:153": {
+    "muscle": "tibialis_posterior",
+    "area": null,
+    "track": "activation"
+  },
+  "2026-12-14-muscles:154": {
+    "muscle": "tibialis_posterior",
+    "area": null,
+    "track": "exercise"
+  },
+  "2026-12-14-muscles:155": {
+    "muscle": "fibularis_longus",
+    "area": null,
+    "track": "activation"
+  },
+  "2026-12-14-muscles:156": {
+    "muscle": "fibularis_longus",
+    "area": null,
+    "track": "exercise"
+  },
+  "2026-12-14-muscles:157": {
+    "muscle": "fibularis_brevis",
+    "area": null,
+    "track": "activation"
+  },
+  "2026-12-14-muscles:158": {
+    "muscle": "fibularis_brevis",
+    "area": null,
+    "track": "exercise"
+  },
+  "2026-12-14-muscles:159": {
+    "muscle": "extensor_digitorum_longus",
+    "area": null,
+    "track": "activation"
+  },
+  "2026-12-14-muscles:160": {
+    "muscle": "extensor_digitorum_longus",
+    "area": null,
+    "track": "exercise"
+  },
+  "2026-12-14-muscles:161": {
+    "muscle": "extensor_hallucis_longus",
+    "area": null,
+    "track": "activation"
+  },
+  "2026-12-14-muscles:162": {
+    "muscle": "extensor_hallucis_longus",
+    "area": null,
+    "track": "exercise"
+  },
+  "2026-12-14-muscles:163": {
+    "muscle": "flexor_hallucis_longus",
+    "area": null,
+    "track": "activation"
+  },
+  "2026-12-14-muscles:164": {
+    "muscle": "flexor_hallucis_longus",
+    "area": null,
+    "track": "exercise"
+  },
+  "2026-12-14-muscles:165": {
+    "muscle": "flexor_digitorum_longus",
+    "area": null,
+    "track": "activation"
+  },
+  "2026-12-14-muscles:166": {
+    "muscle": "flexor_digitorum_longus",
+    "area": null,
+    "track": "exercise"
+  },
+  "2026-12-14-muscles:167": {
+    "muscle": "abductor_hallucis",
+    "area": null,
+    "track": "activation"
+  },
+  "2026-12-14-muscles:168": {
+    "muscle": "abductor_hallucis",
+    "area": null,
+    "track": "exercise"
+  },
+  "2026-12-14-muscles:169": {
+    "muscle": "flexor_hallucis_brevis",
+    "area": null,
+    "track": "activation"
+  },
+  "2026-12-14-muscles:170": {
+    "muscle": "flexor_hallucis_brevis",
+    "area": null,
+    "track": "exercise"
+  },
+  "2026-12-14-muscles:171": {
+    "muscle": "flexor_digitorum_brevis",
+    "area": null,
+    "track": "activation"
+  },
+  "2026-12-14-muscles:172": {
+    "muscle": "flexor_digitorum_brevis",
+    "area": null,
+    "track": "exercise"
+  },
+  "2026-12-14-muscles:173": {
+    "muscle": "abductor_digiti_minimi_of_foot",
+    "area": null,
+    "track": "activation"
+  },
+  "2026-12-14-muscles:174": {
+    "muscle": "abductor_digiti_minimi_of_foot",
+    "area": null,
+    "track": "exercise"
+  },
+  "whole:1": {
+    "muscle": "masseter",
+    "area": null,
+    "track": "exercise"
+  },
+  "whole:2": {
+    "muscle": "temporalis_muscle",
+    "area": null,
+    "track": "exercise"
+  },
+  "whole:3": {
+    "muscle": "digastric",
+    "area": null,
+    "track": "exercise"
+  },
+  "whole:4": {
+    "muscle": "sternocleidomastoid",
+    "area": null,
+    "track": "exercise"
+  },
+  "whole:5": {
+    "muscle": "splenius_capitis",
+    "area": null,
+    "track": "exercise"
+  },
+  "whole:6": {
+    "muscle": "scalenus_medius",
+    "area": null,
+    "track": "exercise"
+  },
+  "whole:7": {
+    "muscle": "scalenus_medius",
+    "area": null,
+    "track": "function"
+  },
+  "whole:8": {
+    "muscle": "levator_scapulae",
+    "area": null,
+    "track": "exercise"
+  },
+  "whole:9": {
+    "muscle": "trapezius",
+    "area": null,
+    "track": "exercise"
+  },
+  "whole:10": {
+    "muscle": "deltoid",
+    "area": null,
+    "track": "exercise"
+  },
+  "whole:11": {
+    "muscle": "supraspinatus",
+    "area": null,
+    "track": "exercise"
+  },
+  "whole:12": {
+    "muscle": "infraspinatus",
+    "area": null,
+    "track": "exercise"
+  },
+  "whole:13": {
+    "muscle": "subscapularis",
+    "area": null,
+    "track": "exercise"
+  },
+  "whole:14": {
+    "muscle": "teres_minor",
+    "area": null,
+    "track": "exercise"
+  },
+  "whole:15": {
+    "muscle": "serratus_anterior",
+    "area": null,
+    "track": "exercise"
+  },
+  "whole:16": {
+    "muscle": "pectoralis_major",
+    "area": null,
+    "track": "exercise"
+  },
+  "whole:17": {
+    "muscle": "pectoralis_minor",
+    "area": null,
+    "track": "exercise"
+  },
+  "whole:18": {
+    "muscle": "external_intercostal",
+    "area": null,
+    "track": "exercise"
+  },
+  "whole:19": {
+    "muscle": "external_intercostal",
+    "area": null,
+    "track": "function"
+  },
+  "whole:20": {
+    "muscle": "internal_intercostal",
+    "area": null,
+    "track": "exercise"
+  },
+  "whole:21": {
+    "muscle": "internal_intercostal",
+    "area": null,
+    "track": "function"
+  },
+  "whole:22": {
+    "muscle": "subclavius",
+    "area": null,
+    "track": "exercise"
+  },
+  "whole:23": {
+    "muscle": "subclavius",
+    "area": null,
+    "track": "function"
+  },
+  "whole:24": {
+    "muscle": "biceps_brachii",
+    "area": null,
+    "track": "exercise"
+  },
+  "whole:25": {
+    "muscle": "triceps_brachii",
+    "area": null,
+    "track": "exercise"
+  },
+  "whole:26": {
+    "muscle": "brachialis",
+    "area": null,
+    "track": "exercise"
+  },
+  "whole:27": {
+    "muscle": "coracobrachialis",
+    "area": null,
+    "track": "exercise"
+  },
+  "whole:28": {
+    "muscle": "brachioradialis",
+    "area": null,
+    "track": "exercise"
+  },
+  "whole:29": {
+    "muscle": "anconeus",
+    "area": null,
+    "track": "exercise"
+  },
+  "whole:30": {
+    "muscle": "pronator_teres",
+    "area": null,
+    "track": "exercise"
+  },
+  "whole:31": {
+    "muscle": "pronator_quadratus",
+    "area": null,
+    "track": "exercise"
+  },
+  "whole:32": {
+    "muscle": "supinator_muscle",
+    "area": null,
+    "track": "exercise"
+  },
+  "whole:33": {
+    "muscle": "flexor_carpi_radialis",
+    "area": null,
+    "track": "exercise"
+  },
+  "whole:34": {
+    "muscle": "flexor_carpi_ulnaris",
+    "area": null,
+    "track": "exercise"
+  },
+  "whole:35": {
+    "muscle": "extensor_carpi_radialis_longus",
+    "area": null,
+    "track": "exercise"
+  },
+  "whole:36": {
+    "muscle": "extensor_carpi_radialis_brevis",
+    "area": null,
+    "track": "exercise"
+  },
+  "whole:37": {
+    "muscle": "extensor_carpi_ulnaris",
+    "area": null,
+    "track": "exercise"
+  },
+  "whole:38": {
+    "muscle": "flexor_digitorum_superficialis",
+    "area": null,
+    "track": "exercise"
+  },
+  "whole:39": {
+    "muscle": "flexor_digitorum_profundus",
+    "area": null,
+    "track": "exercise"
+  },
+  "whole:40": {
+    "muscle": "extensor_digitorum_communis",
+    "area": null,
+    "track": "exercise"
+  },
+  "whole:41": {
+    "muscle": "abductor_pollicis_brevis",
+    "area": null,
+    "track": "exercise"
+  },
+  "whole:42": {
+    "muscle": "opponens_pollicis",
+    "area": null,
+    "track": "exercise"
+  },
+  "whole:43": {
+    "muscle": "opponens_pollicis",
+    "area": null,
+    "track": "function"
+  },
+  "whole:44": {
+    "muscle": "abductor_digiti_minimi",
+    "area": null,
+    "track": "exercise"
+  },
+  "whole:45": {
+    "muscle": "first_dorsal_interosseous",
+    "area": null,
+    "track": "exercise"
+  },
+  "whole:46": {
+    "muscle": "rhomboid_major",
+    "area": null,
+    "track": "exercise"
+  },
+  "whole:47": {
+    "muscle": "rhomboid_major",
+    "area": null,
+    "track": "function"
+  },
+  "whole:48": {
+    "muscle": "rhomboid_minor",
+    "area": null,
+    "track": "exercise"
+  },
+  "whole:49": {
+    "muscle": "rhomboid_minor",
+    "area": null,
+    "track": "function"
+  },
+  "whole:50": {
+    "muscle": "latissimus_dorsi",
+    "area": null,
+    "track": "exercise"
+  },
+  "whole:51": {
+    "muscle": "iliocostalis_thoracis",
+    "area": null,
+    "track": "exercise"
+  },
+  "whole:52": {
+    "muscle": "iliocostalis_thoracis",
+    "area": null,
+    "track": "function"
+  },
+  "whole:53": {
+    "muscle": "longissimus_thoracis",
+    "area": null,
+    "track": "exercise"
+  },
+  "whole:54": {
+    "muscle": "longissimus_thoracis",
+    "area": null,
+    "track": "function"
+  },
+  "whole:55": {
+    "muscle": "iliocostalis_lumborum",
+    "area": null,
+    "track": "exercise"
+  },
+  "whole:56": {
+    "muscle": "lumbar_multifidus",
+    "area": null,
+    "track": "exercise"
+  },
+  "whole:57": {
+    "muscle": "quadratus_lumborum",
+    "area": null,
+    "track": "exercise"
+  },
+  "whole:58": {
+    "muscle": "rectus_abdominis",
+    "area": null,
+    "track": "exercise"
+  },
+  "whole:59": {
+    "muscle": "external_oblique",
+    "area": null,
+    "track": "exercise"
+  },
+  "whole:60": {
+    "muscle": "internal_oblique",
+    "area": null,
+    "track": "exercise"
+  },
+  "whole:61": {
+    "muscle": "transversus_abdominis",
+    "area": null,
+    "track": "exercise"
+  },
+  "whole:62": {
+    "muscle": "psoas_major",
+    "area": null,
+    "track": "exercise"
+  },
+  "whole:63": {
+    "muscle": "iliacus",
+    "area": null,
+    "track": "exercise"
+  },
+  "whole:64": {
+    "muscle": "pectineus",
+    "area": null,
+    "track": "exercise"
+  },
+  "whole:65": {
+    "muscle": "pectineus",
+    "area": null,
+    "track": "function"
+  },
+  "whole:66": {
+    "muscle": "adductor_longus",
+    "area": null,
+    "track": "exercise"
+  },
+  "whole:67": {
+    "muscle": "adductor_brevis",
+    "area": null,
+    "track": "exercise"
+  },
+  "whole:68": {
+    "muscle": "adductor_brevis",
+    "area": null,
+    "track": "function"
+  },
+  "whole:69": {
+    "muscle": "adductor_magnus",
+    "area": null,
+    "track": "exercise"
+  },
+  "whole:70": {
+    "muscle": "gracilis",
+    "area": null,
+    "track": "exercise"
+  },
+  "whole:71": {
+    "muscle": "gluteus_maximus",
+    "area": null,
+    "track": "exercise"
+  },
+  "whole:72": {
+    "muscle": "gluteus_medius",
+    "area": null,
+    "track": "exercise"
+  },
+  "whole:73": {
+    "muscle": "gluteus_minimus",
+    "area": null,
+    "track": "exercise"
+  },
+  "whole:74": {
+    "muscle": "tensor_fasciae_latae",
+    "area": null,
+    "track": "exercise"
+  },
+  "whole:75": {
+    "muscle": "piriformis",
+    "area": null,
+    "track": "exercise"
+  },
+  "whole:76": {
+    "muscle": "sartorius",
+    "area": null,
+    "track": "exercise"
+  },
+  "whole:77": {
+    "muscle": "rectus_femoris",
+    "area": null,
+    "track": "exercise"
+  },
+  "whole:78": {
+    "muscle": "vastus_medialis",
+    "area": null,
+    "track": "exercise"
+  },
+  "whole:79": {
+    "muscle": "vastus_lateralis",
+    "area": null,
+    "track": "exercise"
+  },
+  "whole:80": {
+    "muscle": "vastus_intermedius",
+    "area": null,
+    "track": "exercise"
+  },
+  "whole:81": {
+    "muscle": "biceps_femoris",
+    "area": null,
+    "track": "exercise"
+  },
+  "whole:82": {
+    "muscle": "semitendinosus",
+    "area": null,
+    "track": "exercise"
+  },
+  "whole:83": {
+    "muscle": "semimembranosus",
+    "area": null,
+    "track": "exercise"
+  },
+  "whole:84": {
+    "muscle": "popliteus",
+    "area": null,
+    "track": "exercise"
+  },
+  "whole:85": {
+    "muscle": "popliteus",
+    "area": null,
+    "track": "function"
+  },
+  "whole:86": {
+    "muscle": "gastrocnemius",
+    "area": null,
+    "track": "exercise"
+  },
+  "whole:87": {
+    "muscle": "soleus",
+    "area": null,
+    "track": "exercise"
+  },
+  "whole:88": {
+    "muscle": "tibialis_anterior",
+    "area": null,
+    "track": "exercise"
+  },
+  "whole:89": {
+    "muscle": "tibialis_posterior",
+    "area": null,
+    "track": "exercise"
+  },
+  "whole:90": {
+    "muscle": "fibularis_longus",
+    "area": null,
+    "track": "exercise"
+  },
+  "whole:91": {
+    "muscle": "fibularis_brevis",
+    "area": null,
+    "track": "exercise"
+  },
+  "whole:92": {
+    "muscle": "extensor_digitorum_longus",
+    "area": null,
+    "track": "exercise"
+  },
+  "whole:93": {
+    "muscle": "extensor_hallucis_longus",
+    "area": null,
+    "track": "exercise"
+  },
+  "whole:94": {
+    "muscle": "flexor_hallucis_longus",
+    "area": null,
+    "track": "exercise"
+  },
+  "whole:95": {
+    "muscle": "flexor_digitorum_longus",
+    "area": null,
+    "track": "exercise"
+  },
+  "whole:96": {
+    "muscle": "abductor_hallucis",
+    "area": null,
+    "track": "exercise"
+  },
+  "whole:97": {
+    "muscle": "flexor_hallucis_brevis",
+    "area": null,
+    "track": "exercise"
+  },
+  "whole:98": {
+    "muscle": "flexor_digitorum_brevis",
+    "area": null,
+    "track": "exercise"
+  },
+  "whole:99": {
+    "muscle": "abductor_digiti_minimi_of_foot",
+    "area": null,
+    "track": "exercise"
+  },
+  "whole:100": {
+    "muscle": "abductor_digiti_minimi_of_foot",
+    "area": null,
+    "track": "function"
+  }
+}

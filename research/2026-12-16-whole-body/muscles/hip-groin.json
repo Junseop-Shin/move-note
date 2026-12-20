@@ -1,0 +1,398 @@
+[
+  {
+    "id": "psoas_major",
+    "name": "대요근",
+    "english": "psoas major",
+    "regions": [
+      "groin",
+      "lumbar",
+      "hip"
+    ],
+    "mesh": "bilateral",
+    "anatomy": "os6",
+    "action": "엉덩관절 굽힘에 참여",
+    "landmark": "허리뼈 옆에서 허벅지뼈 안쪽 위로 이어지는 깊은 선",
+    "compare": "앉아서 무릎을 들 때 허벅지 이동과 몸통 뒤 기울임의 차이",
+    "observe": [
+      "hipMarch",
+      "legRaise"
+    ],
+    "movementOrStretch": [
+      "hipMarch"
+    ],
+    "strength": [
+      "legRaise"
+    ],
+    "priorReviews": [
+      "22960605",
+      "32789254"
+    ],
+    "abstractReviews": [
+      "29287785"
+    ],
+    "searchCount": 42,
+    "notInPriorIndex": 37,
+    "limit": "editorial_only"
+  },
+  {
+    "id": "iliacus",
+    "name": "장골근",
+    "english": "iliacus",
+    "regions": [
+      "groin",
+      "hip"
+    ],
+    "mesh": "bilateral",
+    "anatomy": "os6",
+    "action": "엉덩관절 굽힘에 참여",
+    "landmark": "골반 안쪽 넓은 면에서 대요근과 합쳐지는 경로",
+    "compare": "무릎을 구부려 들 때와 펴서 들 때의 골반 각도",
+    "observe": [
+      "hipMarch",
+      "legRaise"
+    ],
+    "movementOrStretch": [
+      "hipMarch"
+    ],
+    "strength": [
+      "legRaise"
+    ],
+    "priorReviews": [
+      "32789254"
+    ],
+    "abstractReviews": [
+      "29287785",
+      "31232167"
+    ],
+    "searchCount": 37,
+    "notInPriorIndex": 31,
+    "limit": "editorial_only"
+  },
+  {
+    "id": "pectineus",
+    "name": "치골근",
+    "english": "pectineus",
+    "regions": [
+      "groin",
+      "thigh"
+    ],
+    "mesh": "bilateral",
+    "anatomy": "os6",
+    "action": "엉덩관절 굽힘과 모음에 참여",
+    "landmark": "두덩뼈와 허벅지 안쪽 위 사이의 짧은 선",
+    "compare": "같은 다리 모음에서 허벅지가 앞에 있을 때와 몸통 아래 있을 때",
+    "observe": [
+      "hipMarch",
+      "adduct"
+    ],
+    "movementOrStretch": [
+      "groinStretch"
+    ],
+    "strength": [
+      "squeeze"
+    ],
+    "priorReviews": [
+      "22814446"
+    ],
+    "abstractReviews": [],
+    "searchCount": 29,
+    "notInPriorIndex": 26,
+    "limit": "editorial_only"
+  },
+  {
+    "id": "adductor_longus",
+    "name": "장내전근",
+    "english": "adductor longus",
+    "regions": [
+      "groin",
+      "thigh"
+    ],
+    "mesh": "bilateral",
+    "anatomy": "os6",
+    "action": "허벅지 모음에 참여",
+    "landmark": "골반 앞 아래에서 허벅지 안쪽 중간까지",
+    "compare": "무릎 사이 받침을 모을 때와 옆으로 누워 아래 다리를 들 때",
+    "observe": [
+      "squeeze",
+      "adduct"
+    ],
+    "movementOrStretch": [
+      "groinStretch"
+    ],
+    "strength": [
+      "squeeze",
+      "adduct"
+    ],
+    "priorReviews": [
+      "22814446",
+      "32789254",
+      "41931009"
+    ],
+    "abstractReviews": [
+      "26576708"
+    ],
+    "searchCount": 42,
+    "notInPriorIndex": 33,
+    "limit": "editorial_only"
+  },
+  {
+    "id": "adductor_brevis",
+    "name": "단내전근",
+    "english": "adductor brevis",
+    "regions": [
+      "groin",
+      "thigh"
+    ],
+    "mesh": "bilateral",
+    "anatomy": "os6",
+    "action": "허벅지 모음에 참여",
+    "landmark": "장내전근 아래 깊은 층과 허벅지뼈 위쪽",
+    "compare": "윗다리가 받쳐진 상태에서 아래쪽 허벅지가 올라오는 방향",
+    "observe": [
+      "adduct"
+    ],
+    "movementOrStretch": [
+      "groinStretch"
+    ],
+    "strength": [
+      "adduct"
+    ],
+    "priorReviews": [
+      "41931009"
+    ],
+    "abstractReviews": [],
+    "searchCount": 30,
+    "notInPriorIndex": 26,
+    "limit": "editorial_only"
+  },
+  {
+    "id": "adductor_magnus",
+    "name": "대내전근",
+    "english": "adductor magnus",
+    "regions": [
+      "groin",
+      "thigh"
+    ],
+    "mesh": "bilateral",
+    "anatomy": "os6",
+    "action": "갈래에 따라 허벅지 모음과 엉덩관절 폄에 참여",
+    "landmark": "허벅지 안쪽 뒤의 넓은 면과 무릎 위 안쪽",
+    "compare": "발을 고정해 일어서기와 옆으로 누워 다리를 모을 때의 지지면 차이",
+    "observe": [
+      "sitStand",
+      "adduct"
+    ],
+    "movementOrStretch": [
+      "groinStretch"
+    ],
+    "strength": [
+      "adduct"
+    ],
+    "priorReviews": [
+      "22814446",
+      "41931009"
+    ],
+    "abstractReviews": [
+      "26576708"
+    ],
+    "searchCount": 42,
+    "notInPriorIndex": 38,
+    "limit": "editorial_only"
+  },
+  {
+    "id": "gracilis",
+    "name": "박근",
+    "english": "gracilis",
+    "regions": [
+      "groin",
+      "thigh"
+    ],
+    "mesh": "bilateral",
+    "anatomy": "os6",
+    "action": "허벅지 모음과 무릎 굽힘에 참여",
+    "landmark": "허벅지 안쪽에서 무릎을 지나 정강이 안쪽 위로 가는 선",
+    "compare": "무릎을 펴고 아래 다리를 들 때와 굽힌 채 무릎 사이를 모을 때",
+    "observe": [
+      "adduct",
+      "squeeze"
+    ],
+    "movementOrStretch": [
+      "groinStretch"
+    ],
+    "strength": [
+      "adduct"
+    ],
+    "priorReviews": [
+      "22814446",
+      "41931009"
+    ],
+    "abstractReviews": [],
+    "searchCount": 42,
+    "notInPriorIndex": 32,
+    "limit": "editorial_only"
+  },
+  {
+    "id": "gluteus_maximus",
+    "name": "대둔근",
+    "english": "gluteus maximus",
+    "regions": [
+      "hip"
+    ],
+    "mesh": "bilateral",
+    "anatomy": "os6",
+    "action": "엉덩관절 폄과 바깥 돌림에 참여",
+    "landmark": "골반 뒤쪽에서 허벅지 바깥 위로 퍼지는 경로",
+    "compare": "브리지에서 골반이 올라갈 때와 엎드려 허벅지가 올라갈 때의 지지점",
+    "observe": [
+      "bridge",
+      "hipExtend",
+      "sitStand"
+    ],
+    "movementOrStretch": [
+      "kneeHug"
+    ],
+    "strength": [
+      "bridge",
+      "hipExtend"
+    ],
+    "priorReviews": [
+      "22034614"
+    ],
+    "abstractReviews": [
+      "18560185",
+      "26214739"
+    ],
+    "searchCount": 42,
+    "notInPriorIndex": 33,
+    "limit": "editorial_only"
+  },
+  {
+    "id": "gluteus_medius",
+    "name": "중둔근",
+    "english": "gluteus medius",
+    "regions": [
+      "hip"
+    ],
+    "mesh": "bilateral",
+    "anatomy": "os6",
+    "action": "다리를 옆으로 벌리고 지지 쪽 골반 조절에 참여",
+    "landmark": "골반 바깥 위에서 큰돌기까지의 부채꼴",
+    "compare": "옆으로 누워 다리를 벌리는 동안 골반이 뒤로 기울어지는지",
+    "observe": [
+      "abduct",
+      "clam"
+    ],
+    "movementOrStretch": [
+      "kneeHug"
+    ],
+    "strength": [
+      "abduct",
+      "clam"
+    ],
+    "priorReviews": [
+      "22034614",
+      "40977436"
+    ],
+    "abstractReviews": [
+      "29034801"
+    ],
+    "searchCount": 42,
+    "notInPriorIndex": 29,
+    "limit": "editorial_only"
+  },
+  {
+    "id": "gluteus_minimus",
+    "name": "소둔근",
+    "english": "gluteus minimus",
+    "regions": [
+      "hip"
+    ],
+    "mesh": "bilateral",
+    "anatomy": "os6",
+    "action": "다리 벌림과 엉덩관절 안정에 참여",
+    "landmark": "중둔근 아래에서 큰돌기 앞쪽으로 이어지는 깊은 층",
+    "compare": "무릎을 벌릴 때와 발을 벌릴 때 허벅지의 회전 방향",
+    "observe": [
+      "clam",
+      "reverseClam"
+    ],
+    "movementOrStretch": [],
+    "strength": [
+      "clam"
+    ],
+    "priorReviews": [
+      "40977436"
+    ],
+    "abstractReviews": [
+      "29287785",
+      "29034801"
+    ],
+    "searchCount": 42,
+    "notInPriorIndex": 28,
+    "limit": "editorial_only"
+  },
+  {
+    "id": "tensor_fasciae_latae",
+    "name": "대퇴근막장근",
+    "english": "tensor fasciae latae",
+    "regions": [
+      "hip",
+      "thigh"
+    ],
+    "mesh": "bilateral",
+    "anatomy": "os6",
+    "action": "엉덩관절 굽힘·벌림·안쪽 돌림에 참여",
+    "landmark": "골반 바깥 앞쪽의 짧은 근육과 이어지는 장경인대",
+    "compare": "다리를 교차한 상태에서 무릎 각도와 골반의 옆 이동을 별도로 표시",
+    "observe": [
+      "abduct",
+      "reverseClam"
+    ],
+    "movementOrStretch": [
+      "outerHip"
+    ],
+    "strength": [
+      "reverseClam"
+    ],
+    "priorReviews": [
+      "32789254",
+      "40977436"
+    ],
+    "abstractReviews": [
+      "26388173"
+    ],
+    "searchCount": 42,
+    "notInPriorIndex": 27,
+    "limit": "editorial_only"
+  },
+  {
+    "id": "piriformis",
+    "name": "이상근",
+    "english": "piriformis",
+    "regions": [
+      "hip"
+    ],
+    "mesh": "bilateral",
+    "anatomy": "os6",
+    "action": "엉덩관절 각도에 따라 바깥 돌림이나 벌림에 참여",
+    "landmark": "엉치뼈에서 큰돌기로 향하는 엉덩이 깊은 층",
+    "compare": "누운 자세에서 허벅지를 교차할 때 엉덩관절과 골반의 회전 구분",
+    "observe": [
+      "piriformis",
+      "clam"
+    ],
+    "movementOrStretch": [
+      "piriformis"
+    ],
+    "strength": [],
+    "priorReviews": [
+      "40977436"
+    ],
+    "abstractReviews": [
+      "38593993"
+    ],
+    "searchCount": 42,
+    "notInPriorIndex": 29,
+    "limit": "no_strength_candidate"
+  }
+]

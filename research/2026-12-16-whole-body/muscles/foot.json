@@ -1,0 +1,254 @@
+[
+  {
+    "id": "extensor_digitorum_longus",
+    "name": "장지신근",
+    "english": "extensor digitorum longus",
+    "regions": [
+      "shin",
+      "ankle",
+      "foot"
+    ],
+    "mesh": "bilateral",
+    "anatomy": "os6",
+    "action": "둘째부터 다섯째 발가락 폄과 발등 들기에 참여",
+    "landmark": "정강이 앞에서 네 발가락으로 갈라지는 폄힘줄",
+    "compare": "발목을 유지하고 네 발가락을 펼 때와 발등 전체를 들 때",
+    "observe": [
+      "toeMove",
+      "ankleRange"
+    ],
+    "movementOrStretch": [
+      "toeMove"
+    ],
+    "strength": [],
+    "priorReviews": [
+      "3710323"
+    ],
+    "abstractReviews": [],
+    "searchCount": 42,
+    "notInPriorIndex": 35,
+    "limit": "no_strength_candidate"
+  },
+  {
+    "id": "extensor_hallucis_longus",
+    "name": "장무지신근",
+    "english": "extensor hallucis longus",
+    "regions": [
+      "shin",
+      "ankle",
+      "foot"
+    ],
+    "mesh": "bilateral",
+    "anatomy": "os6",
+    "action": "엄지발가락 폄과 발등 들기에 참여",
+    "landmark": "발등 중앙에서 엄지 끝마디로 가는 힘줄",
+    "compare": "엄지 끝이 올라갈 때와 발목 전체가 젖혀질 때를 옆면에서 비교",
+    "observe": [
+      "toeMove",
+      "ankleRange"
+    ],
+    "movementOrStretch": [
+      "toeMove"
+    ],
+    "strength": [],
+    "priorReviews": [
+      "3710323"
+    ],
+    "abstractReviews": [],
+    "searchCount": 28,
+    "notInPriorIndex": 19,
+    "limit": "no_strength_candidate"
+  },
+  {
+    "id": "flexor_hallucis_longus",
+    "name": "장무지굴근",
+    "english": "flexor hallucis longus",
+    "regions": [
+      "ankle",
+      "foot"
+    ],
+    "mesh": "bilateral",
+    "anatomy": "os6",
+    "action": "엄지발가락 끝마디 굽힘에 참여",
+    "landmark": "안쪽 복사뼈 뒤에서 엄지발가락 끝까지 가는 긴 힘줄",
+    "compare": "엄지를 말아 쥐는 장면과 끝을 편 채 뿌리로 미는 장면",
+    "observe": [
+      "toeMove",
+      "towel"
+    ],
+    "movementOrStretch": [
+      "toeStretch"
+    ],
+    "strength": [
+      "towel"
+    ],
+    "priorReviews": [
+      "3710323",
+      "37247509"
+    ],
+    "abstractReviews": [
+      "38314582"
+    ],
+    "searchCount": 42,
+    "notInPriorIndex": 32,
+    "limit": "editorial_only"
+  },
+  {
+    "id": "flexor_digitorum_longus",
+    "name": "장지굴근",
+    "english": "flexor digitorum longus",
+    "regions": [
+      "ankle",
+      "foot"
+    ],
+    "mesh": "bilateral",
+    "anatomy": "os6",
+    "action": "둘째부터 다섯째 발가락 끝마디 굽힘에 참여",
+    "landmark": "안쪽 복사뼈 뒤에서 발바닥을 지나 네 발가락 끝까지",
+    "compare": "발가락으로 수건을 모을 때와 발가락을 편 채 아치가 짧아질 때",
+    "observe": [
+      "towel",
+      "arch"
+    ],
+    "movementOrStretch": [
+      "toeStretch"
+    ],
+    "strength": [
+      "towel"
+    ],
+    "priorReviews": [
+      "3710323",
+      "37247509"
+    ],
+    "abstractReviews": [
+      "38427465"
+    ],
+    "searchCount": 40,
+    "notInPriorIndex": 26,
+    "limit": "editorial_only"
+  },
+  {
+    "id": "abductor_hallucis",
+    "name": "무지외전근",
+    "english": "abductor hallucis",
+    "regions": [
+      "foot"
+    ],
+    "mesh": "bilateral",
+    "anatomy": "intrinsic",
+    "action": "엄지발가락 벌림과 안쪽 아치 지지에 참여",
+    "landmark": "발뒤꿈치 안쪽에서 엄지 뿌리까지 이어지는 선",
+    "compare": "엄지를 옆으로 벌리는 움직임과 아치가 올라가는 움직임을 구별",
+    "observe": [
+      "toeMove",
+      "arch"
+    ],
+    "movementOrStretch": [
+      "toeMove"
+    ],
+    "strength": [],
+    "priorReviews": [
+      "27690528",
+      "37247509"
+    ],
+    "abstractReviews": [
+      "38427465"
+    ],
+    "searchCount": 42,
+    "notInPriorIndex": 23,
+    "limit": "no_strength_candidate"
+  },
+  {
+    "id": "flexor_hallucis_brevis",
+    "name": "단무지굴근",
+    "english": "flexor hallucis brevis",
+    "regions": [
+      "foot"
+    ],
+    "mesh": "bilateral",
+    "anatomy": "intrinsic",
+    "action": "엄지발가락 뿌리 관절 굽힘에 참여",
+    "landmark": "엄지발가락 뿌리 아래 두 갈래와 종자뼈 주변",
+    "compare": "엄지 끝을 편 상태에서 뿌리로 미는 모습과 끝을 구부린 모습",
+    "observe": [
+      "toeMove",
+      "arch"
+    ],
+    "movementOrStretch": [
+      "toeStretch"
+    ],
+    "strength": [
+      "towel"
+    ],
+    "priorReviews": [
+      "27690528"
+    ],
+    "abstractReviews": [
+      "38314582",
+      "38427465"
+    ],
+    "searchCount": 30,
+    "notInPriorIndex": 14,
+    "limit": "editorial_only"
+  },
+  {
+    "id": "flexor_digitorum_brevis",
+    "name": "단지굴근",
+    "english": "flexor digitorum brevis",
+    "regions": [
+      "foot"
+    ],
+    "mesh": "bilateral",
+    "anatomy": "intrinsic",
+    "action": "둘째부터 다섯째 발가락 중간 관절 굽힘에 참여",
+    "landmark": "뒤꿈치에서 발바닥 중앙을 지나 네 발가락 중간마디로 향하는 선",
+    "compare": "중간마디와 끝마디를 따로 표시하고 수건이 모이는 순간 비교",
+    "observe": [
+      "towel",
+      "arch"
+    ],
+    "movementOrStretch": [
+      "toeStretch"
+    ],
+    "strength": [
+      "towel"
+    ],
+    "priorReviews": [
+      "27690528"
+    ],
+    "abstractReviews": [
+      "38427465"
+    ],
+    "searchCount": 42,
+    "notInPriorIndex": 26,
+    "limit": "editorial_only"
+  },
+  {
+    "id": "abductor_digiti_minimi_of_foot",
+    "name": "소지외전근(발)",
+    "english": "abductor digiti minimi of foot",
+    "regions": [
+      "foot"
+    ],
+    "mesh": "bilateral",
+    "anatomy": "intrinsic",
+    "action": "새끼발가락 벌림에 참여",
+    "landmark": "발바닥 바깥 가장자리에서 새끼발가락 뿌리까지",
+    "compare": "새끼발가락이 벌어질 때와 발 바깥 전체가 올라갈 때 비교",
+    "observe": [
+      "toeMove",
+      "evert"
+    ],
+    "movementOrStretch": [
+      "toeMove"
+    ],
+    "strength": [],
+    "priorReviews": [
+      "27690528"
+    ],
+    "abstractReviews": [],
+    "searchCount": 33,
+    "notInPriorIndex": 14,
+    "limit": "no_strength_candidate"
+  }
+]

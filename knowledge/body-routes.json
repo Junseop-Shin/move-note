@@ -1,0 +1,1521 @@
+{
+  "version": 1,
+  "chapters": {
+    "3": "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-3-axial-muscles-of-the-head-neck-and-back",
+    "4": "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-4-axial-muscles-of-the-abdominal-wall-and-thorax",
+    "5": "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-5-muscles-of-the-pectoral-girdle-and-upper-limbs",
+    "6": "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-6-appendicular-muscles-of-the-pelvic-girdle-and-lower-limbs"
+  },
+  "zones": {
+    "thigh.inner": [
+      "adductor_longus",
+      "adductor_magnus",
+      "gracilis",
+      "adductor_brevis",
+      "pectineus"
+    ],
+    "thigh.proximal": [
+      "adductor_longus",
+      "pectineus",
+      "adductor_brevis",
+      "adductor_magnus",
+      "gracilis"
+    ],
+    "hip.crease": [
+      "psoas_major",
+      "iliacus"
+    ],
+    "shoulder.front": [
+      "deltoid",
+      "pectoralis_major"
+    ],
+    "shoulder.outer": [
+      "deltoid",
+      "supraspinatus"
+    ],
+    "shoulder.back": [
+      "infraspinatus",
+      "teres_minor"
+    ],
+    "thigh.front": [
+      "rectus",
+      "vastus"
+    ],
+    "thigh.back": [
+      "hamstring",
+      "semitendinosus"
+    ],
+    "shin.front": [
+      "tibialis",
+      "extensor_digitorum_longus"
+    ],
+    "shin.back": [
+      "calf",
+      "soleus"
+    ]
+  },
+  "overlap": {
+    "neckIso": [
+      "turn"
+    ],
+    "passiveIn": [
+      "outward",
+      "across"
+    ],
+    "passiveOut": [
+      "outward"
+    ],
+    "rotateLoad": [
+      "roll",
+      "wrist"
+    ],
+    "outerHip": [
+      "fallout",
+      "rise",
+      "body_groinStretch"
+    ],
+    "neckTurn": [
+      "turn"
+    ],
+    "neckTilt": [
+      "stretch"
+    ],
+    "neckBack": [],
+    "armRaise": [
+      "raise",
+      "reach"
+    ],
+    "wallSlide": [
+      "raise",
+      "reach",
+      "abduct"
+    ],
+    "wallPress": [
+      "reach",
+      "curl"
+    ],
+    "cross": [
+      "across"
+    ],
+    "row": [
+      "curl"
+    ],
+    "internal": [
+      "outward"
+    ],
+    "external": [
+      "outward"
+    ],
+    "scap": [
+      "reach"
+    ],
+    "pecStretch": [
+      "abduct",
+      "open"
+    ],
+    "reach": [
+      "reach",
+      "sit"
+    ],
+    "elbowROM": [
+      "curl"
+    ],
+    "curl": [
+      "curl"
+    ],
+    "tricepsStretch": [
+      "raise",
+      "abduct",
+      "curl"
+    ],
+    "triceps": [
+      "curl"
+    ],
+    "palmUp": [
+      "roll"
+    ],
+    "palmDown": [
+      "roll"
+    ],
+    "wristExtend": [
+      "wrist"
+    ],
+    "wristSide": [
+      "wrist"
+    ],
+    "wristFlex": [
+      "wrist"
+    ],
+    "wristCurl": [
+      "wrist"
+    ],
+    "reverseCurl": [
+      "wrist"
+    ],
+    "fingerGlide": [
+      "grip"
+    ],
+    "grasp": [
+      "grip"
+    ],
+    "fingerSpread": [
+      "spread"
+    ],
+    "thumbAway": [],
+    "thumbOppose": [
+      "grip"
+    ],
+    "trunkTurn": [
+      "twist"
+    ],
+    "sideBend": [
+      "lean"
+    ],
+    "pelvic": [],
+    "kneeHug": [
+      "march",
+      "sit"
+    ],
+    "hipMarch": [
+      "march"
+    ],
+    "legRaise": [
+      "march",
+      "leg"
+    ],
+    "groinStretch": [
+      "fallout",
+      "rise",
+      "body_groinStretch"
+    ],
+    "bridge": [
+      "rise"
+    ],
+    "hipExtend": [],
+    "abduct": [
+      "fallout",
+      "body_groinStretch"
+    ],
+    "adduct": [
+      "fallout",
+      "body_squeeze"
+    ],
+    "clam": [
+      "fallout",
+      "body_groinStretch"
+    ],
+    "reverseClam": [
+      "fallout"
+    ],
+    "quadStretch": [
+      "slide"
+    ],
+    "squat": [
+      "sit",
+      "rise",
+      "leg"
+    ],
+    "squeeze": [
+      "fallout",
+      "body_squeeze"
+    ],
+    "piriformis": [
+      "fallout",
+      "march",
+      "body_groinStretch"
+    ],
+    "birdDog": [
+      "reach",
+      "raise",
+      "march"
+    ],
+    "kneeExtend": [
+      "leg"
+    ],
+    "sitStand": [
+      "rise"
+    ],
+    "hamStretch": [
+      "leg",
+      "march"
+    ],
+    "hamCurl": [
+      "slide"
+    ],
+    "calfStraight": [
+      "heel",
+      "toe"
+    ],
+    "calfBent": [
+      "heel",
+      "toe"
+    ],
+    "heelRaise": [
+      "heel"
+    ],
+    "ankleRange": [
+      "circle"
+    ],
+    "toeUp": [
+      "toe"
+    ],
+    "invert": [
+      "circle"
+    ],
+    "evert": [
+      "circle"
+    ],
+    "toeMove": [
+      "toe"
+    ],
+    "toeStretch": [
+      "toe"
+    ],
+    "towel": []
+  },
+  "parts": {
+    "masseter": {
+      "start": "광대활",
+      "end": "아래턱뼈 각",
+      "joints": "턱관절",
+      "peer": "temporalis_muscle",
+      "chapter": "3",
+      "policy": "observe",
+      "reason": "구조와 동작의 관계를 관찰해요. 직접 운동은 연결하지 않았어요."
+    },
+    "temporalis_muscle": {
+      "start": "관자오목",
+      "end": "아래턱뼈 근육돌기",
+      "joints": "턱관절",
+      "peer": "masseter",
+      "chapter": "3",
+      "policy": "observe",
+      "reason": "구조와 동작의 관계를 관찰해요. 직접 운동은 연결하지 않았어요."
+    },
+    "digastric": {
+      "start": "아래턱뼈와 관자뼈",
+      "end": "목뿔뼈 부근 중간힘줄",
+      "joints": "턱·목뿔뼈",
+      "peer": "masseter",
+      "chapter": "3",
+      "policy": "observe",
+      "reason": "구조와 동작의 관계를 관찰해요. 직접 운동은 연결하지 않았어요."
+    },
+    "sternocleidomastoid": {
+      "start": "복장뼈·빗장뼈",
+      "end": "유양돌기·위목덜미선",
+      "joints": "목뼈·머리",
+      "peer": "splenius_capitis",
+      "chapter": "3",
+      "policy": "pending",
+      "reason": "전체 경로를 봐요. 부분별로 운동을 나눌 근거가 부족해요."
+    },
+    "splenius_capitis": {
+      "start": "목덜미인대·아래목뼈와 위등뼈",
+      "end": "유양돌기·위목덜미선",
+      "joints": "목뼈·머리",
+      "peer": "sternocleidomastoid",
+      "chapter": "3",
+      "policy": "pending",
+      "reason": "전체 경로를 봐요. 부분별로 운동을 나눌 근거가 부족해요."
+    },
+    "scalene": {
+      "start": "목뼈 가로돌기",
+      "end": "첫째 갈비뼈",
+      "joints": "목뼈·갈비뼈",
+      "peer": "sternocleidomastoid",
+      "chapter": "3",
+      "policy": "pending",
+      "reason": "전체 경로를 봐요. 부분별로 운동을 나눌 근거가 부족해요."
+    },
+    "levator_scapulae": {
+      "start": "위목뼈 가로돌기",
+      "end": "어깨뼈 위안쪽",
+      "joints": "목뼈·어깨뼈",
+      "peer": "trapezius",
+      "chapter": "5",
+      "policy": "pending",
+      "reason": "전체 경로를 봐요. 부분별로 운동을 나눌 근거가 부족해요."
+    },
+    "trapezius": {
+      "start": "뒤통수·목덜미인대·등뼈",
+      "end": "빗장뼈·봉우리·어깨뼈가시",
+      "joints": "어깨띠·목뼈",
+      "peer": "levator_scapulae",
+      "chapter": "5",
+      "policy": "pending",
+      "reason": "전체 경로를 봐요. 부분별로 운동을 나눌 근거가 부족해요."
+    },
+    "deltoid": {
+      "start": "빗장뼈·봉우리·어깨뼈가시",
+      "end": "위팔뼈 세모근거친면",
+      "joints": "어깨",
+      "peer": "supraspinatus",
+      "chapter": "5",
+      "policy": "pending",
+      "reason": "전체 경로를 봐요. 부분별로 운동을 나눌 근거가 부족해요."
+    },
+    "supraspinatus": {
+      "start": "어깨뼈 가시위오목",
+      "end": "위팔뼈 큰결절 위",
+      "joints": "어깨",
+      "peer": "deltoid",
+      "chapter": "5",
+      "policy": "pending",
+      "reason": "전체 경로를 봐요. 부분별로 운동을 나눌 근거가 부족해요."
+    },
+    "infraspinatus": {
+      "start": "어깨뼈 가시아래오목",
+      "end": "위팔뼈 큰결절 중간",
+      "joints": "어깨",
+      "peer": "teres_minor",
+      "chapter": "5",
+      "policy": "pending",
+      "reason": "전체 경로를 봐요. 부분별로 운동을 나눌 근거가 부족해요."
+    },
+    "subscapularis": {
+      "start": "어깨뼈 앞쪽 오목",
+      "end": "위팔뼈 작은결절",
+      "joints": "어깨",
+      "peer": "infraspinatus",
+      "chapter": "5",
+      "policy": "pending",
+      "reason": "전체 경로를 봐요. 부분별로 운동을 나눌 근거가 부족해요."
+    },
+    "teres_minor": {
+      "start": "어깨뼈 가쪽모서리",
+      "end": "위팔뼈 큰결절 아래",
+      "joints": "어깨",
+      "peer": "infraspinatus",
+      "chapter": "5",
+      "policy": "pending",
+      "reason": "전체 경로를 봐요. 부분별로 운동을 나눌 근거가 부족해요."
+    },
+    "serratus": {
+      "start": "위쪽 갈비뼈 바깥면",
+      "end": "어깨뼈 안쪽모서리 앞면",
+      "joints": "어깨뼈·가슴우리",
+      "peer": "trapezius",
+      "chapter": "5",
+      "policy": "pending",
+      "reason": "전체 경로를 봐요. 부분별로 운동을 나눌 근거가 부족해요."
+    },
+    "pectoralis_major": {
+      "start": "빗장뼈·복장뼈·갈비연골",
+      "end": "위팔뼈 결절사이고랑 가쪽",
+      "joints": "어깨",
+      "peer": "deltoid",
+      "chapter": "5",
+      "policy": "pending",
+      "reason": "전체 경로를 봐요. 부분별로 운동을 나눌 근거가 부족해요."
+    },
+    "pectoralis_minor": {
+      "start": "셋째~다섯째 갈비뼈",
+      "end": "어깨뼈 부리돌기",
+      "joints": "어깨뼈·가슴우리",
+      "peer": "serratus",
+      "chapter": "5",
+      "policy": "pending",
+      "reason": "전체 경로를 봐요. 부분별로 운동을 나눌 근거가 부족해요."
+    },
+    "external_intercostal": {
+      "start": "위 갈비뼈 아래모서리",
+      "end": "아래 갈비뼈 위모서리",
+      "joints": "갈비뼈 사이",
+      "peer": "internal_intercostal",
+      "chapter": "4",
+      "policy": "observe",
+      "reason": "구조와 동작의 관계를 관찰해요. 직접 운동은 연결하지 않았어요."
+    },
+    "internal_intercostal": {
+      "start": "갈비뼈 고랑",
+      "end": "아래 갈비뼈 위모서리",
+      "joints": "갈비뼈 사이",
+      "peer": "external_intercostal",
+      "chapter": "4",
+      "policy": "observe",
+      "reason": "구조와 동작의 관계를 관찰해요. 직접 운동은 연결하지 않았어요."
+    },
+    "subclavius": {
+      "start": "첫째 갈비뼈·갈비연골",
+      "end": "빗장뼈 아래면",
+      "joints": "복장빗장관절",
+      "peer": "pectoralis_minor",
+      "chapter": "5",
+      "policy": "observe",
+      "reason": "구조와 동작의 관계를 관찰해요. 직접 운동은 연결하지 않았어요."
+    },
+    "biceps": {
+      "start": "어깨뼈 관절오목 위·부리돌기",
+      "end": "노뼈거친면·아래팔 근막",
+      "joints": "어깨·팔꿈치·노자관절",
+      "peer": "brachialis",
+      "chapter": "5",
+      "direction": [
+        0.16,
+        -1,
+        0
+      ],
+      "labels": [
+        "위팔 위쪽",
+        "위팔 중간",
+        "팔꿈치 쪽"
+      ],
+      "policy": "order",
+      "reason": "선택한 쪽에서 살펴보기 쉬운 관절 동작부터 보여 드려요.",
+      "order": [
+        "",
+        "elbowROM",
+        "curl"
+      ],
+      "bones": [
+        "scapula",
+        "radius"
+      ]
+    },
+    "triceps": {
+      "start": "어깨뼈 관절오목 아래·위팔뼈 뒤",
+      "end": "자뼈 팔꿈치머리",
+      "joints": "어깨(긴갈래)·팔꿈치",
+      "peer": "anconeus",
+      "chapter": "5",
+      "direction": [
+        0.16,
+        -1,
+        0
+      ],
+      "labels": [
+        "위팔 위쪽",
+        "위팔 중간",
+        "팔꿈치 쪽"
+      ],
+      "policy": "order",
+      "reason": "선택한 쪽에서 살펴보기 쉬운 관절 동작부터 보여 드려요.",
+      "order": [
+        "tricepsStretch",
+        "",
+        "triceps"
+      ],
+      "bones": [
+        "scapula",
+        "ulna"
+      ]
+    },
+    "brachialis": {
+      "start": "위팔뼈 앞쪽 아래",
+      "end": "자뼈거친면·갈고리돌기",
+      "joints": "팔꿈치",
+      "peer": "biceps",
+      "chapter": "5",
+      "direction": [
+        0,
+        -1,
+        0.08
+      ],
+      "labels": [
+        "위팔 앞쪽",
+        "위팔 중간",
+        "팔꿈치 쪽"
+      ],
+      "policy": "highlight",
+      "reason": "구간을 바꾸면 확대 위치만 달라져요. 운동 순서는 같아요.",
+      "bones": [
+        "humerus",
+        "ulna"
+      ]
+    },
+    "coracobrachialis": {
+      "start": "어깨뼈 부리돌기",
+      "end": "위팔뼈 안쪽 중간",
+      "joints": "어깨",
+      "peer": "biceps",
+      "chapter": "5",
+      "policy": "pending",
+      "reason": "전체 경로를 봐요. 부분별로 운동을 나눌 근거가 부족해요."
+    },
+    "brachioradialis": {
+      "start": "위팔뼈 가쪽위관절융기 위",
+      "end": "노뼈 붓돌기 근처",
+      "joints": "팔꿈치",
+      "peer": "brachialis",
+      "chapter": "5",
+      "direction": [
+        0.16,
+        -1,
+        0.08
+      ],
+      "labels": [
+        "팔꿈치 쪽",
+        "아래팔 중간",
+        "노뼈 아래쪽"
+      ],
+      "policy": "highlight",
+      "reason": "구간을 바꾸면 확대 위치만 달라져요. 운동 순서는 같아요.",
+      "bones": [
+        "humerus",
+        "radius"
+      ]
+    },
+    "anconeus": {
+      "start": "위팔뼈 가쪽위관절융기",
+      "end": "자뼈 위쪽 뒤면",
+      "joints": "팔꿈치",
+      "peer": "triceps",
+      "chapter": "5",
+      "policy": "pending",
+      "reason": "전체 경로를 봐요. 부분별로 운동을 나눌 근거가 부족해요."
+    },
+    "pronator": {
+      "start": "위팔뼈 안쪽위관절융기·자뼈",
+      "end": "노뼈 가쪽 중간",
+      "joints": "팔꿈치·노자관절",
+      "peer": "pronator_quadratus",
+      "chapter": "5",
+      "policy": "pending",
+      "reason": "전체 경로를 봐요. 부분별로 운동을 나눌 근거가 부족해요."
+    },
+    "pronator_quadratus": {
+      "start": "자뼈 아래 앞면",
+      "end": "노뼈 아래 앞면",
+      "joints": "먼쪽노자관절",
+      "peer": "pronator",
+      "chapter": "5",
+      "policy": "pending",
+      "reason": "전체 경로를 봐요. 부분별로 운동을 나눌 근거가 부족해요."
+    },
+    "supinator_muscle": {
+      "start": "위팔뼈 가쪽·자뼈·인대",
+      "end": "노뼈 위쪽",
+      "joints": "몸쪽노자관절",
+      "peer": "biceps",
+      "chapter": "5",
+      "policy": "pending",
+      "reason": "전체 경로를 봐요. 부분별로 운동을 나눌 근거가 부족해요."
+    },
+    "flexor": {
+      "start": "위팔뼈 안쪽위관절융기",
+      "end": "둘째·셋째 손허리뼈 바닥",
+      "joints": "팔꿈치·손목",
+      "peer": "flexor_carpi_ulnaris",
+      "chapter": "5",
+      "direction": [
+        0.16,
+        -1,
+        0.08
+      ],
+      "labels": [
+        "팔꿈치 쪽",
+        "아래팔 중간",
+        "손목 쪽"
+      ],
+      "policy": "highlight",
+      "reason": "구간을 바꾸면 확대 위치만 달라져요. 운동 순서는 같아요.",
+      "bones": [
+        "humerus",
+        "second"
+      ]
+    },
+    "flexor_carpi_ulnaris": {
+      "start": "위팔뼈 안쪽·자뼈",
+      "end": "콩알뼈와 인대를 거쳐 갈고리뼈·다섯째 손허리뼈",
+      "joints": "팔꿈치·손목",
+      "peer": "flexor",
+      "chapter": "5",
+      "direction": [
+        0.16,
+        -1,
+        0.08
+      ],
+      "labels": [
+        "팔꿈치 쪽",
+        "아래팔 중간",
+        "손목 쪽"
+      ],
+      "policy": "highlight",
+      "reason": "구간을 바꾸면 확대 위치만 달라져요. 운동 순서는 같아요.",
+      "bones": [
+        "humerus",
+        "pisiform"
+      ]
+    },
+    "extensor": {
+      "start": "위팔뼈 가쪽위관절융기 위",
+      "end": "둘째 손허리뼈 바닥",
+      "joints": "팔꿈치·손목",
+      "peer": "extensor_carpi_radialis_brevis",
+      "chapter": "5",
+      "direction": [
+        0.16,
+        -1,
+        0.08
+      ],
+      "labels": [
+        "팔꿈치 쪽",
+        "아래팔 중간",
+        "손목 쪽"
+      ],
+      "policy": "highlight",
+      "reason": "구간을 바꾸면 확대 위치만 달라져요. 운동 순서는 같아요.",
+      "bones": [
+        "humerus",
+        "second"
+      ]
+    },
+    "extensor_carpi_radialis_brevis": {
+      "start": "위팔뼈 가쪽위관절융기",
+      "end": "셋째 손허리뼈 바닥",
+      "joints": "팔꿈치·손목",
+      "peer": "extensor",
+      "chapter": "5",
+      "direction": [
+        0.16,
+        -1,
+        0.08
+      ],
+      "labels": [
+        "팔꿈치 쪽",
+        "아래팔 중간",
+        "손목 쪽"
+      ],
+      "policy": "highlight",
+      "reason": "구간을 바꾸면 확대 위치만 달라져요. 운동 순서는 같아요.",
+      "bones": [
+        "humerus",
+        "third"
+      ]
+    },
+    "extensor_carpi_ulnaris": {
+      "start": "위팔뼈 가쪽·자뼈 뒤",
+      "end": "다섯째 손허리뼈 바닥",
+      "joints": "팔꿈치·손목",
+      "peer": "flexor_carpi_ulnaris",
+      "chapter": "5",
+      "direction": [
+        0.16,
+        -1,
+        0.08
+      ],
+      "labels": [
+        "팔꿈치 쪽",
+        "아래팔 중간",
+        "손목 쪽"
+      ],
+      "policy": "highlight",
+      "reason": "구간을 바꾸면 확대 위치만 달라져요. 운동 순서는 같아요.",
+      "bones": [
+        "humerus",
+        "fifth"
+      ]
+    },
+    "flexor_digitorum_superficialis": {
+      "start": "위팔뼈 안쪽·자뼈·노뼈",
+      "end": "둘째~다섯째 중간손가락뼈",
+      "joints": "팔꿈치·손목·손가락",
+      "peer": "flexor_digitorum_profundus",
+      "chapter": "5",
+      "policy": "pending",
+      "reason": "전체 경로를 봐요. 부분별로 운동을 나눌 근거가 부족해요."
+    },
+    "flexor_digitorum_profundus": {
+      "start": "자뼈·뼈사이막",
+      "end": "둘째~다섯째 끝손가락뼈",
+      "joints": "손목·손가락",
+      "peer": "flexor_digitorum_superficialis",
+      "chapter": "5",
+      "policy": "pending",
+      "reason": "전체 경로를 봐요. 부분별로 운동을 나눌 근거가 부족해요."
+    },
+    "extensor_digitorum_communis": {
+      "start": "위팔뼈 가쪽위관절융기",
+      "end": "둘째~다섯째 손가락 폄근널힘줄",
+      "joints": "팔꿈치·손목·손가락",
+      "peer": "flexor_digitorum_superficialis",
+      "chapter": "5",
+      "policy": "pending",
+      "reason": "전체 경로를 봐요. 부분별로 운동을 나눌 근거가 부족해요."
+    },
+    "thumb": {
+      "start": "손목 굽힘근지지띠·손배뼈·큰마름뼈",
+      "end": "엄지 첫마디뼈 노쪽",
+      "joints": "엄지 손목손허리·손허리손가락",
+      "peer": "opponens_pollicis",
+      "chapter": "5",
+      "policy": "pending",
+      "reason": "전체 경로를 봐요. 부분별로 운동을 나눌 근거가 부족해요."
+    },
+    "opponens_pollicis": {
+      "start": "큰마름뼈·굽힘근지지띠",
+      "end": "첫째 손허리뼈 노쪽",
+      "joints": "엄지 손목손허리",
+      "peer": "thumb",
+      "chapter": "5",
+      "policy": "pending",
+      "reason": "전체 경로를 봐요. 부분별로 운동을 나눌 근거가 부족해요."
+    },
+    "little": {
+      "start": "콩알뼈",
+      "end": "새끼 첫마디뼈 자쪽",
+      "joints": "새끼 손허리손가락",
+      "peer": "first_dorsal_interosseous",
+      "chapter": "5",
+      "policy": "pending",
+      "reason": "전체 경로를 봐요. 부분별로 운동을 나눌 근거가 부족해요."
+    },
+    "first_dorsal_interosseous": {
+      "start": "첫째·둘째 손허리뼈",
+      "end": "검지 첫마디뼈 노쪽·폄근널힘줄",
+      "joints": "검지 손허리손가락",
+      "peer": "little",
+      "chapter": "5",
+      "policy": "pending",
+      "reason": "전체 경로를 봐요. 부분별로 운동을 나눌 근거가 부족해요."
+    },
+    "rhomboid_major": {
+      "start": "위등뼈 가시돌기",
+      "end": "어깨뼈 안쪽모서리 아래",
+      "joints": "어깨뼈·가슴우리",
+      "peer": "rhomboid_minor",
+      "chapter": "5",
+      "policy": "pending",
+      "reason": "전체 경로를 봐요. 부분별로 운동을 나눌 근거가 부족해요."
+    },
+    "rhomboid_minor": {
+      "start": "목덜미인대·목등 경계",
+      "end": "어깨뼈가시 안쪽 끝",
+      "joints": "어깨뼈·가슴우리",
+      "peer": "rhomboid_major",
+      "chapter": "5",
+      "policy": "pending",
+      "reason": "전체 경로를 봐요. 부분별로 운동을 나눌 근거가 부족해요."
+    },
+    "latissimus_dorsi": {
+      "start": "아래등뼈·등허리근막·골반·아래 갈비뼈",
+      "end": "위팔뼈 결절사이고랑 바닥",
+      "joints": "어깨·몸통",
+      "peer": "pectoralis_major",
+      "chapter": "5",
+      "policy": "pending",
+      "reason": "전체 경로를 봐요. 부분별로 운동을 나눌 근거가 부족해요."
+    },
+    "thoracic": {
+      "start": "아래 갈비뼈 각",
+      "end": "위 갈비뼈 각·아래목뼈",
+      "joints": "등뼈·갈비뼈",
+      "peer": "longissimus",
+      "chapter": "3",
+      "policy": "pending",
+      "reason": "전체 경로를 봐요. 부분별로 운동을 나눌 근거가 부족해요."
+    },
+    "longissimus": {
+      "start": "엉치뼈·골반·허리뼈",
+      "end": "등뼈 가로돌기·갈비뼈",
+      "joints": "등허리뼈",
+      "peer": "thoracic",
+      "chapter": "3",
+      "policy": "pending",
+      "reason": "전체 경로를 봐요. 부분별로 운동을 나눌 근거가 부족해요."
+    },
+    "lumbar": {
+      "start": "골반 능선·엉치뼈",
+      "end": "아래 갈비뼈·허리뼈 가로돌기",
+      "joints": "등허리뼈",
+      "peer": "longissimus",
+      "chapter": "3",
+      "policy": "pending",
+      "reason": "전체 경로를 봐요. 부분별로 운동을 나눌 근거가 부족해요."
+    },
+    "lumbar_multifidus": {
+      "start": "엉치뼈·엉덩뼈 뒤·허리뼈 꼭지돌기",
+      "end": "위쪽 여러 분절의 가시돌기",
+      "joints": "허리뼈 분절",
+      "peer": "longissimus",
+      "chapter": "3",
+      "policy": "pending",
+      "reason": "전체 경로를 봐요. 부분별로 운동을 나눌 근거가 부족해요."
+    },
+    "quadratus_lumborum": {
+      "start": "골반 능선·엉덩허리인대",
+      "end": "열두째 갈비뼈·허리뼈 가로돌기",
+      "joints": "허리뼈·갈비뼈",
+      "peer": "lumbar",
+      "chapter": "4",
+      "policy": "pending",
+      "reason": "전체 경로를 봐요. 부분별로 운동을 나눌 근거가 부족해요."
+    },
+    "rectus_abdominis": {
+      "start": "두덩뼈 능선·결합",
+      "end": "칼돌기·다섯째~일곱째 갈비연골",
+      "joints": "몸통·골반",
+      "peer": "external_oblique",
+      "chapter": "4",
+      "policy": "observe",
+      "reason": "구조와 동작의 관계를 관찰해요. 직접 운동은 연결하지 않았어요."
+    },
+    "external_oblique": {
+      "start": "아래 여덟 갈비뼈",
+      "end": "백색선·골반 능선·두덩뼈",
+      "joints": "몸통·골반",
+      "peer": "internal_oblique",
+      "chapter": "4",
+      "policy": "observe",
+      "reason": "구조와 동작의 관계를 관찰해요. 직접 운동은 연결하지 않았어요."
+    },
+    "internal_oblique": {
+      "start": "등허리근막·골반 능선·샅고랑인대",
+      "end": "아래 갈비뼈·백색선·두덩뼈",
+      "joints": "몸통·골반",
+      "peer": "external_oblique",
+      "chapter": "4",
+      "policy": "observe",
+      "reason": "구조와 동작의 관계를 관찰해요. 직접 운동은 연결하지 않았어요."
+    },
+    "transversus_abdominis": {
+      "start": "아래 갈비연골·등허리근막·골반·샅고랑인대",
+      "end": "백색선·두덩뼈",
+      "joints": "복벽·몸통",
+      "peer": "internal_oblique",
+      "chapter": "4",
+      "policy": "observe",
+      "reason": "구조와 동작의 관계를 관찰해요. 직접 운동은 연결하지 않았어요."
+    },
+    "psoas_major": {
+      "start": "마지막 등뼈·허리뼈",
+      "end": "넙다리뼈 작은돌기",
+      "joints": "허리뼈·고관절",
+      "peer": "iliacus",
+      "chapter": "6",
+      "policy": "pending",
+      "reason": "전체 경로를 봐요. 부분별로 운동을 나눌 근거가 부족해요."
+    },
+    "iliacus": {
+      "start": "엉덩뼈오목",
+      "end": "넙다리뼈 작은돌기 부근",
+      "joints": "고관절",
+      "peer": "psoas_major",
+      "chapter": "6",
+      "policy": "pending",
+      "reason": "전체 경로를 봐요. 부분별로 운동을 나눌 근거가 부족해요."
+    },
+    "pectineus": {
+      "start": "두덩뼈 위가지",
+      "end": "넙다리뼈 두덩근선",
+      "joints": "고관절",
+      "peer": "adductor_brevis",
+      "chapter": "6",
+      "policy": "pending",
+      "reason": "전체 경로를 봐요. 부분별로 운동을 나눌 근거가 부족해요."
+    },
+    "adductor_longus": {
+      "start": "두덩뼈 몸통",
+      "end": "넙다리뼈 거친선 중간",
+      "joints": "고관절",
+      "peer": "gracilis",
+      "chapter": "6",
+      "direction": [
+        0.32,
+        -1,
+        -0.36
+      ],
+      "labels": [
+        "골반 가까이",
+        "허벅지 안쪽 중간",
+        "넙다리뼈 쪽"
+      ],
+      "policy": "highlight",
+      "reason": "구간을 바꾸면 확대 위치만 달라져요. 운동 순서는 같아요.",
+      "bones": [
+        "pelvis",
+        "femur"
+      ]
+    },
+    "adductor_brevis": {
+      "start": "두덩뼈 몸통·아래가지",
+      "end": "넙다리뼈 거친선 위쪽",
+      "joints": "고관절",
+      "peer": "adductor_longus",
+      "chapter": "6",
+      "policy": "pending",
+      "reason": "전체 경로를 봐요. 부분별로 운동을 나눌 근거가 부족해요."
+    },
+    "adductor_magnus": {
+      "start": "두덩뼈·궁둥뼈 가지와 궁둥뼈결절",
+      "end": "넙다리뼈 거친선·모음근결절 등",
+      "joints": "고관절",
+      "peer": "adductor_longus",
+      "chapter": "6",
+      "policy": "pending",
+      "reason": "전체 경로를 봐요. 부분별로 운동을 나눌 근거가 부족해요."
+    },
+    "gracilis": {
+      "start": "두덩뼈 몸통·아래가지",
+      "end": "정강뼈 위안쪽 거위발",
+      "joints": "고관절·무릎",
+      "peer": "adductor_longus",
+      "chapter": "6",
+      "direction": [
+        0.04,
+        -1,
+        -0.09
+      ],
+      "labels": [
+        "골반 가까이",
+        "허벅지 안쪽 중간",
+        "무릎 안쪽"
+      ],
+      "policy": "highlight",
+      "reason": "구간을 바꾸면 확대 위치만 달라져요. 운동 순서는 같아요.",
+      "bones": [
+        "pelvis",
+        "tibia"
+      ]
+    },
+    "maximus": {
+      "start": "엉덩뼈 뒤·엉치뼈·꼬리뼈",
+      "end": "엉덩정강근막띠·넙다리뼈 볼기근거친면",
+      "joints": "고관절",
+      "peer": "medius",
+      "chapter": "6",
+      "policy": "pending",
+      "reason": "전체 경로를 봐요. 부분별로 운동을 나눌 근거가 부족해요."
+    },
+    "medius": {
+      "start": "엉덩뼈 바깥쪽",
+      "end": "넙다리뼈 큰돌기 가쪽",
+      "joints": "고관절",
+      "peer": "gluteus_minimus",
+      "chapter": "6",
+      "policy": "pending",
+      "reason": "전체 경로를 봐요. 부분별로 운동을 나눌 근거가 부족해요."
+    },
+    "gluteus_minimus": {
+      "start": "엉덩뼈 바깥쪽 아래",
+      "end": "넙다리뼈 큰돌기 앞쪽",
+      "joints": "고관절",
+      "peer": "medius",
+      "chapter": "6",
+      "policy": "pending",
+      "reason": "전체 경로를 봐요. 부분별로 운동을 나눌 근거가 부족해요."
+    },
+    "tensor_fasciae_latae": {
+      "start": "골반 앞위가시·능선",
+      "end": "엉덩정강근막띠를 거쳐 정강뼈 가쪽",
+      "joints": "고관절·무릎 주변 근막",
+      "peer": "medius",
+      "chapter": "6",
+      "policy": "pending",
+      "reason": "전체 경로를 봐요. 부분별로 운동을 나눌 근거가 부족해요."
+    },
+    "piriformis": {
+      "start": "엉치뼈 앞면",
+      "end": "넙다리뼈 큰돌기 위쪽",
+      "joints": "고관절",
+      "peer": "gluteus_minimus",
+      "chapter": "6",
+      "policy": "pending",
+      "reason": "전체 경로를 봐요. 부분별로 운동을 나눌 근거가 부족해요."
+    },
+    "sartorius": {
+      "start": "골반 앞위가시",
+      "end": "정강뼈 위안쪽 거위발",
+      "joints": "고관절·무릎",
+      "peer": "gracilis",
+      "chapter": "6",
+      "direction": [
+        -0.12,
+        -1,
+        0.1
+      ],
+      "labels": [
+        "골반 가까이",
+        "허벅지 앞쪽 중간",
+        "무릎 안쪽"
+      ],
+      "policy": "highlight",
+      "reason": "구간을 바꾸면 확대 위치만 달라져요. 운동 순서는 같아요.",
+      "bones": [
+        "pelvis",
+        "tibia"
+      ]
+    },
+    "rectus": {
+      "start": "골반 앞아래가시·관절테두리 위",
+      "end": "무릎뼈를 거쳐 정강뼈거친면",
+      "joints": "고관절·무릎",
+      "peer": "vastus",
+      "chapter": "6",
+      "direction": [
+        -0.12,
+        -1,
+        0.1
+      ],
+      "labels": [
+        "골반 가까이",
+        "허벅지 앞쪽 중간",
+        "무릎 가까이"
+      ],
+      "policy": "order",
+      "reason": "선택한 쪽에서 살펴보기 쉬운 관절 동작부터 보여 드려요.",
+      "order": [
+        "legRaise",
+        "quadStretch",
+        "kneeExtend"
+      ],
+      "bones": [
+        "pelvis",
+        "patella"
+      ]
+    },
+    "vastus": {
+      "start": "넙다리뼈 거친선 안쪽 등",
+      "end": "무릎뼈를 거쳐 정강뼈거친면",
+      "joints": "무릎",
+      "peer": "rectus",
+      "chapter": "6",
+      "direction": [
+        0,
+        -1,
+        0.08
+      ],
+      "labels": [
+        "허벅지 위쪽",
+        "허벅지 중간",
+        "무릎 가까이"
+      ],
+      "policy": "highlight",
+      "reason": "구간을 바꾸면 확대 위치만 달라져요. 운동 순서는 같아요.",
+      "bones": [
+        "femur",
+        "patella"
+      ]
+    },
+    "vastus_lateralis": {
+      "start": "큰돌기·넙다리뼈 거친선 가쪽 등",
+      "end": "무릎뼈를 거쳐 정강뼈거친면",
+      "joints": "무릎",
+      "peer": "rectus",
+      "chapter": "6",
+      "direction": [
+        0,
+        -1,
+        0.08
+      ],
+      "labels": [
+        "허벅지 위쪽",
+        "허벅지 중간",
+        "무릎 가까이"
+      ],
+      "policy": "highlight",
+      "reason": "구간을 바꾸면 확대 위치만 달라져요. 운동 순서는 같아요.",
+      "bones": [
+        "femur",
+        "patella"
+      ]
+    },
+    "vastus_intermedius": {
+      "start": "넙다리뼈 앞·가쪽",
+      "end": "무릎뼈를 거쳐 정강뼈거친면",
+      "joints": "무릎",
+      "peer": "rectus",
+      "chapter": "6",
+      "direction": [
+        0,
+        -1,
+        0.08
+      ],
+      "labels": [
+        "허벅지 위쪽",
+        "허벅지 중간",
+        "무릎 가까이"
+      ],
+      "policy": "highlight",
+      "reason": "구간을 바꾸면 확대 위치만 달라져요. 운동 순서는 같아요.",
+      "bones": [
+        "femur",
+        "patella"
+      ]
+    },
+    "hamstring": {
+      "start": "궁둥뼈결절·넙다리뼈 뒤",
+      "end": "종아리뼈 머리",
+      "joints": "고관절(긴갈래)·무릎",
+      "peer": "semitendinosus",
+      "chapter": "6",
+      "direction": [
+        0.05,
+        -1,
+        0
+      ],
+      "labels": [
+        "허벅지 위쪽",
+        "허벅지 뒤쪽 중간",
+        "무릎 가까이"
+      ],
+      "policy": "order",
+      "reason": "선택한 쪽에서 살펴보기 쉬운 관절 동작부터 보여 드려요.",
+      "order": [
+        "bridge",
+        "hamStretch",
+        "hamCurl"
+      ],
+      "bones": [
+        "pelvis",
+        "fibula"
+      ]
+    },
+    "semitendinosus": {
+      "start": "궁둥뼈결절",
+      "end": "정강뼈 위안쪽 거위발",
+      "joints": "고관절·무릎",
+      "peer": "semimembranosus",
+      "chapter": "6",
+      "direction": [
+        0.05,
+        -1,
+        0
+      ],
+      "labels": [
+        "허벅지 위쪽",
+        "허벅지 뒤쪽 중간",
+        "무릎 가까이"
+      ],
+      "policy": "order",
+      "reason": "선택한 쪽에서 살펴보기 쉬운 관절 동작부터 보여 드려요.",
+      "order": [
+        "bridge",
+        "hamStretch",
+        "hamCurl"
+      ],
+      "bones": [
+        "pelvis",
+        "tibia"
+      ]
+    },
+    "semimembranosus": {
+      "start": "궁둥뼈결절",
+      "end": "정강뼈 안쪽관절융기 뒤",
+      "joints": "고관절·무릎",
+      "peer": "semitendinosus",
+      "chapter": "6",
+      "direction": [
+        0.05,
+        -1,
+        0
+      ],
+      "labels": [
+        "골반 가까이",
+        "허벅지 뒤쪽 중간",
+        "무릎 가까이"
+      ],
+      "policy": "order",
+      "reason": "선택한 쪽에서 살펴보기 쉬운 관절 동작부터 보여 드려요.",
+      "order": [
+        "",
+        "hamStretch",
+        "hamCurl"
+      ],
+      "bones": [
+        "pelvis",
+        "tibia"
+      ]
+    },
+    "popliteus": {
+      "start": "넙다리뼈 가쪽관절융기",
+      "end": "정강뼈 위뒤쪽",
+      "joints": "무릎",
+      "peer": "semimembranosus",
+      "chapter": "6",
+      "policy": "observe",
+      "reason": "구조와 동작의 관계를 관찰해요. 직접 운동은 연결하지 않았어요."
+    },
+    "calf": {
+      "start": "넙다리뼈 양쪽 관절융기 부근",
+      "end": "아킬레스힘줄을 거쳐 뒤꿈치뼈",
+      "joints": "무릎·발목",
+      "peer": "soleus",
+      "chapter": "6",
+      "direction": [
+        0,
+        -1,
+        -0.13
+      ],
+      "labels": [
+        "무릎 뒤쪽",
+        "종아리 중간",
+        "발목 쪽"
+      ],
+      "policy": "order",
+      "reason": "선택한 쪽에서 살펴보기 쉬운 관절 동작부터 보여 드려요.",
+      "order": [
+        "calfStraight",
+        "calfStraight",
+        "heelRaise"
+      ],
+      "bones": [
+        "femur",
+        "calcaneus"
+      ]
+    },
+    "soleus": {
+      "start": "정강뼈 뒤·종아리뼈 위쪽",
+      "end": "아킬레스힘줄을 거쳐 뒤꿈치뼈",
+      "joints": "발목",
+      "peer": "calf",
+      "chapter": "6",
+      "direction": [
+        0,
+        -1,
+        -0.1
+      ],
+      "labels": [
+        "무릎 아래쪽",
+        "종아리 중간",
+        "발목 쪽"
+      ],
+      "policy": "order",
+      "reason": "선택한 쪽에서 살펴보기 쉬운 관절 동작부터 보여 드려요.",
+      "order": [
+        "calfBent",
+        "calfBent",
+        "heelRaise"
+      ],
+      "bones": [
+        "tibia",
+        "calcaneus"
+      ]
+    },
+    "tibialis": {
+      "start": "정강뼈 위가쪽·뼈사이막",
+      "end": "안쪽쐐기뼈·첫째 발허리뼈",
+      "joints": "발목·발 안쪽",
+      "peer": "tibialis_posterior",
+      "chapter": "6",
+      "direction": [
+        0,
+        -1,
+        0
+      ],
+      "labels": [
+        "무릎 아래쪽",
+        "아래다리 중간",
+        "발목 쪽"
+      ],
+      "policy": "highlight",
+      "reason": "구간을 바꾸면 확대 위치만 달라져요. 운동 순서는 같아요.",
+      "bones": [
+        "tibia",
+        "firstMetatarsal"
+      ]
+    },
+    "tibialis_posterior": {
+      "start": "정강뼈·종아리뼈·뼈사이막",
+      "end": "발배뼈 등 발 안쪽 여러 뼈",
+      "joints": "발목·발 안쪽",
+      "peer": "tibialis",
+      "chapter": "6",
+      "direction": [
+        0,
+        -1,
+        0
+      ],
+      "labels": [
+        "무릎 아래쪽",
+        "아래다리 중간",
+        "발목 쪽"
+      ],
+      "policy": "highlight",
+      "reason": "구간을 바꾸면 확대 위치만 달라져요. 운동 순서는 같아요.",
+      "bones": [
+        "tibia",
+        "navicular"
+      ]
+    },
+    "fibularis": {
+      "start": "종아리뼈 머리·위가쪽",
+      "end": "첫째 발허리뼈·안쪽쐐기뼈",
+      "joints": "발목·발바닥",
+      "peer": "fibularis_brevis",
+      "chapter": "6",
+      "direction": [
+        0,
+        -1,
+        0
+      ],
+      "labels": [
+        "무릎 아래쪽",
+        "아래다리 중간",
+        "발목 쪽"
+      ],
+      "policy": "highlight",
+      "reason": "구간을 바꾸면 확대 위치만 달라져요. 운동 순서는 같아요.",
+      "bones": [
+        "fibula",
+        "firstMetatarsal"
+      ]
+    },
+    "fibularis_brevis": {
+      "start": "종아리뼈 아래 가쪽",
+      "end": "다섯째 발허리뼈 바닥",
+      "joints": "발목·발 가쪽",
+      "peer": "fibularis",
+      "chapter": "6",
+      "direction": [
+        0,
+        -1,
+        0
+      ],
+      "labels": [
+        "종아리 가쪽",
+        "발목 가쪽 위",
+        "발 가쪽"
+      ],
+      "policy": "highlight",
+      "reason": "구간을 바꾸면 확대 위치만 달라져요. 운동 순서는 같아요.",
+      "bones": [
+        "fibula",
+        "fifthMetatarsal"
+      ]
+    },
+    "extensor_digitorum_longus": {
+      "start": "정강뼈 가쪽관절융기·종아리뼈",
+      "end": "둘째~다섯째 중간·끝발가락뼈",
+      "joints": "발목·발가락",
+      "peer": "extensor_hallucis_longus",
+      "chapter": "6",
+      "policy": "pending",
+      "reason": "전체 경로를 봐요. 부분별로 운동을 나눌 근거가 부족해요."
+    },
+    "extensor_hallucis_longus": {
+      "start": "종아리뼈 앞쪽·뼈사이막",
+      "end": "엄지 끝발가락뼈",
+      "joints": "발목·엄지발가락",
+      "peer": "extensor_digitorum_longus",
+      "chapter": "6",
+      "policy": "pending",
+      "reason": "전체 경로를 봐요. 부분별로 운동을 나눌 근거가 부족해요."
+    },
+    "flexor_hallucis_longus": {
+      "start": "종아리뼈 뒤·뼈사이막",
+      "end": "엄지 끝발가락뼈",
+      "joints": "발목·엄지발가락",
+      "peer": "flexor_digitorum_longus",
+      "chapter": "6",
+      "policy": "pending",
+      "reason": "전체 경로를 봐요. 부분별로 운동을 나눌 근거가 부족해요."
+    },
+    "flexor_digitorum_longus": {
+      "start": "정강뼈 뒤",
+      "end": "둘째~다섯째 끝발가락뼈",
+      "joints": "발목·발가락",
+      "peer": "flexor_hallucis_longus",
+      "chapter": "6",
+      "policy": "pending",
+      "reason": "전체 경로를 봐요. 부분별로 운동을 나눌 근거가 부족해요."
+    },
+    "hallux": {
+      "start": "뒤꿈치뼈 안쪽",
+      "end": "엄지 첫마디뼈 안쪽",
+      "joints": "엄지 발허리발가락",
+      "peer": "flexor_hallucis_brevis",
+      "chapter": "6",
+      "policy": "pending",
+      "reason": "전체 경로를 봐요. 부분별로 운동을 나눌 근거가 부족해요."
+    },
+    "flexor_hallucis_brevis": {
+      "start": "입방뼈·가쪽쐐기뼈",
+      "end": "엄지 첫마디뼈 양쪽",
+      "joints": "엄지 발허리발가락",
+      "peer": "hallux",
+      "chapter": "6",
+      "policy": "pending",
+      "reason": "전체 경로를 봐요. 부분별로 운동을 나눌 근거가 부족해요."
+    },
+    "flexor_digitorum_brevis": {
+      "start": "뒤꿈치뼈·발바닥널힘줄",
+      "end": "둘째~다섯째 중간발가락뼈",
+      "joints": "발가락",
+      "peer": "flexor_digitorum_longus",
+      "chapter": "6",
+      "policy": "pending",
+      "reason": "전체 경로를 봐요. 부분별로 운동을 나눌 근거가 부족해요."
+    },
+    "littletoe": {
+      "start": "뒤꿈치뼈·발바닥널힘줄",
+      "end": "새끼 첫마디뼈 가쪽",
+      "joints": "새끼 발허리발가락",
+      "peer": "hallux",
+      "chapter": "6",
+      "policy": "pending",
+      "reason": "전체 경로를 봐요. 부분별로 운동을 나눌 근거가 부족해요."
+    }
+  },
+  "landmarks": {
+    "scapula": [
+      "FJ3384",
+      "FJ3279"
+    ],
+    "humerus": [
+      "FJ3368",
+      "FJ3262"
+    ],
+    "ulna": [
+      "FJ3391",
+      "FJ3286"
+    ],
+    "radius": [
+      "FJ3349",
+      "FJ3277"
+    ],
+    "second": [
+      "FJ3352",
+      "FJ3243"
+    ],
+    "third": [
+      "FJ3354",
+      "FJ3246"
+    ],
+    "fifth": [
+      "FJ3358",
+      "FJ3252"
+    ],
+    "pisiform": [
+      "FJ3382",
+      "FJ3276"
+    ],
+    "pelvis": [
+      "FJ3152",
+      "FJ3288"
+    ],
+    "femur": [
+      "FJ3365",
+      "FJ3259"
+    ],
+    "tibia": [
+      "FJ3387",
+      "FJ3282"
+    ],
+    "fibula": [
+      "FJ3366",
+      "FJ3260"
+    ],
+    "patella": [
+      "FJ3381",
+      "FJ3275"
+    ],
+    "calcaneus": [
+      "FJ3360",
+      "FJ3256"
+    ],
+    "firstMetatarsal": [
+      "FJ3351",
+      "FJ3241"
+    ],
+    "fifthMetatarsal": [
+      "FJ3359",
+      "FJ3253"
+    ],
+    "navicular": [
+      "FJ3308",
+      "FJ3307"
+    ]
+  }
+}

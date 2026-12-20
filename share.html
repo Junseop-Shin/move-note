@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="referrer" content="no-referrer">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; worker-src 'self'; style-src 'self' 'unsafe-inline'; connect-src 'none'; form-action 'none'; base-uri 'none'; img-src 'self' data:">
+<meta name="theme-color" content="#f7f9f7">
+<meta name="description" content="3D 전신에서 불편한 위치를 표시하고, 동작별 느낌과 변화를 한 장의 메모로 공유해 보세요.">
+<title>무브노트 · 내 움직임 기록</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%2235%22%20height%3D%2235%22%20viewBox%3D%220%200%2036%2036%22%20aria-hidden%3D%22true%22%3E%3Crect%20width%3D%2236%22%20height%3D%2236%22%20rx%3D%2212%22%20fill%3D%22%23006956%22%2F%3E%3Cpath%20d%3D%22M7%2024%2013%2012%2018%2024%2023%2012%2029%2024%22%20fill%3D%22none%22%20stroke%3D%22%23caffda%22%20stroke-width%3D%223.8%22%20stroke-linejoin%3D%22round%22%20stroke-linecap%3D%22round%22%2F%3E%3Ccircle%20cx%3D%2218%22%20cy%3D%228%22%20r%3D%222.3%22%20fill%3D%22white%22%2F%3E%3C%2Fsvg%3E">
+<link rel="apple-touch-icon" href="assets/app-180.png">
+<link rel="preload" as="script" href="assets/skin-1.js">
+<link rel="stylesheet" href="screen.css">
+<link rel="stylesheet" href="studio.css">
+<script defer src="assets/three.min.js"></script>
+<script defer src="mesh-loader.js"></script>
+<script defer src="studio.js"></script>
+<script defer src="assets/surface-data.js"></script>
+<script defer src="surface.js"></script>
+<script defer src="viewer.js"></script>
+<script defer src="notes.js"></script>
+<script defer src="assets/knowledge.js"></script>
+<script defer src="body-map.js"></script>
+<script defer src="sharing.js"></script>
+<script defer src="assets/wrist-guide.js"></script>
+<script defer src="assets/wrist-demos.js"></script>
+<script defer src="motion-poses.js"></script>
+<script defer src="motion-pair.js"></script>
+<script defer src="wrist-cues.js"></script>
+<script defer src="wrist-body.js"></script>
+<script defer src="wrist-model.js"></script>
+<script defer src="wrist.js"></script>
+<script defer src="assets/body-guide.js"></script>
+<script defer src="body-poses.js"></script>
+<script defer src="body-visual.js"></script>
+<script defer src="body-coach.js"></script>
+<script defer src="flow.js"></script>
+</head>
+<body>
+<header>
+  <div class="brand"><svg width="35" height="35" viewBox="0 0 36 36" aria-hidden="true"><rect width="36" height="36" rx="12" fill="#006956"/><path d="M7 24 13 12 18 24 23 12 29 24" fill="none" stroke="#caffda" stroke-width="3.8" stroke-linejoin="round" stroke-linecap="round"/><circle cx="18" cy="8" r="2.3" fill="white"/></svg>무브노트</div>
+  <div class="privacy"><svg width="17" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="8" width="14" height="10" rx="2"/><path d="M6 8V6a4 4 0 0 1 8 0v2M10 12v3"/></svg>기록은 내 기기에만</div>
+  <button id="history" class="lite"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4a2 2 0 0 1 2-2h12v19H7a2 2 0 0 1-2-2zM5 19a2 2 0 0 1 2-2h12M9 7h6M9 11h4"/></svg>저장한 기록</button>
+  <button id="reset" class="lite"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4v6h6M4 10a8.3 8.3 0 1 1 2 8"/></svg>처음부터</button>
+</header>
+<main>
+ <div class="stage" id="stage">
+  <canvas id="scene" tabindex="0" aria-label="전신 모델. 드래그해 돌리고 눌러서 표시하세요. 키보드는 방향키로 조준하고 Enter로 표시하세요."></canvas>
+  <canvas id="motion-lines" hidden aria-hidden="true"></canvas>
+  <canvas id="muscle-detail" hidden aria-hidden="true"></canvas>
+  <div id="map" hidden></div>
+  <div id="hover" hidden></div>
+  <div id="aim" hidden></div>
+  <span id="view-title">전신 보기</span>
+  <div class="views" role="group" aria-label="보는 방향">
+    <button id="front">앞</button><button id="back">뒤</button>
+  </div>
+  <div id="compass" aria-hidden="true"><span>오른쪽</span><span>왼쪽</span></div>
+  <div class="zoom" aria-label="화면 크기">
+    <button id="in" aria-label="확대">＋</button><button id="out" aria-label="축소">−</button><button id="fit" aria-label="시점 복원" title="시점 복원">⛶</button>
+  </div>
+  <div id="hint"></div>
+  <div id="controls" hidden>
+    <button id="pause">멈춤</button>
+    <input id="time" type="range" aria-label="동작 탐색" min="0" max="1000" value="0">
+    <button id="speed">1×</button>
+  </div>
+  <button id="quick-stop" aria-label="증상이 악화되거나 새로 생겼을 때 동작 중단" hidden>중단</button>
+  <div id="wrist-view" hidden>
+    <canvas id="wrist-canvas" aria-label="손과 아래팔 확대 모델"></canvas>
+    <canvas id="wrist-cues" aria-hidden="true"></canvas>
+    <span id="wrist-pin" hidden></span><span id="wrist-relief" hidden></span>
+    <div id="wrist-layer"></div>
+    <div id="wrist-head"></div>
+    <div id="wrist-missing" hidden>3D를 표시할 수 없어요. 아래의 위치 선택과 설명으로 계속할 수 있어요.</div>
+    <div id="wrist-caption" role="status"></div>
+    <div id="wrist-player" hidden><button id="wrist-play">재생</button><input id="wrist-time" type="range" min="0" max="100" value="0" aria-label="손목 동작 시점"></div>
+    <button id="wrist-stop" hidden>중단</button>
+  </div>
+  <div id="loading" role="status"><div><span class="spinner"></span>전신 모델을 준비하고 있어요…</div></div>
+  <div id="problem" role="alert" hidden><div>필요한 파일을 열지 못했어요. 압축을 완전히 푼 뒤 다시 열어 주세요.<br><button id="retry" type="button">다시 불러오기</button></div></div>
+ </div>
+ <section>
+   <nav aria-label="진행 단계"></nav>
+   <div id="panel"></div>
+   <a class="principles-link" href="principles.html" target="_blank" rel="noopener noreferrer">스트레칭과 보상 움직임의 원리 ↗</a>
+   <button id="halt" class="lite stop" hidden>악화되거나 새 증상이 있어요 · 중단</button>
+   <details id="sources" hidden>
+    <summary>참고 자료와 한계</summary>
+    <div id="source-list"></div>
+   </details>
+   <div id="status" role="status" aria-live="polite"></div>
+ </section>
+</main>
+<footer><div class="info-links"><span>일상 동작을 기록하는 성인용 참고 도구입니다.</span><button id="safety">안전 안내</button><button id="privacy">기록과 개인정보</button><a href="anatomy.html" target="_blank" rel="noopener noreferrer">전신 해부 보기 ↗</a><a id="motion-link" href="motions.html" target="_blank" rel="noopener noreferrer">손목 3D 동작 보기 ↗</a></div>
+ <div class="credit"><a href="https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html">BodyParts3D</a>, © The Database Center for Life Science licensed under <a href="https://creativecommons.org/licenses/by/4.0/">CC Attribution 4.0 International</a> · 부위 추출, 색상·좌표 변환 및 웹용 압축</div>
+ <div class="credit">등·허리 추가 모델 · Écorché, Z-Anatomy, BodyExplorer · <a href="assets/MODEL-CREDITS.txt">모델 출처와 수정 내역 · CC BY-SA 4.0</a></div>
+</footer>
+<dialog id="info" aria-labelledby="info-title"><div id="advice"></div><button id="close" class="primary">닫기</button></dialog>
+<dialog id="notes" aria-labelledby="notes-title">
+ <h2 id="notes-title">저장한 기록</h2>
+ <p id="notes-status" role="status"></p>
+ <div id="entries"></div>
+ <button class="lite danger" id="clear-notes">기록 전체 삭제</button>
+ <button class="primary" id="close-notes">닫기</button>
+</dialog>
+<noscript>무브노트를 사용하려면 브라우저에서 자바스크립트를 켜 주세요.</noscript>
+</body>
+</html>

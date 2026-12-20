@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; connect-src 'none'; form-action 'none'; base-uri 'none'">
+<title>근육과 동작 연구실 · 무브노트</title>
+<link rel="stylesheet" href="research/2026-12-14-muscles/lab.css">
+<link rel="stylesheet" href="studio.css">
+<script defer src="assets/three.min.js"></script>
+<script defer src="assets/anatomy-data.js"></script>
+<script defer src="mesh-loader.js"></script>
+<script defer src="studio.js"></script>
+<script defer src="research/2026-12-14-muscles/lab-data.js"></script>
+<script defer src="research/2026-12-14-muscles/lab.js"></script>
+</head>
+<body>
+<header><strong>무브노트</strong><span>근육과 동작 연구실</span><a href="anatomy.html">전신 해부 보기 ↗</a></header>
+<main>
+<section class="view">
+ <div class="bar"><h1 id="title">왼쪽 가슴</h1><div id="sides" role="group" aria-label="모델 기준 방향"></div></div>
+ <div class="frame studio">
+  <canvas id="model" tabindex="0" aria-label="근육과 뼈. 드래그나 화살표로 회전하고 휠 또는 더하기와 빼기로 확대합니다."></canvas>
+  <div id="waiting" role="status">3D 해부 자료를 불러오는 중</div>
+  <div class="tools"><button id="out" aria-label="축소">−</button><button id="reset">시점 복원</button><button id="in" aria-label="확대">+</button></div>
+ </div>
+ <div class="key"><span id="legend">연구에서 살펴본 근육</span><span>선택한 근육</span><button id="bones" aria-pressed="true">뼈 표시</button></div>
+ <p id="model-note"></p>
+</section>
+<section class="content">
+ <details id="areas"><summary>부위 바꾸기 <span id="selection"></span></summary><div id="region-list"></div></details>
+ <h2>어떤 움직임을 비교했나요?</h2>
+ <div id="contexts"></div>
+ <p id="safety"></p>
+ <div class="card" aria-live="polite">
+   <div id="type"></div>
+   <h2 id="focus"></h2>
+   <p id="finding"></p><p id="limit"></p>
+   <div id="paper"></div>
+ </div>
+ <h2>근육별로 더 알아보기</h2>
+ <div id="zones"></div><div id="names"></div>
+ <div id="source"></div><div id="related"></div>
+</section>
+</main>
+<footer>문헌 검토용 화면입니다. 실험을 따라 하거나 통증 원인을 판별하는 데 사용하지 마세요. 갑작스러운 심한 가슴 통증이나 호흡 곤란이 있으면 즉시 119에 도움을 요청하세요.<br>
+<a href="https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html">BodyParts3D</a>, © The Database Center for Life Science · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> · 선택, 좌표 변환, 압축, 표시색 변경
+</footer>
+</body>
+</html>

@@ -1,0 +1,42 @@
+{
+  "12": {
+    "count": 9,
+    "meanPct": 0.54,
+    "maxPct": 1.83,
+    "peak": 11.8,
+    "inWindow": true,
+    "linearMeanPct": 4.73
+  },
+  "13": {
+    "count": 9,
+    "meanPct": 1.75,
+    "maxPct": 7.0,
+    "peak": 13.0,
+    "inWindow": true,
+    "linearMeanPct": 1.44
+  },
+  "14": {
+    "count": 7,
+    "meanPct": 1.48,
+    "maxPct": 3.25,
+    "peak": 3.4,
+    "inWindow": true,
+    "linearMeanPct": 2.53
+  },
+  "15": {
+    "count": 9,
+    "meanPct": 3.39,
+    "maxPct": 6.97,
+    "peak": 2.6,
+    "inWindow": true,
+    "linearMeanPct": 7.03
+  },
+  "16": {
+    "count": 8,
+    "meanPct": 2.34,
+    "maxPct": 5.09,
+    "peak": 2.2,
+    "inWindow": true,
+    "linearMeanPct": 2.73
+  }
+}

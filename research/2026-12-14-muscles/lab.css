@@ -1,0 +1,66 @@
+*{box-sizing:border-box}
+:root{--ink:#193a38;--green:#00685b;--line:#d7e4df;--dim:#4f6864}
+body{background:#f6f8f6;max-width:1400px;margin:auto;padding:0 4%;font:16px/1.57 -apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;color:var(--ink);word-break:keep-all;overflow-wrap:anywhere;letter-spacing:-.025em}
+a{color:var(--green);text-underline-offset:4px;font-size:14px}
+header,.key,.bar,.tools,#sides,#region-list,#names,#zones,#contexts,#related{display:flex;align-items:center;gap:7px;flex-wrap:wrap}
+header{padding:20px 0;gap:12px;color:var(--dim);font-size:15px}
+header strong{font-size:22px;color:var(--green);letter-spacing:-.08em}
+header>a,.key button,#selection{margin-left:auto}
+main{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:20px;align-items:start}
+section{background:#fff;border:1px solid var(--line);border-radius:22px;overflow:hidden}
+.content{padding:25px 30px}
+.view{position:sticky;top:12px}
+.bar{justify-content:space-between;padding:20px 22px;gap:8px}
+h1,h2,p{margin:0}
+h1{font-size:27px;line-height:1.25;letter-spacing:-.055em}
+h2{font-size:19px;margin:23px 0 12px;line-height:1.42}
+p{margin:9px 0;font-size:15px}
+.frame{position:relative;background:radial-gradient(ellipse at 50% 40%,#f7fbf7,#ddeae6);height:clamp(330px,calc(100svh - 336px),650px)}
+canvas{display:block;width:100%;height:100%;touch-action:none;cursor:grab}
+canvas:active{cursor:grabbing}
+#waiting,.tools{position:absolute;left:50%;transform:translateX(-50%);background:#fff;border-radius:14px;white-space:nowrap}
+#waiting{top:42%;padding:12px;max-width:92%;white-space:normal}
+.tools{bottom:14px;padding:4px;gap:3px;flex-wrap:nowrap}
+.tools button{border:0}
+.tools button:not(#reset){font-size:19px;padding:4px 13px}
+button,summary{font:inherit;letter-spacing:inherit;font-size:14px;cursor:pointer;color:inherit;font-weight:600}
+button{padding:8px 12px;border-radius:10px;background:white;border:1px solid var(--line);min-height:38px;text-align:left}
+button:hover{background:#e7f3ed}
+button[aria-pressed=true]{color:#fff;border-color:var(--green);background:var(--green)}
+:focus-visible{outline:3px solid #b36c19;outline-offset:2px}
+.key{padding:12px 20px 5px;gap:13px;font-size:13px;color:var(--dim)}
+.key span:before{content:'';display:inline-block;background:#008374;width:10px;height:10px;border-radius:50%;margin-right:5px}
+.key span:nth-child(2):before{background:#d45b3e}
+.key button{background:transparent;color:var(--dim);font-size:13px;min-height:32px;padding:4px 9px}
+#model-note{font-size:13px;margin:4px 20px 17px;color:var(--dim)}
+details{border-bottom:1px solid var(--line);padding-bottom:15px}
+summary{font-size:16px}
+#selection{float:right;font-weight:500;color:var(--green)}
+#region-list{margin-top:15px}
+#safety,#limit,#source{font-size:14px;color:var(--dim)}
+#safety{margin-top:15px}
+#safety.caution{padding:12px 14px;border-left:3px solid #d88d55;background:#fff7ee;color:#784218}
+.card{margin-top:16px;padding:19px;background:#eff6f2;border-radius:14px}
+.card h2{margin:6px 0 8px;font-size:20px}
+#type,#paper{font-size:13px;color:#396a61}
+#limit{border-top:1px solid #d2e4db;padding-top:10px}
+#paper a,#source a{display:inline-block;margin-right:10px}
+#zones{margin-bottom:8px}
+#zones:empty{display:none}
+#zones button{font-size:13px;border:0;min-height:34px}
+#names button[data-focus=yes]{border-color:#53a99e;background:#e5f6f1;color:#005f52}
+#names button[aria-pressed=true]{border-color:#ad452f;background:#ad452f;color:white}
+#source{margin-top:13px}
+#related:not(:empty){margin-top:10px}
+#related:not(:empty):before{content:'이 근육을 다룬 연구';width:100%;font-size:14px;font-weight:600}
+#related button{font-size:13px}
+footer{color:var(--dim);font-size:13px;margin:22px 0 30px}
+footer a{font-size:inherit}
+@media(max-width:840px){
+ body{padding:0 12px}header{font-size:13px;gap:9px;padding:12px 3px}header strong{font-size:18px}header a{font-size:12px}
+ main{display:block}.view{position:relative;top:auto;margin-bottom:12px}
+ .bar{padding:12px 14px}h1{font-size:21px}.content{padding:16px}
+ .frame{height:clamp(240px,38svh,375px)}.key{gap:7px;font-size:12px;padding:9px 12px 3px}
+ #model-note{margin:4px 13px 12px;font-size:12px}
+ #sides{gap:3px}button{padding:7px 9px}.tools{bottom:8px}
+}

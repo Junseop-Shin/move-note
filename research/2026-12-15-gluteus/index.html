@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; connect-src 'none'; form-action 'none'; base-uri 'none'; img-src 'self' data:">
+<title>큰볼기근 · 무브노트</title>
+<link rel="stylesheet" href="../../motions.css">
+<link rel="stylesheet" href="study.css">
+<script defer src="../../assets/three.min.js"></script>
+<script defer src="../../mesh-loader.js"></script>
+<script defer src="../../studio.js"></script>
+<script defer src="../../viewer.js"></script>
+<script defer id="body" src="../../assets/model.js"></script>
+<script defer id="hip" src="../../assets/detail-2.js"></script>
+<script defer src="timing.js"></script>
+<script defer src="study.js"></script>
+</head>
+<body>
+<header>
+  <a href="../../share.html"><svg viewBox="0 0 36 36" width="32" aria-hidden="true"><rect width="36" height="36" rx="12" fill="#006956"/><path d="M7 24 13 12 18 24 23 12 29 24" fill="none" stroke="#caffda" stroke-width="3.8" stroke-linejoin="round" stroke-linecap="round"/></svg>무브노트</a>
+  <strong>큰 근육의 움직임</strong><small class="home">연구용 · 미배포</small>
+</header>
+<main>
+  <article>
+    <div class="title"><div><small>엉덩이 뒤쪽　/　Gluteus maximus</small><h1>큰볼기근 <span>대둔근</span></h1></div></div>
+    <div id="choices" role="group" aria-label="동작 선택"></div>
+    <div class="stage">
+      <div class="caption"><span id="legend">주황 · 큰볼기근의 위치 예시</span><button id="angle">시점 전환</button></div>
+      <div class="frame">
+        <canvas id="scene" aria-label="전신 움직임과 큰볼기근 3D"></canvas>
+        <span id="notice" role="status">3D 모델을 준비하고 있어요…</span>
+      </div>
+      <div id="player">
+        <button id="play">재생</button><input id="timeline" type="range" min="0" value="0" step=".01" aria-label="동작 시점">
+        <button id="rate">1×</button><button id="focus">골반 확대</button>
+      </div>
+    </div>
+    <div id="steps" role="group" aria-label="주요 자세"></div>
+  </article>
+  <aside>
+    <small id="position"></small>
+    <h2 id="title"></h2>
+    <p id="description"></p>
+    <div id="layers"><button id="show" aria-pressed="true">큰볼기근 표시</button><button id="switch">좌우 반전</button></div>
+    <section>
+      <h2>자료에서 확인한 내용</h2>
+      <p id="evidence"></p>
+      <p id="limit"></p>
+      <div class="source"><a id="paper" target="_blank" rel="noreferrer noopener"></a><a id="source" target="_blank" rel="noreferrer noopener">시범 원문 ↗</a></div>
+    </section>
+    <p class="safety">자세를 비교하는 화면이에요. 주황색은 근육이 있는 위치를 보여 줘요. 힘의 세기나 통증의 원인을 나타내지 않아요.</p>
+  </aside>
+</main>
+<footer>시범 참고 Physitrack · 동작 모델 Innerscene / MakeHuman · <a href="https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html">BodyParts3D</a> © DBCLS · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> · 근육 분리, 위치·색상 및 동작 변형</footer>
+</body>
+</html>

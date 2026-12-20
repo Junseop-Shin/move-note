@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; connect-src 'none'; form-action 'none'; base-uri 'none'; img-src 'self' data:">
+<title>전신 해부 모델 · 무브노트</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%2234%22%20height%3D%2234%22%20viewBox%3D%220%200%2036%2036%22%20aria-hidden%3D%22true%22%3E%3Crect%20width%3D%2236%22%20height%3D%2236%22%20rx%3D%2212%22%20fill%3D%22%23006956%22%2F%3E%3Cpath%20d%3D%22M7%2024%2013%2012%2018%2024%2023%2012%2029%2024%22%20fill%3D%22none%22%20stroke%3D%22%23caffda%22%20stroke-width%3D%223.8%22%20stroke-linejoin%3D%22round%22%20stroke-linecap%3D%22round%22%2F%3E%3Ccircle%20cx%3D%2218%22%20cy%3D%228%22%20r%3D%222.3%22%20fill%3D%22white%22%2F%3E%3C%2Fsvg%3E">
+<link rel="stylesheet" href="anatomy.css">
+<link rel="stylesheet" href="studio.css">
+<script defer src="assets/three.min.js"></script>
+<script defer src="anatomy-labels.js"></script>
+<script defer src="mesh-loader.js"></script>
+<script defer src="studio.js"></script>
+<script defer src="assets/anatomy-data.js"></script>
+<script defer src="anatomy.js"></script>
+</head>
+<body>
+<header>
+  <div class="brand"><svg width="34" height="34" viewBox="0 0 36 36" aria-hidden="true"><rect width="36" height="36" rx="12" fill="#006956"/><path d="M7 24 13 12 18 24 23 12 29 24" fill="none" stroke="#caffda" stroke-width="3.8" stroke-linejoin="round" stroke-linecap="round"/><circle cx="18" cy="8" r="2.3" fill="white"/></svg>무브노트</div>
+  <span class="tag">해부 탐색</span>
+  <a href="share.html" class="demo">무브노트로 돌아가기</a>
+  <a href="assets/anatomy.glb" download class="download" title="원본 배율의 편집용 전신 모델 · 74 MB">
+    <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 2v13m-5-5 5 5 5-5M4 15v6h16v-6"/></svg>GLB 저장</a>
+</header>
+<main>
+ <section id="stage" aria-label="전신 3D 보기">
+  <canvas id="atlas" tabindex="0" aria-label="인체를 드래그해 돌리고 눌러서 선택합니다. 방향키로 회전하고 더하기와 빼기로 확대 또는 축소합니다."></canvas>
+  <div class="angles group" role="group" aria-label="보는 방향">
+    <button data-view="0" aria-pressed="true">앞</button><button data-view="90" aria-pressed="false">옆</button><button data-view="180" aria-pressed="false">뒤</button>
+  </div>
+  <div class="tools group">
+    <button id="plus" aria-label="확대" title="확대">+</button>
+    <button id="minus" aria-label="축소" title="축소">−</button>
+    <button id="home" aria-label="전신으로 돌아가기" title="전신으로 돌아가기"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true"><path d="M3 9V3h6m6 0h6v6M3 15v6h6m6 0h6v-6"/></svg></button>
+  </div>
+  <button id="restore" hidden>숨긴 구조 복원</button>
+  <div id="tip" hidden></div>
+  <div class="hint">드래그로 회전 <span>·</span> 휠로 확대 <span>·</span> Shift + 드래그로 이동</div>
+  <div class="mobileHint">한 손가락으로 회전 · 두 손가락으로 확대 및 이동</div>
+  <div id="loading" role="status">전신 모델을 준비하고 있어요…</div>
+ </section>
+ <aside>
+  <h1>전신 해부 모델</h1>
+  <p class="lead">모델에서 궁금한 부위를 직접 눌러 보세요.</p>
+  <div class="layers group" role="group" aria-label="표시할 구조">
+    <button data-layer="all" aria-pressed="true">전체</button>
+    <button data-layer="muscle" aria-pressed="false">근육</button>
+    <button data-layer="bone" aria-pressed="false">뼈</button>
+  </div>
+  <div class="fade"><label for="opacity">근육 불투명도</label><input id="opacity" type="range" min="0" max="100" step="5" value="100"><output id="percent" for="opacity">100%</output></div>
+  <div id="inspection" aria-live="polite">
+    <div id="empty">
+      <h2>구조를 하나씩 살펴보세요</h2>
+      <p>가려진 구조도 선택하면 앞에 보이도록 강조해요. 겉근육을 숨기거나 선택한 부분만 볼 수 있어요. 좌우는 모델 기준이에요.</p>
+    </div>
+    <div id="detail" hidden>
+      <div class="row"><span id="type"></span><button id="clear" aria-label="선택 해제">×</button></div>
+      <h2 id="name"></h2>
+      <p id="original" lang="en"></p>
+      <div id="info"></div>
+      <div id="actions">
+        <button id="focus">확대</button><button id="isolate" aria-pressed="false">단독 보기</button><button id="hide">숨기기</button>
+      </div>
+    </div>
+  </div>
+  <div class="row"><h2>구조 찾기</h2><span id="number"></span></div>
+  <div class="search">
+    <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg>
+    <input type="search" id="query" aria-label="전체 구조 검색" placeholder="삼각근, 어깨뼈, L4 등" autocomplete="off">
+  </div>
+  <div id="list" aria-label="모든 층에서 검색한 결과"></div>
+  <p class="note">참고용 정적 모델입니다. 일부 근육과 인대가 빠져 있고 한국어 명칭은 검수 전입니다.</p>
+ </aside>
+</main>
+<footer>
+ <a href="https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html">BodyParts3D</a>, © The Database Center for Life Science licensed under <a href="https://creativecommons.org/licenses/by/4.0/">CC Attribution 4.0 International</a>
+ <span> · 구조 추출, 축·단위 변환, 색상·한글명 추가 및 웹용 압축</span>
+</footer>
+</body>
+</html>

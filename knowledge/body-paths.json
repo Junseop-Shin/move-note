@@ -1,0 +1,72 @@
+{
+  "neck": [
+    ["옆을 돌아볼 때","눈만 옮길 때와 고개까지 돌릴 때를 구분해요.","sternocleidomastoid splenius_capitis","neckTurn neckBack"],
+    ["화면을 오래 볼 때","턱이 앞으로 나올 때와 어깨가 들리는 순간을 나눠 봐요.","trapezius levator_scapulae","neckTilt scap"],
+    ["한쪽으로 기울일 때","귀와 어깨 사이의 간격을 비교해요.","scalene levator_scapulae","neckTilt neckTurn"]
+  ],
+  "shoulder": [
+    ["선반에 손을 올릴 때","팔을 앞으로 올릴 때와 옆으로 들 때 어깨뼈가 따라가는 모습을 봐요.","deltoid supraspinatus serratus","armRaise wallSlide"],
+    ["팔을 뒤로 돌릴 때","팔꿈치 위치를 고정한 회전과 몸통 돌림을 구분해요.","infraspinatus teres_minor subscapularis","external internal"],
+    ["문이나 바를 밀 때","손으로 미는 동안 팔꿈치와 날개뼈가 움직이는 순서를 봐요.","serratus pectoralis_major pectoralis_minor","scap wallPress"]
+  ],
+  "upperarm": [
+    ["가방을 들어 올릴 때","같은 팔꿈치 각도에서 손바닥 방향을 비교해요.","biceps brachialis brachioradialis","palmUp curl"],
+    ["팔을 펴서 밀 때","팔꿈치가 펴질 때 위팔이 같이 움직이는지 봐요.","triceps","tricepsStretch triceps"],
+    ["반대쪽 어깨에 손을 댈 때","팔꿈치를 굽히는 것과 위팔을 가슴 앞으로 옮기는 것을 나눠요.","coracobrachialis biceps","armRaise elbowROM"]
+  ],
+  "elbow": [
+    ["팔을 굽혀 물건을 들 때","손바닥을 위로 돌렸을 때와 엄지가 위를 볼 때를 구분해요.","biceps brachialis brachioradialis","curl palmUp"],
+    ["팔을 끝까지 펼 때","팔꿈치 뒤쪽의 움직임과 어깨 위치를 봐요.","triceps anconeus","triceps tricepsStretch"],
+    ["손잡이를 돌리거나 쥘 때","손목을 굽히는 것과 아래팔이 돌아가는 것을 구분해요.","pronator supinator_muscle extensor_carpi_radialis_brevis","palmDown palmUp wristFlex"]
+  ],
+  "forearm": [
+    ["병뚜껑을 돌릴 때","손바닥이 위로 향할 때와 아래로 향할 때를 따로 봐요.","pronator pronator_quadratus supinator_muscle","palmUp palmDown"],
+    ["마우스나 키보드를 쓸 때","손목이 들리는 순간과 손가락을 펴는 순간을 나눠 봐요.","extensor_carpi_radialis_brevis extensor extensor_carpi_ulnaris","wristFlex fingerGlide"],
+    ["물건을 세게 쥘 때","손가락만 말릴 때와 손목까지 굽는 모습을 비교해요.","flexor flexor_carpi_ulnaris flexor_digitorum_superficialis","fingerGlide wristExtend"]
+  ],
+  "hand": [
+    ["엄지로 화면을 누를 때","엄지를 들어 올리는 방향과 다른 손끝을 향하는 방향을 구분해요.","thumb opponens_pollicis","thumbAway thumbOppose"],
+    ["물건을 쥐었다 놓을 때","손가락의 가운데 마디와 끝마디를 구분해요.","flexor_digitorum_superficialis flexor_digitorum_profundus extensor_digitorum_communis","fingerGlide fingerSpread"],
+    ["손가락을 벌릴 때","손목 전체의 기울임과 손가락 사이의 간격을 비교해요.","little first_dorsal_interosseous","fingerSpread wristSide"]
+  ],
+  "upperback": [
+    ["양팔을 앞으로 뻗을 때","날개뼈가 서로 멀어지는 정도를 봐요.","rhomboid_major rhomboid_minor trapezius","reach scap"],
+    ["고개를 숙이고 오래 앉아 있을 때","고개 기울기와 등 위쪽 움직임을 나눠 봐요.","levator_scapulae trapezius","neckTilt scap"],
+    ["몸을 돌려 뒤를 볼 때","가슴과 골반이 같은 방향으로 따라가는지 봐요.","thoracic longissimus","sideBend trunkTurn"]
+  ],
+  "lumbar": [
+    ["오래 앉았다 일어날 때","골반을 기울이는 순간과 엉덩이가 떨어지는 순간을 구분해요.","lumbar longissimus lumbar_multifidus","pelvic bridge"],
+    ["몸을 옆으로 기울일 때","아래 갈비뼈와 골반 사이 간격을 양쪽으로 비교해요.","quadratus_lumborum lumbar","sideBend kneeHug"],
+    ["한쪽 다리를 들 때","다리를 들어 올릴 때 골반이 기우는지 봐요.","psoas_major lumbar_multifidus","hipMarch pelvic"]
+  ],
+  "hip": [
+    ["의자에서 일어날 때","발을 고정하고 골반이 들리는 동작을 봐요.","maximus","bridge kneeHug"],
+    ["계단이나 한 발 지지 때","버티는 다리와 들어 올리는 다리를 나누어 봐요.","medius gluteus_minimus tensor_fasciae_latae","abduct clam"],
+    ["다리를 꼬거나 차에 탈 때","무릎이 들리는 방향과 바깥으로 열리는 방향을 비교해요.","piriformis iliacus psoas_major","piriformis hipMarch"]
+  ],
+  "thigh": [
+    ["무릎을 펴거나 계단을 오를 때","고관절 각도가 달라질 때 무릎이 펴지는 모습을 봐요.","rectus vastus vastus_lateralis","quadStretch kneeExtend"],
+    ["무릎을 굽히거나 몸을 숙일 때","무릎을 굽힐 때와 엉덩관절을 펼 때를 비교해요.","hamstring semitendinosus semimembranosus","hamStretch hamCurl bridge"],
+    ["다리를 모으거나 옆으로 옮길 때","발을 딛고 옆으로 옮길 때와 누워 다리를 모을 때를 구분해요.","adductor_longus adductor_magnus gracilis","groinStretch adduct"]
+  ],
+  "knee": [
+    ["계단을 내려가거나 앉을 때","발이 닿은 상태에서 무릎과 발끝이 향하는 쪽을 봐요.","vastus vastus_lateralis calf","quadStretch kneeExtend calfStraight"],
+    ["무릎을 펴고 버틸 때","앉은 자세에서 허벅지와 정강이의 상대 각도를 비교해요.","rectus vastus_intermedius","kneeExtend quadStretch"],
+    ["다리를 뒤로 접을 때","뒤꿈치가 엉덩이 쪽으로 움직이는 순간을 봐요.","hamstring semimembranosus semitendinosus","hamCurl hamStretch"]
+  ],
+  "shin": [
+    ["보행 중 발을 들어 올릴 때","발가락을 펴는 것과 발등 전체를 드는 것을 구분해요.","tibialis extensor_digitorum_longus","toeUp ankleRange"],
+    ["뒤꿈치를 밀어낼 때","뒤쪽 무릎을 폈을 때와 굽혔을 때를 비교해요.","calf soleus","calfStraight calfBent"],
+    ["옆으로 디디거나 방향을 바꿀 때","종아리 바깥과 발바닥의 방향을 함께 봐요.","fibularis fibularis_brevis","evert ankleRange"]
+  ],
+  "ankle": [
+    ["계단을 내려갈 때","뒤꿈치가 남아 있는 동안 정강이가 기울어지는 모습을 봐요.","soleus calf","calfBent calfStraight"],
+    ["발 안쪽으로 체중을 옮길 때","안쪽 복사뼈 아래와 발 아치의 위치를 봐요.","tibialis_posterior tibialis","invert ankleRange"],
+    ["바깥쪽으로 디딜 때","발목이 기우는 방향과 정강이 회전을 구분해요.","fibularis fibularis_brevis","evert ankleRange"]
+  ],
+  "foot": [
+    ["발가락을 구부려 쥘 때","엄지발가락 뿌리와 끝을 구분해요.","flexor_hallucis_longus flexor_hallucis_brevis flexor_digitorum_brevis","toeStretch toeMove"],
+    ["발바닥을 밀어낼 때","뒤꿈치와 앞발이 닿는 시점을 비교해요.","hallux tibialis_posterior","arch heelRaise"],
+    ["발 바깥쪽으로 디딜 때","새끼발가락 움직임과 발목 기울임을 나누어 봐요.","littletoe fibularis","toeMove evert"]
+  ]
+}

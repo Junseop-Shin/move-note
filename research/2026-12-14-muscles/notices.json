@@ -1,0 +1,592 @@
+{
+  "35622675": {
+    "status": "verify_notice",
+    "notices": [
+      {
+        "relation": "ErratumIn",
+        "pmid": "38251042"
+      }
+    ],
+    "kinds": [
+      "Journal Article",
+      "Review"
+    ]
+  },
+  "42200270": {
+    "status": "verify_notice",
+    "notices": [
+      {
+        "relation": "ErratumIn",
+        "pmid": "42252699"
+      }
+    ],
+    "kinds": [
+      "Systematic Review",
+      "Journal Article"
+    ]
+  },
+  "11206820": {
+    "status": "verify_notice",
+    "notices": [
+      {
+        "relation": "ErratumIn",
+        "pmid": null
+      }
+    ],
+    "kinds": [
+      "Clinical Trial",
+      "Journal Article",
+      "Research Support, Non-U.S. Gov't"
+    ]
+  },
+  "38463996": {
+    "status": "verify_notice",
+    "notices": [
+      {
+        "relation": "UpdateIn",
+        "pmid": "38722753"
+      }
+    ],
+    "kinds": [
+      "Preprint",
+      "Journal Article"
+    ]
+  },
+  "33790400": {
+    "status": "verify_notice",
+    "notices": [
+      {
+        "relation": "ErratumIn",
+        "pmid": "33883681"
+      }
+    ],
+    "kinds": [
+      "Journal Article",
+      "Randomized Controlled Trial"
+    ]
+  },
+  "37565891": {
+    "status": "verify_notice",
+    "notices": [
+      {
+        "relation": "ErratumIn",
+        "pmid": "38206752"
+      }
+    ],
+    "kinds": [
+      "Journal Article"
+    ]
+  },
+  "33901247": {
+    "status": "verify_notice",
+    "notices": [
+      {
+        "relation": "ErratumIn",
+        "pmid": "35849589"
+      }
+    ],
+    "kinds": [
+      "Journal Article"
+    ]
+  },
+  "38765985": {
+    "status": "verify_notice",
+    "notices": [
+      {
+        "relation": "UpdateIn",
+        "pmid": "40679913"
+      }
+    ],
+    "kinds": [
+      "Journal Article",
+      "Preprint"
+    ]
+  },
+  "38237263": {
+    "status": "verify_notice",
+    "notices": [
+      {
+        "relation": "ErratumIn",
+        "pmid": "38866648"
+      }
+    ],
+    "kinds": [
+      "Clinical Trial",
+      "Journal Article",
+      "Research Support, Non-U.S. Gov't"
+    ]
+  },
+  "17702998": {
+    "status": "excluded",
+    "notices": null,
+    "kinds": [
+      "Clinical Trial",
+      "Duplicate Publication",
+      "Journal Article"
+    ]
+  },
+  "17431619": {
+    "status": "excluded",
+    "notices": [
+      {
+        "relation": "RetractionIn",
+        "pmid": "19513713"
+      }
+    ],
+    "kinds": [
+      "Journal Article",
+      "Randomized Controlled Trial",
+      "Retracted Publication"
+    ]
+  },
+  "32163325": {
+    "status": "verify_notice",
+    "notices": [
+      {
+        "relation": "ErratumIn",
+        "pmid": "32530377"
+      }
+    ],
+    "kinds": [
+      "Journal Article",
+      "Research Support, Non-U.S. Gov't"
+    ]
+  },
+  "23121477": {
+    "status": "verify_notice",
+    "notices": [
+      {
+        "relation": "ErratumIn",
+        "pmid": null
+      }
+    ],
+    "kinds": [
+      "Journal Article",
+      "Research Support, Non-U.S. Gov't"
+    ]
+  },
+  "42249474": {
+    "status": "verify_notice",
+    "notices": [
+      {
+        "relation": "ErratumIn",
+        "pmid": "42926203"
+      }
+    ],
+    "kinds": [
+      "Journal Article"
+    ]
+  },
+  "22032998": {
+    "status": "verify_notice",
+    "notices": [
+      {
+        "relation": "ErratumIn",
+        "pmid": null
+      }
+    ],
+    "kinds": [
+      "Comparative Study",
+      "Journal Article",
+      "Randomized Controlled Trial"
+    ]
+  },
+  "39518383": {
+    "status": "verify_notice",
+    "notices": [
+      {
+        "relation": "ErratumIn",
+        "pmid": "41226112"
+      }
+    ],
+    "kinds": [
+      "Journal Article"
+    ]
+  },
+  "41226112": {
+    "status": "excluded",
+    "notices": [
+      {
+        "relation": "ErratumFor",
+        "pmid": "39518383"
+      }
+    ],
+    "kinds": [
+      "Published Erratum"
+    ]
+  },
+  "20593204": {
+    "status": "verify_notice",
+    "notices": [
+      {
+        "relation": "ErratumIn",
+        "pmid": null
+      }
+    ],
+    "kinds": [
+      "Comparative Study",
+      "Journal Article",
+      "Randomized Controlled Trial",
+      "Research Support, Non-U.S. Gov't"
+    ]
+  },
+  "36135425": {
+    "status": "excluded",
+    "notices": [
+      {
+        "relation": "ExpressionOfConcernIn",
+        "pmid": "41718180"
+      }
+    ],
+    "kinds": [
+      "Journal Article"
+    ]
+  },
+  "37979641": {
+    "status": "verify_notice",
+    "notices": [
+      {
+        "relation": "ErratumIn",
+        "pmid": "40434322"
+      }
+    ],
+    "kinds": [
+      "Journal Article",
+      "Research Support, Non-U.S. Gov't"
+    ]
+  },
+  "38884172": {
+    "status": "verify_notice",
+    "notices": [
+      {
+        "relation": "UpdateOf",
+        "pmid": "20824867"
+      }
+    ],
+    "kinds": [
+      "Journal Article",
+      "Systematic Review",
+      "Meta-Analysis"
+    ]
+  },
+  "36166431": {
+    "status": "verify_notice",
+    "notices": [
+      {
+        "relation": "ErratumIn",
+        "pmid": "40435150"
+      }
+    ],
+    "kinds": [
+      "Journal Article"
+    ]
+  },
+  "41331647": {
+    "status": "verify_notice",
+    "notices": [
+      {
+        "relation": "ErratumIn",
+        "pmid": "42001175"
+      }
+    ],
+    "kinds": [
+      "Journal Article"
+    ]
+  },
+  "39718525": {
+    "status": "verify_notice",
+    "notices": [
+      {
+        "relation": "ErratumIn",
+        "pmid": "40473373"
+      }
+    ],
+    "kinds": [
+      "Journal Article"
+    ]
+  },
+  "16533350": {
+    "status": "verify_notice",
+    "notices": [
+      {
+        "relation": "ErratumIn",
+        "pmid": null
+      }
+    ],
+    "kinds": [
+      "Journal Article",
+      "Research Support, Non-U.S. Gov't"
+    ]
+  },
+  "28530448": {
+    "status": "verify_notice",
+    "notices": [
+      {
+        "relation": "ErratumIn",
+        "pmid": "36626615"
+      }
+    ],
+    "kinds": [
+      "Journal Article",
+      "Randomized Controlled Trial"
+    ]
+  },
+  "42291380": {
+    "status": "verify_notice",
+    "notices": [
+      {
+        "relation": "ErratumIn",
+        "pmid": "42780112"
+      }
+    ],
+    "kinds": [
+      "Journal Article"
+    ]
+  },
+  "27085996": {
+    "status": "verify_notice",
+    "notices": [
+      {
+        "relation": "ErratumIn",
+        "pmid": "27443549"
+      }
+    ],
+    "kinds": [
+      "Journal Article",
+      "Randomized Controlled Trial"
+    ]
+  },
+  "39043949": {
+    "status": "verify_notice",
+    "notices": [
+      {
+        "relation": "ErratumIn",
+        "pmid": "39340672"
+      }
+    ],
+    "kinds": [
+      "Journal Article",
+      "Comparative Study"
+    ]
+  },
+  "40783763": {
+    "status": "verify_notice",
+    "notices": [
+      {
+        "relation": "ErratumIn",
+        "pmid": "41390452"
+      }
+    ],
+    "kinds": [
+      "Journal Article"
+    ]
+  },
+  "39764299": {
+    "status": "excluded",
+    "notices": [
+      {
+        "relation": "RetractionIn",
+        "pmid": "40171178"
+      }
+    ],
+    "kinds": [
+      "Journal Article",
+      "Retracted Publication"
+    ]
+  },
+  "31808555": {
+    "status": "verify_notice",
+    "notices": [
+      {
+        "relation": "UpdateOf",
+        "pmid": "23835682"
+      }
+    ],
+    "kinds": [
+      "Journal Article",
+      "Meta-Analysis",
+      "Research Support, Non-U.S. Gov't",
+      "Systematic Review"
+    ]
+  },
+  "34375990": {
+    "status": "verify_notice",
+    "notices": [
+      {
+        "relation": "ErratumIn",
+        "pmid": "34583397"
+      }
+    ],
+    "kinds": [
+      "Journal Article",
+      "Randomized Controlled Trial"
+    ]
+  },
+  "30779716": {
+    "status": "excluded",
+    "notices": [
+      {
+        "relation": "ExpressionOfConcernIn",
+        "pmid": "33060463"
+      },
+      {
+        "relation": "RetractionIn",
+        "pmid": "33986236"
+      }
+    ],
+    "kinds": [
+      "Journal Article",
+      "Randomized Controlled Trial",
+      "Retracted Publication"
+    ]
+  },
+  "32252103": {
+    "status": "verify_notice",
+    "notices": [
+      {
+        "relation": "ErratumIn",
+        "pmid": "33733437"
+      }
+    ],
+    "kinds": [
+      "Journal Article",
+      "Randomized Controlled Trial"
+    ]
+  },
+  "40266553": {
+    "status": "verify_notice",
+    "notices": [
+      {
+        "relation": "ErratumIn",
+        "pmid": "40898006"
+      }
+    ],
+    "kinds": [
+      "Journal Article",
+      "Randomized Controlled Trial",
+      "Research Support, Non-U.S. Gov't"
+    ]
+  },
+  "33767255": {
+    "status": "verify_notice",
+    "notices": [
+      {
+        "relation": "ErratumIn",
+        "pmid": "34326445"
+      }
+    ],
+    "kinds": [
+      "Journal Article",
+      "Randomized Controlled Trial",
+      "Research Support, Non-U.S. Gov't"
+    ]
+  },
+  "37956135": {
+    "status": "verify_notice",
+    "notices": [
+      {
+        "relation": "ErratumIn",
+        "pmid": "38241237"
+      }
+    ],
+    "kinds": [
+      "Clinical Trial Protocol",
+      "Journal Article",
+      "Research Support, Non-U.S. Gov't"
+    ]
+  },
+  "39251643": {
+    "status": "verify_notice",
+    "notices": [
+      {
+        "relation": "ErratumIn",
+        "pmid": "39548186"
+      }
+    ],
+    "kinds": [
+      "Journal Article",
+      "Randomized Controlled Trial"
+    ]
+  },
+  "12917959": {
+    "status": "verify_notice",
+    "notices": [
+      {
+        "relation": "UpdateIn",
+        "pmid": "20091543"
+      }
+    ],
+    "kinds": [
+      "Journal Article",
+      "Systematic Review"
+    ]
+  },
+  "31642203": {
+    "status": "verify_notice",
+    "notices": [
+      {
+        "relation": "ErratumIn",
+        "pmid": "33029945"
+      }
+    ],
+    "kinds": [
+      "Journal Article",
+      "Systematic Review"
+    ]
+  },
+  "31475359": {
+    "status": "verify_notice",
+    "notices": [
+      {
+        "relation": "ErratumIn",
+        "pmid": "41198602"
+      }
+    ],
+    "kinds": [
+      "Journal Article",
+      "Systematic Review"
+    ]
+  },
+  "40827942": {
+    "status": "excluded",
+    "notices": [
+      {
+        "relation": "RetractionIn",
+        "pmid": "41975640"
+      }
+    ],
+    "kinds": [
+      "Journal Article",
+      "Meta-Analysis",
+      "Systematic Review",
+      "Retracted Publication"
+    ]
+  },
+  "27660368": {
+    "status": "verify_notice",
+    "notices": [
+      {
+        "relation": "ErratumIn",
+        "pmid": "30661012"
+      }
+    ],
+    "kinds": [
+      "Journal Article",
+      "Randomized Controlled Trial"
+    ]
+  },
+  "31502142": {
+    "status": "verify_notice",
+    "notices": [
+      {
+        "relation": "ErratumIn",
+        "pmid": "31701414"
+      }
+    ],
+    "kinds": [
+      "Journal Article",
+      "Meta-Analysis",
+      "Systematic Review"
+    ]
+  }
+}

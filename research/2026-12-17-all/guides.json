@@ -1,0 +1,250 @@
+{
+  "aaos": {
+    "title": "Foot and Ankle Conditioning Program - OrthoInfo - AAOS",
+    "url": "https://orthoinfo.aaos.org/en/recovery/foot-and-ankle-conditioning-program/",
+    "note": "발목·발의 1·2번은 뒷무릎 굽힘이 다르다. 6번 발목 운동, 8번 수건 쥐기, 9번 저항 운동의 대상과 도구를 구분한다.",
+    "method": "기존 웹 자료"
+  },
+  "adduct": {
+    "title": "Physiotherapy advice for groin strain | Berkshire Healthcare NHS Foundation Trust",
+    "url": "https://www.berkshirehealthcare.nhs.uk/advice/groin-strain",
+    "note": "1번 무릎 사이 모으기와 2번 브리지 결합, 3번 옆으로 누워 아래쪽 다리 들기를 별개 과제로 둔다. 손상 회복 순서는 옮기지 않는다.",
+    "method": "기존 웹 자료"
+  },
+  "arm": {
+    "title": "Elbow ROM - South Tees Hospitals NHS Foundation Trust",
+    "url": "https://www.southtees.nhs.uk/resources/elbow-rom/",
+    "note": "팔꿈치 굽힘과 폄의 시작·끝 방향을 확인한다. 별도의 중량 처방에는 사용하지 않는다.",
+    "method": "기존 웹 자료"
+  },
+  "back": {
+    "title": "Back Pain: Calderdale and Huddersfield NHS Foundation Trust",
+    "url": "https://www.cht.nhs.uk/services/clinical-services/physiotherapy-outpatients/the-low-back/back-pain",
+    "note": "골반 기울이기와 누워 무릎을 옆으로 넘기는 장면이 섞여 있다. 수업 영상은 단일 동작과 구분한다.",
+    "method": "기존 웹 자료"
+  },
+  "breathing": {
+    "title": "Breathing exercises for stress - NHS",
+    "url": "https://www.nhs.uk/mental-health/self-help/guides-tools-and-activities/breathing-exercises-for-stress/",
+    "note": "앉거나 누운 환경을 비교하는 출처다. 갈비사이근 개별 활동을 판정하지 않는다.",
+    "method": "기존 웹 자료"
+  },
+  "cervical": {
+    "title": "Cervical Spine: Calderdale and Huddersfield NHS Foundation Trust",
+    "url": "https://www.cht.nhs.uk/services/clinical-services/physiotherapy-outpatients/neck/cervical-spine",
+    "note": "머리와 손의 접촉면이 비슷해도 회전과 옆 굽힘 방향을 나눈다. 수건·손을 쓰는 구간은 분리한다.",
+    "method": "기존 웹 자료"
+  },
+  "cuff": {
+    "title": "Subacromial Pain: Calderdale and Huddersfield NHS Foundation Trust",
+    "url": "https://www.cht.nhs.uk/services/clinical-services/physiotherapy-outpatients/shoulder/subacromial-pain",
+    "note": "벽 미끄러뜨리기, 밀기, 안팎 회전을 구분한다. 누운 회전은 서서 밴드를 당기는 장면과 구별한다.",
+    "method": "기존 웹 자료"
+  },
+  "early": {
+    "title": "Early knee exercises videos | CUH",
+    "url": "https://www.cuh.nhs.uk/our-services/physiotherapy-outpatients/outpatient-physio-resources/resources/knee/early-knee-exercises/",
+    "note": "단계별 영상이다. 2단계 표본은 선 자세와 균형 과제라 앉아서 무릎 펴기의 단독 출처로 쓰지 않는다.",
+    "method": "기존 웹 자료"
+  },
+  "fingers": {
+    "title": "Hand therapy active finger exercises | CUH",
+    "url": "https://www.cuh.nhs.uk/patient-information/hand-therapy-active-finger-exercises/",
+    "note": "손가락 뿌리와 가운데·끝마디의 굽힘 순서를 확인한다. 부목이 있는 조건과 분리한다.",
+    "method": "기존 웹 자료"
+  },
+  "forearmmov": {
+    "title": "Hand Therapy Active Wrist exercises | CUH",
+    "url": "https://www.cuh.nhs.uk/patient-information/hand-therapy-active-wrist-exercises/",
+    "note": "손목 자체를 움직이는 방향을 확인한다. 두 손을 대거나 외부 하중을 주는 과제에는 별도 자료가 필요하다.",
+    "method": "기존 웹 자료"
+  },
+  "general": {
+    "title": "Sitting exercises - NHS",
+    "url": "https://www.nhs.uk/live-well/exercise/sitting-exercises/",
+    "note": "의자에 앉아 가슴 펴기·몸통 회전·무릎 들기·발목 움직이기·목 돌리기의 지지점을 구분한다.",
+    "method": "기존 웹 자료"
+  },
+  "hand": {
+    "title": "Hand therapy exercise videos - South Tees Hospitals NHS Foundation Trust",
+    "url": "https://www.southtees.nhs.uk/services/physiotherapy/hand-therapy/hand-therapy-exercise-videos/",
+    "note": "손가락 활주와 마디 고정, 손목·엄지·팔꿈치의 능동 움직임을 분리한다. 수술·신경 활주 영상을 일반 운동으로 전용하지 않는다.",
+    "method": "기존 웹 자료"
+  },
+  "heels": {
+    "title": "Plantar Heel Pain: Calderdale and Huddersfield NHS Foundation Trust",
+    "url": "https://www.cht.nhs.uk/services/clinical-services/physiotherapy-outpatients/foot-ankle/plantar-fasciitis",
+    "note": "발꿈치 통증을 위한 단계별 자료다. 발판과 한 발 지지 난이도를 일반 순서로 사용하지 않는다.",
+    "method": "기존 웹 자료"
+  },
+  "hip": {
+    "title": "Hip Conditioning Program - OrthoInfo - AAOS",
+    "url": "https://orthoinfo.aaos.org/en/recovery/hip-conditioning-program/",
+    "note": "5번 위 다리 벌리기, 6번 아래 다리 모으기, 7번 엎드린 폄, 8·9번 무릎 열기와 발 들기를 구별한다.",
+    "method": "기존 웹 자료"
+  },
+  "hipstretch": {
+    "title": "Stretches for the hip | CUH",
+    "url": "https://www.cuh.nhs.uk/patient-information/stretches-for-the-hip/",
+    "note": "엎드린 앞 허벅지 늘리기 등 자세와 지지점을 확인한다. 선 자세와 동등하다고 보지 않는다.",
+    "method": "기존 웹 자료"
+  },
+  "isometric": {
+    "title": "Hand therapy isometric wrist exercises | CUH",
+    "url": "https://www.cuh.nhs.uk/patient-information/hand-therapy-isometric-wrist-exercises/",
+    "note": "손목을 움직이지 않고 반대 손으로 저항하는 방향을 확인한다. 영상에서 접촉만 보고 힘의 크기를 정하지 않는다.",
+    "method": "기존 웹 자료"
+  },
+  "jaw": {
+    "title": "Temporomandibular Disorders (TMD) - Newcastle Hospitals NHS Foundation Trust",
+    "url": "https://www.newcastle-hospitals.nhs.uk/resources/temporomandibular-disorders-tmd/",
+    "note": "턱관절 관련 안내의 범위로 제한한다. 머리 전체의 통증이나 입을 억지로 벌리는 방법에 사용하지 않는다.",
+    "method": "기존 웹 자료"
+  },
+  "jawvid": {
+    "title": "Facial pain - Newcastle Hospitals NHS Foundation Trust",
+    "url": "https://www.newcastle-hospitals.nhs.uk/services/facial-pain/",
+    "note": "일상 관리와 턱 운동 장면을 분리한다. 얼굴을 누르는 압력과 관절 조작 지시는 제외한다.",
+    "method": "기존 웹 자료"
+  },
+  "knee": {
+    "title": "Knee Conditioning Program - OrthoInfo - AAOS",
+    "url": "https://orthoinfo.aaos.org/en/recovery/knee-conditioning-program/",
+    "note": "4번 반 스쿼트, 5번 무릎 굽힘, 7번 무릎 폄, 8번 편 다리 들기에서 움직이는 관절과 받침이 다르다.",
+    "method": "기존 웹 자료"
+  },
+  "lateral": {
+    "title": "Lateral hip pain: Calderdale and Huddersfield NHS Foundation Trust",
+    "url": "https://www.cht.nhs.uk/services/clinical-services/physiotherapy-outpatients/hip/lateral-hip-pain",
+    "note": "가쪽 골반의 증상 설명과 여러 단계의 과제가 섞여 있다. 관련성만으로 단일 운동을 확정하지 않는다.",
+    "method": "기존 웹 자료"
+  },
+  "neck": {
+    "title": "Flexibility exercises - NHS",
+    "url": "https://www.nhs.uk/live-well/exercise/flexibility-exercises/",
+    "note": "고개 회전과 옆 기울임을 구분한다. 목의 등척성 회전 지시는 별도 보완 출처로 분리한다.",
+    "method": "기존 웹 자료"
+  },
+  "nhs": {
+    "title": "Strength exercises - NHS",
+    "url": "https://www.nhs.uk/live-well/exercise/strength-exercises/",
+    "note": "의자 일어서기, 작은 스쿼트, 벽 밀기, 팔꿈치 굽힘의 지지·도구 조건을 확인한다.",
+    "method": "기존 웹 자료"
+  },
+  "os3": {
+    "title": "11.3 Axial Muscles of the Head, Neck, and Back - Anatomy and Physiology 2e | OpenStax",
+    "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-3-axial-muscles-of-the-head-neck-and-back",
+    "note": "턱과 목·등 근육의 경로와 작용을 확인한다. 그림의 경계로 압통 위치를 결정하지 않는다.",
+    "method": "기존 웹 자료"
+  },
+  "os4": {
+    "title": "11.4 Axial Muscles of the Abdominal Wall, and Thorax - Anatomy and Physiology 2e | OpenStax",
+    "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-4-axial-muscles-of-the-abdominal-wall-and-thorax",
+    "note": "배벽과 가슴벽 근육의 층과 갈비뼈 연결을 확인한다. 개인의 호흡 이상을 판정하지 않는다.",
+    "method": "기존 웹 자료"
+  },
+  "os5": {
+    "title": "11.5 Muscles of the Pectoral Girdle and Upper Limbs - Anatomy and Physiology 2e | OpenStax",
+    "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-5-muscles-of-the-pectoral-girdle-and-upper-limbs",
+    "note": "날개뼈를 움직이는 근육과 위팔을 움직이는 근육을 나눈다. 아래팔 근육은 통과하는 관절도 확인한다.",
+    "method": "기존 웹 자료"
+  },
+  "os6": {
+    "title": "11.6 Appendicular Muscles of the Pelvic Girdle and Lower Limbs - Anatomy and Physiology 2e | OpenStax",
+    "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-6-appendicular-muscles-of-the-pelvic-girdle-and-lower-limbs",
+    "note": "골반·허벅지·다리·발의 근육 경로와 작용을 구분한다. 여러 관절을 지나는 근육의 효과를 한 관절로 환원하지 않는다.",
+    "method": "기존 웹 자료"
+  },
+  "ouh": {
+    "title": "Exercise videos - Physiotherapy at the NOC - Oxford University Hospitals",
+    "url": "https://www.ouh.nhs.uk/physiotherapy/outpatients/videos/",
+    "note": "엉덩이 근육 강화라는 제목만으로 다리 벌리기 형태를 지정하지 않는다. 1·2단계 표본에서 모두 무릎 굽힘이 보인다.",
+    "method": "기존 웹 자료"
+  },
+  "plantar": {
+    "title": "Plantar fasciitis | CUH",
+    "url": "https://www.cuh.nhs.uk/patient-information/plantar-fasciitis/",
+    "note": "발가락을 젖히는 형태와 벽에서 종아리를 늘리는 형태를 구분한다. 특정 질환의 시간·횟수는 옮기지 않는다.",
+    "method": "기존 웹 자료"
+  },
+  "shoulder": {
+    "title": "Rotator Cuff and Shoulder Conditioning Program - OrthoInfo - AAOS",
+    "url": "https://orthoinfo.aaos.org/en/recovery/rotator-cuff-and-shoulder-conditioning-program/",
+    "note": "3·4번 보조 회전과 8·9번 능동 회전, 10·11번 팔꿈치 굽힘·폄을 구분한다. 팔 높이와 반대 손 역할을 표시한다.",
+    "method": "기존 웹 자료"
+  },
+  "spine": {
+    "title": "Spine Conditioning Program - OrthoInfo - AAOS",
+    "url": "https://orthoinfo.aaos.org/en/recovery/spine-conditioning-program/",
+    "note": "5번 무릎 안기, 6번 네발 뻗기, 8번 무릎 옆 지지, 9~11번 브리지·복부 고정·윗몸 들기를 나눈다.",
+    "method": "기존 웹 자료"
+  },
+  "stretch": {
+    "title": "Strength and Flex exercise plan: How-to videos - NHS",
+    "url": "https://www.nhs.uk/live-well/exercise/strength-and-flex-exercise-plan-how-to-videos/",
+    "note": "여러 높이의 벽 밀기와 의자 일어서기 변형은 지지 조건을 기록한다. 준비 운동 전체를 한 동작으로 지정하지 않는다.",
+    "method": "기존 웹 자료"
+  },
+  "thumb": {
+    "title": "Thumb action range of motion (AROM) | Kent Community Health NHS Foundation Trust",
+    "url": "https://www.kentcht.nhs.uk/leaflet/thumbactionrangeofmotion-copy/",
+    "note": "엄지와 손끝을 마주 대는 동작, 손바닥 면과 나란히 또는 수직으로 벌리는 동작을 구분한다.",
+    "method": "기존 웹 자료"
+  },
+  "toes": {
+    "title": "Foot pain - Leeds Community Healthcare",
+    "url": "https://leedscommunityhealthcare.nhs.uk/our-services-a-z/podiatry/foot-pain/",
+    "note": "공과 밴드가 등장하는 시연을 도구 없는 아치 만들기와 구분한다. 발가락을 구부리는 수건 동작은 따로 둔다.",
+    "method": "기존 웹 자료"
+  },
+  "torbay": {
+    "title": "Foot and ankle pain exercises support videos - Podiatry -Torbay and South Devon NHS Foundation Trust",
+    "url": "https://www.torbayandsouthdevon.nhs.uk/services/podiatry/support-videos/foot-and-ankle-pain-exercises/",
+    "note": "발 안팎 저항과 종아리 늘리기를 구분한다. 아킬레스힘줄 프로그램은 일반 뒤꿈치 들기에서 분리한다.",
+    "method": "기존 웹 자료"
+  },
+  "west": {
+    "title": "Exercise videos :: West Hertfordshire Teaching Hospitals NHS Trust",
+    "url": "https://www.westhertshospitals.nhs.uk/services/physiotherapy-outpatients/exercise-videos",
+    "note": "앉거나 누운 호흡 장면의 손과 몸통 위치만 참조한다. 흉터·장 관리 영상은 제외한다.",
+    "method": "기존 웹 자료"
+  },
+  "wrist": {
+    "title": "Wrist, hand and thumb pain",
+    "url": "https://www.dynamichealth.nhs.uk/help-and-advice/wrist-hand-and-thumb-pain/",
+    "note": "손목과 엄지 동작의 범위를 확인한다. 저항 회전과 덤벨을 쥔 굽힘·폄은 각각 별도 대조가 필요하다.",
+    "method": "기존 웹 자료"
+  },
+  "levator": {
+    "title": "NCBI Bookshelf · Levator scapulae",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/31971759/",
+    "note": "목에서 날개뼈로 이어지는 견갑거근의 경로만 참조한다. 자세별 운동량 자료로 쓰지 않는다.",
+    "method": "PubMed 서지·초록"
+  },
+  "ecrl": {
+    "title": "NCBI Bookshelf · Wrist extensor muscles",
+    "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK534805/",
+    "note": "손목을 펴는 근육의 층과 노쪽·자쪽 경로를 나눈다. 공통 힘줄 근처 한 점으로 근육을 특정하지 않는다.",
+    "method": "도서 본문"
+  },
+  "fdi": {
+    "title": "NCBI Bookshelf · Hand dorsal interossei",
+    "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK536922/",
+    "note": "첫째 등쪽뼈사이근과 엄지 근육을 구별한다. 검지 벌림과 집기를 나눈다.",
+    "method": "도서 본문"
+  },
+  "intrinsic": {
+    "title": "NCBI Bookshelf · Plantar intrinsic foot muscles",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK539705/table/article-32230.table3/",
+    "note": "발바닥 고유근과 긴 굽힘근을 분리한다. 연결된 표의 세부 문구는 보류하고 장 본문을 참조한다.",
+    "method": "상위 장 확인 · 원표 보류",
+    "alternative": "https://www.ncbi.nlm.nih.gov/sites/books/NBK539705/"
+  },
+  "thorax": {
+    "title": "NCBI Bookshelf · Thorax muscles",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK538321/",
+    "note": "갈비사이근의 층과 가슴벽 구조 설명에만 쓴다. 개별 근육 활동량의 근거로 사용하지 않는다.",
+    "method": "PubMed 서지·초록",
+    "alternative": "https://pubmed.ncbi.nlm.nih.gov/30855905/"
+  }
+}
