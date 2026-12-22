@@ -1,4 +1,125 @@
 'use strict'
+// Sample the same bands used to colour the mesh. These are regions, not attachment points.
+function segmentCenters(parts,project){
+  const sums=[0,1,2].map(()=>new THREE.Vector3())
+  const counts=[0,0,0],point=new THREE.Vector3()
+  for(const part of parts){
+    const p=part.geometry.attributes.position
+    for(let i=0;i<p.count;i++){
+      point.fromBufferAttribute(p,i)
+      const t=project(point),band=Math.floor(t*3)
+      if(band<0||band>2||Math.abs(t-(band+.5)/3)>.08)continue
+      sums[band].add(point)
+      counts[band]++
+    }
+  }
+  return counts.every(Boolean)?sums.map((v,i)=>v.divideScalar(counts[i])):[]
+}
+function segmentLabels(parent){
+  const container=document.createElement('div')
+  container.className='segment-tags'
+  parent.append(container)
+  return (points=[],labels,selected,choose)=>{
+    if(points.length!==3){container.replaceChildren();return}
+    const w=parent.clientWidth,h=parent.clientHeight
+    const rank=points.map((p,i)=>i).sort((a,b)=>points[a].y-points[b].y||points[b].x-points[a].x)
+    points.forEach(({x,y,z},i)=>{
+      let tag=container.children[i]
+      if(!tag){
+        tag=document.createElement('button')
+        container.append(tag)
+        tag.append(document.createElement('span'),document.createElement('i'))
+      }
+      const left=x>0
+      tag.hidden=Math.abs(x)>.98||Math.abs(y)>.97||Math.abs(z)>1
+      tag.className=left?'left':'right'
+      tag.firstChild.textContent=labels[i]
+      tag.setAttribute('aria-pressed',i===selected)
+      tag.onclick=()=>choose(i)
+      const first=Math.max(126,h*.29),last=Math.min(h-80,h*.74)
+      const top=last-(last-first)*rank.indexOf(i)/2
+      tag.style.top=top+'px'
+      const dx=w*(x+1)/2-(left?18:w-18),dy=h*(1-y)/2-top
+      tag.lastChild.style.width=Math.hypot(dx,dy)+'px'
+      tag.lastChild.style.transform='rotate('+Math.atan2(dy,dx)+'rad)'
+    })
+  }
+}
+function copyPose(scene,cues,top,height){
+  const shot=document.createElement('div')
+  shot.className='pose-shot'
+  const full=scene.clientHeight
+  for(const source of [scene,cues]){
+    const frame=document.createElement('canvas')
+    frame.width=source.width
+    frame.height=Math.round(height/full*source.height)
+    frame.getContext('2d').drawImage(source,0,Math.round(top/full*source.height),frame.width,frame.height,0,0,frame.width,frame.height)
+    shot.append(frame)
+  }
+  return shot
+}
+function poseComparison(controls,labels,times,second,wrist=false){
+  const line=document.createElement('div')
+  line.className='pose-tools'
+  controls.before(line)
+  const open=bodyText(line,'button','나란히 보기','pose-open')
+  line.append(controls)
+  open.setAttribute('aria-haspopup','dialog')
+  open.onclick=()=>{
+    const model=wrist?wristModel:viewer
+    const poses=model?.poses?.(times)
+    if(!poses){
+      $('status').textContent='시연을 준비하고 있어요. 모델이 보이면 다시 눌러 주세요.'
+      return
+    }
+    const box=document.createElement('dialog')
+    box.className='pose-dialog'
+    box.setAttribute('aria-labelledby','pose-title')
+    const heading=bodyText(box,'div','','pose-top')
+    bodyText(heading,'strong','자세 비교')
+    const close=bodyText(heading,'button','닫기')
+    close.onclick=()=>box.close()
+    bodyText(box,'h2',$(wrist?'wrist-head':'view-title').textContent).id='pose-title'
+    bodyText(box,'p','같은 각도에서 본 시연이에요. 따라 하지 않고 두 자세의 차이를 살펴보세요.')
+    const grid=bodyText(box,'div','','pose-grid')
+    const slots=[0,second]
+    function draw(){
+      grid.replaceChildren()
+      slots.forEach((i,k)=>{
+        const figure=bodyText(grid,'div','','pose-pane')
+        const tabs=bodyText(figure,'div','','pose-tabs')
+        tabs.setAttribute('role','group')
+        tabs.setAttribute('aria-label',(k?'두':'첫')+' 번째 자세')
+        labels.forEach((label,j)=>{
+          const b=bodyText(tabs,'button',label)
+          b.setAttribute('aria-pressed',i===j)
+          b.onclick=()=>{
+            if(slots[1-k]===j)slots[1-k]=i
+            slots[k]=j
+            draw()
+            grid.children[k].querySelector('[aria-pressed=true]').focus({preventScroll:true})
+          }
+        })
+        figure.append(poses[i])
+      })
+    }
+    draw()
+    const tools=bodyText(box,'div','','pose-bottom')
+    const toggle=bodyText(tools,'button','안내선')
+    function guides(on){
+      toggle.setAttribute('aria-pressed',on)
+      grid.classList.toggle('plain',!on)
+    }
+    guides($(wrist?'wrist-guides':'guides').getAttribute('aria-pressed')==='true')
+    toggle.onclick=()=>guides(grid.classList.contains('plain'))
+    const stop=$(wrist?'wrist-stop':'quick-stop')
+    if(!stop.hidden)bodyText(tools,'button','중단','danger').onclick=()=>{box.close();stop.click()}
+    bodyText(tools,'button','시연으로 돌아가기','primary').onclick=()=>box.close()
+    box.onclose=()=>box.remove()
+    document.body.append(box)
+    box.showModal()
+  }
+}
 function createViewer(onPick,skin) {
   const T=THREE, V=T.Vector3, el=id=>document.getElementById(id)
   const canvas=el('scene'), stage=el('stage')
@@ -25,6 +146,53 @@ function createViewer(onPick,skin) {
   let mark=null, clip='', allowPick=true, running=false, progress=0, rate=1
   let yaw=0, pitch=.035, center=new V(), zoom=1, span=2, dirty=true
   let goal, pointer=null, last=0, group=''
+  let layer='all',relatedGroups=[],band=-1
+  const landmarks=el('landmarks'),pin=el('location-pin')
+  const tagSegments=segmentLabels(stage)
+  let centers=[],chooseSegment
+  const spotList=[
+    [['shoulder','어깨'],['elbow','팔꿈치'],['wrist','손목'],['thigh','허벅지'],['knee','무릎'],['ankle','발목']],
+    [['neck','목'],['upperback','등'],['lumbar','허리'],['hip','엉덩이'],['thigh','허벅지'],['shin','종아리']]
+  ]
+  function placeLabels(width,height,facing){
+    const rear=facing<0
+    landmarks.hidden=!!mark||!allowPick||!!clip||zoom!==1||Math.abs(facing)<.997||Math.abs(pitch)>.09||!!goal
+    el('compass').classList.toggle('with-labels',!landmarks.hidden)
+    if(!landmarks.hidden){
+      const signature=[width,height,rear].join('/')
+      if(landmarks.dataset.view!==signature){
+        landmarks.dataset.view=signature
+        landmarks.replaceChildren()
+        spotList[Number(rear)].forEach(([key,label],i)=>{
+          const left=i%2===0
+          const [x,y]=bodyCenters[key]
+          const top=height*(.5+(.775-y)/span)
+          const reach=width/2-x*height/span
+          const b=document.createElement('button')
+          b.textContent=label
+          b.className=left?'west':'east'
+          const side=(left!==rear)?'오른쪽':'왼쪽'
+          b.setAttribute('aria-label',side+' '+label+' 표시')
+          b.style.top=top+'px'
+          const inset=width*(matchMedia('(max-width:850px)').matches?.04:.09)
+          b.style.setProperty('--line-size','max(0px, calc('+(reach-inset)+'px - var(--tag)))')
+          b.onclick=()=>{
+            const hit=hitAt((left?-1:1)*2*x*height/span/width,1-2*top/height)
+            if(hit?.key===key){mark=hit;onPick(mark)}
+            else select(bodyPoint({key,side,zone:regions[key].zones?(rear?'back':'front'):'',rear}))
+          }
+          landmarks.append(b)
+        })
+      }
+    }
+    pin.hidden=true
+    if(!mark?.pos||clip||group||!['location','result'].includes(stage.dataset.page))return
+    const projected=mark.pos.clone().project(camera)
+    if(Math.cos(yaw-mark.angle)<.25)return
+    pin.hidden=false
+    pin.style.left=(1+projected.x)*50+'%'
+    pin.style.top=(1-projected.y)*50+'%'
+  }
   const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches
   function pose(t){
     surface.show(!clip)
@@ -52,6 +220,8 @@ function createViewer(onPick,skin) {
     const facing=Math.cos(yaw)
     el('compass').hidden=!!mark||!!clip||Math.abs(facing)<.9||zoom>1.2
     el('compass').classList.toggle('rear',facing<0)
+    placeLabels(width,full,facing)
+    if(centers.length)tagSegments(centers.map(v=>v.clone().project(camera)),bodyGuide.parts[group].route.labels,band,chooseSegment)
     visual.draw(motion,camera,width,full,height)
     dirty=false
   }
@@ -86,11 +256,13 @@ function createViewer(onPick,skin) {
       return
     }
     if(group){
-      const focus=surface.frame(group,mark)
+      const focus=surface.frame(group,mark,layer==='pair'?relatedGroups[0]:null)
       goal.center.set(...focus.center)
-      goal.span=Math.max(focus.span,ratio*focus.span*.86)
+      const padding=layer==='solo'||layer==='pair'?Math.max(1,stage.clientHeight/Math.max(160,stage.clientHeight-125)/1.53):1
+      goal.span=Math.max(focus.span*padding,ratio*focus.span*.86)
       goal.yaw=group==='pelvis'?0:sign*muscles[group].yaw
       if(mark.side==='가운데'&&group!=='pelvis')goal.yaw=Math.abs(muscles[group].yaw)>1.6?Math.PI:0
+      if(focus.pairYaw!==undefined)goal.yaw+=Math.atan(Math.tan(focus.pairYaw-goal.yaw))*.84
       goal.pitch=mark.key==='foot'&&['hallux','littletoe','flexor_hallucis_brevis','flexor_digitorum_brevis'].includes(group)?-1.1:group==='supraspinatus'?.56:.12
     }else if(clip&&clips[clip].guide.position==='누워서'){
       goal.center.set(0,.27,-.1)
@@ -186,10 +358,19 @@ function createViewer(onPick,skin) {
     pitch=T.MathUtils.clamp(pitch+dy*.008,-1.22,1.22)
     dirty=true
   }
+  const touches=new Map()
+  function distance(){
+    const [a,b]=touches.values()
+    return Math.hypot(a.x-b.x,a.y-b.y)
+  }
   canvas.onpointerdown=e=>{
     if(e.button!==0)return
-    pointer={id:e.pointerId,x:e.clientX,y:e.clientY,moved:false}
     canvas.setPointerCapture(e.pointerId)
+    if(e.pointerType==='touch'){
+      touches.set(e.pointerId,{x:e.clientX,y:e.clientY})
+      if(touches.size>1){pointer=null;return}
+    }
+    pointer={id:e.pointerId,x:e.clientX,y:e.clientY,moved:false}
     el('aim').hidden=true
     el('hover').hidden=true
   }
@@ -211,6 +392,13 @@ function createViewer(onPick,skin) {
     if(!pointer&&allowPick&&e.pointerType==='mouse'&&!hoverFrame){
       hoverFrame=requestAnimationFrame(()=>previewAt(e.offsetX,e.offsetY))
     }
+    if(touches.size===2&&touches.has(e.pointerId)){
+      const before=distance()
+      touches.set(e.pointerId,{x:e.clientX,y:e.clientY})
+      if(before>4)magnify(distance()/before)
+      return
+    }
+    if(touches.has(e.pointerId))touches.set(e.pointerId,{x:e.clientX,y:e.clientY})
     if(!pointer||pointer.id!==e.pointerId)return
     const dx=e.clientX-pointer.x,dy=e.clientY-pointer.y
     if(!pointer.moved&&Math.hypot(dx,dy)<5)return
@@ -224,12 +412,13 @@ function createViewer(onPick,skin) {
     pointer.x=e.clientX;pointer.y=e.clientY
   }
   canvas.onpointerup=e=>{
+    touches.delete(e.pointerId)
     if(!pointer||pointer.id!==e.pointerId)return
     const rect=canvas.getBoundingClientRect()
     if(!pointer.moved)selectAt(2*(e.clientX-rect.left)/rect.width-1,1-2*(e.clientY-rect.top)/rect.height)
     pointer=null
   }
-  canvas.onpointercancel=()=>{pointer=null}
+  canvas.onpointercancel=e=>{touches.delete(e.pointerId);pointer=null}
   let aimX=0,aimY=0
   canvas.onkeydown=e=>{
     if(!allowPick||!['Enter','ArrowRight','ArrowLeft','ArrowUp','ArrowDown'].includes(e.key))return
@@ -242,10 +431,17 @@ function createViewer(onPick,skin) {
     el('aim').style.left=(1+aimX)*50+'%'
     el('aim').style.top=(1-aimY)*50+'%'
   }
-  function magnify(k){zoom=T.MathUtils.clamp(zoom*k,.65,3.2);dirty=true}
+  function magnify(k){
+    zoom=T.MathUtils.clamp(zoom*k,.65,3.2)
+    if(!clip)el('hint').textContent=zoom>1.05?'드래그로 이동 · ⛶ 시점 복원':allowPick?'드래그로 회전 · 눌러서 표시':'드래그로 회전'
+    dirty=true
+  }
   el('in').onclick=()=>magnify(1.23)
   el('out').onclick=()=>magnify(1/1.23)
-  el('fit').onclick=home
+  el('fit').onclick=()=>{
+    home()
+    el('hint').textContent=allowPick?'드래그로 회전 · 눌러서 표시':'드래그로 회전'
+  }
   for(const [id,a] of [['front',0],['back',Math.PI]])el(id).onclick=()=>{
     goal={center:center.clone(),span,yaw:a,pitch:.06}
   }
@@ -259,6 +455,11 @@ function createViewer(onPick,skin) {
   }
   el('pause').onclick=()=>play(!running)
   el('time').oninput=e=>{play(false);clearStep();progress=e.target.value/1000;pose(progress)}
+  el('guides').onclick=()=>{
+    const active=el('guides').getAttribute('aria-pressed')!=='true'
+    el('guides').setAttribute('aria-pressed',active)
+    stage.classList.toggle('hide-guides',!active)
+  }
   el('speed').onclick=()=>{rate=rate===1?.5:1;el('speed').textContent=rate+'×'}
   document.addEventListener('visibilitychange',()=>{if(document.hidden)play(false)})
   new ResizeObserver(()=>{renderer.setSize(stage.clientWidth,stage.clientHeight,false);home()}).observe(stage)
@@ -271,12 +472,18 @@ function createViewer(onPick,skin) {
     motion?.props(clip,mark)
     if(clear){mark=null;yaw=0}
     group=''
+    layer='all'
+    centers=[]
+    tagSegments()
+    band=-1
+    el('layers').hidden=true
+    el('guides').hidden=true
     surface.reveal('',mark)
     tint()
     canvas.style.cursor=interactive?'crosshair':'grab'
     progress=0;el('time').value=0
     el('controls').hidden=!clip;el('hint').hidden=Boolean(clip)
-    el('hint').textContent=interactive?'드래그로 회전  ·  한 번 눌러 표시':'드래그로 회전'
+    el('hint').textContent=interactive?'드래그로 회전 · 눌러서 표시':'드래그로 회전'
     play(!reduce)
     pose(0)
     home()
@@ -288,9 +495,44 @@ function createViewer(onPick,skin) {
     tint()
     home()
   }
-  function inspect(value,related=[]){
+  function applyLayer(){
+    surface.reveal(group,mark,relatedGroups,layer)
+    if(band>=0)surface.section(group,mark,band,layer==='pair')
+    centers=layer==='solo'&&chooseSegment?surface.centers(group,mark):[]
+    if(!centers.length)tagSegments()
+    for(const b of el('layers').children)b.setAttribute('aria-pressed',b.dataset.layer===layer)
+    dirty=true
+  }
+  const pairLayer=el('layers').querySelector('[data-layer=pair]')
+  let layerRequest=0
+  for(const b of el('layers').children)b.onclick=async()=>{
+    const request=++layerRequest
+    if(b===pairLayer){
+      const peer=bodyGuide.parts[group].route.peer
+      const ok=await prepareDetails(peer)
+      if(request!==layerRequest||!group||!chooseSegment)return
+      if(!ok){el('view-title').textContent='함께 볼 근육을 열지 못했어요. 다시 선택해 주세요.';return}
+      relatedGroups=[peer]
+    }else if(chooseSegment)relatedGroups=[]
+    layer=b.dataset.layer
+    if(chooseSegment){
+      bodyChoice.isolate=layer==='solo'?group:null
+      el('view-title').textContent=layer==='pair'?'주황 '+muscles[group].label+' · 청록 '+muscles[relatedGroups[0]].label:'해부 보기 · '+muscles[group].label
+    }
+    applyLayer()
+    home()
+  }
+  function inspect(value,related=[],selectSegment){
     group=value
-    surface.reveal(group,mark,related)
+    layerRequest++
+    chooseSegment=selectSegment
+    const peer=chooseSegment&&bodyGuide.parts[value].route.peer
+    pairLayer.hidden=!peer||!muscles[peer].modeled
+    if(!pairLayer.hidden)pairLayer.title=muscles[peer].label+'와 비교'
+    if(selectSegment&&bodyChoice.isolate===value)layer='solo'
+    relatedGroups=related
+    el('layers').hidden=group==='pelvis'
+    applyLayer()
     el('hint').textContent=related.length?'주황은 선택한 근육 · 청록은 같은 동작의 다른 근육':'드래그로 회전'
     tint()
     home()
@@ -309,11 +551,70 @@ function createViewer(onPick,skin) {
     pose(t)
   }
   function guide(key,index=-1){
+    band=index
     const labels=visual.start(motion,clip,mark,key,index,progress)
+    el('guides').hidden=el('motion-lines').hidden
     home()
     return labels
   }
-  return {show,guide,refine,inspect,addRig,select,seek,setStudy:hit=>{mark=hit},addDetails:surface.addDetails,pause:()=>play(false)}
+  function poses(times){
+    if(!clip||!motion)return
+    const before=progress
+    play(false)
+    if(goal){
+      center.copy(goal.center)
+      span=goal.span
+      yaw=goal.yaw
+      pitch=goal.pitch
+      goal=null
+    }
+    try{
+      return times.map(t=>{
+        seek(t)
+        sync()
+        return copyPose(canvas,el('motion-lines'),0,visual.height(stage.clientHeight))
+      })
+    }finally{
+      seek(before)
+      sync()
+    }
+  }
+  function capture(){
+    if(clip||!mark||group||stage.classList.contains('no-area'))return
+    const image=document.createElement('canvas')
+    image.width=860
+    image.height=540
+    const pen=image.getContext('2d')
+    const gradient=pen.createRadialGradient(430,245,0,430,245,470)
+    gradient.addColorStop(0,'#214353')
+    gradient.addColorStop(1,'#091825')
+    pen.fillStyle=gradient
+    pen.fillRect(0,0,860,540)
+    const width=stage.clientWidth,height=stage.clientHeight
+    const scale=Math.min(860/width,540/height)
+    const w=Math.round(width*scale),h=Math.round(height*scale)
+    try{
+      renderer.setSize(w,h,false)
+      sync()
+      pen.drawImage(canvas,(860-w)/2,(540-h)/2,w,h)
+      if(!pin.hidden){
+        const x=(860-w)/2+w*parseFloat(pin.style.left)/100
+        const y=(540-h)/2+h*parseFloat(pin.style.top)/100
+        pen.beginPath()
+        pen.arc(x,y,10,0,2*Math.PI)
+        pen.fillStyle='#d5332b'
+        pen.fill()
+        pen.lineWidth=4
+        pen.strokeStyle='#fff'
+        pen.stroke()
+      }
+    }finally{
+      renderer.setSize(width,height,false)
+      dirty=true
+    }
+    return image
+  }
+  return {show,guide,capture,poses,refine,inspect,addRig,select,seek,setStudy:hit=>{mark=hit},addDetails(parts){surface.addDetails(parts);if(group)applyLayer()},pause:()=>play(false)}
 }
 
 function createMotionRig(scene,BODY){

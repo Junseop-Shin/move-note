@@ -110,11 +110,31 @@ for(const [key,part] of Object.entries(parts)){
   if(r.order)assert(r.order.length===3&&r.order.every(id=>!id||[...part.mobility,...part.strength].includes(id)),key)
   part.route=r
 }
-require('./check-models.cjs')(routes,landmarks)
+for(const [id,names,scope] of read('knowledge/motion-scope')){
+  for(const key of names.split(' ')){
+    const p=parts[key]
+    assert(active.has(key)&&[...p.mobility,...p.strength].includes(id)&&scope,key+' '+id)
+    p.scope??={}
+    assert(!p.scope[id])
+    p.scope[id]=scope
+  }
+}
+for(const [names,checks] of read('knowledge/segment-checks')){
+  for(const key of names.split(' ')){
+    const part=parts[key],route=part.route
+    assert(!route.checks&&route.labels?.length===checks.length,key)
+    for(const [id,question] of checks){
+      assert([...part.mobility,...part.strength].includes(id)&&question.endsWith('?'),key+' '+id)
+    }
+    route.checks=checks
+  }
+}
+for(const [key,r] of Object.entries(routes))assert.equal(!!r.labels,!!r.checks,key)
+const packs=require('./check-models.cjs')(routes,landmarks)
 assert.equal(Object.keys(library).length,73)
 assert.equal(Object.keys(lengths).length,87)
 assert.equal(Object.values(checked).flatMap(m=>Object.values(m.videos)).filter(v=>v==='제외').length,8)
-const guide={parts,activities,library,refs,chapters,zones,overlap,sections,context,studies}
+const guide={parts,activities,library,refs,chapters,zones,overlap,sections,context,studies,packs}
 require('./check-routes.cjs')(guide)
 const data='const bodyGuide='+JSON.stringify(guide)+'\n'
 fs.writeFileSync(path.join(root,'assets/body-guide.js'),data)

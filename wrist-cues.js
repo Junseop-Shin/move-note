@@ -66,11 +66,27 @@ function createWristCues(canvas){
     dot(point,color)
     label(name,x,y,color)
   }
+  function trail(points){
+    if(points.length<2)return
+    c.beginPath()
+    c.moveTo(...points[0])
+    for(const p of points.slice(1))c.lineTo(...p)
+    c.lineWidth=5
+    c.strokeStyle='#04223888'
+    c.stroke()
+    c.lineWidth=2
+    c.strokeStyle='#f8c37e'
+    c.setLineDash([2,5])
+    c.stroke()
+    c.setLineDash([])
+    dot(points[0],light,small?3:4)
+    dot(points.at(-1),amber,small?4:5)
+  }
   function hinge(origin,start,end,color=mint){
     line(origin,start,light,true,1.5)
     line(origin,end,color,false,2.5)
     arrow(start,end,color)
     dot(origin,light,4)
   }
-  return {reset,project,line,arrow,dot,label,pointer,hinge,mint,amber,light}
+  return {reset,project,line,arrow,dot,label,pointer,hinge,trail,mint,amber,light}
 }

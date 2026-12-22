@@ -116,7 +116,7 @@ with sync_playwright() as pw:
           tapGuide('.body-answer button:nth-child('+(first?1:2)+')')
         }""", first)
         assert run('bodyPlan().candidates[0].id') == choice
-        run("tapGuide('.body-next');tapGuide('.body-confirm');tapGuide('.body-recheck');tapGuide('.choice')")
+        run("tapGuide('.body-next');if(panel.querySelector('.body-confirm'))throw Error('Repeated comfort check');tapGuide('.body-recheck');tapGuide('.choice')")
         assert run("current==='result'&&visible().includes('conditions')&&visible().includes('after')")
         page.get_by_role('button', name='자세별 추가 응답 빼기', exact=True).click()
         assert run("!visible().includes('conditions')")

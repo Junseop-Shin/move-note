@@ -10,7 +10,7 @@ function leaveWrist(){
   wristScene=null
   wristModel?.show(null)
 }
-function wristRoute(face,edge,results,task,variant,chosen){
+function wristRoute(face,edge,results,task,variant,chosen,segment=-1){
   const {directions,muscles,contexts}=wristGuide
   const ids=Object.keys(directions)
   const painful=ids.filter(id=>results[id]===1)
@@ -34,14 +34,20 @@ function wristRoute(face,edge,results,task,variant,chosen){
     allowed.splice(allowed.indexOf(preferred),1)
     allowed.unshift(preferred)
   }
+  const check=wristGuide.observation.checks[chosen]?.[segment]
+  const probe=check&&allowed.includes(check[0])&&!results[check[0]]?check:null
+  if(probe&&probe[0]!==preferred){
+    allowed.splice(allowed.indexOf(probe[0]),1)
+    allowed.splice(allowed[0]===preferred?1:0,0,probe[0])
+  }
   const choices=allowed.filter(id=>results[id]===0)
   const pending=allowed.filter(id=>results[id]===undefined)
   if(task==='stiff'&&variant===0&&choices.includes('flex')&&choices.includes('extend')&&
     Object.values(results).every(v=>v===0))choices.push('hold')
   const target=allowed.find(id=>results[id]===0||results[id]===undefined)
-  return {keys,primary,refs,choices,pending,target,blocked,conflict,checks,context,path,goal,preferred}
+  return {keys,primary,refs,choices,pending,target,blocked,conflict,checks,context,path,goal,preferred,probe}
 }
-function openWrist(){
+function openWrist(follow){
   const {directions,muscles:paths,care,tasks,sources,observation}=wristGuide
   const faces={back:'손등',palm:'손바닥'}
   const edges=['새끼손가락 쪽','가운데','엄지 쪽']
@@ -50,7 +56,7 @@ function openWrist(){
   const feelings=['편했어요','불편했어요','모르겠어요']
   const opposite={extend:'flex',flex:'extend',radial:'ulnar',ulnar:'radial',up:'down',down:'up'}
   let face='back',spot,relief,task,selected,interest,side=pick.side,unavailable=flat
-  let edge,band=1,results={},variant,route,viewedPair,chosen,segmentIndex=-1
+  let edge,band=1,results={},variant,route,viewedPair,chosen,segmentIndex=-1,byTask=false
   const segments=['전체','시작 쪽','중간','끝 쪽']
   const targetText=()=>chosen?[paths[chosen].name,segments[segmentIndex+1]].join(' · '):''
   const offset=pt=>pt.x<-.010?0:pt.x>.010?2:1
@@ -64,11 +70,11 @@ function openWrist(){
   const entries=()=>Object.keys(results).filter(k=>directions[k])
   const hands={spread:'손가락 벌리기',curl:'손가락 가볍게 굽히기'}
   const motionName=id=>hands[id]||directions[id].name
-  const updateRoute=()=>{route=wristRoute(face,edge,results,task,variant,chosen)}
+  const updateRoute=()=>{route=wristRoute(face,edge,results,task,variant,chosen,segmentIndex)}
   const answered=value=>entries().filter(id=>results[id]===value)
   const heading=(title,description,step)=>{
     render('wrist',step,locationText(),title,description)
-    record={area:locationText()}
+    record={area:locationText(),note:record.note}
     $('sources').hidden=false
     $('wrist-stop').hidden=step!==1&&step!==2
     $('wrist-stop').onclick=()=>end(true)
@@ -145,11 +151,12 @@ function openWrist(){
     locationStep()
   }
   function locationStep(){
+    byTask=false
     chosen=interest=undefined
     segmentIndex=-1
     heading('손목 어디가 불편하세요?','모델에서 불편한 곳을 직접 누르거나 아래에서 위치를 고르세요.',0)
     show(side+' · '+faces[face],thumbLeft()?'← 엄지 쪽　 ·　 새끼손가락 쪽 →':'← 새끼손가락 쪽　 ·　 엄지 쪽 →',{onPick:pickSpot})
-    group({'왼쪽':'왼쪽 손목','오른쪽':'오른쪽 손목'},side,id=>{side=id;spot=null;edge=undefined;locationStep()})
+    group({'왼쪽':'왼쪽 손목','오른쪽':'오른쪽 손목'},side,id=>{side=id;locationStep()})
     group(faces,face,id=>{face=id;spot=null;edge=undefined;locationStep()})
     text('h2','손목 너비 방향')
     const order=thumbLeft()?[2,1,0]:[0,1,2]
@@ -162,14 +169,18 @@ function openWrist(){
       pick=bodyPoint({key:'wrist',side})
       safety()
     },'primary').disabled=!spot
-    button('위치만 메모하기',()=>{record={area:locationText()};summary()})
+    button('위치만 메모하기',locationNote)
     button('← 전신에서 다시 고르기',start,'lite')
     note('위치 구분은 기록용이에요. 한쪽 팔 모델을 좌우로 반전해 보여 줘요.')
     cite('anatomy')
   }
   function safety(){
     heading('움직이기 전에 확인해요','성인의 가벼운 불편감만 다뤄요. 지금 동작을 따라 할 필요는 없어요.',0)
-    show(locationText(),'붉은 점은 직접 표시한 곳이에요')
+    if(follow){
+      record.area=follow.area
+      panel.querySelector('.eyebrow').textContent=follow.area
+    }
+    show(follow?.area||locationText(),follow?'저장한 상황을 다시 비교해요':'붉은 점은 직접 표시한 곳이에요')
     const box=text('div','','safety')
     text('strong','지금 응급실 또는 119', '',box)
     text('p','손이 차고 창백하거나 파래짐, 변형, 감각 소실, 갑작스러운 힘 빠짐, 큰 사고가 있어요. 갑작스러운 가슴 압박감이나 심한 호흡곤란도 해당돼요.','',box)
@@ -178,18 +189,20 @@ function openWrist(){
     text('strong','운동보다 상담이 먼저예요','',box)
     text('p','최근 부상·수술, 당뇨, 저림, 힘이 약해짐, 아픈 딸깍거림·걸림, 새 혹, 일상 제한, 악화·반복 또는 2주간 호전이 없어요. 임신·산후, 지병이나 운동 제한이 있어도 먼저 상담하세요.','',box)
     button('해당돼요 / 판단하기 어려워요',()=>end(false),'choice danger')
-    button('해당 없고 가벼운 불편감이에요',()=>motionStep(tilt()||initial()),'primary')
-    button('← 위치 수정',locationStep,'lite')
+    button('해당 없고 가벼운 불편감이에요',follow?follow.next:()=>motionStep(tilt()||initial()),'primary')
+    if(follow)button('다시 기록 취소',start,'lite')
+    else button('← 위치 수정',locationStep,'lite')
     cite('safety','ulnar','cool','urgentChest')
   }
-  function end(worse){
+  function end(worse,comparison){
     heading(worse?'여기서 멈추세요':'진료를 먼저 받아보세요','동작이나 압박으로 증상을 다시 확인하지 마세요. 위급하면 119에 도움을 요청하세요.',3)
-    show(locationText(),'불편한 곳만 기록할 수 있어요')
+    if(follow)record.area=follow.area
+    show(follow?.area||locationText(),'불편한 곳만 기록할 수 있어요')
     text('p','갑작스러운 가슴 압박감·심한 호흡곤란은 즉시 119에 도움을 요청하세요. 손이 차고 파래지거나 변형·감각 소실·갑작스러운 힘 빠짐이 있으면 지금 응급실로 가세요. 심한 통증, 사용 불가, 손을 짚은 뒤 통증, 발열이나 뜨거운 부종은 오늘 바로 진료받으세요. 그 밖의 증상이나 불확실한 경우에도 운동 전에 상담하세요.','safety')
     const tel=text('a','응급상황이면 119 전화','emergency')
     tel.href='tel:119'
-    button('위치만 메모하기',summary,'choice')
-    if(worse)button('변화까지 기록하기',()=>finish('더 불편해졌거나 새 증상이 생겼어요',false),'choice')
+    button('위치만 메모하기',locationNote,'choice')
+    if(worse)button('변화까지 기록하기',()=>comparison?finish(comparison.answer,true,comparison.reference):finish('더 불편해졌거나 새 증상이 생겼어요',false),'choice')
     button('처음으로',start,'lite')
     cite('safety','cool')
   }
@@ -202,16 +215,19 @@ function openWrist(){
       const b=list.children[i]
       if(key in results)text('small',feelings[results[key]],'w-feel-'+results[key],b)
     }
-    text('h2',item.name)
+    text('h2',item.name,'w-current-direction')
     text('p',item.hint)
     group(feelings,results[id],i=>{
+      byTask=false
       interest=chosen=null
       segmentIndex=-1
       results[id]=+i
       if(entries().length===1)motionStep(opposite[id])
       else activity()
-    })
+    },'w-options w-answer-row')
     if(entries().length)button('답변한 방향만으로 계속',activity,'primary')
+    text('h2','다른 방향 보기')
+    panel.append(list)
     button('← 위치 수정',locationStep,'lite')
     cite('motion','action')
   }
@@ -221,36 +237,48 @@ function openWrist(){
     variant=undefined
     updateRoute()
     if(typeof id==='string'){
+      byTask=false
       chosen=id
       segmentIndex=segment
     }else{
-      id=chosen||route.primary
+      if(!byTask)chosen||=route.primary
+      id=chosen
       segment=segmentIndex
     }
+    const isolate=wristScene?.muscle===id&&$('isolate').getAttribute('aria-pressed')==='true'
     const pain=answered(1)
-    const title=id?'이 움직임에 쓰이는 근육':'평소엔 언제 불편하세요?'
-    let why=id?'편했던 동작에 참여하는 근육이에요.':'아직 방향을 구분하기 어려워요. 기억나는 움직임만 답해도 돼요.'
-    if(pain.length){
-      const action=pain.length===1?'‘'+directions[pain[0]].name+'’에':'불편했던 방향에'
-      why=action+' 참여하는 근육이에요.'
-      if(pain.length===1&&directions[pain[0]].groups.length>1&&paths[route.primary].face===face){
-        why+=' 표시한 '+faces[face]+' 쪽을 먼저 보여 드려요.'
+    const movement=pain.length===1?'‘'+motionName(pain[0])+'’':pain.length?'불편했던 동작':'편했던 동작'
+    heading('평소엔 언제 불편하세요?',id?movement+'에 쓰이는 근육이에요. 원인으로 단정할 수 없어요.':'평소 경험에 가까운 상황을 선택하세요.',1)
+    if(id)anatomy(id,segment,isolate)
+    else show(locationText(),'붉은 점은 불편했던 곳이에요')
+    if(route.primary){
+      const toggle=button(id?'근육 선택 없이 상황만으로 찾기':'근육을 함께 보고 찾기',()=>{
+        byTask=!byTask
+        chosen=interest=null
+        segmentIndex=-1
+        activity()
+      },'lite w-by-task')
+      toggle.setAttribute('aria-pressed',byTask)
+    }
+    text('h2','상황 선택 · 운동 좁히기','w-question')
+    const first=edge===0?'twist':edge===2?'thumb':face==='back'?'load':'grasp'
+    const ids=[first,'training',...Object.keys(tasks).filter(k=>k!==first&&k!=='training')]
+    const situations=text('div','','w-situations')
+    for(const key of ids){
+      const b=text('button',tasks[key][0],'',situations)
+      b.onclick=()=>{
+        task=key
+        updateRoute()
+        if(route.blocked||!route.context)noExercise()
+        else askContext()
       }
     }
-    heading(title,why,1)
-    if(id)anatomy(id,segment)
-    else show(locationText(),'붉은 점은 불편했던 곳이에요')
-    if(id)text('h2','평소엔 언제 불편하세요?')
-    text('p','아래 상황을 하나 고르면 운동을 좁혀 드려요.','w-reason')
-    const first=edge===0?'twist':edge===2?'thumb':face==='back'?'load':'grasp'
-    const ids=[first,...Object.keys(tasks).filter(k=>k!==first)]
-    const situations=text('div','','w-situations')
-    for(const key of ids)text('button',tasks[key][0],'',situations).onclick=()=>{
-      task=key
-      updateRoute()
-      if(route.blocked||!route.context)noExercise()
-      else askContext()
-    }
+    const bySituation=panel.querySelector('.w-by-task')
+    if(bySituation)situations.after(bySituation)
+    if(id)panel.querySelector('.w-question').textContent='가까운 상황을 하나 고르세요'
+    else panel.querySelector('.w-question').remove()
+    const info=panel.querySelector('.w-anatomy-more')
+    if(info)panel.append(info)
     const box=text('div','','w-history')
     for(const id of entries()){
       const b=text('button',directions[id].name,'',box)
@@ -267,8 +295,9 @@ function openWrist(){
     if(id){
       const other=route.keys.filter(key=>!route.refs(key).length)
       if(other.length){
-        text('h2','다른 아래팔 근육')
-        group(Object.fromEntries(other.map(k=>[k,paths[k].name])),id,key=>activity(key),'w-options w-tabs')
+        const more=text('details','','extra-choices')
+        text('summary','다른 아래팔 근육 '+other.length+'개 보기','',more)
+        more.append(group(Object.fromEntries(other.map(k=>[k,paths[k].name])),id,key=>activity(key),'w-options w-tabs'))
       }
       button(interest===id?'메모에서 이 근육 빼기':'이 근육을 메모에 담기',()=>{interest=interest===id?null:id;activity(id,segment)},'lite')
       if(!unavailable)note('시작, 중간, 끝은 모델 길이를 나눈 예시예요. 힘줄 경계나 눌러야 할 곳을 뜻하지 않아요.')
@@ -373,7 +402,8 @@ function openWrist(){
     heading(label,'평소 힘을 주지 않고 이 동작을 할 때 편했나요? 지금 따라 하지 말고 기억나는 대로 답하세요.',2)
     const linked=chosen&&key===route.preferred
     show(label,'동작 확인용 시연 · 따라 하지 않아도 돼요',{direction:key,cutaway:linked?route.goal:null,checking:linked})
-    if(linked)text('p',targetText()+'　'+wristGuide.connections[route.goal].reason,'w-target')
+    if(route.probe?.[0]===key)text('p',targetText()+'　'+route.probe[1],'w-target')
+    else if(linked)text('p',targetText()+'　'+wristGuide.connections[route.goal].reason,'w-target')
     const hint={spread:'손목을 곧게 두고 엄지를 뺀 네 손가락만 살짝 벌렸다 모아요.',curl:'손목은 곧게 두고 빈손의 네 손가락만 살짝 굽혔다 펴요. 주먹을 꽉 쥐는 동작은 제외해요.'}
     text('p',hint[key]||directions[key].hint,'w-reason')
     const answer=value=>{
@@ -389,6 +419,7 @@ function openWrist(){
     group(['불편했어요','잘 모르겠어요'],null,i=>answer(+i+1))
     explanation()
     if(['flex','extend'].includes(key))connectionNote(key)
+    probeOption(key)
     if(route.pending.length>1){
       text('h2','다른 동작으로 확인하기')
       group(Object.fromEntries(route.pending.map(k=>[k,care[k].tab])),key,findMotion,'w-options w-tabs')
@@ -439,8 +470,12 @@ function openWrist(){
   }
   function keyframes(labels=['시작','움직인 순간','돌아오는 중'],times=[0,.5,.75]){
     if(unavailable)return
-    const row=group(labels,null,i=>wristModel?.seek(times[i]),'w-options w-keyframe')
+    const row=group(labels,null,i=>{
+      wristModel?.seek(times[i])
+      for(const [k,b] of [...row.children].entries())b.setAttribute('aria-pressed',k===+i)
+    },'w-options w-keyframe')
     row.setAttribute('aria-label','해당 장면에서 일시정지')
+    poseComparison(row,labels,times,times[1]===.25?2:1,true)
   }
   function landmark(){
     if(!chosen||segmentIndex<0)return ''
@@ -476,6 +511,16 @@ function openWrist(){
       const b=text('button',motionName(action)+'  ›','',row)
       b.onclick=()=>compareMuscle(action)
     }
+  }
+  function probeOption(current){
+    if(!route.probe||route.probe[0]===current)return
+    const [id,question]=route.probe
+    const box=text('div','','w-plan w-probe')
+    text('strong',targetText()+' · 다른 자세와 비교','',box)
+    const known=route.choices.includes(id)
+    text('p',known?'편하다고 답한 방향이에요. '+landmark():question,'',box)
+    const b=text('button',(known?'편했던 운동 보기 · ':'기억으로 답하기 · ')+motionName(id),'choice',box)
+    b.onclick=()=>known?plan(id):findMotion(id)
   }
   function priorities(){
     const {choices,preferred,goal}=route
@@ -705,20 +750,19 @@ function openWrist(){
     const action=opposite[active]
     const stretch=wristGuide.connections[action]
     const demo=stretch?.demo&&wristDemos.items.find(d=>d.id===stretch.demo)
-    const reason=active?'‘'+motionName(active)+'’가 편했다고 답했어요. 통증 없는 작은 범위만 살펴보세요.':'이미 지도받은 분을 위한 강화 운동 원리예요.'
+    const reason=active?'편했던 동작 · '+motionName(active)+'　통증 없는 범위에서만 살펴보세요.':'이미 지도받은 분을 위한 강화 운동 원리예요.'
     heading(item.name,reason,2)
     const hold=selected==='hold'
     const cutaway=chosen&&route.preferred===active?route.goal:hold?'extend':active==='curl'?'extend':directions[active]?active:null
     show(active?item.tab:'손목 중립 자세',demo?'아래 주황색은 길어지는 근육이에요':active?'작은 범위로 천천히 · 한 번에 한 방향':'손등 쪽으로 힘주기 · 반대 손으로 막기',{direction:active,pair:hold?demoFor('11'):null,practice:true,cutaway,stretch:demo?action:null})
-    priorities()
+    if(demo&&!unavailable)group(['한 손 운동','양손 시연 · '+demo.name],0,i=>{if(i==='1')pairedExample(demo)},'w-options w-variants')
     if(hold){
       keyframes(['손 놓기','힘의 방향','힘 풀기'])
       text('p','손등을 들려는 힘과 보조 손이 막는 힘을 화살표로 표시했어요. 손목의 흰 점은 그대로예요.','w-reason')
     }else keyframes()
-    if(demo&&!unavailable)group(['한 손 운동','양손 시연 · '+demo.name],0,i=>{if(i==='1')pairedExample(demo)},'w-options w-variants')
-    contextExample()
-    roleChoices()
-    explanation()
+    const actions=text('div','','w-record')
+    const before=beforeExercise(route.path.label)
+    actions.append(button('이후 느낌 기록하기',()=>recheck(false,before.score),'primary'),button('시연만 보고 메모하기',()=>finish(),'choice'))
     if(demo&&selected!==route.preferred)connectionNote(active)
     if(active==='curl')text('p','아래팔 뒤쪽의 손목폄근은 쥘 때 손목을 지탱해요. 손가락을 굽히는 근육은 따로 강조하지 않았어요.','w-reason')
     if((active==='up'||active==='down')&&active!==route.preferred)text('p',directions[active].groups.map(k=>paths[k].name).join(', ')+'이 이 회전에 참여해요. 손목을 옆으로 꺾지 않아요.','w-reason')
@@ -732,18 +776,42 @@ function openWrist(){
     for(const line of item.steps)text('li',line,'',ol)
     if(demo)text('p',stretch.region+'에 약한 당김이 느껴질 수 있어요. 더 밀거나 아픈 곳을 누르지 마세요.','note')
     if(avoid.length)text('p','피할 방향　'+avoid.join(', '),'w-avoid note')
-    button('이후 느낌 기록하기',recheck,'primary')
+    contextExample()
+    probeOption(selected)
+    const info=text('details','','extra-choices w-why')
+    text('summary','운동을 고른 이유와 함께 쓰는 근육','',info)
+    priorities()
+    roleChoices()
+    explanation()
+    const priority=panel.querySelector('.w-priority')
+    const why=priority.querySelector('p')
+    const lead=text('p',chosen?targetText()+'　'+(why?.textContent||''):route.path.goal,'w-lead')
+    actions.before(lead)
+    while(info.nextElementSibling)info.append(info.nextElementSibling)
+    const others=text('details','','extra-choices w-other')
+    text('summary','편한 대안과 다른 방향 확인','',others)
+    const buttons=priority.querySelector('.w-priority-actions')
+    if(buttons.children.length>1)others.append(buttons)
     if(choices.length>2||choices.includes('hold')){
       text('h2','편했던 방향의 운동')
       group(Object.fromEntries(choices.map(k=>[k,care[k].tab])),selected,plan,'w-options w-tabs')
     }
-    lessonMenu('plan')
     if(route.pending.length)button('다른 운동 찾기 · 편한 방향 확인',()=>findMotion())
+    while(others.nextElementSibling)others.append(others.nextElementSibling)
+    if(others.children.length===1)others.remove()
+    if(!unavailable){
+      const catalog=text('details','','extra-choices w-catalog')
+      text('summary','전체 시연 · 벤치프레스, 덤벨, 어깨와 가슴','',catalog)
+      lessonMenu('plan')
+      while(catalog.nextElementSibling)catalog.append(catalog.nextElementSibling)
+    }
     caution()
+    const tips=text('details','','extra-choices')
+    text('summary','생활 속 주의점과 참고 자료','',tips)
     dailyTips()
+    while(tips.nextElementSibling)tips.append(tips.nextElementSibling)
     button(relief?'편해졌던 위치 수정':'눌렀을 때 편해졌던 곳 표시 · 선택',()=>markRelief(relief?.face||'palm'))
     if(relief)note('이전에 편해졌던 곳　'+armText(relief))
-    button('시연만 보고 메모하기',()=>finish(),'choice')
     button('← 답변 수정',activity,'lite')
     referencesForCare(item)
   }
@@ -765,17 +833,19 @@ function openWrist(){
     if(relief)button('표시 지우기',()=>{relief=null;markRelief(surface)},'lite')
     cite('palpation','nerve')
   }
-  function anatomy(id,segment){
+  function anatomy(id,segment,solo){
     const {keys,refs,primary}=route
     const m=paths[id],matched=keys.filter(k=>refs(k).length)
     const related=segment===-1?matched.filter(k=>k!==id&&refs(k).some(d=>refs(id).includes(d))):[]
-    show(m.name,segment!==-1?'청록색은 선택한 구간이에요':related.length?'주황은 선택한 근육 · 청록은 함께 쓰는 근육':'좌우로 드래그해 돌려 보세요',{muscle:id,face:m.face,segment,related})
+    show(m.name,segment!==-1?'청록색은 선택한 구간이에요':related.length?'주황은 선택한 근육 · 청록은 함께 쓰는 근육':'좌우로 드래그해 돌려 보세요',{muscle:id,face:m.face,segment,related,solo,chooseSegment:i=>activity(id,i)})
     const tabs=group(Object.fromEntries(matched.map(k=>[k,paths[k].name])),id,key=>activity(key),'w-options w-tabs w-related')
     if(!unavailable&&segment===-1)matched.forEach((key,i)=>{
       if(key===id)tabs.children[i].dataset.tint='focus'
       if(related.includes(key))tabs.children[i].dataset.tint='related'
     })
-    const card=text('div','','w-anatomy')
+    const more=text('details','','body-more w-anatomy-more')
+    text('summary',m.name+'의 위치와 역할','',more)
+    const card=text('div','','w-anatomy',more)
     text('strong',m.name,'',card)
     text('p',m.detail,'',card)
     if(!refs(id).length)text('p','비교용으로 살펴보는 다른 근육이에요.','w-reason',card)
@@ -785,52 +855,83 @@ function openWrist(){
       segments.setAttribute('role','group')
       segments.setAttribute('aria-label','근육 길이를 따라 보기')
     }
-    text('p',edge===0?'이쪽에는 힘줄과 관절, 연골도 있어요. 동작만으로 통증의 원인을 구별할 수 없어요.':'여러 구조가 함께 움직여요. 이 답변만으로 통증의 원인을 알 수 없어요.','note')
+    text('p',edge===0?'이쪽에는 힘줄과 관절, 연골도 있어요. 동작만으로 통증의 원인을 구별할 수 없어요.':'여러 구조가 함께 움직여요. 이 답변만으로 통증의 원인을 알 수 없어요.','note',more)
     const shared={ecrb:'extensor_carpi_radialis_brevis',ecrl:'extensor',ecu:'extensor_carpi_ulnaris',fcr:'flexor',fcu:'flexor_carpi_ulnaris',pronator:'pronator',supinator:'supinator_muscle'}
-    bodyEvidence(panel,shared[id])
-    if(chosen)text('p','선택한 '+targetText()+'을 다음 시연에도 표시해요. 편한 동작 안에서 이 근육과 관련된 운동을 먼저 찾아요.','w-target')
+    bodyEvidence(more,shared[id])
+    text('small','편하다고 답한 동작 중 이 근육과 연결된 운동을 먼저 살펴봐요.','',more)
   }
-  function recheck(){
-    heading('이후 느낌이 달라졌나요?','직접 해본 경우에만 답하세요. 처음과 비슷한 일상 상황을 떠올리세요. 아픈 동작을 재현하지 마세요.',3)
+  function recheck(other=false,prior){
+    const unloaded=other===true
+    heading('이후 느낌이 달라졌나요?','직접 해본 경우에만 답하세요. 비교하려고 아픈 동작을 다시 하거나 무게를 들지 마세요.',3)
     show(locationText(),'일상에서 느낀 변화를 기록해요')
     const box=text('div','','w-plan')
-    text('strong',tasks[task][0],'',box)
-    text('p',route.path.label,'',box)
-    text('p',route.path.recheck,'w-reason',box)
+    if(!unloaded)text('strong',route.path.label,'',box)
+    const reference='빈손 · '+care[selected].name
+    const options=group(['처음과 같은 상황','빈손 운동만 비교'],unloaded?1:0,i=>recheck(i==='1',prior),'w-options w-reference')
+    box.before(options)
+    if(unloaded){
+      text('strong',reference,'w-reason',box)
+      text('p','빈손으로 같은 동작을 했을 때만 비교해요. 일상 상황의 변화와 따로 기록해요.','',box)
+    }else{
+      text('p','자세, 무게, 사용 시간이 비슷했던 경우에만 비교해요.','w-reason',box)
+    }
+    const tip=text('details','','body-more',box)
+    text('summary','처음 답변과 관찰할 점','',tip)
     const before=Object.keys(results).filter(k=>results[k]===1).map(motionName)
-    if(before.length)text('p','처음 불편했던 동작　'+before.join(', '),'',box)
-    text('p','해 본 운동　'+care[selected].name,'',box)
-    if(chosen)text('p','선택한 구간　'+targetText(),'',box)
-    for(const label of ['조금 편해졌어요','비슷해요','아직 모르겠어요'])button(label,()=>finish(label))
-    button('더 불편해졌거나 새 증상이 있어요',()=>end(true),'choice danger')
+    if(before.length)text('p','처음 불편했던 동작　'+before.join(', '),'',tip)
+    text('p','해 본 운동　'+care[selected].name,'',tip)
+    if(chosen)text('p','선택한 구간　'+targetText(),'',tip)
+    text('p',route.path.recheck,'',tip)
+    const save=(answer,worse)=>{
+      const compared=unloaded?reference:undefined
+      if(worse)end(true,{answer,reference:compared})
+      else finish(answer,true,compared)
+    }
+    const changes=text('div','','w-changes')
+    for(const label of ['조금 편해졌어요','비슷해요','아직 모르겠어요'])changes.append(button(label,()=>save(label)))
+    changes.append(button('더 불편해졌거나 새 증상이 있어요',()=>end(true),'choice danger'))
+    button('조건이 달라 비교를 보류했어요',()=>finish('조건이 달라 비교를 보류했어요',true))
+    const score=easeComparison(save,unloaded?undefined:prior)
+    if(score.open)box.after(score)
     button('해보지 않고 메모하기',()=>finish())
     button('← 관리 방법 보기',()=>plan(selected),'lite')
     cite('safety')
   }
-  function finish(after,performed=Boolean(after)){
+  function locationNote(){
+    record={area:follow?.area||locationText()}
+    pick=bodyPoint({key:'wrist',side})
+    wristSummary()
+  }
+  function finish(after,performed=Boolean(after),reference){
     const context=route?.conflict?'답변이 달라 확인 필요':route?.path?.label||(variant===null?'기억나지 않음':'')
     const involved=route?[...new Set([...route.keys.filter(id=>route.refs(id).length),...(route.path&&!route.conflict?contextMuscles():[])])]:[]
-    record={area:locationText(),activity:task?[tasks[task][0],context].filter(Boolean).join(' · '):undefined,relief:relief&&armText(relief),
+    record={area:locationText(),note:record.note,reference,activity:task?[tasks[task][0],context].filter(Boolean).join(' · '):undefined,relief:relief&&armText(relief),
       directions:Object.keys(results).map(k=>motionName(k)+' · '+feelings[results[k]]).join('\n'),
       involved:involved.map(id=>paths[id].name).join(', '),
       targetArea:targetText(),care:care[selected]?.name,demo:viewedPair,lessons:[...viewed].filter(item=>item!==viewedPair).join('\n'),interest:paths[interest]?.name,did:performed?'직접 해 봤어요':(selected&&!after?'자료만 봤어요':''),after}
+    if(reference&&after)record.after='별도 동작 · '+after
+    wristSummary()
+    if(!after&&selected)button('← 관리 방법으로 돌아가기',()=>plan(selected),'lite')
+  }
+  function wristSummary(){
     answers=[]
     summary({
       onPreview(keys){
         $('stage').dataset.page='wrist'
         $('wrist-view').hidden=false
+        $('wrist-view').dataset.step='3'
         $('wrist-stop').hidden=true
         const shown=keys.includes('area')
         const extra=shown&&keys.includes('relief')&&!relief?.upper?relief:null
-        show(shown?locationText():'위치 제외',shown?(extra?markerCaption():'빨간 점은 처음 불편했던 곳이에요'):'저장 이미지에서 모델도 빠져요',
+        show(shown?record.area:'위치 제외',shown?(extra?markerCaption():spot?'빨간 점은 처음 불편했던 곳이에요':'세부 위치 표시 없음'):'저장 이미지에서 모델도 빠져요',
           {spot:shown?spot:null,whole:Boolean(extra),relief:extra})
       },
       illustration:()=>wristModel?.capture()
     })
-    if(wristModel)note('지금 이미지 저장을 누르면 모델에 찍은 위치도 함께 담겨요. 기기 기록과 텍스트 공유에는 구역 이름만 남아요.')
-    if(!after&&selected)button('← 관리 방법으로 돌아가기',()=>{hidden.clear();plan(selected)},'lite')
+    if(wristModel&&spot)note('표시한 위치를 포함하면 이미지에 손목의 표시도 담겨요. 기기 기록과 텍스트 공유에는 구역 이름만 남아요.')
   }
-  locationStep()
+  if(follow)safety()
+  else locationStep()
   if(!unavailable&&!wristModel){
     $('wrist-caption').textContent='손목을 확대하고 있어요…'
     prepareWristPack().then(data=>decodeMeshes(data,'wrist-1.js')).then(parts=>{

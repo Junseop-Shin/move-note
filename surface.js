@@ -5,7 +5,7 @@ function createSurface(scene,geo) {
   const colors=new Float32Array(points.count*3),regions=[]
   const color=new T.BufferAttribute(colors,3)
   geo.setAttribute('color',color)
-  const skin=new T.Color('#c0b9b1'),shorts=new T.Color('#496c80'),hot=new T.Color('#ff4730')
+  const skin=new T.Color('#cec2b8'),shorts=new T.Color('#315568'),hot=new T.Color('#ff4730')
   function zoneAt(key,z,x,y){
     if(key==='thigh'&&Math.abs(x)<.051)return y>.646?'proximal':'inner'
     if(key==='thigh')return z>=.089?'front':'back'
@@ -17,7 +17,8 @@ function createSurface(scene,geo) {
   const groinEdge=x=>.798+.54*x
   const groinBase=x=>.704+.31*x
   function colorStrength(key,zone,x,y,z){
-    let margin=.024
+    const ends={neck:[1.345,1.423],upperarm:[1.093,1.196],elbow:[.99,1.093],forearm:[.86,.99],wrist:[.794,.86],knee:[.312,.45],lumbar:[.924,1.084],upperback:[1.084,1.35],hip:[.743,.924],ankle:[-.023,.057]}[key]
+    let margin=ends?Math.min(y-ends[0],ends[1]-y):.024
     if(key==='thigh')margin=Math.min(y-.45,.743-y,zone==='inner'||zone==='proximal'?.03:Math.abs(z-.089))
     if(key==='shin')margin=Math.min(y-.057,.312-y,Math.abs(z-.055))
     if(key==='shoulder'){
@@ -28,7 +29,8 @@ function createSurface(scene,geo) {
     }
     if(key==='groin')margin=Math.min(.12-x,groinEdge(x)-y,y-groinBase(x))
     if(key==='abdomen')margin=Math.min(1.084-y,y-groinEdge(x))
-    return .8*Math.min(1,Math.max(0,margin/.024))
+    const t=Math.min(1,Math.max(0,margin/(key==='wrist'?.021:.036)))
+    return .84*t*t*(3-2*t)
   }
   function matches(mark,key,zone,x,y,z){
     if(mark.zone==='crease')return key==='groin'&&Math.abs(x)>.048&&y>.742&&z>.1
@@ -84,7 +86,8 @@ function createSurface(scene,geo) {
     obj.tint=mark=>{
       area.forEach(({key,side,x,y,z,zone},i)=>{
         const active=mark&&matches(mark,key,zone,x,y,z)&&(mark.side==='가운데'||side===sideOf(mark))
-        tint.copy(y>=.917?band:tone)
+        tint.copy(y>=.917||y<.622?band:tone)
+        if(x>.135&&Math.abs(z-.075)<.007)tint.lerp(skin,.29)
         if(active)tint.lerp(hot,colorStrength(key,zone,x,y,z))
         tint.toArray(colors.array,i*3)
       })
@@ -143,7 +146,7 @@ function createSurface(scene,geo) {
   function projection(p,i,[x,y,z]){
     return p.getX(i)*x+p.getY(i)*y+p.getZ(i)*z
   }
-  function section(group,mark,index){
+  function section(group,mark,index,pair=false){
     const {labels=[],axes}=bodyGuide.parts[group].route
     if(!labels.length)return {labels}
     if(index>=0)for(const part of anatomy.children){
@@ -157,6 +160,7 @@ function createSurface(scene,geo) {
         const t=(projection(position,i,direction)-lo)/(hi-lo)
         const on=(t<.28?0:t<.72?1:2)===index
         if(on)color.setXYZ(i,1,.20,.035)
+        else if(pair)color.setXYZ(i,.43,.12,.055)
         else color.setXYZ(i,.025,.30,.32)
       }
       geo.setAttribute('color',color)
@@ -193,28 +197,44 @@ function createSurface(scene,geo) {
       }
     }
   }
-  function frame(group,mark){
+  function frame(group,mark,peer){
     if(group==='pelvis')return {center:[0,.833,.092],span:.49}
-    const {min,max}=frames.get(group+sideOf(mark))
+    let {min,max}=frames.get(group+sideOf(mark))
+    let pairYaw
+    if(peer){
+      const other=frames.get(peer+sideOf(mark))
+      const offset=min.map((v,i)=>other.min[i]+other.max[i]-v-max[i])
+      if(Math.hypot(offset[0],offset[2])>.006)pairYaw=Math.atan2(-offset[2],offset[0])
+      min=min.map((v,i)=>Math.min(v,other.min[i]))
+      max=max.map((v,i)=>Math.max(v,other.max[i]))
+    }
     const center=min.map((v,i)=>(v+max[i])/2)
     const width=mark.side==='가운데'?Math.max(Math.abs(min[0]),Math.abs(max[0]))*2:max[0]-min[0],depth=max[2]-min[2]
     if(mark.side==='가운데')center[0]=0
-    return {center,span:Math.max(.26,(max[1]-min[1])*1.53,Math.hypot(width,depth)*1.9)}
+    return {center,pairYaw,span:Math.max(.26,(max[1]-min[1])*1.53,Math.hypot(width,depth)*1.9)}
   }
-  function reveal(group,mark,related=[]){
+  function centers(group,mark){
+    const side=sideOf(mark),route=bodyGuide.parts[group].route
+    if(!route.labels?.length||mark.side==='가운데')return []
+    const [x,y,z,lo,hi]=route.axes[side]
+    const parts=anatomy.children.filter(p=>p.userData.group===group&&p.userData.side===side)
+    return segmentCenters(parts,p=>(p.x*x+p.y*y+p.z*z-lo)/(hi-lo))
+  }
+  function reveal(group,mark,related=[],layer='all'){
     eyes.visible=!group
     anatomy.visible=!!group
     fabric.visible=!group&&model.visible
     model.material=group?shell:material
+    if(group)model.visible=layer==='all'
     model.renderOrder=group?2:0
     if(!group)return
     for(const part of anatomy.children){
       const data=part.userData
       if(data.pelvis)part.material=group==='pelvis'?data.pelvis.marked:data.pelvis.base
-      if(data.group==='bone')continue
+      if(data.group==='bone'){part.visible=layer!=='solo'&&layer!=='pair';continue}
       if(group==='pelvis'){part.visible=false;continue}
-      part.visible=true
       const show=mark.side==='가운데'||data.side===sideOf(mark)
+      part.visible=layer==='all'||(show&&(data.group===group||layer==='pair'&&related.includes(data.group)))
       part.material=!show?context:data.group===group?focus:related.includes(data.group)?peer:context
     }
   }
@@ -227,7 +247,8 @@ function createSurface(scene,geo) {
         const middle=mark.side==='가운데'
         if(!middle&&x*sideOf(mark)<0)continue
         if(!matches(mark,regions[i],zoneAt(mark.key,z,x,y),x,y,z))continue
-        tint.fromArray(baseColors,3*i).lerp(hot,colorStrength(mark.key,mark.zone,Math.abs(x),y,z)).toArray(colors,i*3)
+        const side=middle?1:Math.min(1,Math.abs(x)/.032)
+        tint.fromArray(baseColors,3*i).lerp(hot,side*colorStrength(mark.key,mark.zone,Math.abs(x),y,z)).toArray(colors,i*3)
       }
     }
     fabric.tint(mark)
@@ -245,5 +266,5 @@ function createSurface(scene,geo) {
     const side=center?'가운데':pos.x>0?'왼쪽':'오른쪽'
     return {pos,key,side,angle,zone:zoneAt(key,pos.z,pos.x,pos.y)}
   }
-  return {show,locate,paint,reveal,addDetails,frame,section}
+  return {show,locate,paint,reveal,addDetails,frame,section,centers}
 }

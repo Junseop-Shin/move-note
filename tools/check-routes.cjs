@@ -40,6 +40,10 @@ module.exports=function validate(bodyGuide){
       if(!seen.has(key))stats[policy]++
       seen.add(key)
       if(labels)assert(muscles[key].modeled,key)
+      for(const id of [...part.mobility,...part.strength].filter(id=>bodyPoses[id])){
+        const shared=bodyGuide.library[id].studies.some(k=>part.studies.includes(k))
+        assert(shared||part.scope?.[id],key+' '+id+' missing review')
+      }
       if(order)for(const id of order.filter(Boolean))assert(bodyPoses[id],id)
       for(const zone of region==='hip'?['','crease']:Object.keys(r.zones||{'':1})){
         this.pick={key:region,zone}
@@ -67,6 +71,15 @@ module.exports=function validate(bodyGuide){
             }
           }
           if(labels){
+            for(const [index,[id]] of part.route.checks.entries()){
+              assert(bodyPoses[id],key+' '+id)
+              const confirmed=bodyPlan({...state,index,checks:{[id]:'편했어요'}})
+              assert.equal(confirmed.candidates[0].id,id)
+              for(const value of ['불편했어요','잘 모르겠어요']){
+                const held=bodyPlan({...state,index,checks:{[id]:value}})
+                assert(held.blocked.includes(id)&&!held.candidates.some(c=>c.id===id),key+' '+id)
+              }
+            }
             const sequence=[0,1,2].map(index=>bodyPlan({...state,index}).candidates[0].id)
             if(order){
               order.forEach((id,i)=>{if(id)assert.equal(sequence[i],id,key)})
