@@ -22,12 +22,7 @@ function zoneOptions(options){
     option.setAttribute('aria-pressed',key===(trunk?pick.key:pick.zone))
     option.onclick=()=>{
       if(trunk)return viewer.select(bodyPoint({key,side:pick.side}))
-      if(key==='proximal'||pick.zone==='proximal'||key==='inner'||pick.zone==='inner')return viewer.select(bodyPoint({...pick,zone:key}))
-      pick.zone=key
-      record.area=areaLabel()
-      panel.querySelector('.spot').textContent=record.area
-      for(const item of group.children)item.setAttribute('aria-pressed',item===option)
-      viewer.refine()
+      viewer.select(bodyPoint({...pick,zone:key}))
     }
     group.append(option)
   }
@@ -86,7 +81,9 @@ function comparisonResult(active=answers.findIndex(a=>a.phase!==undefined)){
   if(active<0)active=0
   const selected=answers[active]
   const guided=!!bodyGuide.activities[pick.key]
-  render('comparison',1,record.area,answers.length===2?'두 동작을 비교했어요':'동작을 기록했어요',guided?'동작을 선택하면 관련 근육을 볼 수 있어요. 통증의 원인을 판별할 수는 없어요.':'기록을 누르면 해당 시연을 다시 볼 수 있어요.',guided?'':selected.id)
+  const question=bodyChoice.task<0?'평소 언제 불편했나요?':'편한 자세를 더 찾아볼까요?'
+  const guide=bodyChoice.task<0?'상황을 고르면 관련 근육과 운동을 좁혀 드려요.':'평소 느낌을 떠올려 답하세요. 움직임만으로 원인을 알 수 없어요.'
+  render('comparison',1,record.area,guided?question:'동작을 기록했어요',guided?guide:'기록을 누르면 해당 시연을 다시 볼 수 있어요.',guided?'':selected.id)
   const list=document.createElement('div')
   list.className=guided?'replays body-replays':'replays'
   for(const [i,{id,value}] of answers.entries()){
@@ -362,7 +359,87 @@ function exercise(id,filter){
   anatomyButton({id},-1,{id,filter})
   button('← 다른 운동 보기',()=>exerciseChoices(filter),'lite')
 }
-function recheck({id,value},back=()=>exerciseChoices()){
+function easeRow(parent,label,choose){
+  const row=bodyButtons(parent,[1,2,3,4,5].map(n=>[n,String(n)]),null,n=>{
+    for(const b of row.children)b.setAttribute('aria-pressed',b.textContent===String(n))
+    choose(n)
+  },'ease-values')
+  row.setAttribute('role','group')
+  row.setAttribute('aria-label',label+' 수월함')
+  return row
+}
+function beforeExercise(activity){
+  const box=bodyText(panel,'details','','body-more ease-before')
+  const title=bodyText(box,'summary','운동 전 수월함 먼저 표시하기 · 선택')
+  bodyText(box,'p',activity+' · 지금 해보지 말고 평소를 떠올리세요. 1은 매우 어려움, 5는 매우 쉬움이에요.')
+  let score
+  easeRow(box,'운동 전',value=>{
+    score=value
+    title.textContent='운동 전 수월함 '+value+' / 5 · 수정하기'
+    box.open=false
+  })
+  return {box,get score(){return score}}
+}
+function easeComparison(onSave,prior){
+  const box=bodyText(panel,'details','','body-more ease-compare')
+  bodyText(box,'summary','전후 수월함을 점수로 남기기 · 선택')
+  bodyText(box,'p','같은 동작을 같은 조건에서 했을 때 얼마나 수월했나요? 1은 매우 어려움, 5는 매우 쉬움이에요.')
+  const values=[]
+  for(const [i,label] of ['처음','이후'].entries()){
+    bodyText(box,'strong',label)
+    const row=easeRow(box,label,n=>{
+      values[i]=n
+      if(!values[0]||!values[1])return
+      const change=values[1]-values[0]
+      const description=change>0?'더 편했어요':change<0?'더 불편했어요':'비슷했어요'
+      status.textContent=description+' · 수월함 '+values.join(' → ')+' / 5 ('+(change>0?'+':'')+change+'점)'
+      save.hidden=false
+      save.textContent=change<0?'멈추고 안내 확인하기':'이 점수로 기록하기'
+      save.className=change<0?'choice danger':'primary'
+      save.onclick=()=>onSave(status.textContent,change<0)
+    })
+    if(!i&&prior){
+      box.open=true
+      row.children[prior-1].click()
+    }
+  }
+  const status=bodyText(box,'p',prior?'이후 점수를 고르면 차이를 표시해요.':'두 점수를 고르면 차이를 표시해요.')
+  status.setAttribute('role','status')
+  const save=bodyText(box,'button','')
+  save.hidden=true
+  return box
+}
+function compareDaily(activity,back,prior){
+  record.reference=activity
+  render('recheck',2,record.area,'같은 상황에서 어땠나요?','처음 불편했던 상황을 다시 겪은 경우에만 비교하세요. 통증을 재현할 필요는 없어요.')
+  const panelCard=bodyText(panel,'div','','daily-reference')
+  bodyText(panelCard,'small','비교 기준')
+  bodyText(panelCard,'strong',activity)
+  if(record.exercise)bodyText(panelCard,'p','해 본 운동 · '+record.exercise)
+  if(record.previous)bodyText(panelCard,'p',record.previous)
+  const save=(answer,worse)=>{
+    record.after=answer
+    if(answer.startsWith('아직')||answer.startsWith('조건'))delete record.reference
+    summary()
+    if(worse)openAdvice()
+  }
+  for(const answer of ['더 편했어요','비슷했어요','더 불편했어요','아직 비교하지 못했어요','조건이 달라 비교를 보류했어요']){
+    const worse=answer==='더 불편했어요'
+    button(answer,()=>save(answer,worse),worse?'choice danger':'choice')
+  }
+  const score=easeComparison(save,prior)
+  if(prior)panelCard.after(score)
+  if(answers.length){
+    const other=bodyText(panel,'details','','body-more')
+    bodyText(other,'summary','처음 확인한 동작으로 비교하기')
+    for(const item of answers){
+      const b=bodyText(other,'button',clips[item.id].label+' · '+item.value,'choice')
+      b.onclick=()=>recheck(item,()=>compareDaily(activity,back))
+    }
+  }
+  button('← 돌아가기',back,'lite')
+}
+function recheck({id,value},back=()=>exerciseChoices(),prior){
   record.reference=clips[id].label
   motion('recheck',2,id,'같은 동작은 어땠나요?',['더 편했어요','비슷했어요','더 불편했어요','비교하지 않았어요'],answer=>{
     record.after=answer
@@ -371,13 +448,32 @@ function recheck({id,value},back=()=>exerciseChoices()){
     if(answer==='더 불편했어요')openAdvice()
   })
   panel.querySelector('h1 + p').textContent=record.reference+' · 처음에는 ‘'+value+'’라고 답했어요. 운동 전후의 차이를 기록해 주세요.'
+  easeComparison((answer,worse)=>{
+    record.after=answer
+    summary()
+    if(worse)openAdvice()
+  },prior)
   button('← 운동 경험 수정',back,'lite')
 }
 function followUp(saved,item){
   if(pick&&!confirm('현재 작성 중인 기록을 닫고 저장한 동작을 다시 기록할까요?'))return
   $('notes').close()
   progress='idle'
-  viewer.select(bodyPoint(saved.resume))
+  const {key,side,zone}=saved.resume
+  if(!item){
+    const area=saved.rows.find(r=>r[0]===fields.area)[1]
+    const activity=saved.rows.find(r=>r[0]===fields.activity)[1]
+    const next=()=>{
+      const change=dailyHistory([saved]).values().next().value?.[0].after
+      record={area,activity,previous:new Date(saved.time).toLocaleString('ko-KR')+(change?' · '+change:'')}
+      compareDaily(activity,start)
+    }
+    viewer.select(bodyPoint({key,side,zone}))
+    if(key==='wrist')openWrist({area,next})
+    else screenSafety(next)
+    return
+  }
+  viewer.select(bodyPoint({key,side,zone}))
   screenSafety(()=>{
     const {id,value}=item
     const date=new Date(saved.time).toLocaleString('ko-KR')
@@ -460,10 +556,14 @@ function showSources(id,clip){
   }
   section.hidden=!list.childElementCount
 }
+function alignPanel(){
+  if(scrollY>40)window.scrollTo(0,matchMedia('(max-width:850px)').matches?document.querySelector('main').offsetTop:0)
+}
 function render(id,step,label,title,description,clip='',reset=false){
   if(wristScene)leaveWrist()
   const previousPage=current
   current=id
+  $('stage').classList.remove('no-area')
   $('wrist-view').hidden=id!=='wrist'
   panel.classList.toggle('wrist-panel',id==='wrist')
   $('stage').dataset.page=id
@@ -492,7 +592,7 @@ function render(id,step,label,title,description,clip='',reset=false){
     $('view-title').textContent=clip?clips[clip].label:'그림 보기'
     if(clip&&id!=='example'&&description!==clips[clip].description)note(clips[clip].description)
   }
-  if(scrollY>40&&!(id==='comparison'&&previousPage==='comparison'))window.scrollTo(0,matchMedia('(max-width:850px)').matches?document.querySelector('main').offsetTop:0)
+  if(!(id==='comparison'&&previousPage==='comparison'))alignPanel()
   if(!select) {
     panel.querySelector('h1').tabIndex=-1
     panel.querySelector('h1').focus({preventScroll:true})
@@ -554,11 +654,25 @@ function choose(m){
   const action=regions[m.key].observe[0]
   const options=regions[m.key].zones||(m.key in trunkOptions?trunkOptions:null)
   record={area:areaLabel()}
-  render('location',0,'01 / 위치 확인','이 부위가 맞나요?',options?'누른 곳을 붉게 표시했어요. 범위가 다르면 아래에서 바꾸거나 모델을 다시 눌러 주세요.':'붉은 범위가 다르면 몸을 돌려 다시 눌러 주세요.')
+  render('location',0,'01 / 위치 확인','이 부위가 맞나요?',flat?'다른 곳은 그림에서 다시 눌러 주세요.':'위치를 바꾸려면 모델을 다시 눌러 주세요.')
   const spot=document.createElement('div')
   spot.textContent=record.area;spot.className='spot';spot.setAttribute('role','status');panel.append(spot)
+  const centerAllowed=m.zone!=='crease'&&['head','neck','upperback','chest','abdomen','groin','lumbar','hip'].includes(m.key)
+  if(!centerAllowed){
+    const swap=bodyText(spot,'button',m.side==='왼쪽'?'오른쪽으로 변경':'왼쪽으로 변경')
+    swap.onclick=()=>{
+      const side=m.side==='왼쪽'?'오른쪽':'왼쪽'
+      const mirrored=bodyPoint({...m,side,rear:Math.cos(m.angle)<0})
+      if(m.pos){
+        mirrored.position=[-m.pos.x,m.pos.y,m.pos.z]
+        mirrored.angle=-m.angle
+      }
+      viewer.select(mirrored)
+      panel.querySelector('.spot button').focus({preventScroll:true})
+    }
+  }
   if(options)zoneOptions(options)
-  if(m.zone!=='crease'&&['head','neck','upperback','chest','abdomen','groin','lumbar','hip'].includes(m.key)){
+  if(centerAllowed){
     const sides=document.createElement('div')
     sides.className='options sides'
     sides.setAttribute('role','group')
@@ -601,7 +715,8 @@ function choose(m){
   button('← 전신에서 다시 표시',start,'lite')
 }
 // Request the same assets for every region. Only the browser knows which one is marked.
-let rigReady,detailsReady,rigData
+let rigReady,rigData
+const packsInFlight=new Map(),preparedPacks=new Map()
 function prepareRig(){
   return rigReady??=loadAsset('model.js').then(data=>{
     viewer.addRig(data)
@@ -609,10 +724,29 @@ function prepareRig(){
     return true
   }).catch(()=>{rigReady=null;return false})
 }
-function prepareDetails(){
-  return detailsReady??=Promise.all([...surfacePacks.detail,'detail-supplement-1.js'].map(file=>readMeshes(file)))
-    .then(groups=>{viewer.addDetails(groups.flat());return true})
-    .catch(()=>{detailsReady=null;return false})
+function prepareDetails(key){
+  const files=[...surfacePacks.detail,'detail-supplement-1.js']
+  for(const file of files){
+    if(packsInFlight.has(file)||preparedPacks.has(file))continue
+    packsInFlight.set(file,loadAsset(file).catch(()=>null))
+  }
+  const packs=bodyGuide.packs
+  const core=key&&packs[key]?new Set([...packs.bone,...packs[key]]):files
+  const ready=Array.from(core,file=>{
+    if(preparedPacks.has(file))return preparedPacks.get(file)
+    const data=packsInFlight.get(file)
+    packsInFlight.delete(file)
+    const ready=data.then(payload=>decodeMeshes(payload,file)).then(parts=>{
+      if(flat)return false
+      viewer.addDetails(parts)
+      preparedPacks.set(file,true)
+      return true
+    }).catch(()=>{preparedPacks.delete(file);return false})
+    preparedPacks.set(file,ready)
+    return ready
+  })
+  if(ready.every(result=>result===true))return Promise.resolve(true)
+  return Promise.all(ready).then(results=>results.every(Boolean))
 }
 function whenReady(prepare,next){
   return async event=>{
@@ -662,14 +796,26 @@ function motion(id,step,action,question,answers,fn){
 }
 const fields={area:'표시한 위치',directions:'방향별 느낌',activity:'불편했던 상황',conditions:'자세별 추가 응답',relief:'이전에 편해졌던 곳',involved:'동작에 쓰이는 근육',targetArea:'선택한 근육과 구간',care:'살펴본 관리 방법',demo:'참고로 본 양손 시연',lessons:'참고로 본 동작과 부위',first:'첫 동작',second:'두 번째 동작',interest:'함께 보고 싶은 근육',previous:'지난 기록',exercise:'살펴본 운동',did:'운동 경험',reference:'다시 비교한 동작',after:'비교한 느낌',note:'전할 말'}
 function visible(){
-  return Object.keys(fields).filter(k=>record[k]&&!hidden.has(k))
+  const first=['area','activity','exercise','did','reference','after']
+  return [...first,...Object.keys(fields).filter(k=>!first.includes(k))]
+    .filter(k=>record[k]&&!hidden.has(k)&&!(k==='reference'&&record.reference===record.activity))
 }
 function summary({onPreview,illustration}={}){
   if(progress==='started'){
     progress='finished'
     countEvent('complete')
   }
-  render('result',3,'04 / 결과 공유','내 움직임 메모','필요한 내용만 남기고 트레이너나 가족에게 전달해 보세요.')
+  render('result',3,'04 / 결과 공유','내 움직임 메모','아래 미리보기에 남긴 항목만 저장하고 공유해요.')
+  const actionBox=bodyText(panel,'div','','record-actions no-print')
+  const preview=bodyText(panel,'div','','record-heading no-print')
+  const count=bodyText(preview,'strong','')
+  const short=bodyText(preview,'button','핵심만 남기기','lite')
+  const removed=bodyText(panel,'div','','removed no-print')
+  const essential=['area','activity','directions','conditions','exercise','care','reference','after','did','note']
+  short.onclick=()=>{
+    for(const k of visible())if(!essential.includes(k))hidden.add(k)
+    update()
+  }
   const list=document.createElement('dl')
   list.className='result-list'
   panel.append(list)
@@ -688,21 +834,29 @@ function summary({onPreview,illustration}={}){
   const message=document.createElement('p')
   message.setAttribute('role','status')
   message.className='confirmation'
-  const setEnabled=shareActions(panel,rows,message,illustration)
+  const capture=()=>visible().includes('area')?(illustration?illustration():viewer.capture?.()):undefined
+  const setEnabled=shareActions(actionBox,rows,message,capture)
+  let savedText
   const save=button('이 기기에 저장',()=>{
     try{
       const keys=visible()
       const items=answers.filter((a,i)=>keys.includes(i?'second':'first')).map(({id,value})=>({id,value}))
       const {key,side,zone}=pick
-      const resume=items.length&&keys.includes('area')?{key,side,zone,items}:undefined
+      const resume=(items.length||keys.includes('activity'))&&keys.includes('area')?{key,side,zone,items}:undefined
+      if(resume&&keys.includes('activity')&&keys.includes('after')&&record.reference&&record.reference!==record.activity)resume.otherReference=true
       storeNote(rows(),resume)
+      savedText=noteText(rows())
       save.disabled=true
+      save.textContent='기기에 저장됨'
       message.textContent='저장했어요. 상단의 ‘저장한 기록’에서 다시 볼 수 있어요.'
     }catch{message.textContent='저장할 수 없어요. 메모 복사 또는 이미지 저장을 이용해 주세요.'}
-  },'choice')
-  panel.append(message)
-  note('보이는 항목만 저장하고 공유해요. 공용 기기에서는 저장을 피하세요. 이 기록으로 진단이나 운동 처방을 할 수 없어요.')
-  if(answers.length&&record.after!=='더 불편했어요'){
+  },'primary save-note')
+  actionBox.prepend(save)
+  actionBox.append(message)
+  removed.after(restore,edit)
+  note('공용 기기에서는 저장을 피하세요. 이 기록으로 진단이나 운동 처방을 할 수 없어요.')
+  const canEdit=answers.length&&!record.after?.startsWith('더 불편')
+  if(canEdit){
     button('← 동작과 운동 기록 수정',()=>{
       if(bodyGuide.activities[pick.key])bodyRecordReset()
       for(const k of ['exercise','did','after','reference'])delete record[k]
@@ -710,7 +864,7 @@ function summary({onPreview,illustration}={}){
     },'lite')
   }
   button('새 기록 시작',reset,'lite')
-  if(answers.length&&record.after!=='더 불편했어요'){
+  if(canEdit){
     const aside=document.createElement('aside')
     aside.className='xyle-link'
     aside.append('트레이너와 센터 운영자를 위한 서비스',xyleLink('result'))
@@ -719,9 +873,19 @@ function summary({onPreview,illustration}={}){
   function update(){
     list.replaceChildren()
     const keys=visible()
+    count.textContent='미리보기 · '+keys.length+'개 항목'
+    short.hidden=!keys.some(k=>essential.includes(k))||keys.every(k=>essential.includes(k))
+    removed.replaceChildren()
+    for(const key of hidden){
+      if(!record[key])continue
+      const add=bodyText(removed,'button','＋ '+fields[key])
+      add.setAttribute('aria-label',fields[key]+' 다시 넣기')
+      add.onclick=()=>{hidden.delete(key);update()}
+    }
     for(const key of keys){
       const row=document.createElement('div')
       row.className='item'
+      row.dataset.field=key
       const dt=document.createElement('dt'),dd=document.createElement('dd'),exclude=document.createElement('button')
       dt.textContent=fields[key];dd.textContent=record[key]
       exclude.textContent='빼기';exclude.setAttribute('aria-label',fields[key]+' 빼기')
@@ -729,9 +893,12 @@ function summary({onPreview,illustration}={}){
       const content=document.createElement('div');content.append(dt,dd);row.append(content,exclude);list.append(row)
     }
     message.textContent=keys.length?'':'남은 항목이 없어요. ‘뺀 항목 다시 넣기’를 눌러 주세요.'
+    $('stage').classList.toggle('no-area',!keys.includes('area'))
     onPreview?.(keys)
-    save.disabled=!keys.length
-    restore.hidden=!hidden.size
+    const saved=savedText===noteText(rows())
+    save.disabled=!keys.length||saved
+    save.textContent=saved?'기기에 저장됨':'이 기기에 저장'
+    restore.hidden=removed.childElementCount<2
     setEnabled(!!keys.length)
   }
   update()

@@ -113,7 +113,7 @@ def check_records():
     assert not link.is_visible()
     page.emulate_media(media='screen')
     page.locator('#panel details summary').click()
-    page.locator('#panel textarea').first.fill('<b>private</b>')
+    page.locator('#panel details textarea').fill('<b>private</b>')
     for field in ['전할 말','두 번째 동작']:
         page.locator('[aria-label="'+field+' 빼기"]').click()
     hit('이 기기에 저장')
@@ -399,6 +399,7 @@ def check_wrist():
         assert evaluate('wristScene.direction')==('radial' if edge=='새끼손가락 쪽' else 'flex')
         exact(second)
         if action:
+            if evaluate("!!panel.querySelector('.w-by-task')"):hit('근육 선택 없이')
             hit(action)
             if action in ['마우스','뻣뻣','엄지로','바닥을 짚거나','병뚜껑']:
                 index=1 if action in ['바닥을 짚거나','병뚜껑'] else 0
@@ -425,6 +426,8 @@ def check_wrist():
     hit('조금 편해')
     assert evaluate("record.demo==='양쪽 손등 맞대기'&&record.involved.includes('자쪽손목폄근')&&record.did.includes('직접')&&wristModel.capture().width===860")
     page.locator('[aria-label="동작에 쓰이는 근육 빼기"]').click()
+    if evaluate("visible().includes('targetArea')"):
+        page.locator('[aria-label="선택한 근육과 구간 빼기"]').click()
     page.locator('[aria-label="참고로 본 양손 시연 빼기"]').click()
     hit('이 기기에 저장')
     assert evaluate("!readNotes()[0].text.includes('자쪽손목폄근')&&!readNotes()[0].text.includes('맞대기')")
@@ -486,6 +489,7 @@ def check_wrist():
     }.items():
         for variant,target in enumerate(targets):
             select_answers('불편했어요','편했어요')
+            hit('근육 선택 없이')
             data=evaluate('task=>wristGuide.contexts[task]',task)
             path=data['paths'][variant]
             exact(evaluate('task=>wristGuide.tasks[task][0]',task))
@@ -671,7 +675,7 @@ def check_fallback():
     for label in ['새끼손가락 쪽','이 위치로 계속','해당 없고','불편했어요']:
         hit(label)
     evaluate("[...panel.querySelectorAll('button')].find(b=>b.textContent==='편했어요').click()")
-    for label in ['가방','물건을 쥐고 들','이 동작은 편했어요']:
+    for label in ['근육 선택 없이','가방','물건을 쥐고 들','이 동작은 편했어요']:
         hit(label)
         assert evaluate("document.documentElement.scrollWidth<=innerWidth")
     assert evaluate("wristScene.direction==='curl'&&!$('wrist-view').hasAttribute('data-cutaway')&&$('wrist-player').hidden")

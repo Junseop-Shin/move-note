@@ -1,6 +1,8 @@
 {
   "version": 1,
   "sources": {
+    "quadStretch": "https://www.cuh.nhs.uk/patient-information/stretches-for-the-hip/",
+    "kneeHug": "https://www.southtees.nhs.uk/resources/flexion-in-lying/",
     "neckIso": "https://dynamichealth.nhs.uk/help-and-advice/neck-pain/",
     "rotateLoad": "https://plr.cht.nhs.uk/download/1064/Medial%20Elbow%20Pain%20A4#page=3"
   },

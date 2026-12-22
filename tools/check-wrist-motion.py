@@ -60,6 +60,7 @@ with sync_playwright() as playwright:
                  '불편했어요', '편했어요', '벤치프레스나 덤벨 운동을 할 때', '덤벨로 손목을 굽히거나 펼 때',
                  '이 동작은 편했어요 · 운동 보기']:
         tap(text)
+    page.locator('.w-catalog summary').tap()
     groups = page.evaluate('wristGuide.lessons.groups')
     for group in groups.values():
         tap(group['name'])

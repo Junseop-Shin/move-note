@@ -10,7 +10,11 @@ const bodyCenters={
 function bodyPoint({key,side,zone='',rear=false}){
   const [x,y]=bodyCenters[key]
   const back=zone?zone==='back':rear||['lumbar','upperback','hip'].includes(key)
-  return {key,side,zone,angle:back?Math.PI:0,position:[side==='가운데'?0:side==='왼쪽'?x:-x,y,.083]}
+  const sign=side==='가운데'?0:side==='왼쪽'?1:-1
+  const inner=zone==='inner'||zone==='proximal'
+  const angle=zone==='outer'?sign*1.5:back?Math.PI:0
+  const position=[sign*(inner?.035:x),zone==='proximal'?.687:y,zone==='outer'?.065:back?.013:.148]
+  return {key,side,zone,angle,position}
 }
 function createBodyMap(initial){
   const map=$('map')

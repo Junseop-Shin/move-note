@@ -32,7 +32,7 @@ function muscleFibers(geometry){
 function studioEyes(parent,center,radii){
   const T=THREE
   const shape=new T.SphereGeometry(1,24,16)
-  const mat=studioMaterial('skin',{color:0x938e88})
+  const mat=studioMaterial('skin',{color:0xb1a6a0})
   const pair=new T.Group()
   for(const side of [-1,1]){
     const eye=new T.Mesh(shape,mat)
@@ -139,13 +139,17 @@ void main(){
   #elif defined(STUDIO_RIG)
     float y=localPoint.y;
     float shorts=smoothstep(598.,601.,y)*(1.-smoothstep(931.,934.,y))*step(abs(localPoint.x),235.);
-    vec3 fabric=mix(vec3(.26,.40,.49),vec3(.16,.27,.35),smoothstep(900.,903.,y));
-    base=mix(vec3(.731,.7,.668),fabric,shorts);
+    vec3 fabric=mix(vec3(.17,.32,.41),vec3(.11,.22,.30),smoothstep(900.,903.,y));
+    fabric*=1.-.18*(1.-smoothstep(606.,610.,y));
+    base=mix(vec3(.79,.745,.704),fabric,shorts);
     base=mix(base,vec3(1.,.225,.14),pigment.r);
     light+=.16*pigment.r;
     shine=.065;
   #elif defined(STUDIO_SKIN)
-    base*=1.+.038*speckle;
+    #ifdef STUDIO_ARMEND
+      alpha*=smoothstep(-264.,-222.,localPoint.y);
+    #endif
+    base*=1.+.024*speckle;
     float red=smoothstep(.11,.54,base.r-base.g);
     light+=.19*red;
     shine=.065;
@@ -153,7 +157,7 @@ void main(){
     vec2 spread=fwidth(grain);
     float fine=(noise2(grain*1.23)-.5)*(1.-smoothstep(.4,1.8,min(spread.x,spread.y)));
     float broad=noise2(grain*.32)-.5;
-    base*=1.+.20*fine+.215*broad+.045*speckle;
+    base*=1.+.23*fine+.275*broad+.035*speckle;
     #ifdef STUDIO_FOCUS
       light+=.18;
     #elif defined(STUDIO_RELATED)
@@ -165,8 +169,18 @@ void main(){
     base*=1.+.12*speckle;
     shine=.09;
   #endif
-  vec3 rgb=base*light+vec3(.082,.171,.225)*low;
-  rgb+=vec3(.43,.76,.90)*rim*.45+vec3(.58,.80,.91)*pow(edge,4.)*.47;
+  #if defined(STUDIO_SKIN) || defined(STUDIO_RIG)
+    float key=dot(n,normalize(vec3(-.57,.65,.6)));
+    float wrap=pow(max(0.,key*.5+.5),1.6);
+    light=.72*light+.28*(.33+.81*wrap);
+    base*=mix(vec3(.86,.92,1.),vec3(1.065,1.02,.99),wrap);
+    shine=.045;
+  #elif defined(STUDIO_FABRIC)
+    base*=1.+.046*speckle;
+    shine=.035;
+  #endif
+  vec3 rgb=base*light+vec3(.055,.124,.17)*low;
+  rgb+=vec3(.48,.84,.94)*rim*.36+vec3(.59,.84,.91)*pow(edge,4.)*.51;
   rgb+=vec3(1.,.96,.90)*gloss*shine;
   gl_FragColor=vec4(rgb,alpha);
 }`

@@ -17,10 +17,12 @@ function nearest(points,tip){
 }
 module.exports=function buildAxes(routes,landmarks){
   const files=[...detail,'detail-supplement-1.js']
+  const packs={}
   const needed=new Set(Object.values(landmarks).flat()),vertices=new Map(),paired=new Set()
   for(const file of files){
     const raw=fs.readFileSync(path.join(assets,file),'utf8')
     const {catalog,data}=JSON.parse(raw.split('payload = ')[1])
+    for(const group of new Set(catalog.map(item=>item.group)))(packs[group]??=[]).push(file)
     const bin=gunzipSync(Buffer.from(data,'base64'))
     let offset=0
     for(const {n,k,group,id,side,min} of catalog){
@@ -67,4 +69,5 @@ module.exports=function buildAxes(routes,landmarks){
     }
   }
   console.log('Validated bilateral section axes:',count)
+  return packs
 }

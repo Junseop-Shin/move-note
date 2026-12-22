@@ -12,13 +12,16 @@ function createWristModel(parts){
   const origin=new V(.252,.808,.116),distal=new V(.139,-.963,.231).normalize()
   const dorsal=new V(1,.14,-.03).cross(distal).normalize(),radial=distal.clone().cross(dorsal)
   const skinTone=new T.Color('#c0b9b1'),accent=new T.Color('#13dcba'),fade=new T.Color('#55788e')
-  const tissue=studioMaterial('skin',{vertexColors:true})
+  const tissue=studioMaterial('skin',{vertexColors:true,overlay:'armend'})
+  tissue.transparent=true
   const bone=studioMaterial('bone',{color:0xefdcbc})
   const ghost=studioMaterial('shell',{opacity:.94})
   const focus=studioMaterial('muscle',{overlay:'focus',vertexColors:true})
   const peer=studioMaterial('muscle',{overlay:'related',color:0x23dcc7})
   const warm=new T.Color('#ff7038')
   const context=studioMaterial('muscle',{color:0x64849a,opacity:.74})
+  const faintBone=studioMaterial('bone',{color:0xefdcbc,opacity:.38})
+  const faintTissue=studioMaterial('muscle',{color:0x64849a,opacity:.26})
   const marked=studioMaterial('muscle',{color:0xff782f,overlay:'focus'})
   const moving=[]
   const pin=new T.Color('#ff3826'),remember=new T.Color('#ffa42d')
@@ -115,6 +118,8 @@ function createWristModel(parts){
     if(['spread','radial','ulnar'].includes(state.direction))angle=0
     if(state.direction==='curl')angle=-1.04
   }
+  const tagSegments=segmentLabels(root)
+  let centers=[]
   const hitRay=new T.Raycaster()
   function locate(el,pt){
     el.hidden=!pt||!!state.pair||!!state.direction||!!state.muscle||(!state.whole&&pt.face!==state.face)
@@ -293,8 +298,10 @@ function createWristModel(parts){
     const long=muscle||whole,aspect=width/height
     const profile=d==='flex'||d==='extend'||d==='curl'
     const wide=aspect>1.16
-    const span=long?Math.max(wide?.35:.55,(wide?.54:.33)/aspect):
-      profile?Math.max(.32,.485/aspect):Math.max(.426,.28/aspect)
+    const solo=muscle&&state.solo
+    const length=solo?spans[muscle][1]-spans[muscle][0]:0
+    const span=solo?Math.max(.16,length*1.62,.145/aspect):long?Math.max(wide?.35:.55,(wide?.54:.33)/aspect):
+      profile?Math.max(state.cutaway&&practice?.25:.32,.485/aspect):Math.max(.426,.28/aspect)
     camera.left=-span*aspect*.5;camera.right=-camera.left
     camera.top=span*.5;camera.bottom=-camera.top
     camera.updateProjectionMatrix()
@@ -302,9 +309,9 @@ function createWristModel(parts){
     const amp=practice?.52:1
     const turn=(d==='up'||d==='down')
     arm.rotation.y=turn?-Math.PI/2+(d==='down'?1:-1)*1.33*wave*amp:angle
-    arm.position.y=long?.057:profile?.036:-.018
+    arm.position.y=solo?-(spans[muscle][1]+spans[muscle][0])/2:long?.057:profile?.036:-.018
     tilt.scale.x=side==='오른쪽'?-1:1
-    tilt.rotation.z=long?(wide?-1.32:-.36):profile?-tilt.scale.x*Math.PI/2:d?0:-.24
+    tilt.rotation.z=solo?-.38:long?(wide?-1.32:-.36):profile?-tilt.scale.x*Math.PI/2:d?0:-.24
     const a=wave*amp*(wristAngles[d]||0)
     const lateral=d==='radial'||d==='ulnar'
     const p=skin.geometry.attributes.position
@@ -324,7 +331,9 @@ function createWristModel(parts){
     skin.geometry.computeBoundingSphere()
     renderer.render(scene,camera)
     const point=(x,y,z)=>project(arm.localToWorld(new V(x,y,z)))
-    if(muscle&&state.segment>=0){
+    if(solo){
+      tagSegments(centers.map(v=>arm.localToWorld(v.clone()).project(camera)),wristGuide.observation.landmarks[muscle],state.segment,state.chooseSegment)
+    }else if(muscle&&state.segment>=0){
       cues.pointer(project(arm.localToWorld(anchor.clone())),wristGuide.observation.landmarks[muscle][state.segment],62,height-80)
     }
     if(d){
@@ -332,6 +341,10 @@ function createWristModel(parts){
       if(lateral||d==='flex'||d==='extend'){
         const r=lateral?.142:.128
         const target=lateral?point(-Math.sin(a)*r,Math.cos(a)*r,0):point(0,Math.cos(a)*r,Math.sin(a)*r)
+        cues.trail(Array.from({length:11},(_,i)=>{
+          const turn=i*.1*amp*wristAngles[d]
+          return lateral?point(-Math.sin(turn)*r,Math.cos(turn)*r,0):point(0,Math.cos(turn)*r,Math.sin(turn)*r)
+        }))
         cues.hinge(joint,point(0,r,0),target)
         if(state.cutaway||state.practice){
           const base=point(0,-.125,0)
@@ -391,7 +404,8 @@ function createWristModel(parts){
     const t=smooth(2*Math.min(progress,1-progress))
     const rad=state.body==='forearm'?-.36*wave:state.demo?.weight?poseAngle(state.demo,sample(state.demo)):
       pair?poseAngle(pair,t):wave*(state.practice?.52:1)*(wristAngles[direction]||0)
-    const span=Math.max((pair||state.demo?.weight) ? .362 : .302,.615*height/width)
+    const region=state.focus===state.chosen&&state.part>=0
+    const span=Math.max((pair||state.demo?.weight) ? .362 : region?.244:.302,.615*height/width)
     camera.left=-span*width/height/2;camera.right=-camera.left
     camera.top=span/2;camera.bottom=-camera.top
     camera.updateProjectionMatrix()
@@ -400,12 +414,9 @@ function createWristModel(parts){
     for(const mesh of arm.children){
       if(mesh===skin){mesh.visible=false;continue}
       mesh.visible=true
-      if(mesh.name!=='bone'){
-        const segment=mesh.name===state.chosen&&state.focus===state.chosen&&state.part>=0
-        const selectedPart=state.focus===state.chosen&&state.part>=0
-        const highlight=segment?focus:selectedPart?context:state.focus&&mesh.name!==state.focus?peer:marked
-        mesh.material=groups.includes(mesh.name)?highlight:context
-      }
+      if(mesh.name==='bone')mesh.material=region?faintBone:bone
+      else if(region)mesh.material=mesh.name===state.chosen?focus:faintTissue
+      else mesh.material=groups.includes(mesh.name)?state.focus&&mesh.name!==state.focus?peer:marked:context
     }
     bendStructures(rad,lateral,direction==='curl'?wave:0)
     tilt.scale.x=(side==='오른쪽'?-1:1)*(pair||state.demo?.weight||state.body==='forearm'?-1:1)
@@ -427,7 +438,10 @@ function createWristModel(parts){
       cues.pointer(point,wristGuide.observation.landmarks[state.chosen][state.part],start,start+height-(width<500?10:25))
     }
     tilt.position.y=0
-    for(const mesh of arm.children)mesh.visible=mesh===skin
+    for(const mesh of arm.children){
+      mesh.visible=mesh===skin
+      if(mesh.name==='bone')mesh.material=bone
+    }
   }
   function draw(){
     const width=root.clientWidth,height=root.clientHeight
@@ -455,9 +469,34 @@ function createWristModel(parts){
     renderer.setScissorTest(false)
     renderer.setViewport(0,0,width,height)
   }
+  let rate=1
+  const guides=$('wrist-guides'),isolate=$('isolate')
+  guides.onclick=()=>{
+    const show=guides.getAttribute('aria-pressed')!=='true'
+    guides.setAttribute('aria-pressed',show)
+    root.classList.toggle('hide-guides',!show)
+  }
+  function isolateMuscle(solo){
+    state.solo=solo
+    const [min,max]=spans[state.muscle]
+    centers=solo?segmentCenters(arm.children.filter(p=>p.name===state.muscle),p=>(p.y-min)/(max-min)):[]
+    if(!solo)tagSegments()
+    isolate.setAttribute('aria-pressed',solo)
+    isolate.textContent=solo?'주변 함께':'선택 근육만'
+    $('wrist-caption').textContent=solo?'선택 근육만 표시 · 좌우로 돌려 보세요':isolate.dataset.caption
+    for(const part of arm.children)part.visible=!solo||part.name===state.muscle
+  }
+  isolate.onclick=()=>{
+    isolateMuscle(!state.solo)
+    draw()
+  }
+  $('wrist-speed').onclick=()=>{
+    rate=rate===1?.5:1
+    $('wrist-speed').textContent=rate+'×'
+  }
   function animate(now){
     if(!state||current!=='wrist'||document.hidden){pause();return}
-    if(last)progress=(progress+Math.min(70,now-last)/(state.compare?6800:4800))%1
+    if(last)progress=(progress+Math.min(130,now-last)*rate/(state.compare?6800:4800))%1
     last=now
     draw()
     frame=requestAnimationFrame(animate)
@@ -467,12 +506,16 @@ function createWristModel(parts){
     frame=last=0
     $('wrist-play').textContent='재생'
   }
+  function clearPhase(){
+    for(const b of panel.querySelectorAll('.w-keyframe button'))b.setAttribute('aria-pressed','false')
+  }
   function play(){
+    clearPhase()
     frame=requestAnimationFrame(animate)
     $('wrist-play').textContent='일시정지'
   }
   $('wrist-play').onclick=()=>frame?pause():play()
-  $('wrist-time').oninput=e=>{pause();progress=+e.target.value/100;draw()}
+  $('wrist-time').oninput=e=>{pause();clearPhase();progress=+e.target.value/100;draw()}
   let drag
   canvas.onpointerdown=e=>{
     drag={x:e.clientX,y:e.clientY,a:angle}
@@ -510,9 +553,26 @@ function createWristModel(parts){
       progress=value
       draw()
     },
+    poses(times){
+      if(!state||canvas.dataset.ready!=='true'||!root.clientHeight)return
+      const before=progress
+      pause()
+      const split=state.cutaway||state.anatomy
+      const top=split?(root.clientWidth<500?38:52):0
+      const height=root.clientHeight-(split?Math.round(root.clientHeight*.44):0)-top
+      try{
+        return times.map(t=>{
+          progress=t
+          draw()
+          return copyPose(canvas,$('wrist-cues'),top,height)
+        })
+      }finally{
+        progress=before
+        draw()
+      }
+    },
     capture(){
       if(!state?.spot||state.pair||state.demo||state.body||!root.clientWidth)return
-      draw()
       const picture=document.createElement('canvas')
       const w=picture.width=860,h=picture.height=620
       const c=picture.getContext('2d')
@@ -521,10 +581,17 @@ function createWristModel(parts){
       backdrop.addColorStop(1,'#07131f')
       c.fillStyle=backdrop
       c.fillRect(0,0,w,h)
-      const scale=Math.min(w/canvas.width,(h-56)/canvas.height)
-      const width=canvas.width*scale,height=canvas.height*scale
+      const scale=Math.min(w/root.clientWidth,(h-56)/root.clientHeight)
+      const width=Math.round(root.clientWidth*scale),height=Math.round(root.clientHeight*scale)
       const left=(w-width)/2,top=(h-56-height)/2
-      c.drawImage(canvas,left,top,width,height)
+      try{
+        renderer.setSize(width,height,false)
+        draw()
+        c.drawImage(canvas,left,top,width,height)
+      }finally{
+        renderer.setSize(root.clientWidth,root.clientHeight,false)
+        draw()
+      }
       for(const id of ['wrist-pin','wrist-relief']){
         const el=$(id)
         if(el.hidden)continue
@@ -548,13 +615,19 @@ function createWristModel(parts){
       root.toggleAttribute('data-compare',!!next?.compare)
       canvas.dataset.ready='false'
       canvas.setAttribute('aria-label',next?$('wrist-head').textContent:'손과 아래팔 확대 모델')
+      tagSegments()
       state=next
       if(!state)return
+      isolate.hidden=!state.muscle
+      isolate.dataset.caption=$('wrist-caption').textContent
+      isolate.setAttribute('aria-pressed','false')
+      isolate.textContent='선택 근육만'
       if(state.anatomy)preparePlayer('anatomy')
       if(state.chosen&&state.focus===state.chosen&&state.part>=0)shadeSegment(state.chosen,state.part)
       if(state.body||state.demo)preparePlayer(state.body?'body':'demo')
       if(state.pair||state.body||state.demo)$('wrist-pin').hidden=$('wrist-relief').hidden=true
       else shade()
+      if(state.muscle&&state.solo)isolateMuscle(true)
       renderer.setSize(root.clientWidth,root.clientHeight,false)
       canvas.style.cursor=state.muscle?'grab':state.onPick?'crosshair':'default'
       const animated=(state.direction||state.pair||state.demo||state.body)&&!state.contact

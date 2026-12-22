@@ -17,9 +17,11 @@ for(const [pmid,title] of Object.entries(observation.references)){
   guide.sources['task_'+pmid]=[title,'https://pubmed.ncbi.nlm.nih.gov/'+pmid+'/']
 }
 for(const id of Object.keys(guide.muscles)){
+  const checks=observation.checks[id]
+  if(checks?.length!==3||checks.some(([k,q])=>!guide.directions[k]||!q.endsWith('?')))throw Error('Invalid wrist comparisons '+id)
   if(observation.landmarks[id]?.length!==3)throw Error('Missing wrist landmarks '+id)
 }
-guide.observation={landmarks:observation.landmarks,segments:observation.segments}
+guide.observation={landmarks:observation.landmarks,segments:observation.segments,checks:observation.checks}
 const activityIds=Object.keys(guide.tasks).filter(id=>id!=='unknown')
 if(Object.keys(contexts).length!==activityIds.length)throw Error('Unexpected wrist contexts')
 for(const id of activityIds){

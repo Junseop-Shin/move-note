@@ -50,6 +50,7 @@ function createBodyVisual(renderer,scene,surface,stage,canvas){
     })
   }
   function start(motion,clip,mark,key,index,progress){
+    const cached=state?.clip===clip&&state.mark===mark?state.path:null
     reset()
     if(!clip){
       if(!key)return
@@ -61,9 +62,16 @@ function createBodyVisual(renderer,scene,surface,stage,canvas){
     const chain=def?.[2]||chains[clip]||Object.values(bodyScenes).find(row=>row[0]===clip)?.[2]
     if(!chain||!motion)return
     state={key,mark,index,frame:def?.[1],clip,chain:chain.split(' '),side:mark.side==='오른쪽'?-1:1}
-    motion.pose(clip,mark,0)
-    state.start=positions(motion)
-    motion.pose(clip,mark,progress)
+    if(cached)state.path=cached
+    else{
+      state.path=[]
+      for(let i=0;i<=12;i++){
+        motion.pose(clip,mark,i/12)
+        state.path.push(positions(motion))
+      }
+      motion.pose(clip,mark,progress)
+    }
+    state.start=state.path[0]
     overlay.hidden=false
     stage.classList.add('body-guided')
   }
@@ -138,6 +146,20 @@ function createBodyVisual(renderer,scene,surface,stage,canvas){
     const current=positions(motion).map(project),origin=state.start.map(project)
     const delta=current.map(([x,y],i)=>Math.hypot(x-origin[i][0],y-origin[i][1]))
     const end=delta.indexOf(Math.max(...delta))
+    const trail=state.path.map(row=>row.map(project))
+    let reach=0,joint=0,peak=0
+    for(const [t,row] of trail.entries())row.forEach(([x,y],i)=>{
+      const d=Math.hypot(x-origin[i][0],y-origin[i][1])
+      if(d>reach){reach=d;joint=i;peak=t}
+    })
+    if(reach>32&&!['body_neckIso','body_wristHold','body_brace'].includes(state.clip)){
+      const t=Number(document.getElementById('time').value)/1000
+      if(['body_neckTurn','body_neckTilt','body_trunkTurn','body_sideBend','body_rotateLoad','turn','twist'].includes(state.clip)){
+        peak=t>.5?9:3
+        const start=t>.5?6:0
+        cues.trail(trail.slice(start,peak+1).map(row=>row[joint]))
+      }else cues.trail(trail.slice(0,peak+1).map(row=>row[joint]))
+    }
     if(['body_squeeze','body_groinStretch','body_adduct','body_hipMarch'].includes(state.clip)||state.mark.zone==='crease'){
       const hip=s=>project(motion.rig['thigh_'+s].getWorldPosition(new V()))
       const a=hip('l'),b=hip('r')

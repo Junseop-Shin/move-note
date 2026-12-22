@@ -117,7 +117,7 @@ with sync_playwright() as playwright:
     page.get_by_role('button',name='선택한 근육과 구간 빼기',exact=True).click()
     page.get_by_role('button',name='이 기기에 저장',exact=True).click()
     assert run("!readNotes()[0].text.includes('장딴지근')&&!visible().includes('targetArea')")
-    run("testArea('shin','back');tapBody('.body-options button:nth-child(2)')")
+    run("testArea('shin','back');tapBody('.body-muscles button:nth-child(2)')")
     assert run("bodyChoice.key==='soleus'&&bodyPlan().candidates[0].id==='calfBent'")
     run("tapBody('.body-next');tapBody('.body-reject button:nth-child(2)')")
     assert run("!bodyPlan().candidates.some(c=>c.id==='calfBent')&&!record.exercise")
