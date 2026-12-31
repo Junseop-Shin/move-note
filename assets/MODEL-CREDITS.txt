@@ -21,3 +21,15 @@ The hand pair was isolated from the thumb-side connected components of
 BodyParts3D FJ1509 and FJ1509M. All eighteen meshes are compressed for display.
 This notice covers the supplementary model file. Original data retain their
 respective licences. No endorsement by the original creators is implied.
+
+Move Note · gnm-motion.js · Apache License 2.0
+Google GNM Body 4.0 Preview, Copyright 2026 Google LLC
+https://github.com/google/GNM
+https://google.github.io/GNM/body/assets/model/gnm_body_data.js?v=4.0
+Apache License, Version 2.0, included as GNM-LICENSE.txt
+Move Note uses the fixed reference shape, visible triangles, joint layout
+and skin weights. The mesh was aligned to Move Note animation controls.
+Finger pivots, axial rotation bands and skin weights were adapted for the
+web player. Coordinates and weights were quantized. Clothing, colors and
+visual cues are local rendering changes. The pre-existing animation controls
+are adapted from Innerscene's MakeHuman / MPFB 53-bone rig (CC0).

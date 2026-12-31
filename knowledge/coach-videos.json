@@ -1,0 +1,200 @@
+{
+  "basis": "움직임클리닉 황재범 대표가 출연한 공개 영상 32편(research/2026-12-23-movement-clinic) 가운데 부위별로 고른 것이다. 2027-01-01에 유튜브 공개 정보로 영상의 존재와 제목, 채널을 확인했다. 장면 시각과 요약은 연구 노트를 옮긴 것이고 다시 시청해 확인하지 않았다. 출연자의 자문이나 추천을 받지 않았다.",
+  "regions": {
+    "neck": [
+      "GKi04cJ_zn0",
+      "EySKxBxgVk4"
+    ],
+    "shoulder": [
+      "EGvEENeH6LM",
+      "qRMz4vCKFcc"
+    ],
+    "upperarm": [
+      "5ODuHCc1_Bk"
+    ],
+    "elbow": [
+      "NzMYdYT7jyM"
+    ],
+    "forearm": [
+      "tntbe_LI-P8"
+    ],
+    "hand": [
+      "eWGQam0_gp8"
+    ],
+    "wrist": [
+      "eWGQam0_gp8"
+    ],
+    "upperback": [
+      "SvVRYuuylPI",
+      "pwj3BbcDuDg"
+    ],
+    "lumbar": [
+      "f-_ZYDS_poU",
+      "zr3x3gU3cfo"
+    ],
+    "hip": [
+      "9PPicM4ITKQ",
+      "N3PtKDXyPgQ"
+    ],
+    "thigh": [
+      "9PPicM4ITKQ"
+    ],
+    "knee": [
+      "UZaGfrTx39Y",
+      "0cO1oBvF9Io"
+    ],
+    "shin": [
+      "IQ3liYXyOkg"
+    ],
+    "ankle": [
+      "GnZoRTEOTko",
+      "JdzTQyz0m9Q"
+    ],
+    "foot": [
+      "PpT-R4lVj0Y",
+      "GnZoRTEOTko"
+    ]
+  },
+  "videos": {
+    "0cO1oBvF9Io": {
+      "channel": "최초한진",
+      "title": "무릎통증 한번에 사라졌습니다.. 진짜로 신기하네요.. (feat.황박사)",
+      "about": "무릎이 불편한 사람에게 다리를 펴는 힘은 어떻게 다른가",
+      "url": "https://www.youtube.com/watch?v=0cO1oBvF9Io&t=191s",
+      "seconds": 191
+    },
+    "5ODuHCc1_Bk": {
+      "channel": "최초한진",
+      "title": "반년간 고통받던 이두건염 해결책을 드디어 찾았습니다 (feat. 황재범박사)",
+      "about": "위팔 앞쪽 불편을 다룰 때 스스로 할 수 있는 부분은 무엇인가",
+      "url": "https://www.youtube.com/watch?v=5ODuHCc1_Bk&t=305s",
+      "seconds": 305
+    },
+    "9PPicM4ITKQ": {
+      "channel": "마선호",
+      "title": "골반·고관절 통증 해결! 달리기 실력까지 올리는 법 (feat.황박사)",
+      "about": "다리 위치를 바꿀 때 골반까지 따라 움직이는가",
+      "url": "https://www.youtube.com/watch?v=9PPicM4ITKQ&t=225s",
+      "seconds": 225
+    },
+    "EGvEENeH6LM": {
+      "channel": "마선호",
+      "title": "어깨에 통증이 있다면? 5분만 투자해 보세요.",
+      "about": "어깨가 어느 방향과 높이에서 불편한가",
+      "url": "https://www.youtube.com/watch?v=EGvEENeH6LM&t=385s",
+      "seconds": 385
+    },
+    "EySKxBxgVk4": {
+      "channel": "최초한진",
+      "title": "목 어깨 아프다면 이 영상 보고 꼭 따라하세요 (feat. 황박사)",
+      "about": "목과 어깨가 불편할 때 팔만 뒤로 넘어가는가",
+      "url": "https://www.youtube.com/watch?v=EySKxBxgVk4&t=585s",
+      "seconds": 585
+    },
+    "GKi04cJ_zn0": {
+      "channel": "마선호",
+      "title": "거북목? 고치려면 많은 연습이 필요합니다.",
+      "about": "머리와 등 위치를 스스로 가늠하기 어려운가",
+      "url": "https://www.youtube.com/watch?v=GKi04cJ_zn0&t=196s",
+      "seconds": 196
+    },
+    "GnZoRTEOTko": {
+      "channel": "마선호",
+      "title": "발, 발목 통증에 좋은 간단한 운동",
+      "about": "발목과 발가락 중 무엇을 따로 움직이기 어려운가",
+      "url": "https://www.youtube.com/watch?v=GnZoRTEOTko&t=164s",
+      "seconds": 164
+    },
+    "IQ3liYXyOkg": {
+      "channel": "마선호",
+      "title": "러닝 페이스 끌어올리는 발목 보강 운동 (발목 부상자도 필수 시청!)",
+      "about": "달릴 때 발목을 드는 것과 발로 미는 것은 어떻게 다른가",
+      "url": "https://www.youtube.com/watch?v=IQ3liYXyOkg&t=720s",
+      "seconds": 720
+    },
+    "JdzTQyz0m9Q": {
+      "channel": "마선호",
+      "title": "스쿼트 효율 300% 상승!",
+      "about": "스쿼트에서 한쪽으로 더 미는 느낌",
+      "url": "https://www.youtube.com/watch?v=JdzTQyz0m9Q&t=300s",
+      "seconds": 300
+    },
+    "N3PtKDXyPgQ": {
+      "channel": "마선호",
+      "title": "2027년 운동 전 모두가 해야할 스트레칭 3가지",
+      "about": "무릎을 들 때 어느 발을 쓰는지 느끼는가",
+      "url": "https://www.youtube.com/watch?v=N3PtKDXyPgQ&t=372s",
+      "seconds": 372
+    },
+    "NzMYdYT7jyM": {
+      "channel": "마선호",
+      "title": "짝짝이 가슴 바로 해결해드립니다 (feat. 황박사)",
+      "about": "벤치프레스에서 양팔이 같은 깊이로 내려가는가",
+      "url": "https://www.youtube.com/watch?v=NzMYdYT7jyM&t=540s",
+      "seconds": 540
+    },
+    "PpT-R4lVj0Y": {
+      "channel": "최초한진",
+      "title": "무릎통증 있는 사람들은 \"xx발가락\" 먼저 체크하셔야 해요ㅣfeat. 황박사",
+      "about": "무릎이 불편할 때 발가락을 따로 움직일 수 있는가",
+      "url": "https://www.youtube.com/watch?v=PpT-R4lVj0Y&t=244s",
+      "seconds": 244
+    },
+    "SvVRYuuylPI": {
+      "channel": "마선호",
+      "title": "등 운동하기 전에 하면 좋은 스트레칭?",
+      "about": "등을 당기는 자세에서 오른쪽 어깨가 불편한가",
+      "url": "https://www.youtube.com/watch?v=SvVRYuuylPI&t=99s",
+      "seconds": 99
+    },
+    "UZaGfrTx39Y": {
+      "channel": "마선호",
+      "title": "운동 시 무릎 통증이 있다면? 꼭 따라 해보세요 (feat. 테이핑)",
+      "about": "무릎 이야기에서 왜 골반 들기를 보는가",
+      "url": "https://www.youtube.com/watch?v=UZaGfrTx39Y&t=430s",
+      "seconds": 430
+    },
+    "eWGQam0_gp8": {
+      "channel": "마선호",
+      "title": "손목 통증, 진짜 원인은 따로 있다?!",
+      "about": "손을 짚을 때와 잡을 때 무엇이 다른가",
+      "url": "https://www.youtube.com/watch?v=eWGQam0_gp8&t=169s",
+      "seconds": 169
+    },
+    "f-_ZYDS_poU": {
+      "channel": "마선호",
+      "title": "허리가 아프다고 다 디스크 때문은 아닙니다.",
+      "about": "등과 골반을 따로 움직이는 감각이 있는가",
+      "url": "https://www.youtube.com/watch?v=f-_ZYDS_poU&t=360s",
+      "seconds": 360
+    },
+    "pwj3BbcDuDg": {
+      "channel": "마선호",
+      "title": "운동 시작하기 전 '이 세 가지' 먼저 습관 들이세요.",
+      "about": "팔을 뻗을 때 골반까지 자연스럽게 도는가",
+      "url": "https://www.youtube.com/watch?v=pwj3BbcDuDg&t=746s",
+      "seconds": 746
+    },
+    "qRMz4vCKFcc": {
+      "channel": "마선호",
+      "title": "어깨 통증, 코어가 문제라고?",
+      "about": "팔을 올릴 때 몸이 흔들리는가",
+      "url": "https://www.youtube.com/watch?v=qRMz4vCKFcc&t=160s",
+      "seconds": 160
+    },
+    "tntbe_LI-P8": {
+      "channel": "최초한진",
+      "title": "어깨 통증 원인이 엄지 손가락이라구요??ㅣfeat.황박사",
+      "about": "어깨를 쓰기 전 엄지와 아래팔은 어떻게 움직이나",
+      "url": "https://www.youtube.com/watch?v=tntbe_LI-P8&t=204s",
+      "seconds": 204
+    },
+    "zr3x3gU3cfo": {
+      "channel": "최초한진",
+      "title": "허리통증 있는 분들은 꼭 봐야하는 영상일겁니다ㅣ(feat.황박사)",
+      "about": "허리 이야기에서 골반을 양쪽으로 움직일 수 있는가",
+      "url": "https://www.youtube.com/watch?v=zr3x3gU3cfo&t=455s",
+      "seconds": 455
+    }
+  }
+}

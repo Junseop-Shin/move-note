@@ -40,7 +40,9 @@ module.exports=function validate(bodyGuide){
       if(!seen.has(key))stats[policy]++
       seen.add(key)
       if(labels)assert(muscles[key].modeled,key)
-      for(const id of [...part.mobility,...part.strength].filter(id=>bodyPoses[id])){
+      const direct=[...part.mobility,...part.strength].filter(id=>bodyPoses[id])
+      if(direct.length===1)assert.equal(part.comparison?.[0],direct[0],key)
+      for(const id of direct){
         const shared=bodyGuide.library[id].studies.some(k=>part.studies.includes(k))
         assert(shared||part.scope?.[id],key+' '+id+' missing review')
       }

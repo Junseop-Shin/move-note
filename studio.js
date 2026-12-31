@@ -45,13 +45,19 @@ function studioEyes(parent,center,radii){
   return pair
 }
 
-function studioMaterial(role,{color=0xffffff,vertexColors=false,opacity=1,overlay=''}={}){
+function studioMaterial(role,{color=0xffffff,vertexColors=false,opacity=1,overlay='',atlas,wristGrid,boneRange}={}){
   const T=THREE
   const mat=new T.MeshBasicMaterial({color,vertexColors,transparent:opacity<1,opacity})
   if(role==='bone'||role==='fabric'||(role==='muscle'&&opacity===1))mat.side=T.DoubleSide
   mat.defines={['STUDIO_'+role.toUpperCase()]:1}
   if(overlay)mat.defines['STUDIO_'+overlay.toUpperCase()]=1
+  if(atlas)mat.defines.STUDIO_ATLAS=1
+  if(wristGrid)mat.defines.STUDIO_WRIST_GRID=1
+  if(boneRange)mat.defines.STUDIO_BONE_RANGE=1
   mat.onBeforeCompile=shader=>{
+    if(atlas)shader.uniforms.atlas=atlas
+    if(wristGrid)shader.uniforms.wristGrid=wristGrid
+    if(boneRange)Object.assign(shader.uniforms,boneRange)
     shader.vertexShader=studioVertex
     shader.fragmentShader=studioFragment
   }
@@ -64,8 +70,21 @@ const studioVertex=`
 varying vec3 studioNormal;
 varying vec3 pigment;
 varying vec3 localPoint;
+#ifdef STUDIO_ATLAS
+  attribute vec4 territory;
+  uniform vec3 atlas;
+  varying vec4 tint;
+#endif
 #ifdef STUDIO_RIG
   attribute float heat;
+  #ifdef STUDIO_FACE
+    attribute float eye;
+  #endif
+  attribute vec4 pivot;
+#endif
+#ifdef STUDIO_RELIEF
+  attribute float relief;
+  varying float fold;
 #endif
 #ifdef STUDIO_MUSCLE
   attribute vec2 fiber;
@@ -77,13 +96,31 @@ void main(){
   #include <skinnormal_vertex>
   #include <begin_vertex>
   #include <skinning_vertex>
+  #ifdef STUDIO_RIG
+    if(pivot.w>0.){
+      vec3 center=(skinMatrix*vec4(pivot.xyz,1.)).xyz;
+      vec3 offset=transformed-center;
+      float loss=length(position-pivot.xyz)-length(offset);
+      transformed+=offset/max(length(offset),.002)*clamp(loss,0.,.018)*pivot.w*.82;
+    }
+  #endif
+  #ifdef STUDIO_RELIEF
+    fold=relief;
+  #endif
   studioNormal=normalMatrix*objectNormal;
   localPoint=position*1000.;
+  #ifdef STUDIO_ATLAS
+    float litRegion=1.-step(atlas.z,abs(territory.w-atlas.y));
+    tint=vec4(territory.xyz,litRegion);
+  #endif
   pigment=vec3(1.);
   #ifdef USE_COLOR
     pigment=color;
   #elif defined(STUDIO_RIG)
     pigment.r=heat;
+    #ifdef STUDIO_FACE
+      pigment.g=eye;
+    #endif
   #endif
   #ifdef STUDIO_MUSCLE
     grain=fiber;
@@ -102,6 +139,20 @@ void main(){
 const studioFragment=`
 uniform vec3 diffuse;
 uniform float opacity;
+#ifdef STUDIO_BONE_RANGE
+  uniform vec3 lowerBound;
+  uniform vec3 upperBound;
+#endif
+#ifdef STUDIO_RELIEF
+  varying float fold;
+#endif
+#ifdef STUDIO_WRIST_GRID
+  uniform vec4 wristGrid;
+#endif
+#ifdef STUDIO_ATLAS
+  uniform vec3 atlas;
+  varying vec4 tint;
+#endif
 varying vec3 studioNormal;
 varying vec3 pigment;
 varying vec3 localPoint;
@@ -139,9 +190,24 @@ void main(){
   #elif defined(STUDIO_RIG)
     float y=localPoint.y;
     float shorts=smoothstep(598.,601.,y)*(1.-smoothstep(931.,934.,y))*step(abs(localPoint.x),235.);
-    vec3 fabric=mix(vec3(.17,.32,.41),vec3(.11,.22,.30),smoothstep(900.,903.,y));
+    vec3 fabric=mix(vec3(.15,.29,.39),vec3(.095,.19,.26),smoothstep(900.,903.,y));
+    fabric*=.97+.075*speckle;
     fabric*=1.-.18*(1.-smoothstep(606.,610.,y));
-    base=mix(vec3(.79,.745,.704),fabric,shorts);
+    fabric+=vec3(.07,.13,.15)*(1.-smoothstep(1.,3.,abs(y-612.)));
+    float x=abs(localPoint.x);
+    float sleeve=(x+(1340.-y)*.48)*smoothstep(170.,229.,x);
+    float collar=length(vec2(x,max(0.,1440.-y)*1.28));
+    float shirt=(1.-smoothstep(312.,315.,sleeve))*smoothstep(88.,91.,collar)*(1.-smoothstep(1470.,1473.,y))*step(914.,y);
+    vec3 jersey=mix(vec3(.145,.394,.434),vec3(.23,.545,.548),smoothstep(930.,1390.,y));
+    jersey*=.98+.055*speckle;
+    jersey*=1.-.24*(1.-smoothstep(88.,96.,collar));
+    jersey+=vec3(.09,.21,.18)*(1.-smoothstep(1.,4.,abs(sleeve-299.)));
+    base=mix(mix(vec3(.79,.745,.704),jersey,shirt),fabric,shorts);
+    #ifdef STUDIO_FACE
+      if(pigment.g>.5){
+        base=pigment.g<1.5?vec3(.76,.79,.79):pigment.g<2.5?vec3(.18,.31,.34):vec3(.08,.12,.13);
+      }
+    #endif
     base=mix(base,vec3(1.,.225,.14),pigment.r);
     light+=.16*pigment.r;
     shine=.065;
@@ -182,5 +248,114 @@ void main(){
   vec3 rgb=base*light+vec3(.055,.124,.17)*low;
   rgb+=vec3(.48,.84,.94)*rim*.36+vec3(.59,.84,.91)*pow(edge,4.)*.51;
   rgb+=vec3(1.,.96,.90)*gloss*shine;
+  #ifdef STUDIO_RELIEF
+    float cavity=smoothstep(.003,.26,fold);
+    float ridge=smoothstep(.014,.145,-fold);
+    float fresnel=1.-clamp(n.z,0.,1.);
+    float warm=pow(max(0.,dot(n,normalize(vec3(.82,-.18,.52)))),3.);
+    rgb*=vec3(1.035,1.,.984)*(1.-.35*cavity+.06*ridge);
+    rgb+=vec3(.075,.038,.019)*warm+vec3(.085,.15,.16)*fresnel*fresnel*(1.-cavity);
+    rgb+=vec3(.025,.021,.016)*speckle*(1.-fresnel);
+  #endif
+  #ifdef STUDIO_ATLAS
+    float distanceToEdge=max(abs(tint.x),abs(tint.y))-min(abs(tint.x),abs(tint.y));
+    float feather=clamp(fwidth(distanceToEdge),.06,.21);
+    float seam=1.-smoothstep(.015,.055+feather,distanceToEdge);
+    float shade=clamp(.5+.5*(tint.x-tint.y),0.,1.);
+    vec3 glaze=mix(vec3(.83,.70,.57),mix(vec3(.22,.73,.73),vec3(.53,.87,.80),shade),tint.z);
+    #ifdef STUDIO_FABRIC
+      glaze*=.64;
+    #endif
+    rgb=mix(rgb,glaze*(.21+.88*light),atlas.x*mix(.32,.47,tint.z));
+    rgb=mix(rgb,vec3(.83,1.,.98),atlas.x*.89*seam);
+    rgb=mix(rgb,vec3(.08,1.,.85)*(.35+.85*light),tint.w*.81);
+  #endif
+  #ifdef STUDIO_WRIST_GRID
+    vec2 wrist=localPoint.xy*.001;
+    vec2 aa=max(fwidth(wrist),vec2(.0003));
+    float ends=min(wrist.y-wristGrid.x,wristGrid.w-wrist.y);
+    float along=min(abs(wrist.y-wristGrid.y),abs(wrist.y-wristGrid.z));
+    float across=abs(abs(wrist.x)-.010);
+    float boundary=min(min(along,abs(ends))/aa.y,across/aa.x);
+    if(wristGrid.w>0.&&ends>=0.){
+      float strength=.40*(1.-smoothstep(.08,.3,base.r-base.g));
+      rgb=mix(rgb,vec3(.04,.94,.82)*(.31+.82*light),strength);
+      rgb=mix(rgb,vec3(.84,1.,.98),.88*(1.-smoothstep(.2,1.10,boundary)));
+    }
+  #endif
+  #ifdef STUDIO_BONE_RANGE
+    vec3 p=localPoint*.001;
+    float distanceToSite=length(max(max(lowerBound-p,p-upperBound),vec3(0.)));
+    rgb=mix(rgb,vec3(.043,.125,.174)+rgb*.06,smoothstep(.035,.145,distanceToSite));
+  #endif
   gl_FragColor=vec4(rgb,alpha);
 }`
+// Refine the scanned hand in its rest pose before setting curl and wrist pivots.
+function refineHand(geometry){
+  if(geometry.userData.refined)return
+  const vertices=geometry.attributes.position,faces=geometry.index.array
+  const count=vertices.count,edges=new Map(),adjacent=Array.from({length:count},()=>[])
+  const out=new Uint32Array(4*faces.length)
+  function edge(a,b,opposite){
+    const key=Math.min(a,b)*count+Math.max(a,b)
+    const found=edges.get(key)
+    if(found){found.other=opposite;return found.index}
+    const index=count+edges.size
+    edges.set(key,{a,b,index,opposite})
+    adjacent[a].push(b)
+    adjacent[b].push(a)
+    return index
+  }
+  for(let i=0;i<faces.length;i+=3){
+    const a=faces[i],b=faces[i+1],c=faces[i+2]
+    const x=edge(a,b,c),y=edge(b,c,a),z=edge(c,a,b)
+    out.set([a,x,z,x,b,y,z,y,c,x,y,z],4*i)
+  }
+  const input=vertices.array,next=new Float32Array((count+edges.size)*3)
+  const fixed=new Set()
+  for(const {a,b,index,opposite,other} of edges.values()){
+    if(other===undefined){fixed.add(a);fixed.add(b)}
+    for(let j=0;j<3;j++){
+      const pair=input[3*a+j]+input[3*b+j]
+      next[3*index+j]=other===undefined?pair*.5:
+        pair*.375+(input[3*opposite+j]+input[3*other+j])*.125
+    }
+  }
+  for(let i=0;i<count;i++){
+    const near=adjacent[i],n=near.length
+    const beta=fixed.has(i)||!n?0:n===3?3/16:3/(8*n)
+    for(let j=0;j<3;j++){
+      let value=input[3*i+j]*(1-beta*n)
+      for(const k of near)value+=input[3*k+j]*beta
+      next[3*i+j]=value
+    }
+  }
+  geometry.setAttribute('position',new THREE.BufferAttribute(next,3))
+  geometry.setIndex(new THREE.BufferAttribute(out,1))
+  geometry.userData.refined=true
+}
+
+// Smooth signed curvature over the vertex neighborhood. Keep contact folds dark.
+function surfaceRelief(geo,material){
+  const vertices=geo.attributes.position.array,normals=geo.attributes.normal
+  const n=normals.count,faces=geo.index.array,weight=new Float32Array(n),crease=new Float32Array(n)
+  function gather(a,b){
+    const dx=vertices[3*b]-vertices[3*a],dy=vertices[3*b+1]-vertices[3*a+1],dz=vertices[3*b+2]-vertices[3*a+2]
+    const length=Math.sqrt(dx*dx+dy*dy+dz*dz)
+    if(length<1e-6)return
+    crease[a]+=(normals.getX(a)*dx+normals.getY(a)*dy+normals.getZ(a)*dz)/length
+    weight[a]++
+  }
+  for(let i=0;i<faces.length;i+=3){
+    const a=faces[i],b=faces[i+1],c=faces[i+2]
+    gather(a,b);gather(b,c);gather(c,a)
+  }
+  for(let i=0;i<n;i++)crease[i]=Math.max(-.16,Math.min(.45,crease[i]/(weight[i]||1)))
+  const relief=new Float32Array(n)
+  for(let i=0;i<faces.length;i+=3){
+    const a=faces[i],b=faces[i+1],c=faces[i+2],avg=(crease[a]+crease[b]+crease[c])/3
+    for(const v of [a,b,c])relief[v]+=avg/weight[v]
+  }
+  geo.setAttribute('relief',new THREE.BufferAttribute(relief,1))
+  material.defines.STUDIO_RELIEF=1
+}

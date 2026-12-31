@@ -1,0 +1,612 @@
+[
+  {
+    "name": "긴엄지굽힘근",
+    "term": 2492,
+    "ids": [
+      "FJ1498",
+      "FJ1498M"
+    ],
+    "tasks": [
+      "hand1",
+      "thumb"
+    ]
+  },
+  {
+    "name": "긴엄지폄근",
+    "term": 2516,
+    "ids": [
+      "FJ1495",
+      "FJ1495M"
+    ],
+    "tasks": [
+      "hand1",
+      "thumb"
+    ]
+  },
+  {
+    "name": "긴엄지벌림근",
+    "term": 2517,
+    "ids": [
+      "FJ1484",
+      "FJ1484M"
+    ],
+    "tasks": [
+      "hand1",
+      "thumb"
+    ]
+  },
+  {
+    "name": "짧은엄지폄근",
+    "term": 2518,
+    "ids": [
+      "FJ1494",
+      "FJ1494M"
+    ],
+    "tasks": [
+      "hand1",
+      "thumb"
+    ]
+  },
+  {
+    "name": "엄지모음근",
+    "term": 2526,
+    "ids": [
+      "FJ1481",
+      "FJ1481M",
+      "FJ1515",
+      "FJ1515M"
+    ],
+    "tasks": [
+      "hand1",
+      "thumb"
+    ]
+  },
+  {
+    "name": "속폐쇄근",
+    "term": 2605,
+    "ids": [
+      "FJ1426",
+      "FJ1426M"
+    ],
+    "tasks": [
+      "hip3",
+      "rotation"
+    ]
+  },
+  {
+    "name": "위쌍둥이근",
+    "term": 2606,
+    "ids": [
+      "FJ1417",
+      "FJ1417M"
+    ],
+    "tasks": [
+      "hip3",
+      "rotation"
+    ]
+  },
+  {
+    "name": "아래쌍둥이근",
+    "term": 2607,
+    "ids": [
+      "FJ1416",
+      "FJ1416M"
+    ],
+    "tasks": [
+      "hip3",
+      "rotation"
+    ]
+  },
+  {
+    "name": "넙다리네모근",
+    "term": 2608,
+    "ids": [
+      "FJ1432",
+      "FJ1432M"
+    ],
+    "tasks": [
+      "hip3",
+      "rotation"
+    ]
+  },
+  {
+    "name": "바깥폐쇄근",
+    "term": 2636,
+    "ids": [
+      "FJ1425",
+      "FJ1425M"
+    ],
+    "tasks": [
+      "hip3",
+      "rotation"
+    ]
+  },
+  {
+    "name": "허리 가쪽가로돌기사이근군",
+    "term": 2239,
+    "ids": [
+      "FJ1547",
+      "FJ1547M"
+    ],
+    "tasks": [
+      "thigh2",
+      "hinge"
+    ]
+  },
+  {
+    "name": "등가시근",
+    "term": 2268,
+    "ids": [
+      "FJ1544",
+      "FJ1544M"
+    ],
+    "tasks": [
+      "thigh2",
+      "hinge"
+    ]
+  },
+  {
+    "name": "등반가시근",
+    "term": 2281,
+    "ids": [
+      "FJ1540",
+      "FJ1540M"
+    ],
+    "tasks": [
+      "thigh2",
+      "hinge"
+    ]
+  },
+  {
+    "name": "등돌림근군",
+    "term": 2286,
+    "ids": [
+      "FJ1525",
+      "FJ1525M"
+    ],
+    "tasks": [
+      "thigh2",
+      "hinge"
+    ]
+  },
+  {
+    "name": "허리가시사이근군",
+    "term": 2291,
+    "ids": [
+      "FJ1550",
+      "FJ1550M"
+    ],
+    "tasks": [
+      "thigh2",
+      "hinge"
+    ]
+  },
+  {
+    "name": "등가시사이근군",
+    "term": 2292,
+    "ids": [
+      "FJ1551",
+      "FJ1551M"
+    ],
+    "tasks": [
+      "thigh2",
+      "hinge"
+    ]
+  },
+  {
+    "name": "허리 안쪽가로돌기사이근군",
+    "term": 2295,
+    "ids": [
+      "FJ1548",
+      "FJ1548M"
+    ],
+    "tasks": [
+      "thigh2",
+      "hinge"
+    ]
+  },
+  {
+    "name": "큰원근",
+    "term": 2462,
+    "ids": [
+      "FJ1507",
+      "FJ1507M"
+    ],
+    "tasks": [
+      "upperarm3",
+      "shoulder2"
+    ]
+  },
+  {
+    "name": "목엉덩갈비근",
+    "term": 2261,
+    "ids": [
+      "FJ1526",
+      "FJ1526M"
+    ],
+    "tasks": [
+      "shoulder1",
+      "neck2"
+    ]
+  },
+  {
+    "name": "목가장긴근",
+    "term": 2265,
+    "ids": [
+      "FJ1534",
+      "FJ1534M"
+    ],
+    "tasks": [
+      "shoulder1",
+      "neck2"
+    ]
+  },
+  {
+    "name": "머리가장긴근",
+    "term": 2266,
+    "ids": [
+      "FJ1533",
+      "FJ1533M"
+    ],
+    "tasks": [
+      "shoulder1",
+      "neck2"
+    ]
+  },
+  {
+    "name": "목널판근",
+    "term": 2274,
+    "ids": [
+      "FJ1546",
+      "FJ1546M"
+    ],
+    "tasks": [
+      "shoulder1",
+      "neck2"
+    ]
+  },
+  {
+    "name": "목반가시근",
+    "term": 2282,
+    "ids": [
+      "FJ1539",
+      "FJ1539M"
+    ],
+    "tasks": [
+      "shoulder1",
+      "neck2"
+    ]
+  },
+  {
+    "name": "머리반가시근",
+    "term": 2283,
+    "ids": [
+      "FJ1538",
+      "FJ1538M"
+    ],
+    "tasks": [
+      "shoulder1",
+      "neck2"
+    ]
+  },
+  {
+    "name": "엄지발가락모음근",
+    "term": 2676,
+    "ids": [
+      "FJ1398",
+      "FJ1398M",
+      "FJ1445",
+      "FJ1445M"
+    ],
+    "tasks": [
+      "foot2",
+      "foot3",
+      "hip2"
+    ]
+  },
+  {
+    "name": "발바닥네모근",
+    "term": 2684,
+    "ids": [
+      "FJ1412",
+      "FJ1412M"
+    ],
+    "tasks": [
+      "foot2",
+      "foot3",
+      "hip2"
+    ]
+  },
+  {
+    "name": "발 벌레근군",
+    "term": 2685,
+    "ids": [
+      "FJ1383",
+      "FJ1383M",
+      "FJ1385",
+      "FJ1385M",
+      "FJ1387",
+      "FJ1387M",
+      "FJ1389",
+      "FJ1389M"
+    ],
+    "tasks": [
+      "foot2",
+      "foot3",
+      "hip2"
+    ]
+  },
+  {
+    "name": "발바닥뼈사이근군",
+    "term": 2687,
+    "ids": [
+      "FJ1384",
+      "FJ1384M",
+      "FJ1386",
+      "FJ1386M",
+      "FJ1388",
+      "FJ1388M"
+    ],
+    "tasks": [
+      "foot2",
+      "foot3",
+      "hip2"
+    ]
+  },
+  {
+    "name": "긴손바닥근",
+    "term": 2482,
+    "ids": [
+      "FJ1502",
+      "FJ1502M"
+    ],
+    "tasks": [
+      "hand2",
+      "hand3",
+      "grasp"
+    ]
+  },
+  {
+    "name": "새끼폄근",
+    "term": 2506,
+    "ids": [
+      "FJ1491",
+      "FJ1491M"
+    ],
+    "tasks": [
+      "hand2",
+      "hand3",
+      "grasp"
+    ]
+  },
+  {
+    "name": "집게폄근",
+    "term": 2515,
+    "ids": [
+      "FJ1493",
+      "FJ1493M"
+    ],
+    "tasks": [
+      "hand2",
+      "hand3",
+      "grasp"
+    ]
+  },
+  {
+    "name": "짧은새끼손가락굽힘근",
+    "term": 2530,
+    "ids": [
+      "FJ1470",
+      "FJ1470M"
+    ],
+    "tasks": [
+      "hand2",
+      "hand3",
+      "grasp"
+    ]
+  },
+  {
+    "name": "새끼손가락맞섬근",
+    "term": 2531,
+    "ids": [
+      "FJ1482",
+      "FJ1482M"
+    ],
+    "tasks": [
+      "hand2",
+      "hand3",
+      "grasp"
+    ]
+  },
+  {
+    "name": "손 벌레근군",
+    "term": 2532,
+    "ids": [
+      "FJ1510",
+      "FJ1510M"
+    ],
+    "tasks": [
+      "hand2",
+      "hand3",
+      "grasp"
+    ]
+  },
+  {
+    "name": "손바닥쪽뼈사이근군",
+    "term": 2534,
+    "ids": [
+      "FJ1511",
+      "FJ1511M"
+    ],
+    "tasks": [
+      "hand2",
+      "hand3",
+      "grasp"
+    ]
+  },
+  {
+    "name": "셋째종아리근",
+    "term": 2649,
+    "ids": [
+      "FJ1411",
+      "FJ1411M"
+    ],
+    "tasks": [
+      "shin1",
+      "foot1"
+    ]
+  },
+  {
+    "name": "짧은엄지발가락폄근",
+    "term": 2670,
+    "ids": [
+      "FJ1407",
+      "FJ1407M"
+    ],
+    "tasks": [
+      "shin1",
+      "foot1"
+    ]
+  },
+  {
+    "name": "짧은새끼발가락굽힘근",
+    "term": 2682,
+    "ids": [
+      "FJ1391",
+      "FJ1391M"
+    ],
+    "tasks": [
+      "shin1",
+      "foot1"
+    ]
+  },
+  {
+    "name": "긴머리근",
+    "term": 2149,
+    "ids": [
+      "FJ1561",
+      "FJ1582"
+    ],
+    "tasks": [
+      "neck1",
+      "neck2",
+      "neck3"
+    ]
+  },
+  {
+    "name": "앞머리곧은근",
+    "term": 2150,
+    "ids": [
+      "FJ1566",
+      "FJ1588"
+    ],
+    "tasks": [
+      "neck1",
+      "neck2",
+      "neck3"
+    ]
+  },
+  {
+    "name": "가쪽머리곧은근",
+    "term": 2151,
+    "ids": [
+      "FJ1569",
+      "FJ1591"
+    ],
+    "tasks": [
+      "neck1",
+      "neck2",
+      "neck3"
+    ]
+  },
+  {
+    "name": "앞목갈비근",
+    "term": 2152,
+    "ids": [
+      "FJ1570",
+      "FJ1592"
+    ],
+    "tasks": [
+      "neck1",
+      "neck2",
+      "neck3"
+    ]
+  },
+  {
+    "name": "뒤목갈비근",
+    "term": 2154,
+    "ids": [
+      "FJ1572",
+      "FJ1594"
+    ],
+    "tasks": [
+      "neck1",
+      "neck2",
+      "neck3"
+    ]
+  },
+  {
+    "name": "큰뒤머리곧은근",
+    "term": 2249,
+    "ids": [
+      "FJ1567",
+      "FJ1589"
+    ],
+    "tasks": [
+      "neck1",
+      "neck2",
+      "neck3"
+    ]
+  },
+  {
+    "name": "작은뒤머리곧은근",
+    "term": 2250,
+    "ids": [
+      "FJ1568",
+      "FJ1590"
+    ],
+    "tasks": [
+      "neck1",
+      "neck2",
+      "neck3"
+    ]
+  },
+  {
+    "name": "위머리빗근",
+    "term": 2251,
+    "ids": [
+      "FJ1564",
+      "FJ1585"
+    ],
+    "tasks": [
+      "neck1",
+      "neck2",
+      "neck3"
+    ]
+  },
+  {
+    "name": "아래머리빗근",
+    "term": 2252,
+    "ids": [
+      "FJ1563",
+      "FJ1584"
+    ],
+    "tasks": [
+      "neck1",
+      "neck2",
+      "neck3"
+    ]
+  },
+  {
+    "name": "장딴지빗근",
+    "term": 2663,
+    "ids": [
+      "FJ1429",
+      "FJ1429M"
+    ],
+    "tasks": [
+      "knee2",
+      "shin2"
+    ]
+  }
+]

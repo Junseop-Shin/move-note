@@ -58,10 +58,34 @@ function createWristCues(canvas){
     c.textBaseline='middle';c.textAlign='center';c.fillStyle=color
     c.fillText(name,x,y+.5)
   }
-  function pointer(point,name,top,bottom,color=mint){
+  // Picks the nearest free spot for a label: clear of the stage buttons, the guide lines and the frame.
+  function place(point,name,top,bottom,avoid){
+    const font=small?11:13
+    c.font='650 '+font+'px -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif'
+    const w=c.measureText(name).width+18,h=font+11,box=canvas.getBoundingClientRect()
+    const blocks=[...document.querySelectorAll('#view-title,.views,.zoom,#compass')].map(node=>node.getBoundingClientRect())
+      .filter(r=>r.width).map(r=>[r.left-box.left-12,r.top-box.top-8,r.right-box.left+8,r.bottom-box.top+8])
+    const gap=(x,y,[ax,ay],[bx,by])=>{
+      const dx=bx-ax,dy=by-ay,t=Math.max(0,Math.min(1,((x-ax)*dx+(y-ay)*dy)/(dx*dx+dy*dy||1)))
+      return Math.hypot(x-ax-t*dx,y-ay-t*dy)
+    }
+    let best
+    for(const r of [small?52:70,small?76:104,small?104:140])for(let k=0;k<16;k++){
+      const x=point[0]+Math.cos(k*Math.PI/8)*r*1.25,y=point[1]+Math.sin(k*Math.PI/8)*r
+      if(x-w/2<6||x+w/2>width-6||y-h/2<top||y+h/2>bottom)continue
+      if(blocks.some(([l,t,right,b])=>x+w/2>l&&x-w/2<right&&y+h/2>t&&y-h/2<b))continue
+      let clear=1e9
+      for(const path of avoid)for(let n=1;n<path.length;n++)for(const ox of [-w/2,0,w/2])clear=Math.min(clear,gap(x+ox,y,path[n-1],path[n]))
+      const score=Math.min(clear,60)-r*.3
+      if(!best||score>best[2])best=[x,y,score]
+    }
+    return best
+  }
+  function pointer(point,name,top,bottom,color=mint,avoid){
+    const spot=avoid&&place(point,name,top,bottom,avoid)
     const toward=point[0]>width*.59?-1:1
-    const x=point[0]+toward*Math.min(94,width*.23)
-    const y=point[1]>(top+bottom)*.5?top+16:bottom-16
+    const x=spot?spot[0]:point[0]+toward*Math.min(94,width*.23)
+    const y=spot?spot[1]:point[1]>(top+bottom)*.5?top+16:bottom-16
     line(point,[x,y],color,false,1.5)
     dot(point,color)
     label(name,x,y,color)

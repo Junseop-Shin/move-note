@@ -35,6 +35,10 @@
 <script defer src="body-poses.js"></script>
 <script defer src="body-visual.js"></script>
 <script defer src="body-coach.js"></script>
+<script defer src="activity-guide.js"></script>
+<script defer src="assets/coach-guide.js"></script>
+<script defer src="motion-study.js"></script>
+<script defer src="coach.js"></script>
 <script defer src="flow.js"></script>
 </head>
 <body>
@@ -51,8 +55,12 @@
   <canvas id="muscle-detail" hidden aria-hidden="true"></canvas>
   <div id="map" hidden></div>
   <div id="landmarks" aria-label="자주 표시하는 위치"></div>
+  <button id="zone-toggle" aria-pressed="true" title="선택할 수 있는 범위의 색과 경계 표시">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 8l9-5 9 5-9 5zM3 12l9 5 9-5M3 16l9 5 9-5"/></svg>부위 표시
+  </button>
+  <button id="full-view" aria-label="전신에서 위치 다시 선택">‹ 전신 보기</button>
   <div id="location-pin" hidden></div>
-  <div id="hover" hidden></div>
+  <div id="hover" role="status" hidden></div>
   <div id="layers" role="group" aria-label="근육 주변 표시" hidden>
     <button data-layer="all">주변 함께</button><button data-layer="bones">뼈와 함께</button><button data-layer="solo">선택만</button><button data-layer="pair" hidden>두 근육</button>
   </div>
@@ -72,6 +80,8 @@
     <button id="speed" aria-label="재생 속도">1×</button>
     <button id="guides" aria-pressed="true" hidden>안내선</button>
   </div>
+  <button id="study-open" class="open-motion" hidden>자세 비교</button>
+  <button id="study-muscle" class="open-structure" hidden>근육 확대</button>
   <button id="quick-stop" aria-label="증상이 악화되거나 새로 생겼을 때 동작 중단" hidden>중단</button>
   <div id="wrist-view" hidden>
     <canvas id="wrist-canvas" aria-label="손과 아래팔 확대 모델"></canvas>
@@ -80,9 +90,12 @@
     <div id="wrist-layer"></div>
     <button id="isolate" aria-pressed="false" hidden>선택 근육만</button>
     <div id="wrist-head"></div>
+    <button id="wrist-return" hidden>‹ 전신 보기</button>
     <div id="wrist-missing" hidden>3D를 표시할 수 없어요. 아래의 위치 선택과 설명으로 계속할 수 있어요.</div>
     <div id="wrist-caption" role="status"></div>
     <div id="wrist-player" hidden><button id="wrist-play">재생</button><input id="wrist-time" type="range" min="0" max="100" value="0" aria-label="손목 동작 시점"><button id="wrist-speed" aria-label="손목 재생 속도">1×</button><button id="wrist-guides" aria-pressed="true">안내선</button></div>
+    <button id="wrist-study-open" class="open-motion" hidden>자세 비교</button>
+    <button id="wrist-study-muscle" class="open-structure" hidden>근육 확대</button>
     <button id="wrist-stop" hidden>중단</button>
   </div>
   <div id="loading" role="status"><div><span class="spinner"></span>전신 모델을 준비하고 있어요…</div></div>
@@ -100,13 +113,15 @@
    <div id="status" role="status" aria-live="polite"></div>
  </section>
 </main>
-<footer><div class="info-links"><span>일상 동작을 기록하는 성인용 참고 도구입니다.</span><button id="safety">안전 안내</button><button id="privacy">기록과 개인정보</button><a href="anatomy.html" target="_blank" rel="noopener noreferrer">전신 해부 보기 ↗</a><a id="motion-link" href="motions.html" target="_blank" rel="noopener noreferrer">손목 3D 동작 보기 ↗</a></div>
+<footer><div class="info-links"><span>일상 동작을 기록하는 성인용 참고 도구입니다.</span><button id="safety">안전 안내</button><button id="privacy">기록과 개인정보</button><a id="atlas-link" href="anatomy.html" target="_blank" rel="noopener noreferrer">전신 해부 보기 ↗</a><a id="motion-link" href="motions.html" target="_blank" rel="noopener noreferrer">손목 3D 동작 보기 ↗</a></div>
  <div class="credit"><a href="https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html">BodyParts3D</a>, © The Database Center for Life Science licensed under <a href="https://creativecommons.org/licenses/by/4.0/">CC Attribution 4.0 International</a> · 부위 추출, 색상·좌표 변환 및 웹용 압축</div>
+ <div class="credit">전신 동작 · Google GNM Body 4.0 Preview · 피부와 회전 가중치 변환 · <a href="assets/GNM-LICENSE.txt">Apache 2.0</a> · <a href="assets/MODEL-CREDITS.txt">출처와 수정 내역</a></div>
  <div class="credit">등·허리 추가 모델 · Écorché, Z-Anatomy, BodyExplorer · <a href="assets/MODEL-CREDITS.txt">모델 출처와 수정 내역 · CC BY-SA 4.0</a></div>
 </footer>
 <dialog id="info" aria-labelledby="info-title"><div id="advice"></div><button id="close" class="primary">닫기</button></dialog>
 <dialog id="notes" aria-labelledby="notes-title">
  <div class="notes-top"><h2 id="notes-title">저장한 기록</h2><button id="close-notes">닫기</button></div>
+ <input id="note-search" type="search" autocomplete="off" aria-label="저장한 기록 검색" placeholder="부위, 동작, 전할 말로 검색" hidden>
  <p id="notes-status" role="status"></p>
  <div id="entries"></div>
  <button class="lite danger" id="clear-notes">기록 전체 삭제</button>

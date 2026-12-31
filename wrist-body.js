@@ -64,22 +64,43 @@ function createWristBody(renderer,data,cues){
       for(const digit of ['01','02','03'])limb(s,finger+'_'+digit).quaternion.setFromAxisAngle(axis,curl*(digit==='03'?.73:1))
     }
   }
+  // Fit the phalanges to the bar in its cross-section. Each segment keeps
+  // its rest length as the wrist angle or the grip width changes.
+  function closeGrip(s,center,angle){
+    const bend=new Q().setFromAxisAngle(new V(1,0,0),.31-angle)
+    const radial=new V()
+    for(const name of ['index','middle','ring','pinky']){
+      const finger=['01','02','03'].map(n=>limb(s,name+'_'+n))
+      for(let k=0;k<3;k++){
+        const bone=finger[k],axis=finger[k+1]?.position||bone.position
+        radial.copy(position(bone)).sub(center)
+        radial.x=0
+        const r=Math.max(.001,radial.length()),next=.025-k*.001
+        const span=k===2?.022:axis.length()
+        const arc=Math.acos(Math.max(-1,Math.min(1,(r*r+next*next-span*span)/(2*r*next))))
+        const delta=radial.clone().applyAxisAngle(new V(1,0,0),arc).setLength(next).sub(radial)
+        worldRotation(bone,new Q().setFromUnitVectors(axis.clone().normalize(),delta.normalize()))
+      }
+    }
+    const thumb=limb(s,'thumb_01'),middle=limb(s,'thumb_02'),tip=limb(s,'thumb_03')
+    const target=(x,y,z)=>new V(-s*x,y,z).applyQuaternion(bend).add(center)
+    aim(thumb,middle,target(.043,-.020,-.026))
+    aim(middle,tip,target(.036,-.026,-.003))
+    const end=target(.030,-.008,.018).sub(position(tip))
+    worldRotation(tip,new Q().setFromUnitVectors(tip.position.clone().normalize(),end.normalize()))
+  }
   function press(t,narrow,bent,sideTilt=0){
     const grip=narrow?.246:.315
     const barY=(narrow?.713:.718)*(1-t)+1.123*t
     const barZ=(narrow?.066:.016)*(1-t)-.107*t
     const angle=bent?1.03:.31
-    const along=1.23-barZ-(.09*Math.sin(angle)-.031*Math.cos(angle))
-    const height=barY-.555-(.09*Math.cos(angle)+.031*Math.sin(angle))
+    const along=1.23-barZ-(.077*Math.sin(angle)-.031*Math.cos(angle))
+    const height=barY-.555-(.077*Math.cos(angle)+.031*Math.sin(angle))
     for(const s of [-1,1]){
-      const wrist=new V(s*(grip-.09*Math.sin(sideTilt)),along,height+.09*(1-Math.cos(sideTilt)))
+      const wrist=new V(s*(grip-.077*Math.sin(sideTilt)),along,height+.077*(1-Math.cos(sideTilt)))
       reach(s,wrist,new V(s*(narrow?.39:1),-1,-.42))
-      palm(s,new V(s*Math.sin(sideTilt),Math.sin(angle),Math.cos(angle)*Math.cos(sideTilt)),new V(-s,0,Math.sin(sideTilt)),1.28)
-      const thumb=limb(s,'thumb_01'),middle=limb(s,'thumb_02'),tip=limb(s,'thumb_03')
-      const bend=new Q().setFromAxisAngle(new V(1,0,0),.31-angle)
-      aim(thumb,middle,position(thumb).add(new V(-s*.009,-.025,.018).applyQuaternion(bend)))
-      aim(middle,tip,position(middle).add(new V(s*.009,-.008,.036).applyQuaternion(bend)))
-      worldRotation(tip,new Q().setFromUnitVectors(tip.position.clone().normalize(),new V(s*.023,.006,.013).normalize().applyQuaternion(bend)))
+      palm(s,new V(s*Math.sin(sideTilt),Math.sin(angle),Math.cos(angle)*Math.cos(sideTilt)),new V(-s,0,Math.sin(sideTilt)))
+      closeGrip(s,new V(s*grip,1.23-barZ,barY-.555),angle)
       setRotation(limb(s,'thigh'),-.34,0,s*.08)
       setRotation(limb(s,'calf'),1.8)
       setRotation(limb(s,'foot'),.11)

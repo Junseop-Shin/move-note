@@ -1,0 +1,14 @@
+{
+  "scalene": ["neckTilt", "breath", "귀와 어깨 사이가 달라지는 모습과 가슴 폭만 바뀌는 모습을 구분해요."],
+  "levator_scapulae": ["neckTilt", "reach", "머리를 옆으로 기울일 때와 두 팔을 뻗을 때 어깨의 위치를 비교해요."],
+  "supraspinatus": ["passiveIn", "armRaise", "손이 등 뒤로 이동할 때와 팔이 앞쪽으로 올라갈 때 위팔이 향하는 쪽을 봐요."],
+  "pectoralis_minor": ["pecStretch", "wallPress", "가슴을 펴는 자세와 손을 벽에 고정한 채 팔꿈치를 움직이는 자세를 비교해요."],
+  "coracobrachialis": ["armRaise", "elbowROM", "팔 전체를 올릴 때와 팔꿈치만 접을 때 위팔이 어디에 머무는지 봐요."],
+  "extensor_digitorum_communis": ["fingerGlide", "grasp", "손가락 끝마디를 굽힐 때와 손가락 뿌리까지 함께 오므릴 때를 나눠 봐요."],
+  "thumb": ["thumbAway", "thumbOppose", "엄지가 손바닥에서 멀어지는 쪽과 검지 쪽으로 다가가는 방향을 비교해요."],
+  "little": ["fingerSpread", "wristSide", "손가락 사이가 벌어지는지, 손 전체가 손목에서 기울어지는지 봐요."],
+  "piriformis": ["piriformis", "abduct", "누워서 다리를 포갤 때와 옆으로 누워 한쪽 다리를 들 때의 골반 위치를 봐요."],
+  "sartorius": ["hipMarch", "clam", "앉아서 한쪽 무릎이 올라가는 장면과 옆으로 누워 무릎 사이가 벌어지는 장면이에요."],
+  "hallux": ["toeMove", "arch", "발가락이 들리는 장면과 발바닥 안쪽 아치가 올라가는 장면을 구분해요."],
+  "littletoe": ["toeMove", "evert", "발가락이 올라가는지, 발 바깥 모서리가 통째로 들리는지 비교해요."]
+}

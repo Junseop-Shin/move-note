@@ -285,6 +285,12 @@ async function loadAtlas() {
     event.preventDefault()
     requestDraw()
   }
+  const requested=location.hash.slice(1).split(',')
+  const entry=meshes.find(m=>m.userData.layer==='muscle'&&requested.includes(m.name))
+  if(entry){
+    el('query').value=entry.userData.title
+    select(entry,true)
+  }
   search()
   new ResizeObserver(resize).observe(canvas)
   resize()

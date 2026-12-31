@@ -7,6 +7,9 @@ const bodyCenters={
   groin:[.043,.79],hip:[.087,.81],thigh:[.086,.55],knee:[.079,.38],
   shin:[.08,.18],ankle:[.076,.025],foot:[.081,-.051]
 }
+function hasMidline(key){
+  return ['head','neck','upperback','chest','abdomen','groin','lumbar','hip'].includes(key)
+}
 function bodyPoint({key,side,zone='',rear=false}){
   const [x,y]=bodyCenters[key]
   const back=zone?zone==='back':rear||['lumbar','upperback','hip'].includes(key)
@@ -48,7 +51,8 @@ function createBodyMap(initial){
         const key=swap[id]||id
         const match=(selected?.zone==='crease'?'groin':selected?.key)===key&&(selected.side===side||selected.side==='가운데')
         const label=side+' '+regions[key].label
-        return '<path d="'+d+'" class="'+(match?'hot':'')+'" data-key="'+key+'" data-side="'+side+'" aria-label="'+label+'" '+(interactive?'role="button" tabindex="0"':'')+'/>'
+        const style=match?'hot':interactive&&!selected&&!regions[key].observe.length?'memo-only':''
+        return '<path d="'+d+'" class="'+style+'" data-key="'+key+'" data-side="'+side+'" aria-label="'+label+'" '+(interactive?'role="button" tabindex="0"':'')+'/>'
       }).join('')+'</g>'
     })
     map.innerHTML='<svg viewBox="-104 0 208 525" aria-label="몸 '+(rear?'뒷면':'앞면')+'">'+halves.join('')+'</svg>'

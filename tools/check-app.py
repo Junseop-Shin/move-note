@@ -112,7 +112,7 @@ def check_records():
     page.emulate_media(media='print')
     assert not link.is_visible()
     page.emulate_media(media='screen')
-    page.locator('#panel details summary').click()
+    page.locator('#panel details:has(textarea) > summary').click()
     page.locator('#panel details textarea').fill('<b>private</b>')
     for field in ['전할 말','두 번째 동작']:
         page.locator('[aria-label="'+field+' 빼기"]').click()
