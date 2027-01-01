@@ -3,6 +3,7 @@
   X-Content-Type-Options: nosniff
   X-Frame-Options: DENY
   Permissions-Policy: geolocation=(), camera=(), microphone=()
+  Cache-Control: no-cache
 
 /metrics/*
   Cache-Control: no-store

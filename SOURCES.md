@@ -51,7 +51,8 @@ node tools/build-anatomy.cjs ./bodyparts3d
 
 ## 기록·공유 시안의 3D 자산
 
-- [Innerscene, Human base mesh with editable 53-bone rig](https://www.innerscene.com/tools/library/3d-parts/human-base-mesh-with-editable-53-bone-rig-8e7c8ab1) · MakeHuman/MPFB 기반 · [CC0](https://creativecommons.org/publicdomain/zero/1.0/) · 2026-12-13 확인. 인체 표면과 관절 가중치를 사용했다. 겹치는 좌표를 합치고 좌표와 가중치를 압축하고 관절의 기준 위치를 다시 계산해 assets/model.js에 저장했다. 색상과 의자, 움직임은 직접 정의했다.
+- [Google GNM Body 4.0 Preview](https://google.github.io/GNM/body/) · Copyright 2026 Google LLC · [Apache 2.0](assets/GNM-LICENSE.txt) · 2026-12-27. 전신 시연에는 [공식 데이터](https://google.github.io/GNM/body/assets/model/gnm_body_data.js?v=4.0)를 고정 체형으로 변환한 assets/gnm-motion.js를 사용한다. 정점 위치와 손가락 관절을 기존 제어 좌표에 맞추고, 회전 보조 구간과 가중치를 변환하고, 화면에서 의상·색·표시를 추가했다. [구현과 검수](docs/gnm-review.md) · [수정 고지](assets/MODEL-CREDITS.txt)
+- 교체 전 모델과 현재 애니메이션 제어 뼈의 출처는 [Innerscene, Human base mesh with editable 53-bone rig](https://www.innerscene.com/tools/library/3d-parts/human-base-mesh-with-editable-53-bone-rig-8e7c8ab1) · MakeHuman/MPFB 기반 · [CC0](https://creativecommons.org/publicdomain/zero/1.0/) · 2026-12-13 확인. 인체 표면과 관절 가중치를 사용했다. 겹치는 좌표를 합치고 좌표와 가중치를 압축하고 관절의 기준 위치를 다시 계산해 assets/model.js에 저장했다. 색상과 의자, 움직임은 직접 정의했다.
 - Three.js 0.183.2의 필요한 부분을 번들로 포함했다. [라이선스 고지](assets/THREE-LICENSE.txt) · [표면 선택](https://threejs.org/docs/pages/Raycaster.html) · [관절 변형](https://threejs.org/docs/pages/SkinnedMesh.html).
 - [BodyParts3D IS-A 명칭표](https://dbarchive.biosciencedbc.jp/data/bodyparts3d/LATEST/isa_parts_list_e.txt)에서 일부 구조의 영문명과 식별자를 추출해 [부위 관계표](knowledge/structures.json)에 연결했다. BodyParts3D, © The Database Center for Life Science licensed under [CC Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/). [배포기관 조건](https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html). 연결은 기획 단계의 인접 후보이며 정점과 구조의 정합 검증은 남아 있다. share.html은 피부와 어깨 주변 구조 일부를 표시한다. 전체 구조는 anatomy.html에서 탐색한다.
 

@@ -16,7 +16,7 @@ self.addEventListener('activate',event=>{
 self.addEventListener('fetch',event=>{
   const request=event.request
   if(request.method!=='GET')return
-  let href=request.url.split('#',1)[0]
+  let href=request.url.split('#',1)[0].split('?',1)[0]
   if(href===base&&!urls.has(base))href=new URL('index.html',base).href
   if(urls.has(base)&&href===new URL('index.html',base).href)href=base
   if(urls.has(base)&&href===new URL('anatomy.html',base).href)href=new URL('anatomy',base).href

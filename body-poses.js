@@ -78,6 +78,36 @@ const studyPoses={
   arch:['toe','inside','foot arch ball','발 안쪽 아치 들기']
 }
 const bodyScenes={...bodyPoses,...studyPoses}
+const taskPoses={
+  trunkFollow:['twist','trunk','upperarm spine_03 otherArm','몸통과 골반이 함께 돌 때','어깨선과 골반선이 같은 방향으로 이동해요.'],
+  freeReach:['open','behind','upperarm lowerarm hand','맨손으로 등 뒤에 손 보내기','팔꿈치가 뒤로 가고 손이 허리 뒤에 가까워져요.','https://pubmed.ncbi.nlm.nih.gov/17113324/'],
+  stepDown:['open','steps','thigh calf foot','한 단 내려갈 때 · 위쪽 다리','위쪽 다리가 몸을 지탱하는 동안 반대 발이 아래 칸에 닿아요.','https://pmc.ncbi.nlm.nih.gov/articles/PMC7494088/'],
+  pushOff:['open','heel','calf foot ball','걸음 끝 · 뒤에 남은 발','뒤꿈치가 먼저 뜨고 앞발이 바닥에 닿아 있는 짧은 구간이에요.','https://pmc.ncbi.nlm.nih.gov/articles/PMC7494088/'],
+  hipOpen:['march','hipTurn','thigh calf foot','앉아서 무릎을 옆으로 열 때','발이 함께 움직이며 무릎 사이가 벌어져요. 무릎을 제자리에 둔 회전과 구분해요.'],
+  stance:['open','squat','thigh calf foot','한쪽 다리로 받칠 때','몸이 옆으로 이동하면서 반대 발이 조금 떠요. 계단 높이는 반영하지 않은 예시예요.'],
+  sideStep:['open','squat','thigh calf foot','한 발을 옆으로 디딜 때','발을 옆으로 옮기는 순간과 옮긴 발로 체중이 이동하는 순간을 나눠 봐요.'],
+  forwardHead:['sit','profile','upperarm neck_01 nose','화면을 보며 고개가 앞으로 나올 때','어깨와 귀 사이의 가로 거리를 보세요. 얼마나 오래 앉았는지는 그림으로 알 수 없어요.']
+}
+const visualPoses={
+  ...bodyScenes,
+  ...taskPoses,
+  hinge:['open','hinge','neck_01 thigh calf','힙힌지 · 무릎 살짝 굽힘'],
+  hingeSoft:['open','hinge','neck_01 thigh calf','힙힌지 · 무릎 조금 더 굽힘'],
+  hipIn:['march','hipTurn','thigh calf foot','앉아서 고관절 안쪽 돌림'],
+  hipOut:['march','hipTurn','thigh calf foot','앉아서 고관절 바깥 돌림']
+}
+for(const [id,[base,,,label,description,url]] of Object.entries(taskPoses)){
+  clips['body_'+id]={label,description,guide:clips[base].guide,url,
+    scope:'일상 동작의 한 구간을 단순화한 예시예요. 실제 관절 각도나 힘을 측정하지 않아요.'}
+}
+for(const id of ['hinge','hingeSoft','hipIn','hipOut']){
+  const [base,,,label]=visualPoses[id]
+  const hinge=base==='open'
+  clips['body_'+id]={label,guide:clips[base].guide,
+    description:hinge?'발이 머무는 동안 엉덩이가 뒤로 가고 상체와 골반이 함께 기울어요.':'무릎이 제자리에 있을 때 허벅지가 돌아 발이 '+(id==='hipIn'?'몸 바깥':'몸 안')+'으로 움직여요.',
+    url:hinge?'https://www.acefitness.org/resources/everyone/exercise-library/33/hip-hinge/':'https://health.clevelandclinic.org/90-90-stretch',
+    scope:hinge?'무게와 막대 없이 방향을 비교한 예예요. 깊이와 무릎 각도는 예시입니다.':'회전 방향만 참고했어요. 앉은 자세로 바꾼 관찰용 예시예요. 90/90 스트레칭을 따라 하지 마세요.'}
+}
 for(const [id,[base,,,label]] of Object.entries(bodyScenes)){
   const move=bodyGuide.library[id]
   clips['body_'+id]={label,description:move.watch,url:bodyGuide.refs[move.ref],guide:clips[base].guide,
@@ -93,13 +123,52 @@ function createBodyPoses({rig,mesh,mat,worldRotation,rotation,setRotation,solveJ
   const rest=[-1,1].map(s=>bone('clavicle',s).position.clone())
   const wall=new THREE.Mesh(new THREE.BoxGeometry(1.05,1.1,.014),new THREE.MeshBasicMaterial({color:0x83dabf,transparent:true,opacity:.1,depthWrite:false}))
   wall.visible=false
+  wall.material.opacity=.15
+  const rim=new THREE.MeshBasicMaterial({color:0xa5ead6,transparent:true,opacity:.55,depthWrite:false})
+  for(const [x,y,w,h] of [[0,.55,1.05,.008],[0,-.55,1.05,.008],[.525,0,.008,1.1],[-.525,0,.008,1.1]]){
+    const edge=new THREE.Mesh(new THREE.BoxGeometry(w,h,.016),rim)
+    edge.position.set(x,y,0)
+    wall.add(edge)
+  }
+  const touches=[0,1].map(()=>{
+    const disc=new THREE.Mesh(new THREE.CircleGeometry(.036,28),new THREE.MeshBasicMaterial({color:0xffc082,transparent:true,opacity:.5,depthWrite:false,side:THREE.DoubleSide}))
+    disc.visible=false
+    return disc
+  })
+  // Hand targets are wrist positions. Seat the wall on the farthest hand joint so the palms read as touching it.
+  function seatWall(hands,side){
+    const sideways=wall.rotation.y!==0
+    const points=hands.map(s=>['hand','index_01','middle_01','pinky_01','index_02','middle_02','index_03','middle_03','pinky_03']
+      .map(name=>bone(name,s)).filter(Boolean).map(b=>mesh.parent.worldToLocal(get(b))))
+    const depth=p=>sideways?p.x*side:p.z
+    const reach=Math.max(...points.flat().map(depth))+.014
+    if(sideways)wall.position.x=side*reach
+    else wall.position.z=reach
+    for(const [i,disc] of touches.entries()){
+      const palm=points[i]?.[2]||points[i]?.[0]
+      disc.visible=!!palm
+      if(!palm)continue
+      disc.rotation.y=sideways?Math.PI/2:0
+      disc.position.copy(palm)
+      if(sideways)disc.position.x=side*(reach-.009)
+      else disc.position.z=reach-.009
+    }
+  }
   const cushion=new THREE.Mesh(new THREE.BoxGeometry(.26,.12,.30),new THREE.MeshStandardMaterial({color:0x6f938c}))
   cushion.visible=false
   const rod=new THREE.Mesh(new THREE.CylinderGeometry(.012,.012,1,16),new THREE.MeshStandardMaterial({color:0xffc082}))
   const support=new THREE.Mesh(new THREE.BoxGeometry(.2,.06,.22),new THREE.MeshStandardMaterial({color:0x527b89}))
   const ball=new THREE.Mesh(new THREE.SphereGeometry(.073,24,16),new THREE.MeshStandardMaterial({color:0xf3ac61}))
+  const steps=new THREE.Group()
+  for(let i=0;i<2;i++){
+    const tread=new THREE.Mesh(new THREE.BoxGeometry(.74,.09,.344),new THREE.MeshStandardMaterial({color:i?0x498677:0x567383}))
+    tread.position.set(0,-.045-.135*i,.02+.344*i)
+    steps.add(tread)
+  }
+  mesh.parent.add(steps)
+  steps.visible=false
   rod.visible=support.visible=ball.visible=false
-  mesh.parent.add(wall,cushion,rod,support,ball)
+  mesh.parent.add(wall,cushion,rod,support,ball,...touches)
   // The base rig has no mandibular or midfoot bone. Displace only the local surface.
   const attr=mesh.geometry.getAttribute('position'),surface={jawOpen:[],arch:[]}
   const ramp=x=>Math.max(0,Math.min(1,x))
@@ -124,11 +193,14 @@ function createBodyPoses({rig,mesh,mat,worldRotation,rotation,setRotation,solveJ
     if(changed)reshape(changed,0)
     rig.spine_02.scale.set(1,1,1)
     wall.visible=cushion.visible=rod.visible=support.visible=ball.visible=false
+    for(const disc of touches)disc.visible=false
+    steps.visible=false
     wall.rotation.y=0
     mat.rotation.set(0,0,0)
     mat.position.set(0,-.015,-.10)
     mesh.rotation.set(0,0,0)
     rig.neck_01.position.copy(neck)
+    setRotation(rig.head)
     for(const s of [-1,1]){
       bone('clavicle',s).position.copy(rest[+(s>0)])
       for(const b of ['thumb_01','thumb_02','thumb_03'])setRotation(bone(b,s))
@@ -145,11 +217,12 @@ function createBodyPoses({rig,mesh,mat,worldRotation,rotation,setRotation,solveJ
     aim(shin,foot,target)
     worldRotation(foot,rotation())
   }
-  function arm(s,wrist,axis){
+  function arm(s,wrist,axis,forward=false){
     const upper=bone('upperarm',s),lower=bone('lowerarm',s),hand=bone('hand',s)
     const elbow=solveJoint(get(upper),wrist,lower.position.length(),hand.position.length(),axis)
     aim(upper,lower,elbow)
     const base=rotation(0,0,-s*.48).multiply(rotation(.76))
+    if(forward)base.premultiply(rotation(-Math.PI/2))
     worldRotation(lower,new Q().setFromUnitVectors(hand.position.clone().applyQuaternion(base).normalize(),wrist.clone().sub(elbow).normalize()).multiply(base))
   }
   function wrapHandle(s){
@@ -182,6 +255,62 @@ function createBodyPoses({rig,mesh,mat,worldRotation,rotation,setRotation,solveJ
     const w=.5-.5*Math.cos(t*2*Math.PI),wave=Math.sin(t*2*Math.PI)
     const hand=b('hand'),thigh=b('thigh'),shin=b('calf'),foot=b('foot')
     mesh.userData.phase=w
+    if(id==='trunkFollow'){
+      const feet=[-1,1].map(s=>get(bone('foot',s)))
+      setRotation(rig.pelvis,0,.17*wave)
+      setRotation(rig.spine_02,0,.085*wave)
+      setRotation(rig.spine_03,0,.085*wave)
+      for(const s of [-1,1])leg(s,feet[+(s>0)],new V(0,1,1))
+    }
+    if(id==='freeReach'){
+      const wrist=new V(side*(.264-.168*w),.856+.137*w,-.041-.137*w-.044*Math.sin(w*Math.PI))
+      arm(side,wrist,new V(side,-1,-.81))
+      directHand(side,new V(-side*(.22+.72*w),-.96+.98*w,-.12),new V(-side,.35,0))
+    }
+    if(id==='forwardHead'){
+      rig.neck_01.position.z+=.037*w
+      setRotation(rig.neck_01,.21*w)
+      setRotation(rig.head,-.18*w)
+    }
+    if(id==='hipOpen'){
+      const swing=new Q().setFromAxisAngle(new V(0,1,0),side*.38*w)
+      worldRotation(thigh,swing.multiply(thigh.getWorldQuaternion(new Q())))
+    }
+    if(id==='stepDown'||id==='stance'||id==='sideStep'||id==='pushOff'){
+      const feet=[-1,1].map(s=>get(bone('foot',s)))
+      const at=s=>feet[+(s>0)]
+      const moving=at(-side)
+      const fixed=at(side)
+      if(id==='stepDown'){
+        steps.visible=true
+        const lower=ramp((w-.35)/.65)
+        rig.pelvis.position.add(new V(side*.061*Math.sin(w*Math.PI),-.042-.136*lower,.153*w))
+        moving.z+=.34*Math.sin(w*Math.PI/2)
+        moving.y+=.075*Math.sin(w*Math.PI)-.135*lower
+        setRotation(rig.spine_01,.155*w)
+      }else if(id==='pushOff'){
+        moving.z+=.336
+        rig.pelvis.position.add(new V(-side*.041*w,-.089+.015*w,.117+.159*w))
+        fixed.y+=.075*w
+        fixed.z+=.058*w
+      }else{
+        const step=id==='sideStep'
+        const f=step?Math.min(1,w*1.6):w
+        rig.pelvis.position.add(new V(side*(step?-.071*Math.sin(f*Math.PI)+.16*ramp((w-.62)/.38):.095*w),-.052,0))
+        if(step){
+          fixed.x+=side*.16*f
+          fixed.y+=.049*Math.sin(f*Math.PI)
+        }else moving.y+=.083*f
+      }
+      for(const s of [-1,1]){
+        leg(s,at(s),new V(.04*s,0,1))
+        worldRotation(bone('upperarm',s),rotation(.14*s*side*w,0,-s*.44))
+      }
+      if(id==='pushOff'){
+        worldRotation(foot,rotation(.53*w))
+        setRotation(b('ball'),-.53*w)
+      }
+    }
     if(surface[id])reshape(surface[id],w,side)
     if(id==='breath')rig.spine_02.scale.set(1+.056*w,1,1+.063*w)
     if(id==='brace')rig.spine_02.scale.set(1-.016*w,1,1-.028*w)
@@ -278,6 +407,21 @@ function createBodyPoses({rig,mesh,mat,worldRotation,rotation,setRotation,solveJ
       worldRotation(b('upperarm'),upper)
       worldRotation(b('lowerarm'),rotation(-.43-1.1*w).multiply(upper).multiply(rotation(.76)))
     }
+    if(id==='hinge'||id==='hingeSoft'){
+      const feet=[-1,1].map(s=>get(bone('foot',s)))
+      setRotation(rig.pelvis,.57*w)
+      rig.pelvis.position.z-=.145*w
+      rig.pelvis.position.y-=(id==='hingeSoft'?.093:.044)*w
+      for(const s of [-1,1]){
+        leg(s,feet[+(s>0)],new V(.03*s,0,1))
+        worldRotation(bone('upperarm',s),rotation(-.08,0,-s*.43))
+      }
+    }
+    if(id==='hipIn'||id==='hipOut'){
+      const axis=get(shin).sub(get(thigh)).normalize()
+      const turn=new Q().setFromAxisAngle(axis,side*(id==='hipIn'?.32:-.21)*w)
+      worldRotation(thigh,turn.multiply(thigh.getWorldQuaternion(new Q())))
+    }
     if(id==='squat'){
       rig.pelvis.position.y-=.147*w
       rig.pelvis.position.z-=.118*w
@@ -306,10 +450,10 @@ function createBodyPoses({rig,mesh,mat,worldRotation,rotation,setRotation,solveJ
     if(id==='birdDog'){
       for(const s of [-1,1]){
         const lift=s===side?w:0,extend=s!==side?w:0
-        const wrist=new V(.19*s,1.365+.446*lift,.496-.497*lift+.067*Math.sin(lift*Math.PI))
-        wrist.z=Math.min(.50,wrist.z)
-        arm(s,wrist,new V(s*.1,-1,0))
-        worldRotation(bone('hand',s),rotation(-2.34+lift*1.52,0,s*.12))
+        const arc=.055+1.516*lift
+        const wrist=get(bone('upperarm',s)).add(new V(.006*s,.495*Math.sin(arc),.478*Math.cos(arc)))
+        arm(s,wrist,new V(s*.55,-1,.5),true)
+        directHand(s,new V(0,1,0),new V(-s,0,0))
         setRotation(bone('thigh',s),-1.5+1.5*extend,0,-s*.1)
         setRotation(bone('calf',s),1.43*(1-extend))
         setRotation(bone('foot',s),.98)
@@ -347,23 +491,31 @@ function createBodyPoses({rig,mesh,mat,worldRotation,rotation,setRotation,solveJ
       }
     }
     if(id==='wristSide')worldRotation(hand,rotation(0,side*.29*wave).multiply(hand.getWorldQuaternion(new Q())))
-    if(id==='thumbAway'||id==='thumbOppose'){
-      setRotation(b('thumb_01'),-.46*w,-side*(id==='thumbAway'?.63:-.39)*w,-side*.31*w)
-      if(id==='thumbOppose'){
-        setRotation(b('thumb_02'),0,side*.25*w,-side*.52*w)
-        setRotation(b('index_01'),0,-side*.11*w,-side*.68*w)
-        setRotation(b('index_02'),0,0,-side*.81*w)
-        const thumb=b('thumb_01'),tip=b('thumb_03')
-        const direction=get(tip).sub(get(thumb)).normalize()
-        const target=get(b('index_03')).sub(get(thumb)).normalize()
-        const correction=new Q().setFromUnitVectors(direction,target)
-        worldRotation(thumb,new Q().slerp(correction,w).multiply(thumb.getWorldQuaternion(new Q())))
-      }
+    if(id==='thumbAway'){
+      const along=b('middle_01').position.clone().normalize()
+      const across=b('index_01').position.clone().sub(b('pinky_01').position)
+      b('thumb_01').quaternion.setFromAxisAngle(along.cross(across).normalize(),.41*w)
+    }
+    if(id==='thumbOppose'){
+      const along=b('middle_01').position.clone().normalize()
+      const across=b('index_01').position.clone().sub(b('pinky_01').position).projectOnPlane(along).normalize()
+      const thumb=b('thumb_01'),tip=b('thumb_03')
+      b('index_01').quaternion.setFromAxisAngle(across,-side*.61*w)
+      b('index_02').quaternion.setFromAxisAngle(across,-side*.96*w)
+      b('index_03').quaternion.setFromAxisAngle(across,-side*.41*w)
+      b('thumb_02').quaternion.setFromAxisAngle(across,-side*.32*w)
+      const direction=get(tip).sub(get(thumb)).normalize()
+      const target=get(b('index_03')).sub(get(thumb)).normalize()
+      const correction=new Q().setFromUnitVectors(direction,target)
+      worldRotation(thumb,new Q().slerp(correction,w).multiply(thumb.getWorldQuaternion(new Q())))
     }
     if(id==='grasp'||id==='fingerGlide'){
+      const along=b('middle_01').position.clone().normalize()
+      const across=b('index_01').position.clone().sub(b('pinky_01').position).projectOnPlane(along).normalize()
+      const angles=id==='fingerGlide'?[.12,.98,.68]:[.97,1.1,.70]
       for(const name of ['index','middle','ring','pinky']){
         for(const [i,k] of ['01','02','03'].entries()){
-          setRotation(b(name+'_'+k),0,0,-side*w*(id==='fingerGlide'?[.12,.88,.6]:[.82,.72,.48])[i])
+          b(name+'_'+k).quaternion.setFromAxisAngle(across,-side*w*angles[i])
         }
       }
     }
@@ -451,6 +603,7 @@ function createBodyPoses({rig,mesh,mat,worldRotation,rotation,setRotation,solveJ
       if(id==='towel')setRotation(foot,-.17)
     }
     mesh.updateMatrixWorld(true)
+    if(wall.visible)seatWall(id==='outerHip'?[side]:[-1,1],side)
     mesh.skeleton.update()
   }
   return {apply,reset}

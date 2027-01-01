@@ -119,6 +119,14 @@ for(const [id,names,scope] of read('knowledge/motion-scope')){
     p.scope[id]=scope
   }
 }
+for(const [key,comparison] of Object.entries(read('knowledge/movement-comparisons'))){
+  const [id,other,reason]=comparison
+  const part=parts[key],peer=parts[part.route.peer]
+  assert(active.has(key)&&[...part.mobility,...part.strength].includes(id),key)
+  assert(other!==id&&library[other]&&reason,key)
+  assert([...part.observe,...peer.mobility,...peer.strength].includes(other),key+' '+other)
+  part.comparison=comparison
+}
 for(const [names,checks] of read('knowledge/segment-checks')){
   for(const key of names.split(' ')){
     const part=parts[key],route=part.route

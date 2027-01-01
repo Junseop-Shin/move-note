@@ -1,0 +1,4004 @@
+{
+  "version": "2026-12-24",
+  "status": "planning_only",
+  "notForRuntime": true,
+  "definitions": {
+    "source": "local working tree over 047b27f",
+    "direct": "same activity muscle and eligible body motion, before response filters",
+    "reference": "same activity, side, load, support, time and phase",
+    "priority": "unvalidated design hypothesis, not clinical efficacy",
+    "video": "interview design only",
+    "safety": "retain original safety, eligibility, exclusions, unsupported paths and stop checks before any suggestion"
+  },
+  "body": [
+    {
+      "id": "neck1",
+      "region": "neck",
+      "sourceIndex": 0,
+      "title": "옆을 돌아볼 때",
+      "wave": "4 나머지",
+      "existing": {
+        "muscles": [
+          "sternocleidomastoid",
+          "splenius_capitis"
+        ],
+        "scenes": [
+          "body:neckTurn",
+          "body:neckBack"
+        ],
+        "directPairs": [
+          [
+            "splenius_capitis",
+            "body:neckTurn"
+          ]
+        ],
+        "coverage": "일부"
+      },
+      "proposal": {
+        "prompt": "뒤를 볼 때 고개부터 돌아갔나요, 어깨까지 같이 돌았나요?",
+        "compare": [
+          "body:neckTurn",
+          "body:trunkTurn"
+        ],
+        "practice": "body:neckTurn",
+        "linkedMuscles": [
+          "splenius_capitis"
+        ],
+        "gate": "고개 돌림이 평소 편하고 회전 방향을 구분할 때",
+        "cue": "코끝보다 양쪽 어깨선이 따라가는 순간을 먼저 보기",
+        "recheck": "같은 쪽 뒤를 같은 거리에서 볼 때",
+        "gap": "두 장면의 자세 차이 고지",
+        "conversationExample": "GKi04cJ_zn0",
+        "referenceOnly": []
+      }
+    },
+    {
+      "id": "neck2",
+      "region": "neck",
+      "sourceIndex": 1,
+      "title": "화면을 오래 볼 때",
+      "wave": "4 나머지",
+      "existing": {
+        "muscles": [
+          "trapezius",
+          "levator_scapulae"
+        ],
+        "scenes": [
+          "body:neckTilt",
+          "body:scap"
+        ],
+        "directPairs": [
+          [
+            "trapezius",
+            "body:neckTilt"
+          ],
+          [
+            "levator_scapulae",
+            "body:neckTilt"
+          ]
+        ],
+        "coverage": "일부"
+      },
+      "proposal": {
+        "prompt": "화면을 보다가 턱이 앞으로 나왔나요, 양쪽 어깨가 앞으로 모였나요?",
+        "compare": [
+          "body:neckBack",
+          "body:scap"
+        ],
+        "practice": null,
+        "linkedMuscles": [],
+        "gate": "화면 작업 시간과 머리 위치를 나눠 묻는 장면이 먼저 필요",
+        "cue": "턱과 어깨를 한꺼번에 고치지 않고 귀와 어깨 위치를 따로 표시",
+        "recheck": "같은 화면 높이와 비슷한 작업 시간",
+        "gap": "오랜 화면 사용을 재현하지 않음",
+        "conversationExample": "GKi04cJ_zn0",
+        "referenceOnly": []
+      }
+    },
+    {
+      "id": "neck3",
+      "region": "neck",
+      "sourceIndex": 2,
+      "title": "한쪽으로 기울일 때",
+      "wave": "4 나머지",
+      "existing": {
+        "muscles": [
+          "scalene",
+          "levator_scapulae"
+        ],
+        "scenes": [
+          "body:neckTilt",
+          "body:neckTurn"
+        ],
+        "directPairs": [
+          [
+            "scalene",
+            "body:neckTilt"
+          ],
+          [
+            "levator_scapulae",
+            "body:neckTilt"
+          ]
+        ],
+        "coverage": "일부"
+      },
+      "proposal": {
+        "prompt": "귀가 어깨에 가까워졌나요, 얼굴이 옆으로 돌아갔나요?",
+        "compare": [
+          "body:neckTilt",
+          "body:neckTurn"
+        ],
+        "practice": "body:neckTilt",
+        "linkedMuscles": [
+          "scalene",
+          "levator_scapulae"
+        ],
+        "gate": "돌림과 구분되고 기울임이 편했던 쪽만",
+        "cue": "정면을 보는지 코끝 방향만 표시",
+        "recheck": "같은 쪽으로 같은 만큼 기울일 때",
+        "gap": "두 장면의 자세 차이 고지",
+        "conversationExample": "GKi04cJ_zn0",
+        "referenceOnly": []
+      }
+    },
+    {
+      "id": "shoulder1",
+      "region": "shoulder",
+      "sourceIndex": 0,
+      "title": "선반에 손을 올릴 때",
+      "wave": "3 지지와 방향",
+      "existing": {
+        "muscles": [
+          "deltoid",
+          "supraspinatus",
+          "serratus"
+        ],
+        "scenes": [
+          "body:armRaise",
+          "body:wallSlide"
+        ],
+        "directPairs": [
+          [
+            "serratus",
+            "body:wallSlide"
+          ]
+        ],
+        "coverage": "일부"
+      },
+      "proposal": {
+        "prompt": "맨손으로 앞으로 뻗을 때와 손을 벽에 댈 때 차이가 있었나요?",
+        "compare": [
+          "body:armRaise",
+          "body:wallSlide"
+        ],
+        "practice": "body:wallSlide",
+        "linkedMuscles": [
+          "serratus"
+        ],
+        "gate": "벽 지지와 그 높이가 명시적으로 편할 때만. 앞 들기 보류와 겹치는지 확인",
+        "cue": "가슴이 먼저 앞으로 나오면 손 높이를 낮춘 장면으로 바꾸기",
+        "recheck": "같은 선반 높이·같은 쪽·같은 물건",
+        "gap": "두 장면의 자세 차이 고지",
+        "conversationExample": "EGvEENeH6LM",
+        "referenceOnly": []
+      }
+    },
+    {
+      "id": "shoulder2",
+      "region": "shoulder",
+      "sourceIndex": 1,
+      "title": "팔을 뒤로 돌릴 때",
+      "wave": "3 지지와 방향",
+      "existing": {
+        "muscles": [
+          "infraspinatus",
+          "teres_minor",
+          "subscapularis"
+        ],
+        "scenes": [
+          "body:external",
+          "body:internal"
+        ],
+        "directPairs": [
+          [
+            "infraspinatus",
+            "body:external"
+          ],
+          [
+            "teres_minor",
+            "body:external"
+          ],
+          [
+            "subscapularis",
+            "body:internal"
+          ]
+        ],
+        "coverage": "모두"
+      },
+      "proposal": {
+        "prompt": "팔꿈치가 몸 옆에 있을 때와 손을 등 뒤로 보낼 때 중 언제였나요?",
+        "compare": [
+          "body:external"
+        ],
+        "practice": null,
+        "linkedMuscles": [],
+        "gate": "등 뒤 뻗기와 어깨 돌림은 다른 과제. 막대를 쓰지 않는 장면 검토",
+        "cue": "막대 보조는 숨기고 팔꿈치 위치를 표시한 빈손 장면 필요",
+        "recheck": "같은 팔로 같은 높이의 등 뒤에 손이 갈 때",
+        "gap": "등 뒤 맨손 장면 미제작. 보조 막대는 제외",
+        "conversationExample": "EGvEENeH6LM",
+        "referenceOnly": [
+          "body:passiveIn"
+        ],
+        "missingScene": "맨손으로 등 뒤 뻗기"
+      }
+    },
+    {
+      "id": "shoulder3",
+      "region": "shoulder",
+      "sourceIndex": 2,
+      "title": "문이나 바를 밀 때",
+      "wave": "3 지지와 방향",
+      "existing": {
+        "muscles": [
+          "serratus",
+          "pectoralis_major",
+          "pectoralis_minor"
+        ],
+        "scenes": [
+          "body:scap",
+          "body:wallPress"
+        ],
+        "directPairs": [
+          [
+            "serratus",
+            "body:wallPress"
+          ],
+          [
+            "pectoralis_major",
+            "body:wallPress"
+          ]
+        ],
+        "coverage": "일부"
+      },
+      "proposal": {
+        "prompt": "손을 댄 순간인가요, 팔을 펴서 밀 때인가요?",
+        "compare": [
+          "body:wallPress",
+          "body:scap"
+        ],
+        "practice": "body:wallPress",
+        "linkedMuscles": [
+          "serratus",
+          "pectoralis_major"
+        ],
+        "gate": "맨손으로 밀기와 손목 지지가 모두 편할 때만",
+        "cue": "손이 고정된 시점과 어깨뼈가 따라가는 시점 구별",
+        "recheck": "같은 문이나 같은 미는 과제 한 가지",
+        "gap": "문과 바를 분리하고 바는 관찰만",
+        "conversationExample": "AOb0tTkvTTw",
+        "referenceOnly": []
+      }
+    },
+    {
+      "id": "upperarm1",
+      "region": "upperarm",
+      "sourceIndex": 0,
+      "title": "가방을 들어 올릴 때",
+      "wave": "4 나머지",
+      "existing": {
+        "muscles": [
+          "biceps",
+          "brachialis",
+          "brachioradialis"
+        ],
+        "scenes": [
+          "body:palmUp",
+          "body:curl"
+        ],
+        "directPairs": [
+          [
+            "biceps",
+            "body:curl"
+          ],
+          [
+            "brachialis",
+            "body:curl"
+          ],
+          [
+            "brachioradialis",
+            "body:curl"
+          ]
+        ],
+        "coverage": "일부"
+      },
+      "proposal": {
+        "prompt": "가방을 들며 팔꿈치를 굽힐 때였나요, 손바닥이 위로 돌아갈 때였나요?",
+        "compare": [
+          "body:curl",
+          "body:palmUp"
+        ],
+        "practice": "body:curl",
+        "linkedMuscles": [
+          "biceps",
+          "brachialis",
+          "brachioradialis"
+        ],
+        "gate": "빈손 굽힘과 해당 지지가 편했던 경험. 무게와 버티기는 제외",
+        "cue": "팔꿈치가 앞으로 나가면 위팔 위치를 고정해 본 시점으로",
+        "recheck": "같은 손잡이·같은 무게·같은 들어 올리기 구간",
+        "gap": "가방은 미표현. 들어 올리기와 손 방향만 확인",
+        "conversationExample": "5ODuHCc1_Bk",
+        "referenceOnly": []
+      }
+    },
+    {
+      "id": "upperarm2",
+      "region": "upperarm",
+      "sourceIndex": 1,
+      "title": "팔을 펴서 밀 때",
+      "wave": "4 나머지",
+      "existing": {
+        "muscles": [
+          "triceps"
+        ],
+        "scenes": [
+          "body:tricepsStretch",
+          "body:triceps"
+        ],
+        "directPairs": [
+          [
+            "triceps",
+            "body:tricepsStretch"
+          ],
+          [
+            "triceps",
+            "body:triceps"
+          ]
+        ],
+        "coverage": "모두"
+      },
+      "proposal": {
+        "prompt": "밀기 시작할 때와 팔을 거의 폈을 때 중 언제였나요?",
+        "compare": [
+          "body:elbowROM",
+          "body:triceps"
+        ],
+        "practice": "body:triceps",
+        "linkedMuscles": [
+          "triceps"
+        ],
+        "gate": "맨손 펴기가 편하고 미는 힘 자체가 불편하지 않은 경우",
+        "cue": "어깨가 들리기 전 프레임에서 팔꿈치 각도만 표시",
+        "recheck": "같은 높이의 물체를 같은 방향으로 밀 때",
+        "gap": "두 장면의 자세 차이 고지",
+        "conversationExample": "qRMz4vCKFcc",
+        "referenceOnly": []
+      }
+    },
+    {
+      "id": "upperarm3",
+      "region": "upperarm",
+      "sourceIndex": 2,
+      "title": "반대쪽 어깨에 손을 댈 때",
+      "wave": "4 나머지",
+      "existing": {
+        "muscles": [
+          "coracobrachialis",
+          "biceps"
+        ],
+        "scenes": [
+          "body:armRaise",
+          "body:elbowROM"
+        ],
+        "directPairs": [
+          [
+            "coracobrachialis",
+            "body:armRaise"
+          ],
+          [
+            "biceps",
+            "body:elbowROM"
+          ]
+        ],
+        "coverage": "모두"
+      },
+      "proposal": {
+        "prompt": "팔꿈치를 접을 때인가요, 팔이 가슴을 가로지를 때인가요?",
+        "compare": [
+          "body:elbowROM",
+          "body:cross"
+        ],
+        "practice": "body:elbowROM",
+        "linkedMuscles": [
+          "biceps"
+        ],
+        "gate": "옆에서 굽힘은 편하고 가슴을 건너는 방향과 구별되는 경우",
+        "cue": "팔꿈치를 접은 뒤 위팔이 움직이는 시점에 정지",
+        "recheck": "같은 손을 같은 반대편 어깨로 옮길 때",
+        "gap": "두 장면의 자세 차이 고지",
+        "conversationExample": "EGvEENeH6LM",
+        "referenceOnly": []
+      }
+    },
+    {
+      "id": "elbow1",
+      "region": "elbow",
+      "sourceIndex": 0,
+      "title": "팔을 굽혀 물건을 들 때",
+      "wave": "4 나머지",
+      "existing": {
+        "muscles": [
+          "biceps",
+          "brachialis",
+          "brachioradialis"
+        ],
+        "scenes": [
+          "body:curl",
+          "body:palmUp"
+        ],
+        "directPairs": [
+          [
+            "biceps",
+            "body:curl"
+          ],
+          [
+            "brachialis",
+            "body:curl"
+          ],
+          [
+            "brachioradialis",
+            "body:curl"
+          ]
+        ],
+        "coverage": "일부"
+      },
+      "proposal": {
+        "prompt": "팔꿈치를 접을 때와 손바닥을 위로 돌릴 때 중 언제였나요?",
+        "compare": [
+          "body:curl",
+          "body:palmUp"
+        ],
+        "practice": "body:curl",
+        "linkedMuscles": [
+          "biceps",
+          "brachialis",
+          "brachioradialis"
+        ],
+        "gate": "지지한 굽힘이 편했고 버틸 때 불편했다는 답이 없을 때",
+        "cue": "손바닥 방향을 유지한 채 굽힘만 보기",
+        "recheck": "물건·손바닥 방향·팔꿈치 높이가 같을 때",
+        "gap": "두 장면의 자세 차이 고지",
+        "conversationExample": "5ODuHCc1_Bk",
+        "referenceOnly": []
+      }
+    },
+    {
+      "id": "elbow2",
+      "region": "elbow",
+      "sourceIndex": 1,
+      "title": "팔을 끝까지 펼 때",
+      "wave": "4 나머지",
+      "existing": {
+        "muscles": [
+          "triceps",
+          "anconeus"
+        ],
+        "scenes": [
+          "body:triceps",
+          "body:tricepsStretch"
+        ],
+        "directPairs": [
+          [
+            "triceps",
+            "body:triceps"
+          ],
+          [
+            "triceps",
+            "body:tricepsStretch"
+          ],
+          [
+            "anconeus",
+            "body:triceps"
+          ]
+        ],
+        "coverage": "모두"
+      },
+      "proposal": {
+        "prompt": "팔을 펴는 도중인가요, 끝에서 버틸 때인가요?",
+        "compare": [
+          "body:elbowROM",
+          "body:triceps"
+        ],
+        "practice": "body:triceps",
+        "linkedMuscles": [
+          "triceps",
+          "anconeus"
+        ],
+        "gate": "가벼운 펴기가 편할 때만. 끝범위와 버티기 답을 각각 확인",
+        "cue": "끝까지 펴는 장면을 강요하지 않고 마지막 편한 지점 표시",
+        "recheck": "같은 물건에 손을 뻗거나 미는 같은 구간",
+        "gap": "두 장면의 자세 차이 고지",
+        "conversationExample": "qRMz4vCKFcc",
+        "referenceOnly": []
+      }
+    },
+    {
+      "id": "elbow3",
+      "region": "elbow",
+      "sourceIndex": 2,
+      "title": "손잡이를 돌리거나 쥘 때",
+      "wave": "2 복합 상황",
+      "existing": {
+        "muscles": [
+          "pronator",
+          "supinator_muscle",
+          "extensor_carpi_radialis_brevis"
+        ],
+        "scenes": [
+          "body:palmDown",
+          "body:palmUp",
+          "body:wristFlex"
+        ],
+        "directPairs": [
+          [
+            "pronator",
+            "body:palmDown"
+          ],
+          [
+            "pronator",
+            "body:palmUp"
+          ],
+          [
+            "supinator_muscle",
+            "body:palmDown"
+          ],
+          [
+            "supinator_muscle",
+            "body:palmUp"
+          ],
+          [
+            "extensor_carpi_radialis_brevis",
+            "body:wristFlex"
+          ]
+        ],
+        "coverage": "모두"
+      },
+      "proposal": {
+        "prompt": "잡는 순간과 돌리는 순간 중 어느 쪽인가요?",
+        "compare": [
+          "body:grasp",
+          "body:palmUp"
+        ],
+        "practice": "body:palmUp",
+        "linkedMuscles": [
+          "pronator",
+          "supinator_muscle"
+        ],
+        "gate": "빈손 회전이 편한 방향만. 반대 방향 답을 가져오지 않음",
+        "cue": "팔꿈치가 고정된 시점에서 손바닥 방향만 비교",
+        "recheck": "같은 손잡이와 같은 회전 방향",
+        "gap": "손잡이 저항 미표현",
+        "conversationExample": "eWGQam0_gp8",
+        "referenceOnly": []
+      }
+    },
+    {
+      "id": "forearm1",
+      "region": "forearm",
+      "sourceIndex": 0,
+      "title": "병뚜껑을 돌릴 때",
+      "wave": "2 복합 상황",
+      "existing": {
+        "muscles": [
+          "pronator",
+          "pronator_quadratus",
+          "supinator_muscle"
+        ],
+        "scenes": [
+          "body:palmUp",
+          "body:palmDown"
+        ],
+        "directPairs": [
+          [
+            "pronator",
+            "body:palmUp"
+          ],
+          [
+            "pronator",
+            "body:palmDown"
+          ],
+          [
+            "pronator_quadratus",
+            "body:palmUp"
+          ],
+          [
+            "pronator_quadratus",
+            "body:palmDown"
+          ],
+          [
+            "supinator_muscle",
+            "body:palmUp"
+          ],
+          [
+            "supinator_muscle",
+            "body:palmDown"
+          ]
+        ],
+        "coverage": "모두"
+      },
+      "proposal": {
+        "prompt": "손바닥이 위를 향할 때인가요, 아래를 향할 때인가요?",
+        "compare": [
+          "body:palmUp",
+          "body:palmDown"
+        ],
+        "practice": "body:palmUp",
+        "linkedMuscles": [
+          "pronator",
+          "pronator_quadratus",
+          "supinator_muscle"
+        ],
+        "gate": "위쪽 회전이 편한 경우에만 검토. 아래쪽과 같은 답으로 묶지 않음",
+        "cue": "병뚜껑 저항이 없는 그림임을 밝히고 팔꿈치 이동 구별",
+        "recheck": "같은 뚜껑을 같은 방향으로 돌린 일상",
+        "gap": "뚜껑의 저항 미표현",
+        "conversationExample": "eWGQam0_gp8",
+        "referenceOnly": []
+      }
+    },
+    {
+      "id": "forearm2",
+      "region": "forearm",
+      "sourceIndex": 1,
+      "title": "마우스나 키보드를 쓸 때",
+      "wave": "2 복합 상황",
+      "existing": {
+        "muscles": [
+          "extensor_carpi_radialis_brevis",
+          "extensor",
+          "extensor_carpi_ulnaris"
+        ],
+        "scenes": [
+          "body:wristFlex",
+          "body:fingerGlide"
+        ],
+        "directPairs": [
+          [
+            "extensor_carpi_radialis_brevis",
+            "body:wristFlex"
+          ],
+          [
+            "extensor",
+            "body:wristFlex"
+          ],
+          [
+            "extensor_carpi_ulnaris",
+            "body:wristFlex"
+          ]
+        ],
+        "coverage": "일부"
+      },
+      "proposal": {
+        "prompt": "손목이 들릴 때인가요, 손가락을 움직일 때인가요?",
+        "compare": [
+          "body:wristExtend",
+          "body:fingerGlide"
+        ],
+        "practice": null,
+        "linkedMuscles": [],
+        "gate": "손목 책상 경로에 통합. 자세 관찰을 먼저 하고 별도 운동 배정 보류",
+        "cue": "전신과 손목에서 같은 책상 질문을 공유하고 지지 위치만 변경",
+        "recheck": "같은 입력 기기·지지 조건·작업 시간",
+        "gap": "책상 받침 장면 미제작",
+        "conversationExample": "eWGQam0_gp8",
+        "referenceOnly": []
+      }
+    },
+    {
+      "id": "forearm3",
+      "region": "forearm",
+      "sourceIndex": 2,
+      "title": "물건을 세게 쥘 때",
+      "wave": "2 복합 상황",
+      "existing": {
+        "muscles": [
+          "flexor",
+          "flexor_carpi_ulnaris",
+          "flexor_digitorum_superficialis"
+        ],
+        "scenes": [
+          "body:fingerGlide",
+          "body:wristExtend"
+        ],
+        "directPairs": [
+          [
+            "flexor",
+            "body:wristExtend"
+          ],
+          [
+            "flexor_carpi_ulnaris",
+            "body:wristExtend"
+          ],
+          [
+            "flexor_digitorum_superficialis",
+            "body:fingerGlide"
+          ]
+        ],
+        "coverage": "모두"
+      },
+      "proposal": {
+        "prompt": "손가락만 감쌌나요, 손목까지 접혔나요?",
+        "compare": [
+          "body:grasp",
+          "body:wristFlex"
+        ],
+        "practice": "body:fingerGlide",
+        "linkedMuscles": [
+          "flexor_digitorum_superficialis"
+        ],
+        "gate": "빈손 오므리기가 편하고 손목을 따로 유지할 수 있는 경우",
+        "cue": "손등과 아래팔이 한 줄인 순간만 강조",
+        "recheck": "같은 손잡이를 같은 방식으로 쥘 때",
+        "gap": "두 장면의 자세 차이 고지",
+        "conversationExample": "eWGQam0_gp8",
+        "referenceOnly": []
+      }
+    },
+    {
+      "id": "hand1",
+      "region": "hand",
+      "sourceIndex": 0,
+      "title": "엄지로 화면을 누를 때",
+      "wave": "2 복합 상황",
+      "existing": {
+        "muscles": [
+          "thumb",
+          "opponens_pollicis"
+        ],
+        "scenes": [
+          "body:thumbAway",
+          "body:thumbOppose"
+        ],
+        "directPairs": [
+          [
+            "thumb",
+            "body:thumbAway"
+          ],
+          [
+            "opponens_pollicis",
+            "body:thumbOppose"
+          ]
+        ],
+        "coverage": "모두"
+      },
+      "proposal": {
+        "prompt": "엄지를 벌릴 때와 화면에 가져갈 때 중 어느 순간인가요?",
+        "compare": [
+          "body:thumbAway",
+          "body:thumbOppose"
+        ],
+        "practice": "body:thumbOppose",
+        "linkedMuscles": [
+          "opponens_pollicis"
+        ],
+        "gate": "엄지와 손끝을 가까이 하는 자세가 편한 경우",
+        "cue": "손 전체의 이동을 숨기고 엄지 끝이 향하는 곳 표시",
+        "recheck": "같은 기기와 같은 지지 방식",
+        "gap": "휴대폰 무게·받침 미표현",
+        "conversationExample": "tntbe_LI-P8",
+        "referenceOnly": []
+      }
+    },
+    {
+      "id": "hand2",
+      "region": "hand",
+      "sourceIndex": 1,
+      "title": "물건을 쥐었다 놓을 때",
+      "wave": "4 나머지",
+      "existing": {
+        "muscles": [
+          "flexor_digitorum_superficialis",
+          "flexor_digitorum_profundus",
+          "extensor_digitorum_communis"
+        ],
+        "scenes": [
+          "body:fingerGlide",
+          "body:fingerSpread"
+        ],
+        "directPairs": [
+          [
+            "flexor_digitorum_superficialis",
+            "body:fingerGlide"
+          ],
+          [
+            "flexor_digitorum_profundus",
+            "body:fingerGlide"
+          ],
+          [
+            "extensor_digitorum_communis",
+            "body:fingerGlide"
+          ]
+        ],
+        "coverage": "일부"
+      },
+      "proposal": {
+        "prompt": "손끝을 감을 때인가요, 손을 펴서 놓을 때인가요?",
+        "compare": [
+          "body:fingerGlide",
+          "body:grasp"
+        ],
+        "practice": "body:fingerGlide",
+        "linkedMuscles": [
+          "flexor_digitorum_superficialis",
+          "flexor_digitorum_profundus",
+          "extensor_digitorum_communis"
+        ],
+        "gate": "물건 없이 손가락만 굽혔다 펼 때 편한 경우",
+        "cue": "손가락 뿌리와 끝마디를 나눠 한 마디씩 정지",
+        "recheck": "같은 물건을 잡거나 놓는 같은 구간",
+        "gap": "두 장면의 자세 차이 고지",
+        "conversationExample": "eWGQam0_gp8",
+        "referenceOnly": []
+      }
+    },
+    {
+      "id": "hand3",
+      "region": "hand",
+      "sourceIndex": 2,
+      "title": "손가락을 벌릴 때",
+      "wave": "4 나머지",
+      "existing": {
+        "muscles": [
+          "little",
+          "first_dorsal_interosseous"
+        ],
+        "scenes": [
+          "body:fingerSpread",
+          "body:wristSide"
+        ],
+        "directPairs": [
+          [
+            "little",
+            "body:fingerSpread"
+          ],
+          [
+            "first_dorsal_interosseous",
+            "body:fingerSpread"
+          ]
+        ],
+        "coverage": "일부"
+      },
+      "proposal": {
+        "prompt": "손가락 사이만 벌어졌나요, 손목도 옆으로 갔나요?",
+        "compare": [
+          "body:fingerSpread",
+          "body:wristSide"
+        ],
+        "practice": "body:fingerSpread",
+        "linkedMuscles": [
+          "little",
+          "first_dorsal_interosseous"
+        ],
+        "gate": "손목을 움직이지 않고 벌리는 동작이 편할 때",
+        "cue": "손목 중심선을 남기고 손가락 사이 간격만 강조",
+        "recheck": "같은 손바닥 방향과 손가락 간격",
+        "gap": "두 장면의 자세 차이 고지",
+        "conversationExample": "eWGQam0_gp8",
+        "referenceOnly": []
+      }
+    },
+    {
+      "id": "upperback1",
+      "region": "upperback",
+      "sourceIndex": 0,
+      "title": "양팔을 앞으로 뻗을 때",
+      "wave": "4 나머지",
+      "existing": {
+        "muscles": [
+          "rhomboid_major",
+          "rhomboid_minor",
+          "trapezius"
+        ],
+        "scenes": [
+          "body:reach",
+          "body:scap"
+        ],
+        "directPairs": [
+          [
+            "rhomboid_major",
+            "body:reach"
+          ],
+          [
+            "rhomboid_minor",
+            "body:reach"
+          ],
+          [
+            "trapezius",
+            "body:reach"
+          ]
+        ],
+        "coverage": "일부"
+      },
+      "proposal": {
+        "prompt": "팔을 뻗는 중인가요, 끝에서 등을 더 내밀 때인가요?",
+        "compare": [
+          "body:reach",
+          "body:scap"
+        ],
+        "practice": "body:reach",
+        "linkedMuscles": [
+          "rhomboid_major",
+          "rhomboid_minor",
+          "trapezius"
+        ],
+        "gate": "맨손 뻗기와 등 위 움직임 모두 편했던 경우",
+        "cue": "팔꿈치가 펴진 뒤의 어깨뼈 이동만 보기",
+        "recheck": "같은 높이와 같은 도달 거리",
+        "gap": "두 장면의 자세 차이 고지",
+        "conversationExample": "SvVRYuuylPI",
+        "referenceOnly": []
+      }
+    },
+    {
+      "id": "upperback2",
+      "region": "upperback",
+      "sourceIndex": 1,
+      "title": "고개를 숙이고 오래 앉아 있을 때",
+      "wave": "4 나머지",
+      "existing": {
+        "muscles": [
+          "levator_scapulae",
+          "trapezius"
+        ],
+        "scenes": [
+          "body:neckTilt",
+          "body:scap"
+        ],
+        "directPairs": [
+          [
+            "levator_scapulae",
+            "body:neckTilt"
+          ],
+          [
+            "trapezius",
+            "body:neckTilt"
+          ]
+        ],
+        "coverage": "일부"
+      },
+      "proposal": {
+        "prompt": "고개를 숙인 순간인가요, 시간이 지나고 어깨도 들린 뒤인가요?",
+        "compare": [
+          "base:sit",
+          "body:neckBack"
+        ],
+        "practice": null,
+        "linkedMuscles": [],
+        "gate": "오래 앉은 시간과 머리 위치를 분리하기 전에는 배정 보류",
+        "cue": "몸통 굽힘과 고개 숙임을 혼동하지 않도록 실제 책상 장면 보완",
+        "recheck": "같은 책상과 비슷한 사용 시간",
+        "gap": "고개 숙임과 몸통 굽힘이 섞임. 전용 장면 필요",
+        "conversationExample": "GKi04cJ_zn0",
+        "referenceOnly": []
+      }
+    },
+    {
+      "id": "upperback3",
+      "region": "upperback",
+      "sourceIndex": 2,
+      "title": "몸을 돌려 뒤를 볼 때",
+      "wave": "4 나머지",
+      "existing": {
+        "muscles": [
+          "thoracic",
+          "longissimus"
+        ],
+        "scenes": [
+          "body:sideBend",
+          "body:trunkTurn"
+        ],
+        "directPairs": [
+          [
+            "thoracic",
+            "body:sideBend"
+          ]
+        ],
+        "coverage": "일부"
+      },
+      "proposal": {
+        "prompt": "몸통만 돌아갔나요, 골반도 같이 따라갔나요?",
+        "compare": [
+          "body:trunkTurn",
+          "body:trunkTurn"
+        ],
+        "practice": null,
+        "linkedMuscles": [],
+        "gate": "쉬운 회전은 관찰에 사용. 옆 기울임을 회전 대체 연습으로 쓰지 않음",
+        "cue": "골반 기준선이 남은 시작·끝 시점으로 비교",
+        "recheck": "같은 의자에서 같은 쪽 뒤를 볼 때",
+        "gap": "한 장면 안에서 구간을 구분",
+        "conversationExample": "EySKxBxgVk4",
+        "referenceOnly": []
+      }
+    },
+    {
+      "id": "lumbar1",
+      "region": "lumbar",
+      "sourceIndex": 0,
+      "title": "오래 앉았다 일어날 때",
+      "wave": "1 의자",
+      "existing": {
+        "muscles": [
+          "lumbar",
+          "longissimus",
+          "lumbar_multifidus"
+        ],
+        "scenes": [
+          "body:pelvic",
+          "body:bridge"
+        ],
+        "directPairs": [],
+        "coverage": "없음"
+      },
+      "proposal": {
+        "prompt": "상체를 기울일 때인가요, 엉덩이가 의자에서 떨어질 때인가요?",
+        "compare": [
+          "body:sitStand",
+          "body:sitStand"
+        ],
+        "practice": null,
+        "linkedMuscles": [],
+        "gate": "골반 장면을 관찰에 사용. 큰볼기근 연습으로 넘어가는 추가 질문 검토",
+        "cue": "엉덩이가 떨어지는 시점으로 나누고 골반 들기는 별도 설명",
+        "recheck": "같은 의자 높이·손 지지·앉아 있던 시간",
+        "gap": "직접 짝 없음. 골반 들기 연결 근거 검토",
+        "conversationExample": "f-_ZYDS_poU",
+        "referenceOnly": []
+      }
+    },
+    {
+      "id": "lumbar2",
+      "region": "lumbar",
+      "sourceIndex": 1,
+      "title": "몸을 옆으로 기울일 때",
+      "wave": "4 나머지",
+      "existing": {
+        "muscles": [
+          "quadratus_lumborum",
+          "lumbar"
+        ],
+        "scenes": [
+          "body:sideBend",
+          "body:kneeHug"
+        ],
+        "directPairs": [
+          [
+            "quadratus_lumborum",
+            "body:sideBend"
+          ],
+          [
+            "quadratus_lumborum",
+            "body:kneeHug"
+          ],
+          [
+            "lumbar",
+            "body:sideBend"
+          ]
+        ],
+        "coverage": "모두"
+      },
+      "proposal": {
+        "prompt": "몸통이 옆으로 기울었나요, 어깨도 같이 돌아갔나요?",
+        "compare": [
+          "body:sideBend",
+          "body:trunkTurn"
+        ],
+        "practice": "body:sideBend",
+        "linkedMuscles": [
+          "quadratus_lumborum",
+          "lumbar"
+        ],
+        "gate": "몸통 기울임이 편한 방향을 확인한 경우",
+        "cue": "갈비뼈와 골반 간격을 같은 시점에서 비교",
+        "recheck": "같은 방향과 같은 높이까지 손이 갈 때",
+        "gap": "두 장면의 자세 차이 고지",
+        "conversationExample": "zr3x3gU3cfo",
+        "referenceOnly": []
+      }
+    },
+    {
+      "id": "lumbar3",
+      "region": "lumbar",
+      "sourceIndex": 2,
+      "title": "한쪽 다리를 들 때",
+      "wave": "2 복합 상황",
+      "existing": {
+        "muscles": [
+          "psoas_major",
+          "lumbar_multifidus"
+        ],
+        "scenes": [
+          "body:hipMarch",
+          "body:pelvic"
+        ],
+        "directPairs": [
+          [
+            "psoas_major",
+            "body:hipMarch"
+          ]
+        ],
+        "coverage": "일부"
+      },
+      "proposal": {
+        "prompt": "무릎을 드는 순간인가요, 골반이 옆으로 기울 때인가요?",
+        "compare": [
+          "body:hipMarch",
+          "body:hipMarch"
+        ],
+        "practice": "body:hipMarch",
+        "linkedMuscles": [
+          "psoas_major"
+        ],
+        "gate": "앉아서 한쪽을 드는 과정이 편하고 앞쪽 찝힘이 없는 경우",
+        "cue": "한쪽 골반이 먼저 올라가는지 양쪽 기준선 비교",
+        "recheck": "같은 쪽 무릎을 같은 자세로 들 때",
+        "gap": "한 장면 안에서 구간을 구분",
+        "conversationExample": "N3PtKDXyPgQ",
+        "referenceOnly": []
+      }
+    },
+    {
+      "id": "hip1",
+      "region": "hip",
+      "sourceIndex": 0,
+      "title": "의자에서 일어날 때",
+      "wave": "1 의자",
+      "existing": {
+        "muscles": [
+          "maximus"
+        ],
+        "scenes": [
+          "body:bridge",
+          "body:kneeHug"
+        ],
+        "directPairs": [
+          [
+            "maximus",
+            "body:bridge"
+          ],
+          [
+            "maximus",
+            "body:kneeHug"
+          ]
+        ],
+        "coverage": "모두"
+      },
+      "proposal": {
+        "prompt": "엉덩이가 의자에서 떨어질 때인가요, 그 뒤 몸을 펴는 중인가요?",
+        "compare": [
+          "body:sitStand",
+          "body:sitStand"
+        ],
+        "practice": "body:bridge",
+        "linkedMuscles": [
+          "maximus"
+        ],
+        "gate": "엉덩이를 펴는 구간을 구분했고 두 발을 대고 골반을 드는 자세가 편했던 경우",
+        "cue": "연습에서 뒷벅지만 힘들면 발뒤꿈치 지지를 표시",
+        "recheck": "같은 의자·발 위치·손 지지",
+        "gap": "한 장면 안에서 구간을 구분",
+        "conversationExample": "UZaGfrTx39Y",
+        "referenceOnly": []
+      }
+    },
+    {
+      "id": "hip2",
+      "region": "hip",
+      "sourceIndex": 1,
+      "title": "계단이나 한 발 지지 때",
+      "wave": "4 나머지",
+      "existing": {
+        "muscles": [
+          "medius",
+          "gluteus_minimus",
+          "tensor_fasciae_latae"
+        ],
+        "scenes": [
+          "body:abduct",
+          "body:clam"
+        ],
+        "directPairs": [
+          [
+            "medius",
+            "body:abduct"
+          ],
+          [
+            "medius",
+            "body:clam"
+          ],
+          [
+            "gluteus_minimus",
+            "body:abduct"
+          ],
+          [
+            "gluteus_minimus",
+            "body:clam"
+          ]
+        ],
+        "coverage": "모두"
+      },
+      "proposal": {
+        "prompt": "올리는 다리 쪽인가요, 발을 딛고 남은 쪽인가요?",
+        "compare": [
+          "body:hipMarch",
+          "body:abduct"
+        ],
+        "practice": "body:abduct",
+        "linkedMuscles": [
+          "medius",
+          "gluteus_minimus"
+        ],
+        "gate": "옆으로 눕고 다리를 벌리는 자세가 편할 때. 계단 지지 효과와 구분",
+        "cue": "옆으로 누운 연습은 서 있는 과제와 다름을 표시하고 골반선 유지",
+        "recheck": "같은 계단·지지한 다리·난간 사용",
+        "gap": "체중 지지 장면 미제작",
+        "conversationExample": "N3PtKDXyPgQ",
+        "referenceOnly": []
+      }
+    },
+    {
+      "id": "hip3",
+      "region": "hip",
+      "sourceIndex": 2,
+      "title": "다리를 꼬거나 차에 탈 때",
+      "wave": "2 복합 상황",
+      "existing": {
+        "muscles": [
+          "piriformis",
+          "iliacus",
+          "psoas_major"
+        ],
+        "scenes": [
+          "body:piriformis",
+          "body:hipMarch"
+        ],
+        "directPairs": [
+          [
+            "piriformis",
+            "body:piriformis"
+          ],
+          [
+            "iliacus",
+            "body:hipMarch"
+          ],
+          [
+            "psoas_major",
+            "body:hipMarch"
+          ]
+        ],
+        "coverage": "모두"
+      },
+      "proposal": {
+        "prompt": "무릎부터 들 때인가요, 무릎을 옆으로 열 때인가요?",
+        "compare": [
+          "body:hipMarch",
+          "base:fallout"
+        ],
+        "practice": "body:hipMarch",
+        "linkedMuscles": [
+          "iliacus",
+          "psoas_major"
+        ],
+        "gate": "앉아서 무릎 들기가 편하고 찝힘·잠김이 없는 경우",
+        "cue": "골반이 먼저 돌아가기 전까지 표시하고 깊은 걸림은 별도 분기",
+        "recheck": "같은 좌석 높이와 같은 이동 방향",
+        "gap": "앉기와 누운 장면의 지지가 다름",
+        "conversationExample": "9PPicM4ITKQ",
+        "referenceOnly": []
+      }
+    },
+    {
+      "id": "thigh1",
+      "region": "thigh",
+      "sourceIndex": 0,
+      "title": "무릎을 펴거나 계단을 오를 때",
+      "wave": "4 나머지",
+      "existing": {
+        "muscles": [
+          "rectus",
+          "vastus",
+          "vastus_lateralis"
+        ],
+        "scenes": [
+          "body:quadStretch",
+          "body:kneeExtend"
+        ],
+        "directPairs": [
+          [
+            "rectus",
+            "body:quadStretch"
+          ],
+          [
+            "rectus",
+            "body:kneeExtend"
+          ],
+          [
+            "vastus",
+            "body:quadStretch"
+          ],
+          [
+            "vastus",
+            "body:kneeExtend"
+          ],
+          [
+            "vastus_lateralis",
+            "body:quadStretch"
+          ],
+          [
+            "vastus_lateralis",
+            "body:kneeExtend"
+          ]
+        ],
+        "coverage": "모두"
+      },
+      "proposal": {
+        "prompt": "다리를 펴는 순간인가요, 체중이 실릴 때인가요?",
+        "compare": [
+          "body:kneeExtend",
+          "body:squat"
+        ],
+        "practice": "body:kneeExtend",
+        "linkedMuscles": [
+          "rectus",
+          "vastus",
+          "vastus_lateralis"
+        ],
+        "gate": "앉은 자세에서 무게 없이 펴기가 편한 경우",
+        "cue": "의자에 닿는 허벅지와 정강이 이동을 나눠 표시",
+        "recheck": "같은 쪽·같은 계단 높이 또는 같은 의자 중 하나",
+        "gap": "계단 동작이 아님. 맨손 무릎 비교만",
+        "conversationExample": "0cO1oBvF9Io",
+        "referenceOnly": []
+      }
+    },
+    {
+      "id": "thigh2",
+      "region": "thigh",
+      "sourceIndex": 1,
+      "title": "무릎을 굽히거나 몸을 숙일 때",
+      "wave": "2 복합 상황",
+      "existing": {
+        "muscles": [
+          "hamstring",
+          "semitendinosus",
+          "semimembranosus"
+        ],
+        "scenes": [
+          "body:hamStretch",
+          "body:hamCurl",
+          "body:bridge"
+        ],
+        "directPairs": [
+          [
+            "hamstring",
+            "body:hamStretch"
+          ],
+          [
+            "hamstring",
+            "body:hamCurl"
+          ],
+          [
+            "hamstring",
+            "body:bridge"
+          ],
+          [
+            "semitendinosus",
+            "body:hamStretch"
+          ],
+          [
+            "semitendinosus",
+            "body:hamCurl"
+          ],
+          [
+            "semitendinosus",
+            "body:bridge"
+          ],
+          [
+            "semimembranosus",
+            "body:hamStretch"
+          ],
+          [
+            "semimembranosus",
+            "body:hamCurl"
+          ]
+        ],
+        "coverage": "모두"
+      },
+      "proposal": {
+        "prompt": "무릎을 구부릴 때와 상체를 숙일 때 중 언제였나요?",
+        "compare": [
+          "body:hamCurl",
+          "compare:hinge"
+        ],
+        "practice": "body:hamStretch",
+        "linkedMuscles": [
+          "hamstring",
+          "semitendinosus",
+          "semimembranosus"
+        ],
+        "gate": "숙일 때 무릎 각도에 따라 당김이 줄었다고 답하고 누운 무릎 펴기가 편했던 경우. 앞쪽 찝힘은 보류",
+        "cue": "숙일 때라면 무릎 각도 비교로 이동하고 골반 위치는 유지",
+        "recheck": "처음 고른 무릎 굽힘 또는 몸 숙이기 하나",
+        "gap": "숙이기 응답은 back.thigh로 넘김",
+        "conversationExample": "f-_ZYDS_poU",
+        "referenceOnly": []
+      }
+    },
+    {
+      "id": "thigh3",
+      "region": "thigh",
+      "sourceIndex": 2,
+      "title": "다리를 모으거나 옆으로 옮길 때",
+      "wave": "2 복합 상황",
+      "existing": {
+        "muscles": [
+          "adductor_longus",
+          "adductor_magnus",
+          "gracilis"
+        ],
+        "scenes": [
+          "body:groinStretch",
+          "body:adduct"
+        ],
+        "directPairs": [
+          [
+            "adductor_longus",
+            "body:groinStretch"
+          ],
+          [
+            "adductor_longus",
+            "body:adduct"
+          ],
+          [
+            "adductor_magnus",
+            "body:groinStretch"
+          ],
+          [
+            "adductor_magnus",
+            "body:adduct"
+          ],
+          [
+            "gracilis",
+            "body:groinStretch"
+          ],
+          [
+            "gracilis",
+            "body:adduct"
+          ]
+        ],
+        "coverage": "모두"
+      },
+      "proposal": {
+        "prompt": "허벅지를 모을 때인가요, 옆으로 체중을 옮길 때인가요?",
+        "compare": [
+          "body:squeeze",
+          "body:groinStretch"
+        ],
+        "practice": "body:adduct",
+        "linkedMuscles": [
+          "adductor_longus",
+          "adductor_magnus",
+          "gracilis"
+        ],
+        "gate": "옆으로 눕고 모으기가 편했던 경우. 모으기 불편·중앙 위치는 제외",
+        "cue": "발을 디디는 장면과 누운 장면을 구별하고 깊은 걸림 분기",
+        "recheck": "같은 방향의 옆걸음 또는 모으기 하나",
+        "gap": "전신 안쪽 위치 규칙과 방향 보류 유지",
+        "conversationExample": "oWtnkQU7S3c",
+        "referenceOnly": []
+      }
+    },
+    {
+      "id": "knee1",
+      "region": "knee",
+      "sourceIndex": 0,
+      "title": "계단을 내려가거나 앉을 때",
+      "wave": "1 의자",
+      "existing": {
+        "muscles": [
+          "vastus",
+          "vastus_lateralis",
+          "calf"
+        ],
+        "scenes": [
+          "body:quadStretch",
+          "body:kneeExtend",
+          "body:calfStraight"
+        ],
+        "directPairs": [
+          [
+            "vastus",
+            "body:quadStretch"
+          ],
+          [
+            "vastus",
+            "body:kneeExtend"
+          ],
+          [
+            "vastus_lateralis",
+            "body:quadStretch"
+          ],
+          [
+            "vastus_lateralis",
+            "body:kneeExtend"
+          ],
+          [
+            "calf",
+            "body:calfStraight"
+          ]
+        ],
+        "coverage": "모두"
+      },
+      "proposal": {
+        "prompt": "계단을 내려갈 때인가요, 의자에 앉을 때인가요?",
+        "compare": [
+          "body:squat",
+          "body:sitStand"
+        ],
+        "practice": null,
+        "linkedMuscles": [],
+        "gate": "계단 내려가기와 앉기를 나누기 전에는 보류. 의자에서 일어나기는 별도 과제",
+        "cue": "계단 대체 시범을 명시하고 앉기와 일어서기와 계단을 분리",
+        "recheck": "같은 계단과 난간 또는 같은 의자 중 하나",
+        "gap": "계단 하강 장면 미제작. 앉기와 일어서기도 분리",
+        "conversationExample": "JdzTQyz0m9Q",
+        "referenceOnly": []
+      }
+    },
+    {
+      "id": "knee2",
+      "region": "knee",
+      "sourceIndex": 1,
+      "title": "무릎을 펴고 버틸 때",
+      "wave": "4 나머지",
+      "existing": {
+        "muscles": [
+          "rectus",
+          "vastus_intermedius"
+        ],
+        "scenes": [
+          "body:kneeExtend",
+          "body:quadStretch"
+        ],
+        "directPairs": [
+          [
+            "rectus",
+            "body:kneeExtend"
+          ],
+          [
+            "rectus",
+            "body:quadStretch"
+          ],
+          [
+            "vastus_intermedius",
+            "body:kneeExtend"
+          ],
+          [
+            "vastus_intermedius",
+            "body:quadStretch"
+          ]
+        ],
+        "coverage": "모두"
+      },
+      "proposal": {
+        "prompt": "무릎을 펴는 중인가요, 편 상태로 버틸 때인가요?",
+        "compare": [
+          "body:kneeExtend",
+          "body:kneeExtend"
+        ],
+        "practice": "body:kneeExtend",
+        "linkedMuscles": [
+          "rectus",
+          "vastus_intermedius"
+        ],
+        "gate": "무게 없이 펴기와 범위가 편할 때. 힘주기 불편 시 강화 제외",
+        "cue": "움직임과 지탱하는 순간을 분리하고 힘을 줄 때 불편하면 보류",
+        "recheck": "같은 의자 높이·같은 무게와 버티는 시간",
+        "gap": "한 장면 안에서 구간을 구분",
+        "conversationExample": "0cO1oBvF9Io",
+        "referenceOnly": []
+      }
+    },
+    {
+      "id": "knee3",
+      "region": "knee",
+      "sourceIndex": 2,
+      "title": "다리를 뒤로 접을 때",
+      "wave": "4 나머지",
+      "existing": {
+        "muscles": [
+          "hamstring",
+          "semimembranosus",
+          "semitendinosus"
+        ],
+        "scenes": [
+          "body:hamCurl",
+          "body:hamStretch"
+        ],
+        "directPairs": [
+          [
+            "hamstring",
+            "body:hamCurl"
+          ],
+          [
+            "hamstring",
+            "body:hamStretch"
+          ],
+          [
+            "semimembranosus",
+            "body:hamCurl"
+          ],
+          [
+            "semimembranosus",
+            "body:hamStretch"
+          ],
+          [
+            "semitendinosus",
+            "body:hamCurl"
+          ],
+          [
+            "semitendinosus",
+            "body:hamStretch"
+          ]
+        ],
+        "coverage": "모두"
+      },
+      "proposal": {
+        "prompt": "뒤꿈치가 막 뜰 때인가요, 뒤로 많이 접힌 뒤인가요?",
+        "compare": [
+          "body:hamCurl",
+          "body:hamCurl"
+        ],
+        "practice": "body:hamCurl",
+        "linkedMuscles": [
+          "hamstring",
+          "semimembranosus",
+          "semitendinosus"
+        ],
+        "gate": "지지가 있는 무릎 굽힘이 편할 때",
+        "cue": "허벅지가 같이 앞으로 가기 전의 프레임만 표시",
+        "recheck": "같은 지지 조건과 같은 굽힘 범위",
+        "gap": "한 장면 안에서 구간을 구분",
+        "conversationExample": "0cO1oBvF9Io",
+        "referenceOnly": []
+      }
+    },
+    {
+      "id": "shin1",
+      "region": "shin",
+      "sourceIndex": 0,
+      "title": "보행 중 발을 들어 올릴 때",
+      "wave": "3 지지와 방향",
+      "existing": {
+        "muscles": [
+          "tibialis",
+          "extensor_digitorum_longus"
+        ],
+        "scenes": [
+          "body:toeUp",
+          "body:ankleRange"
+        ],
+        "directPairs": [
+          [
+            "tibialis",
+            "body:toeUp"
+          ],
+          [
+            "tibialis",
+            "body:ankleRange"
+          ],
+          [
+            "extensor_digitorum_longus",
+            "body:toeUp"
+          ]
+        ],
+        "coverage": "모두"
+      },
+      "proposal": {
+        "prompt": "발가락만 올라가나요, 발등 전체가 들리나요?",
+        "compare": [
+          "body:toeMove",
+          "body:toeUp"
+        ],
+        "practice": "body:toeUp",
+        "linkedMuscles": [
+          "tibialis",
+          "extensor_digitorum_longus"
+        ],
+        "gate": "앉아서 발등 들기가 편할 때. 보행 변화와 구분",
+        "cue": "뒤꿈치 접촉을 기준으로 발등의 움직임만 비교",
+        "recheck": "같은 신발로 같은 속도에서 발을 옮길 때",
+        "gap": "보행을 앉은 자세로 대체하지 않음",
+        "conversationExample": "IQ3liYXyOkg",
+        "referenceOnly": []
+      }
+    },
+    {
+      "id": "shin2",
+      "region": "shin",
+      "sourceIndex": 1,
+      "title": "뒤꿈치를 밀어낼 때",
+      "wave": "3 지지와 방향",
+      "existing": {
+        "muscles": [
+          "calf",
+          "soleus"
+        ],
+        "scenes": [
+          "body:calfStraight",
+          "body:calfBent"
+        ],
+        "directPairs": [
+          [
+            "calf",
+            "body:calfStraight"
+          ],
+          [
+            "soleus",
+            "body:calfBent"
+          ]
+        ],
+        "coverage": "모두"
+      },
+      "proposal": {
+        "prompt": "발을 밀 때 뒷무릎은 펴져 있었나요, 굽혀져 있었나요?",
+        "compare": [
+          "body:calfStraight",
+          "body:calfBent"
+        ],
+        "practice": "body:calfStraight",
+        "linkedMuscles": [
+          "calf"
+        ],
+        "gate": "무릎 편 쪽이 편할 때. 굽힌 쪽이 편하면 calfBent를 별도 확인",
+        "cue": "뒤꿈치는 그대로 두고 뒷무릎만 다른 두 장면",
+        "recheck": "같은 신발과 지면에서 같은 발로 밀 때",
+        "gap": "두 장면의 자세 차이 고지",
+        "conversationExample": "IQ3liYXyOkg",
+        "referenceOnly": []
+      }
+    },
+    {
+      "id": "shin3",
+      "region": "shin",
+      "sourceIndex": 2,
+      "title": "옆으로 디디거나 방향을 바꿀 때",
+      "wave": "3 지지와 방향",
+      "existing": {
+        "muscles": [
+          "fibularis",
+          "fibularis_brevis"
+        ],
+        "scenes": [
+          "body:evert",
+          "body:ankleRange"
+        ],
+        "directPairs": [
+          [
+            "fibularis",
+            "body:evert"
+          ],
+          [
+            "fibularis",
+            "body:ankleRange"
+          ],
+          [
+            "fibularis_brevis",
+            "body:evert"
+          ],
+          [
+            "fibularis_brevis",
+            "body:ankleRange"
+          ]
+        ],
+        "coverage": "모두"
+      },
+      "proposal": {
+        "prompt": "발이 옆으로 기우는 순간인가요, 방향을 돌릴 때인가요?",
+        "compare": [
+          "body:evert",
+          "body:ankleRange"
+        ],
+        "practice": "body:evert",
+        "linkedMuscles": [
+          "fibularis",
+          "fibularis_brevis"
+        ],
+        "gate": "앉아서 바깥쪽을 드는 장면이 편할 때",
+        "cue": "발목 기울임과 원을 그리는 방향을 분리",
+        "recheck": "같은 지면에서 같은 방향으로 옆걸음",
+        "gap": "방향 전환 실물 과제 없음",
+        "conversationExample": "GnZoRTEOTko",
+        "referenceOnly": []
+      }
+    },
+    {
+      "id": "ankle1",
+      "region": "ankle",
+      "sourceIndex": 0,
+      "title": "계단을 내려갈 때",
+      "wave": "3 지지와 방향",
+      "existing": {
+        "muscles": [
+          "soleus",
+          "calf"
+        ],
+        "scenes": [
+          "body:calfBent",
+          "body:calfStraight"
+        ],
+        "directPairs": [
+          [
+            "soleus",
+            "body:calfBent"
+          ],
+          [
+            "calf",
+            "body:calfStraight"
+          ]
+        ],
+        "coverage": "모두"
+      },
+      "proposal": {
+        "prompt": "정강이가 앞으로 갈 때와 뒤꿈치가 들릴 때 중 언제인가요?",
+        "compare": [
+          "body:calfBent",
+          "body:heelRaise"
+        ],
+        "practice": "body:calfBent",
+        "linkedMuscles": [
+          "soleus"
+        ],
+        "gate": "뒤꿈치 지지와 뒷무릎 굽힌 자세가 모두 편할 때",
+        "cue": "종아리 비교는 뒷발과 무릎을 보여 주며 계단 과제와 구분",
+        "recheck": "같은 단 높이·지지한 발·난간 조건",
+        "gap": "발목 각도 관찰. 실제 하강은 없음",
+        "conversationExample": "JdzTQyz0m9Q",
+        "referenceOnly": []
+      }
+    },
+    {
+      "id": "ankle2",
+      "region": "ankle",
+      "sourceIndex": 1,
+      "title": "발 안쪽으로 체중을 옮길 때",
+      "wave": "3 지지와 방향",
+      "existing": {
+        "muscles": [
+          "tibialis_posterior",
+          "tibialis"
+        ],
+        "scenes": [
+          "body:invert",
+          "body:ankleRange"
+        ],
+        "directPairs": [
+          [
+            "tibialis_posterior",
+            "body:invert"
+          ],
+          [
+            "tibialis_posterior",
+            "body:ankleRange"
+          ],
+          [
+            "tibialis",
+            "body:ankleRange"
+          ]
+        ],
+        "coverage": "모두"
+      },
+      "proposal": {
+        "prompt": "발 안쪽을 들 때와 체중을 싣는 순간 중 어느 때인가요?",
+        "compare": [
+          "body:invert",
+          "body:arch"
+        ],
+        "practice": "body:invert",
+        "linkedMuscles": [
+          "tibialis_posterior"
+        ],
+        "gate": "체중 없이 안쪽 모서리를 드는 장면이 편할 때",
+        "cue": "열린 자세의 기울임과 체중 지지를 별도로 표시",
+        "recheck": "같은 신발·지면에서 같은 체중 이동",
+        "gap": "체중 지지 시연 아님. 아치는 설명만",
+        "conversationExample": "GnZoRTEOTko",
+        "referenceOnly": [
+          "body:arch"
+        ]
+      }
+    },
+    {
+      "id": "ankle3",
+      "region": "ankle",
+      "sourceIndex": 2,
+      "title": "바깥쪽으로 디딜 때",
+      "wave": "3 지지와 방향",
+      "existing": {
+        "muscles": [
+          "fibularis",
+          "fibularis_brevis"
+        ],
+        "scenes": [
+          "body:evert",
+          "body:ankleRange"
+        ],
+        "directPairs": [
+          [
+            "fibularis",
+            "body:evert"
+          ],
+          [
+            "fibularis",
+            "body:ankleRange"
+          ],
+          [
+            "fibularis_brevis",
+            "body:evert"
+          ],
+          [
+            "fibularis_brevis",
+            "body:ankleRange"
+          ]
+        ],
+        "coverage": "모두"
+      },
+      "proposal": {
+        "prompt": "바깥 모서리를 드는 순간과 옆으로 디딜 때 중 어느 쪽인가요?",
+        "compare": [
+          "body:evert",
+          "body:ankleRange"
+        ],
+        "practice": "body:evert",
+        "linkedMuscles": [
+          "fibularis",
+          "fibularis_brevis"
+        ],
+        "gate": "체중 없이 바깥 모서리를 드는 장면이 편할 때",
+        "cue": "정강이가 따라가지 않는 구간을 표시하고 체중 지지 여부를 확인",
+        "recheck": "같은 방향·착지면과 보폭",
+        "gap": "체중 지지 시연 아님",
+        "conversationExample": "GnZoRTEOTko",
+        "referenceOnly": []
+      }
+    },
+    {
+      "id": "foot1",
+      "region": "foot",
+      "sourceIndex": 0,
+      "title": "발가락을 구부려 쥘 때",
+      "wave": "3 지지와 방향",
+      "existing": {
+        "muscles": [
+          "flexor_hallucis_longus",
+          "flexor_hallucis_brevis",
+          "flexor_digitorum_brevis"
+        ],
+        "scenes": [
+          "body:toeStretch",
+          "body:toeMove"
+        ],
+        "directPairs": [
+          [
+            "flexor_hallucis_longus",
+            "body:toeStretch"
+          ],
+          [
+            "flexor_hallucis_brevis",
+            "body:toeStretch"
+          ],
+          [
+            "flexor_digitorum_brevis",
+            "body:toeStretch"
+          ]
+        ],
+        "coverage": "일부"
+      },
+      "proposal": {
+        "prompt": "발가락 뿌리가 접힐 때인가요, 끝이 말릴 때인가요?",
+        "compare": [
+          "body:toeMove",
+          "body:towel"
+        ],
+        "practice": "body:towel",
+        "linkedMuscles": [
+          "flexor_hallucis_longus",
+          "flexor_hallucis_brevis",
+          "flexor_digitorum_brevis"
+        ],
+        "gate": "발가락 뿌리와 끝을 구분하고 말기 자세가 편할 때",
+        "cue": "엄지와 나머지 발가락을 따로 표시하고 바닥 접촉 확인",
+        "recheck": "같은 발가락·물건·바닥 조건",
+        "gap": "두 장면의 자세 차이 고지",
+        "conversationExample": "GnZoRTEOTko",
+        "referenceOnly": [],
+        "newContextLink": true
+      }
+    },
+    {
+      "id": "foot2",
+      "region": "foot",
+      "sourceIndex": 1,
+      "title": "발바닥을 밀어낼 때",
+      "wave": "3 지지와 방향",
+      "existing": {
+        "muscles": [
+          "hallux",
+          "tibialis_posterior"
+        ],
+        "scenes": [
+          "body:arch",
+          "body:heelRaise"
+        ],
+        "directPairs": [],
+        "coverage": "없음"
+      },
+      "proposal": {
+        "prompt": "뒤꿈치가 들리기 전인가요, 앞발로 미는 순간인가요?",
+        "compare": [
+          "body:heelRaise",
+          "body:arch"
+        ],
+        "practice": null,
+        "linkedMuscles": [],
+        "gate": "아치는 관찰 전용. 종아리와 연결할 근거 및 단계가 필요",
+        "cue": "아치는 모양 참고로 제한하고 뒤꿈치와 엄지 뿌리 접촉 구분",
+        "recheck": "같은 신발을 신고 비슷한 속도로 걸을 때",
+        "gap": "직접 짝 없음. 걷기와 제자리 구별",
+        "conversationExample": "IQ3liYXyOkg",
+        "referenceOnly": [
+          "body:arch"
+        ]
+      }
+    },
+    {
+      "id": "foot3",
+      "region": "foot",
+      "sourceIndex": 2,
+      "title": "발 바깥쪽으로 디딜 때",
+      "wave": "3 지지와 방향",
+      "existing": {
+        "muscles": [
+          "littletoe",
+          "fibularis"
+        ],
+        "scenes": [
+          "body:toeMove",
+          "body:evert"
+        ],
+        "directPairs": [
+          [
+            "littletoe",
+            "body:toeMove"
+          ],
+          [
+            "fibularis",
+            "body:evert"
+          ]
+        ],
+        "coverage": "모두"
+      },
+      "proposal": {
+        "prompt": "새끼발가락만 움직였나요, 발 바깥쪽 전체가 기울었나요?",
+        "compare": [
+          "body:toeMove",
+          "body:evert"
+        ],
+        "practice": "body:toeMove",
+        "linkedMuscles": [
+          "littletoe"
+        ],
+        "gate": "발목을 두고 발가락만 움직이기가 편할 때",
+        "cue": "발목이 기울기 전 발가락만 움직이는 시점 표시",
+        "recheck": "같은 신발·지면에서 바깥으로 디딜 때",
+        "gap": "발가락만과 체중 이동 구별",
+        "conversationExample": "GnZoRTEOTko",
+        "referenceOnly": []
+      }
+    }
+  ],
+  "wrist": [
+    {
+      "id": "grasp.1",
+      "sourceKey": "grasp",
+      "sourceIndex": 0,
+      "activity": "가방이나 물건을 세게 쥘 때",
+      "prompt": "빈손으로 가볍게 쥘 때도 불편했나요?",
+      "answer": "물건을 쥐고 들 때만 그랬어요",
+      "priorPool": [
+        "wristCare:curl",
+        "wristCare:spread",
+        "wristCare:flex",
+        "wristCare:extend"
+      ],
+      "muscles": [
+        "extensor_carpi_radialis_brevis",
+        "extensor",
+        "extensor_carpi_ulnaris"
+      ],
+      "compare": [
+        "body:grasp",
+        "history:support"
+      ],
+      "cue": "물건 무게와 버티는 시간 구분",
+      "recheck": "손잡이 크기·무게·시간",
+      "excludeFromRecheck": "손의 힘을 푼 느낌은 비교 전으로 유지",
+      "conversationExample": "eWGQam0_gp8"
+    },
+    {
+      "id": "grasp.2",
+      "sourceKey": "grasp",
+      "sourceIndex": 1,
+      "activity": "가방이나 물건을 세게 쥘 때",
+      "prompt": "빈손으로 가볍게 쥘 때도 불편했나요?",
+      "answer": "빈손으로 쥘 때도 불편했어요",
+      "priorPool": [
+        "wristCare:spread",
+        "wristCare:flex",
+        "wristCare:extend"
+      ],
+      "muscles": [
+        "extensor_carpi_radialis_brevis",
+        "extensor",
+        "extensor_carpi_ulnaris"
+      ],
+      "compare": [
+        "body:grasp",
+        "history:support"
+      ],
+      "cue": "빈손도 불편하면 쥐기 연습 제외",
+      "recheck": "손잡이 크기·무게·시간",
+      "excludeFromRecheck": "손의 힘을 푼 느낌은 비교 전으로 유지",
+      "conversationExample": "eWGQam0_gp8"
+    },
+    {
+      "id": "twist.1",
+      "sourceKey": "twist",
+      "sourceIndex": 0,
+      "activity": "병뚜껑을 돌리거나 비틀 때",
+      "prompt": "빈손으로 손바닥 방향만 바꿀 때도 불편했나요?",
+      "answer": "뚜껑을 잡고 돌릴 때만 그랬어요",
+      "priorPool": [
+        "wristCare:up",
+        "wristCare:down",
+        "wristCare:spread",
+        "wristCare:flex",
+        "wristCare:extend"
+      ],
+      "muscles": [
+        "pronator",
+        "supinator_muscle"
+      ],
+      "compare": [
+        "wristDemo:07",
+        "wristDemo:08"
+      ],
+      "cue": "저항 없이 돌린 상황과 따로 기록",
+      "recheck": "뚜껑 저항·회전 방향",
+      "excludeFromRecheck": "빈손이나 비회전 과제는 별도",
+      "conversationExample": "eWGQam0_gp8"
+    },
+    {
+      "id": "twist.2",
+      "sourceKey": "twist",
+      "sourceIndex": 1,
+      "activity": "병뚜껑을 돌리거나 비틀 때",
+      "prompt": "빈손으로 손바닥 방향만 바꿀 때도 불편했나요?",
+      "answer": "빈손으로 돌릴 때도 불편했어요",
+      "priorPool": [
+        "wristCare:spread",
+        "wristCare:flex",
+        "wristCare:extend",
+        "wristCare:radial",
+        "wristCare:ulnar"
+      ],
+      "muscles": [
+        "pronator",
+        "supinator_muscle"
+      ],
+      "compare": [
+        "wristDemo:07",
+        "wristDemo:08"
+      ],
+      "cue": "빈손도 불편하면 해당 회전 제외",
+      "recheck": "뚜껑 저항·회전 방향",
+      "excludeFromRecheck": "빈손이나 비회전 과제는 별도",
+      "conversationExample": "eWGQam0_gp8"
+    },
+    {
+      "id": "load.1",
+      "sourceKey": "load",
+      "sourceIndex": 0,
+      "activity": "바닥을 짚거나 일어날 때",
+      "prompt": "손을 짚지 않고 손목만 젖힐 때도 그랬나요?",
+      "answer": "바닥이나 의자를 짚을 때만 그랬어요",
+      "priorPool": [
+        "wristCare:extend",
+        "wristCare:flex",
+        "wristCare:spread",
+        "wristCare:radial",
+        "wristCare:ulnar"
+      ],
+      "muscles": [
+        "extensor_carpi_ulnaris",
+        "flexor_carpi_ulnaris"
+      ],
+      "compare": [
+        "wristDirection:extend"
+      ],
+      "cue": "체중 싣기를 빈손 젖힘으로 재현하지 않음",
+      "recheck": "의자·손 지지 여부",
+      "excludeFromRecheck": "지지를 뺀 경험은 별도",
+      "conversationExample": "eWGQam0_gp8"
+    },
+    {
+      "id": "load.2",
+      "sourceKey": "load",
+      "sourceIndex": 1,
+      "activity": "바닥을 짚거나 일어날 때",
+      "prompt": "손을 짚지 않고 손목만 젖힐 때도 그랬나요?",
+      "answer": "짚지 않고 젖힐 때도 불편했어요",
+      "priorPool": [
+        "wristCare:flex",
+        "wristCare:spread",
+        "wristCare:radial",
+        "wristCare:ulnar",
+        "wristCare:up",
+        "wristCare:down"
+      ],
+      "muscles": [
+        "extensor_carpi_ulnaris",
+        "flexor_carpi_ulnaris"
+      ],
+      "compare": [
+        "wristDirection:extend"
+      ],
+      "cue": "젖힘을 제외하고 지지 여부 기록",
+      "recheck": "의자·손 지지 여부",
+      "excludeFromRecheck": "지지를 뺀 경험은 별도",
+      "conversationExample": "eWGQam0_gp8"
+    },
+    {
+      "id": "thumb.1",
+      "sourceKey": "thumb",
+      "sourceIndex": 0,
+      "activity": "엄지로 휴대폰을 조작할 때",
+      "prompt": "휴대폰을 어떻게 쓰고 있었나요?",
+      "answer": "한 손으로 들고 같은 손 엄지로 눌렀어요",
+      "priorPool": [
+        "wristCare:spread",
+        "wristCare:up",
+        "wristCare:down",
+        "wristCare:flex",
+        "wristCare:extend"
+      ],
+      "muscles": [
+        "flexor",
+        "extensor",
+        "extensor_carpi_radialis_brevis"
+      ],
+      "compare": [
+        "body:thumbAway",
+        "body:thumbOppose"
+      ],
+      "cue": "들고 있는 손과 누르는 엄지를 따로 표시",
+      "recheck": "같은 손·기기·받치는 방식",
+      "excludeFromRecheck": "받침을 바꾸면 변경 조건으로 분리",
+      "conversationExample": "tntbe_LI-P8"
+    },
+    {
+      "id": "thumb.2",
+      "sourceKey": "thumb",
+      "sourceIndex": 1,
+      "activity": "엄지로 휴대폰을 조작할 때",
+      "prompt": "휴대폰을 어떻게 쓰고 있었나요?",
+      "answer": "휴대폰을 받친 채 엄지를 움직였어요",
+      "priorPool": [
+        "wristCare:flex",
+        "wristCare:extend",
+        "wristCare:spread",
+        "wristCare:up",
+        "wristCare:down"
+      ],
+      "muscles": [
+        "flexor",
+        "extensor",
+        "extensor_carpi_radialis_brevis"
+      ],
+      "compare": [
+        "body:thumbAway",
+        "body:thumbOppose"
+      ],
+      "cue": "받침이 같았다면 누르는 거리 확인",
+      "recheck": "같은 손·기기·받치는 방식",
+      "excludeFromRecheck": "받침을 바꾸면 변경 조건으로 분리",
+      "conversationExample": "tntbe_LI-P8"
+    },
+    {
+      "id": "desk.1",
+      "sourceKey": "desk",
+      "sourceIndex": 0,
+      "activity": "마우스나 키보드를 오래 쓸 때",
+      "prompt": "작업할 때 팔을 어디에 받쳤나요?",
+      "answer": "손목만 닿거나 팔이 떠 있었어요",
+      "priorPool": [
+        "wristCare:flex",
+        "wristCare:extend",
+        "wristCare:spread",
+        "wristCare:radial",
+        "wristCare:ulnar"
+      ],
+      "muscles": [
+        "extensor_carpi_radialis_brevis",
+        "extensor",
+        "extensor_carpi_ulnaris"
+      ],
+      "compare": [
+        "history:support",
+        "body:grasp"
+      ],
+      "cue": "책상 모서리와 아래팔 지지 지점 표시",
+      "recheck": "같은 기기·받침·사용 시간",
+      "excludeFromRecheck": "전후 지지와 작업 시간이 다르면 별도",
+      "conversationExample": "eWGQam0_gp8"
+    },
+    {
+      "id": "desk.2",
+      "sourceKey": "desk",
+      "sourceIndex": 1,
+      "activity": "마우스나 키보드를 오래 쓸 때",
+      "prompt": "작업할 때 팔을 어디에 받쳤나요?",
+      "answer": "아래팔도 받치고 있었어요",
+      "priorPool": [
+        "wristCare:spread",
+        "wristCare:curl",
+        "wristCare:flex",
+        "wristCare:extend",
+        "wristCare:radial",
+        "wristCare:ulnar"
+      ],
+      "muscles": [
+        "extensor_carpi_radialis_brevis",
+        "extensor",
+        "extensor_carpi_ulnaris"
+      ],
+      "compare": [
+        "history:support",
+        "body:grasp"
+      ],
+      "cue": "이미 지지했다면 사용 시간과 쥐기 비교",
+      "recheck": "같은 기기·받침·사용 시간",
+      "excludeFromRecheck": "전후 지지와 작업 시간이 다르면 별도",
+      "conversationExample": "eWGQam0_gp8"
+    },
+    {
+      "id": "training.1",
+      "sourceKey": "training",
+      "sourceIndex": 0,
+      "activity": "벤치프레스나 덤벨 운동을 할 때",
+      "prompt": "무게를 들 때 손목은 어떻게 움직였나요?",
+      "answer": "벤치프레스처럼 바를 밀며 손목을 고정할 때",
+      "priorPool": [
+        "wristCare:spread",
+        "wristCare:flex",
+        "wristCare:extend",
+        "wristCare:radial",
+        "wristCare:ulnar"
+      ],
+      "muscles": [
+        "extensor_carpi_radialis_brevis",
+        "extensor_carpi_ulnaris",
+        "flexor",
+        "flexor_carpi_ulnaris"
+      ],
+      "compare": [
+        "wristDemo:bench"
+      ],
+      "cue": "바 중심과 아래팔 선만 관찰",
+      "recheck": "같은 운동·장비·하중",
+      "excludeFromRecheck": "빈손은 별도 기록. 중량 재현은 요구하지 않음",
+      "conversationExample": "NzMYdYT7jyM"
+    },
+    {
+      "id": "training.2",
+      "sourceKey": "training",
+      "sourceIndex": 1,
+      "activity": "벤치프레스나 덤벨 운동을 할 때",
+      "prompt": "무게를 들 때 손목은 어떻게 움직였나요?",
+      "answer": "덤벨로 손목을 굽히거나 펼 때",
+      "priorPool": [
+        "wristCare:flex",
+        "wristCare:extend",
+        "wristCare:spread",
+        "wristCare:radial",
+        "wristCare:ulnar"
+      ],
+      "muscles": [
+        "extensor_carpi_radialis_brevis",
+        "extensor_carpi_ulnaris",
+        "flexor",
+        "flexor_carpi_ulnaris"
+      ],
+      "compare": [
+        "wristDemo:12",
+        "wristDemo:13"
+      ],
+      "cue": "굽힘과 폄을 구분하고 덤벨 없이 설명",
+      "recheck": "같은 운동·장비·하중",
+      "excludeFromRecheck": "빈손은 별도 기록. 중량 재현은 요구하지 않음",
+      "conversationExample": "NzMYdYT7jyM"
+    },
+    {
+      "id": "stiff.1",
+      "sourceKey": "stiff",
+      "sourceIndex": 0,
+      "activity": "가볍게 움직일 때 뻣뻣해요",
+      "prompt": "어떤 움직임이 더 뻣뻣했나요?",
+      "answer": "손목을 굽히거나 펼 때요",
+      "priorPool": [
+        "wristCare:flex",
+        "wristCare:extend",
+        "wristCare:spread",
+        "wristCare:radial",
+        "wristCare:ulnar"
+      ],
+      "muscles": [],
+      "compare": [
+        "wristDirection:flex",
+        "wristDirection:extend"
+      ],
+      "cue": "굽힘과 폄을 방향별로 구분",
+      "recheck": "같은 방향·팔꿈치 위치",
+      "excludeFromRecheck": "다른 방향이나 다른 지지는 비교 전",
+      "conversationExample": "eWGQam0_gp8"
+    },
+    {
+      "id": "stiff.2",
+      "sourceKey": "stiff",
+      "sourceIndex": 1,
+      "activity": "가볍게 움직일 때 뻣뻣해요",
+      "prompt": "어떤 움직임이 더 뻣뻣했나요?",
+      "answer": "엄지나 새끼손가락 쪽으로 기울일 때요",
+      "priorPool": [
+        "wristCare:radial",
+        "wristCare:ulnar",
+        "wristCare:spread",
+        "wristCare:flex",
+        "wristCare:extend"
+      ],
+      "muscles": [],
+      "compare": [
+        "wristDirection:radial",
+        "wristDirection:ulnar"
+      ],
+      "cue": "엄지와 새끼 쪽의 서로 다른 답 유지",
+      "recheck": "같은 방향·팔꿈치 위치",
+      "excludeFromRecheck": "다른 방향이나 다른 지지는 비교 전",
+      "conversationExample": "eWGQam0_gp8"
+    }
+  ],
+  "history": [
+    {
+      "id": "back.thigh",
+      "title": "숙일 때 뒷벅지 당김",
+      "source": "activity-guide.js",
+      "prompt": "무게 없이 숙였을 때도 무릎 각도에 따라 달랐나요?",
+      "scenes": [
+        "compare:hinge",
+        "compare:hingeSoft"
+      ],
+      "nextReview": "당김이 줄고 누운 자세가 편했던 경험이 있다면 hamStretch 설명 검토",
+      "reference": "같은 깊이와 지지에서의 맨손 숙이기",
+      "related": [
+        "thigh2"
+      ]
+    },
+    {
+      "id": "back.load",
+      "title": "덤벨·바벨을 들 때",
+      "source": "activity-guide.js",
+      "prompt": "맨손으로 숙이는 때와 무게를 든 채 멈추는 때 중 언제였나요?",
+      "scenes": [
+        "compare:hinge"
+      ],
+      "nextReview": "중량은 상황 메모. 맨손 변화를 중량 결과로 쓰지 않음",
+      "reference": "기구·무게·유지 시간 따로 기록",
+      "related": [
+        "thigh2"
+      ]
+    },
+    {
+      "id": "back.knee",
+      "title": "무릎을 펴면 더 당김",
+      "source": "activity-guide.js",
+      "prompt": "같은 정도로 숙인 기억에서도 차이가 났나요?",
+      "scenes": [
+        "compare:hinge",
+        "compare:hingeSoft"
+      ],
+      "nextReview": "back.thigh와 같은 비교 카드로 통합. 자세가 달랐다면 보류",
+      "reference": "같은 깊이와 무릎 각도",
+      "related": [
+        "thigh2"
+      ]
+    },
+    {
+      "id": "back.arch",
+      "title": "허리를 세울 때 불편",
+      "source": "activity-guide.js",
+      "prompt": "일어서는 순간인가요, 숙인 채 버티는 동안인가요?",
+      "scenes": [
+        "compare:hinge",
+        "body:bridge"
+      ],
+      "nextReview": "맨손으로 일어서는 순간만 구분. 골반 들기는 별도 지지 과제",
+      "reference": "맨손 숙이기에서 일어서는 구간",
+      "related": [
+        "lumbar1"
+      ]
+    },
+    {
+      "id": "back.pinch",
+      "title": "사타구니도 찝힘",
+      "source": "activity-guide.js",
+      "prompt": "앞쪽 깊은 곳이 함께 걸렸나요?",
+      "scenes": [
+        "body:hipMarch"
+      ],
+      "nextReview": "상담 우선. 뒷벅지 연습과 깊은 회전 제외",
+      "reference": "불편했던 위치와 활동만 기록",
+      "related": [
+        "hip3"
+      ]
+    },
+    {
+      "id": "back.other",
+      "title": "구분하기 어려움",
+      "source": "activity-guide.js",
+      "prompt": "손에 짐을 들고 있었는지만 기억나세요?",
+      "scenes": [],
+      "nextReview": "여전히 모호하면 위치 메모",
+      "reference": "비교 보류",
+      "related": []
+    },
+    {
+      "id": "hip.seated",
+      "title": "앉거나 깊이 접을 때",
+      "source": "activity-guide.js",
+      "prompt": "의자에 앉는 중과 앉아 있던 중 언제였나요?",
+      "scenes": [
+        "body:hipMarch"
+      ],
+      "nextReview": "접히는 방향 설명. 무릎 들기를 실제 앉기와 구분",
+      "reference": "같은 의자·깊이·앉은 시간",
+      "related": [
+        "hip3"
+      ]
+    },
+    {
+      "id": "hip.inward",
+      "title": "허벅지를 안으로 돌릴 때",
+      "source": "activity-guide.js",
+      "prompt": "그때 발이 바깥쪽으로 갔나요?",
+      "scenes": [
+        "compare:hipIn",
+        "compare:hipOut"
+      ],
+      "nextReview": "허벅지와 발의 방향 비교만. 반대 방향 운동 자동 배정 금지",
+      "reference": "같은 쪽과 발의 방향",
+      "related": [
+        "hip3"
+      ]
+    },
+    {
+      "id": "hip.outward",
+      "title": "허벅지를 밖으로 돌릴 때",
+      "source": "activity-guide.js",
+      "prompt": "발이 반대쪽 발에 가까워졌나요?",
+      "scenes": [
+        "compare:hipIn",
+        "compare:hipOut"
+      ],
+      "nextReview": "회전 방향 비교 카드 공유. 내회전 답은 분리",
+      "reference": "같은 쪽과 발의 방향",
+      "related": [
+        "hip3"
+      ]
+    },
+    {
+      "id": "hip.lifting",
+      "title": "무릎을 들어 올릴 때",
+      "source": "activity-guide.js",
+      "prompt": "올린 다리 앞쪽인가요, 받치던 쪽인가요?",
+      "scenes": [
+        "body:hipMarch"
+      ],
+      "nextReview": "지지면과 위치를 분리. 서기와 앉은 시범 차이 표시",
+      "reference": "앉기·서기와 어느 다리인지",
+      "related": [
+        "lumbar3"
+      ]
+    },
+    {
+      "id": "hip.catching",
+      "title": "아프게 걸리거나 잠김",
+      "source": "activity-guide.js",
+      "prompt": "걸렸던 상황만 기록할까요?",
+      "scenes": [],
+      "nextReview": "상담 우선. 운동·재현·전후 점수 잠금",
+      "reference": "비교 보류",
+      "related": []
+    },
+    {
+      "id": "hip.other",
+      "title": "구분하기 어려움",
+      "source": "activity-guide.js",
+      "prompt": "앞 접힘과 허벅지 안쪽 중 더 가까운 곳이 있나요?",
+      "scenes": [],
+      "nextReview": "중앙과 모호한 위치는 기록만",
+      "reference": "비교 보류",
+      "related": []
+    },
+    {
+      "id": "wrist.mouse",
+      "title": "마우스 오래 쓰기",
+      "source": "wrist.js",
+      "prompt": "오래 잡은 시간과 아래팔 지지 중 무엇이 달랐나요?",
+      "scenes": [
+        "history:support"
+      ],
+      "nextReview": "책상 카드 공유. 지지를 바꾸면 조건 변경으로 기록",
+      "reference": "입력 기기·시간·지지",
+      "related": [
+        "desk"
+      ]
+    },
+    {
+      "id": "wrist.wheel",
+      "title": "운전대 오래 잡기",
+      "source": "wrist.js",
+      "prompt": "잡고 있던 동안인가요, 핸들을 돌린 순간인가요?",
+      "scenes": [
+        "history:support"
+      ],
+      "nextReview": "핸들 실물 장면 없음. 운전 중 자가 테스트 금지. 마우스 연구로 대체 금지",
+      "reference": "시간과 회전 시점 메모",
+      "related": [
+        "grasp",
+        "twist"
+      ]
+    },
+    {
+      "id": "wrist.bench",
+      "title": "무거운 벤치프레스",
+      "source": "wrist.js",
+      "prompt": "손목을 받치던 때인가요, 바를 내리거나 미는 중인가요?",
+      "scenes": [
+        "wristDemo:bench"
+      ],
+      "nextReview": "바 정렬과 하중은 맥락 관찰. 운동·그립 교정 처방 제외",
+      "reference": "기구·부하·구간 메모",
+      "related": [
+        "training"
+      ]
+    },
+    {
+      "id": "wrist.turn",
+      "title": "손바닥 뒤집기",
+      "source": "wrist.js",
+      "prompt": "손바닥이 위로 갈 때인가요, 아래로 갈 때인가요?",
+      "scenes": [
+        "wristDirection:up",
+        "wristDirection:down"
+      ],
+      "nextReview": "병뚜껑 저항과 빈손 회전을 분리",
+      "reference": "빈손 여부·방향·팔꿈치 위치",
+      "related": [
+        "twist"
+      ]
+    },
+    {
+      "id": "wrist.circle",
+      "title": "손목 원 그리기",
+      "source": "wrist.js",
+      "prompt": "손이 접히던 쪽인가요, 옆으로 기울던 쪽인가요?",
+      "scenes": [
+        "wristDirection:flex",
+        "wristDirection:extend",
+        "wristDirection:radial",
+        "wristDirection:ulnar"
+      ],
+      "nextReview": "원 재현 없이 기억하는 방향만 확인. 모르면 멈춤",
+      "reference": "방향 메모",
+      "related": [
+        "stiff"
+      ]
+    },
+    {
+      "id": "wrist.other",
+      "title": "구분하기 어려움",
+      "source": "wrist.js",
+      "prompt": "어떤 일을 하던 중이었나요?",
+      "scenes": [],
+      "nextReview": "운동을 유추하지 않고 상황만 기록",
+      "reference": "비교 보류",
+      "related": []
+    }
+  ],
+  "scenePolicy": {
+    "body:jawOpen": {
+      "role": "기본 제외",
+      "why": "머리 위치 안내만 유지"
+    },
+    "body:breath": {
+      "role": "기본 제외",
+      "why": "호흡 모양은 도감에서만 확인"
+    },
+    "body:neckTurn": {
+      "role": "연습 검토",
+      "why": "지정한 자세가 편했는지 먼저 확인. 자동 배정 금지"
+    },
+    "body:neckTilt": {
+      "role": "연습 검토",
+      "why": "지정한 자세가 편했는지 먼저 확인. 자동 배정 금지"
+    },
+    "body:neckBack": {
+      "role": "관찰만",
+      "why": "처음 동작 또는 방향 비교에만 사용"
+    },
+    "body:neckIso": {
+      "role": "기본 제외",
+      "why": "외부 저항 과제는 자가 비교에서 제외"
+    },
+    "body:armRaise": {
+      "role": "관찰만",
+      "why": "처음 동작 또는 방향 비교에만 사용"
+    },
+    "body:wallSlide": {
+      "role": "연습 검토",
+      "why": "지정한 자세가 편했는지 먼저 확인. 자동 배정 금지"
+    },
+    "body:wallPress": {
+      "role": "연습 검토",
+      "why": "지정한 자세가 편했는지 먼저 확인. 자동 배정 금지"
+    },
+    "body:cross": {
+      "role": "관찰만",
+      "why": "처음 동작 또는 방향 비교에만 사용"
+    },
+    "body:passiveIn": {
+      "role": "기본 제외",
+      "why": "등 뒤 맨손 뻗기와 다름. 질문은 유지하고 막대 장면 교체"
+    },
+    "body:passiveOut": {
+      "role": "기본 제외",
+      "why": "도구가 필요한 보조 동작"
+    },
+    "body:row": {
+      "role": "조건부",
+      "why": "등을 당기는 활동을 추가할 때 재검토"
+    },
+    "body:external": {
+      "role": "관찰만",
+      "why": "처음 동작 또는 방향 비교에만 사용"
+    },
+    "body:internal": {
+      "role": "조건부",
+      "why": "어깨 돌림 질문에서 안쪽 방향을 선택했을 때만"
+    },
+    "body:scap": {
+      "role": "관찰만",
+      "why": "처음 동작 또는 방향 비교에만 사용"
+    },
+    "body:pecStretch": {
+      "role": "조건부",
+      "why": "상체 연결 설명에서만 열기"
+    },
+    "body:reach": {
+      "role": "연습 검토",
+      "why": "지정한 자세가 편했는지 먼저 확인. 자동 배정 금지"
+    },
+    "body:elbowROM": {
+      "role": "연습 검토",
+      "why": "지정한 자세가 편했는지 먼저 확인. 자동 배정 금지"
+    },
+    "body:curl": {
+      "role": "연습 검토",
+      "why": "지정한 자세가 편했는지 먼저 확인. 자동 배정 금지"
+    },
+    "body:triceps": {
+      "role": "연습 검토",
+      "why": "지정한 자세가 편했는지 먼저 확인. 자동 배정 금지"
+    },
+    "body:tricepsStretch": {
+      "role": "조건부",
+      "why": "팔을 위로 올릴 수 있는지 별도 확인 전 보류"
+    },
+    "body:palmUp": {
+      "role": "연습 검토",
+      "why": "지정한 자세가 편했는지 먼저 확인. 자동 배정 금지"
+    },
+    "body:palmDown": {
+      "role": "관찰만",
+      "why": "처음 동작 또는 방향 비교에만 사용"
+    },
+    "body:rotateLoad": {
+      "role": "기본 제외",
+      "why": "저항 시범은 자가 연습으로 승격 금지"
+    },
+    "body:wristFlex": {
+      "role": "관찰만",
+      "why": "처음 동작 또는 방향 비교에만 사용"
+    },
+    "body:wristExtend": {
+      "role": "관찰만",
+      "why": "처음 동작 또는 방향 비교에만 사용"
+    },
+    "body:wristSide": {
+      "role": "관찰만",
+      "why": "처음 동작 또는 방향 비교에만 사용"
+    },
+    "body:wristCurl": {
+      "role": "조건부",
+      "why": "손목 전용 기구 비교로 통합. 자동 강화 제외"
+    },
+    "body:reverseCurl": {
+      "role": "조건부",
+      "why": "손목 전용 기구 비교로 통합. 자동 강화 제외"
+    },
+    "body:wristHold": {
+      "role": "조건부",
+      "why": "공통 경로에서는 관찰 전용. 저항 설명은 손목 11에 통합"
+    },
+    "body:fingerGlide": {
+      "role": "연습 검토",
+      "why": "지정한 자세가 편했는지 먼저 확인. 자동 배정 금지"
+    },
+    "body:fingerSpread": {
+      "role": "연습 검토",
+      "why": "지정한 자세가 편했는지 먼저 확인. 자동 배정 금지"
+    },
+    "body:grasp": {
+      "role": "관찰만",
+      "why": "처음 동작 또는 방향 비교에만 사용"
+    },
+    "body:thumbAway": {
+      "role": "관찰만",
+      "why": "처음 동작 또는 방향 비교에만 사용"
+    },
+    "body:thumbOppose": {
+      "role": "연습 검토",
+      "why": "지정한 자세가 편했는지 먼저 확인. 자동 배정 금지"
+    },
+    "body:trunkTurn": {
+      "role": "관찰만",
+      "why": "처음 동작 또는 방향 비교에만 사용"
+    },
+    "body:sideBend": {
+      "role": "연습 검토",
+      "why": "지정한 자세가 편했는지 먼저 확인. 자동 배정 금지"
+    },
+    "body:pelvic": {
+      "role": "조건부",
+      "why": "허리에서 골반 구간을 설명할 때만"
+    },
+    "body:birdDog": {
+      "role": "기본 제외",
+      "why": "손목·무릎 지지 조건 확인 전 제외"
+    },
+    "body:sidePlank": {
+      "role": "기본 제외",
+      "why": "지지·부하를 추가하는 별도 과제"
+    },
+    "body:brace": {
+      "role": "기본 제외",
+      "why": "몸통 유지의 별도 목적이 확인되지 않음"
+    },
+    "body:crunch": {
+      "role": "기본 제외",
+      "why": "복근 자체 운동은 현재 목표 밖"
+    },
+    "body:kneeHug": {
+      "role": "기본 제외",
+      "why": "깊은 접힘을 공통 대안으로 내지 않음"
+    },
+    "body:hipMarch": {
+      "role": "연습 검토",
+      "why": "지정한 자세가 편했는지 먼저 확인. 자동 배정 금지"
+    },
+    "body:legRaise": {
+      "role": "기본 제외",
+      "why": "누운 다리 들기를 선 자세 보행으로 쓰지 않음"
+    },
+    "body:groinStretch": {
+      "role": "관찰만",
+      "why": "처음 동작 또는 방향 비교에만 사용"
+    },
+    "body:squeeze": {
+      "role": "관찰만",
+      "why": "처음 동작 또는 방향 비교에만 사용"
+    },
+    "body:adduct": {
+      "role": "연습 검토",
+      "why": "지정한 자세가 편했는지 먼저 확인. 자동 배정 금지"
+    },
+    "body:bridge": {
+      "role": "연습 검토",
+      "why": "지정한 자세가 편했는지 먼저 확인. 자동 배정 금지"
+    },
+    "body:hipExtend": {
+      "role": "조건부",
+      "why": "엎드린 자세가 필요한 별도 목적"
+    },
+    "body:abduct": {
+      "role": "연습 검토",
+      "why": "지정한 자세가 편했는지 먼저 확인. 자동 배정 금지"
+    },
+    "body:clam": {
+      "role": "조건부",
+      "why": "발을 붙인 채 무릎을 여는 방향 구분용"
+    },
+    "body:reverseClam": {
+      "role": "조건부",
+      "why": "무릎을 붙인 회전 비교용. 앉은 회전과 구분"
+    },
+    "body:piriformis": {
+      "role": "조건부",
+      "why": "앉아 다리를 꼬는 과제와 다른 자세"
+    },
+    "body:outerHip": {
+      "role": "조건부",
+      "why": "교차 자세 조건과 지지가 확인되면 재검토"
+    },
+    "body:quadStretch": {
+      "role": "조건부",
+      "why": "무릎을 접는 독립 상황이 확인될 때만"
+    },
+    "body:kneeExtend": {
+      "role": "연습 검토",
+      "why": "지정한 자세가 편했는지 먼저 확인. 자동 배정 금지"
+    },
+    "body:squat": {
+      "role": "관찰만",
+      "why": "처음 동작 또는 방향 비교에만 사용"
+    },
+    "body:sitStand": {
+      "role": "관찰만",
+      "why": "처음 동작 또는 방향 비교에만 사용"
+    },
+    "body:hamStretch": {
+      "role": "연습 검토",
+      "why": "지정한 자세가 편했는지 먼저 확인. 자동 배정 금지"
+    },
+    "body:hamCurl": {
+      "role": "연습 검토",
+      "why": "지정한 자세가 편했는지 먼저 확인. 자동 배정 금지"
+    },
+    "body:calfStraight": {
+      "role": "연습 검토",
+      "why": "지정한 자세가 편했는지 먼저 확인. 자동 배정 금지"
+    },
+    "body:calfBent": {
+      "role": "연습 검토",
+      "why": "지정한 자세가 편했는지 먼저 확인. 자동 배정 금지"
+    },
+    "body:heelRaise": {
+      "role": "관찰만",
+      "why": "처음 동작 또는 방향 비교에만 사용"
+    },
+    "body:ankleRange": {
+      "role": "관찰만",
+      "why": "처음 동작 또는 방향 비교에만 사용"
+    },
+    "body:toeUp": {
+      "role": "연습 검토",
+      "why": "지정한 자세가 편했는지 먼저 확인. 자동 배정 금지"
+    },
+    "body:invert": {
+      "role": "연습 검토",
+      "why": "지정한 자세가 편했는지 먼저 확인. 자동 배정 금지"
+    },
+    "body:evert": {
+      "role": "연습 검토",
+      "why": "지정한 자세가 편했는지 먼저 확인. 자동 배정 금지"
+    },
+    "body:toeMove": {
+      "role": "연습 검토",
+      "why": "지정한 자세가 편했는지 먼저 확인. 자동 배정 금지"
+    },
+    "body:toeStretch": {
+      "role": "조건부",
+      "why": "발가락 뿌리를 젖히는 별도 목적"
+    },
+    "body:towel": {
+      "role": "연습 검토",
+      "why": "지정한 자세가 편했는지 먼저 확인. 자동 배정 금지"
+    },
+    "body:arch": {
+      "role": "조건부",
+      "why": "발의 모양 참고용. 직접 연습과 보행의 대리 결과로 쓰지 않음"
+    }
+  },
+  "comparisonOnly": {
+    "compare:hinge": "맨손 숙이기",
+    "compare:hingeSoft": "무릎 더 굽힘",
+    "compare:hipIn": "앉아서 안쪽 돌림",
+    "compare:hipOut": "앉아서 바깥 돌림"
+  },
+  "baseReview": [
+    {
+      "source": "base:turn",
+      "compare": [
+        "body:neckTurn"
+      ],
+      "caution": "카메라·지지·각도와 중단 규칙이 같을 때만 한 렌더러로 합치기"
+    },
+    {
+      "source": "base:stretch",
+      "compare": [
+        "body:neckTilt"
+      ],
+      "caution": "카메라·지지·각도와 중단 규칙이 같을 때만 한 렌더러로 합치기"
+    },
+    {
+      "source": "base:raise",
+      "compare": [
+        "body:armRaise"
+      ],
+      "caution": "카메라·지지·각도와 중단 규칙이 같을 때만 한 렌더러로 합치기"
+    },
+    {
+      "source": "base:open",
+      "compare": [],
+      "caution": "양팔을 여는 동작의 시작 자세 확인"
+    },
+    {
+      "source": "base:reach",
+      "compare": [
+        "body:reach"
+      ],
+      "caution": "위팔 전방 이동과 등 늘리기 구분"
+    },
+    {
+      "source": "base:curl",
+      "compare": [
+        "body:elbowROM"
+      ],
+      "caution": "팔꿈치 동작이다. 손목 curl은 손가락을 굽히는 장면"
+    },
+    {
+      "source": "base:wrist",
+      "compare": [
+        "body:wristFlex",
+        "body:wristExtend"
+      ],
+      "caution": "양방향을 각 방향별로 분리"
+    },
+    {
+      "source": "base:grip",
+      "compare": [
+        "body:fingerGlide"
+      ],
+      "caution": "마디 움직임과 저항을 주는 쥐기를 구분"
+    },
+    {
+      "source": "base:twist",
+      "compare": [
+        "body:trunkTurn"
+      ],
+      "caution": "카메라·지지·각도와 중단 규칙이 같을 때만 한 렌더러로 합치기"
+    },
+    {
+      "source": "base:rise",
+      "compare": [
+        "body:sitStand"
+      ],
+      "caution": "손 지지·의자·올라오기/앉기 시간점 확인"
+    },
+    {
+      "source": "base:sit",
+      "compare": [],
+      "caution": "척추 굽힘과 골반 기울임을 구분"
+    },
+    {
+      "source": "base:march",
+      "compare": [
+        "body:hipMarch"
+      ],
+      "caution": "카메라·지지·각도와 중단 규칙이 같을 때만 한 렌더러로 합치기"
+    },
+    {
+      "source": "base:leg",
+      "compare": [
+        "body:kneeExtend"
+      ],
+      "caution": "카메라·지지·각도와 중단 규칙이 같을 때만 한 렌더러로 합치기"
+    },
+    {
+      "source": "base:toe",
+      "compare": [
+        "body:toeUp"
+      ],
+      "caution": "앉은 자세와 선 자세 차이 확인"
+    },
+    {
+      "source": "base:abduct",
+      "compare": [],
+      "caution": "팔 벌리기. 전신 abduct는 고관절 동작이므로 연결 금지"
+    },
+    {
+      "source": "base:across",
+      "compare": [
+        "body:cross"
+      ],
+      "caution": "단순 가로지르기와 늘리는 동작 구분"
+    },
+    {
+      "source": "base:lateral",
+      "compare": [],
+      "caution": "팔 벌리기와 부하 목적 구분"
+    },
+    {
+      "source": "base:roll",
+      "compare": [
+        "body:palmUp",
+        "body:palmDown"
+      ],
+      "caution": "빈손 방향별로 답변을 분리"
+    },
+    {
+      "source": "base:heel",
+      "compare": [],
+      "caution": "앉은 자세. 서 있는 heelRaise와 구별"
+    },
+    {
+      "source": "base:slide",
+      "compare": [],
+      "caution": "발의 바닥 접촉을 유지하는 동작"
+    },
+    {
+      "source": "base:pelvic",
+      "compare": [
+        "body:pelvic"
+      ],
+      "caution": "카메라·지지·각도와 중단 규칙이 같을 때만 한 렌더러로 합치기"
+    },
+    {
+      "source": "base:sway",
+      "compare": [],
+      "caution": "현재 42개 과제의 직접 사용처 재검토"
+    },
+    {
+      "source": "base:hug",
+      "compare": [
+        "body:kneeHug"
+      ],
+      "caution": "카메라·지지·각도와 중단 규칙이 같을 때만 한 렌더러로 합치기"
+    },
+    {
+      "source": "base:bridge",
+      "compare": [
+        "body:bridge"
+      ],
+      "caution": "카메라·지지·각도와 중단 규칙이 같을 때만 한 렌더러로 합치기"
+    },
+    {
+      "source": "base:outward",
+      "compare": [
+        "body:external"
+      ],
+      "caution": "앉은 자세와 위팔 지지 위치 확인"
+    },
+    {
+      "source": "base:spread",
+      "compare": [
+        "body:fingerSpread"
+      ],
+      "caution": "카메라·지지·각도와 중단 규칙이 같을 때만 한 렌더러로 합치기"
+    },
+    {
+      "source": "base:lean",
+      "compare": [
+        "body:sideBend"
+      ],
+      "caution": "카메라·지지·각도와 중단 규칙이 같을 때만 한 렌더러로 합치기"
+    },
+    {
+      "source": "base:circle",
+      "compare": [
+        "body:ankleRange"
+      ],
+      "caution": "카메라·지지·각도와 중단 규칙이 같을 때만 한 렌더러로 합치기"
+    },
+    {
+      "source": "base:fallout",
+      "compare": [
+        "body:clam"
+      ],
+      "caution": "누운 방향·무릎 지지가 다름"
+    }
+  ],
+  "wristDemos": [
+    {
+      "scene": "wristDemo:forearm",
+      "mode": "기본 제외",
+      "limit": "자가 압박으로 원인이나 유효 지점을 찾는 흐름 제외"
+    },
+    {
+      "scene": "wristDemo:upperarm",
+      "mode": "기본 제외",
+      "limit": "자가 압박으로 원인이나 유효 지점을 찾는 흐름 제외"
+    },
+    {
+      "scene": "wristDemo:09",
+      "mode": "조건부",
+      "limit": "평소 편했던 방향과 보조 손 경험을 따로 확인"
+    },
+    {
+      "scene": "wristDemo:10",
+      "mode": "조건부",
+      "limit": "평소 편했던 방향과 보조 손 경험을 따로 확인"
+    },
+    {
+      "scene": "wristDemo:06",
+      "mode": "방향 비교",
+      "limit": "방향과 쥐기 조건을 구분. 불편했던 방향은 자동 제외"
+    },
+    {
+      "scene": "wristDemo:05",
+      "mode": "방향 비교",
+      "limit": "방향과 쥐기 조건을 구분. 불편했던 방향은 자동 제외"
+    },
+    {
+      "scene": "wristDemo:03",
+      "mode": "방향 비교",
+      "limit": "방향과 쥐기 조건을 구분. 불편했던 방향은 자동 제외"
+    },
+    {
+      "scene": "wristDemo:07",
+      "mode": "방향 비교",
+      "limit": "방향과 쥐기 조건을 구분. 불편했던 방향은 자동 제외"
+    },
+    {
+      "scene": "wristDemo:08",
+      "mode": "방향 비교",
+      "limit": "방향과 쥐기 조건을 구분. 불편했던 방향은 자동 제외"
+    },
+    {
+      "scene": "wristDemo:11",
+      "mode": "지도 후",
+      "limit": "stiff 세부 경로의 기존 제한 유지. 새 처방으로 제안하지 않음"
+    },
+    {
+      "scene": "wristDemo:12",
+      "mode": "관찰만",
+      "limit": "무게와 지지 조건은 비교용. 맨손 성과와 별개"
+    },
+    {
+      "scene": "wristDemo:13",
+      "mode": "관찰만",
+      "limit": "무게와 지지 조건은 비교용. 맨손 성과와 별개"
+    },
+    {
+      "scene": "wristDemo:14",
+      "mode": "관찰만",
+      "limit": "무게와 지지 조건은 비교용. 맨손 성과와 별개"
+    },
+    {
+      "scene": "wristDemo:15",
+      "mode": "관찰만",
+      "limit": "무게와 지지 조건은 비교용. 맨손 성과와 별개"
+    },
+    {
+      "scene": "wristDemo:16",
+      "mode": "관찰만",
+      "limit": "무게와 지지 조건은 비교용. 맨손 성과와 별개"
+    },
+    {
+      "scene": "wristDemo:outward",
+      "mode": "연결 설명",
+      "limit": "어깨·가슴을 보는 이유가 있는 답에서만 한 장면 노출"
+    },
+    {
+      "scene": "wristDemo:open",
+      "mode": "연결 설명",
+      "limit": "어깨·가슴을 보는 이유가 있는 답에서만 한 장면 노출"
+    },
+    {
+      "scene": "wristDemo:across",
+      "mode": "연결 설명",
+      "limit": "어깨·가슴을 보는 이유가 있는 답에서만 한 장면 노출"
+    },
+    {
+      "scene": "wristDemo:reach",
+      "mode": "연결 설명",
+      "limit": "어깨·가슴을 보는 이유가 있는 답에서만 한 장면 노출"
+    },
+    {
+      "scene": "wristDemo:bench",
+      "mode": "관찰만",
+      "limit": "바 정렬을 설명하되 손목 강화나 재시험으로 쓰지 않음"
+    }
+  ],
+  "crosswalk": [
+    {
+      "source": "masseter",
+      "app": "masseter",
+      "wrist": null,
+      "scope": "구조만"
+    },
+    {
+      "source": "temporalis_muscle",
+      "app": "temporalis_muscle",
+      "wrist": null,
+      "scope": "구조만"
+    },
+    {
+      "source": "digastric",
+      "app": "digastric",
+      "wrist": null,
+      "scope": "구조만"
+    },
+    {
+      "source": "sternocleidomastoid",
+      "app": "sternocleidomastoid",
+      "wrist": null,
+      "scope": "상황 내 직접 짝 없음"
+    },
+    {
+      "source": "splenius_capitis",
+      "app": "splenius_capitis",
+      "wrist": null,
+      "scope": "상황 내 직접 짝 있음"
+    },
+    {
+      "source": "scalenus_medius",
+      "app": "scalene",
+      "wrist": null,
+      "scope": "상황 내 직접 짝 있음"
+    },
+    {
+      "source": "levator_scapulae",
+      "app": "levator_scapulae",
+      "wrist": null,
+      "scope": "상황 내 직접 짝 있음"
+    },
+    {
+      "source": "trapezius",
+      "app": "trapezius",
+      "wrist": null,
+      "scope": "상황 내 직접 짝 있음"
+    },
+    {
+      "source": "deltoid",
+      "app": "deltoid",
+      "wrist": null,
+      "scope": "상황 내 직접 짝 없음"
+    },
+    {
+      "source": "supraspinatus",
+      "app": "supraspinatus",
+      "wrist": null,
+      "scope": "상황 내 직접 짝 없음"
+    },
+    {
+      "source": "infraspinatus",
+      "app": "infraspinatus",
+      "wrist": null,
+      "scope": "상황 내 직접 짝 있음"
+    },
+    {
+      "source": "subscapularis",
+      "app": "subscapularis",
+      "wrist": null,
+      "scope": "상황 내 직접 짝 있음"
+    },
+    {
+      "source": "teres_minor",
+      "app": "teres_minor",
+      "wrist": null,
+      "scope": "상황 내 직접 짝 있음"
+    },
+    {
+      "source": "serratus_anterior",
+      "app": "serratus",
+      "wrist": null,
+      "scope": "상황 내 직접 짝 있음"
+    },
+    {
+      "source": "pectoralis_major",
+      "app": "pectoralis_major",
+      "wrist": null,
+      "scope": "상황 내 직접 짝 있음"
+    },
+    {
+      "source": "pectoralis_minor",
+      "app": "pectoralis_minor",
+      "wrist": null,
+      "scope": "상황 내 직접 짝 없음"
+    },
+    {
+      "source": "external_intercostal",
+      "app": "external_intercostal",
+      "wrist": null,
+      "scope": "구조만"
+    },
+    {
+      "source": "internal_intercostal",
+      "app": "internal_intercostal",
+      "wrist": null,
+      "scope": "구조만"
+    },
+    {
+      "source": "subclavius",
+      "app": "subclavius",
+      "wrist": null,
+      "scope": "구조만"
+    },
+    {
+      "source": "biceps_brachii",
+      "app": "biceps",
+      "wrist": null,
+      "scope": "상황 내 직접 짝 있음"
+    },
+    {
+      "source": "triceps_brachii",
+      "app": "triceps",
+      "wrist": null,
+      "scope": "상황 내 직접 짝 있음"
+    },
+    {
+      "source": "brachialis",
+      "app": "brachialis",
+      "wrist": null,
+      "scope": "상황 내 직접 짝 있음"
+    },
+    {
+      "source": "coracobrachialis",
+      "app": "coracobrachialis",
+      "wrist": null,
+      "scope": "상황 내 직접 짝 있음"
+    },
+    {
+      "source": "brachioradialis",
+      "app": "brachioradialis",
+      "wrist": null,
+      "scope": "상황 내 직접 짝 있음"
+    },
+    {
+      "source": "anconeus",
+      "app": "anconeus",
+      "wrist": null,
+      "scope": "상황 내 직접 짝 있음"
+    },
+    {
+      "source": "pronator_teres",
+      "app": "pronator",
+      "wrist": "pronator",
+      "scope": "상황 내 직접 짝 있음"
+    },
+    {
+      "source": "pronator_quadratus",
+      "app": "pronator_quadratus",
+      "wrist": null,
+      "scope": "상황 내 직접 짝 있음"
+    },
+    {
+      "source": "supinator_muscle",
+      "app": "supinator_muscle",
+      "wrist": "supinator",
+      "scope": "상황 내 직접 짝 있음"
+    },
+    {
+      "source": "flexor_carpi_radialis",
+      "app": "flexor",
+      "wrist": "fcr",
+      "scope": "상황 내 직접 짝 있음"
+    },
+    {
+      "source": "flexor_carpi_ulnaris",
+      "app": "flexor_carpi_ulnaris",
+      "wrist": "fcu",
+      "scope": "상황 내 직접 짝 있음"
+    },
+    {
+      "source": "extensor_carpi_radialis_longus",
+      "app": "extensor",
+      "wrist": "ecrl",
+      "scope": "상황 내 직접 짝 있음"
+    },
+    {
+      "source": "extensor_carpi_radialis_brevis",
+      "app": "extensor_carpi_radialis_brevis",
+      "wrist": "ecrb",
+      "scope": "상황 내 직접 짝 있음"
+    },
+    {
+      "source": "extensor_carpi_ulnaris",
+      "app": "extensor_carpi_ulnaris",
+      "wrist": "ecu",
+      "scope": "상황 내 직접 짝 있음"
+    },
+    {
+      "source": "flexor_digitorum_superficialis",
+      "app": "flexor_digitorum_superficialis",
+      "wrist": null,
+      "scope": "상황 내 직접 짝 있음"
+    },
+    {
+      "source": "flexor_digitorum_profundus",
+      "app": "flexor_digitorum_profundus",
+      "wrist": null,
+      "scope": "상황 내 직접 짝 있음"
+    },
+    {
+      "source": "extensor_digitorum_communis",
+      "app": "extensor_digitorum_communis",
+      "wrist": null,
+      "scope": "상황 내 직접 짝 있음"
+    },
+    {
+      "source": "abductor_pollicis_brevis",
+      "app": "thumb",
+      "wrist": null,
+      "scope": "상황 내 직접 짝 있음"
+    },
+    {
+      "source": "opponens_pollicis",
+      "app": "opponens_pollicis",
+      "wrist": null,
+      "scope": "상황 내 직접 짝 있음"
+    },
+    {
+      "source": "abductor_digiti_minimi",
+      "app": "little",
+      "wrist": null,
+      "scope": "상황 내 직접 짝 있음"
+    },
+    {
+      "source": "first_dorsal_interosseous",
+      "app": "first_dorsal_interosseous",
+      "wrist": null,
+      "scope": "상황 내 직접 짝 있음"
+    },
+    {
+      "source": "rhomboid_major",
+      "app": "rhomboid_major",
+      "wrist": null,
+      "scope": "상황 내 직접 짝 있음"
+    },
+    {
+      "source": "rhomboid_minor",
+      "app": "rhomboid_minor",
+      "wrist": null,
+      "scope": "상황 내 직접 짝 있음"
+    },
+    {
+      "source": "latissimus_dorsi",
+      "app": "latissimus_dorsi",
+      "wrist": null,
+      "scope": "상황 미지정"
+    },
+    {
+      "source": "iliocostalis_thoracis",
+      "app": "thoracic",
+      "wrist": null,
+      "scope": "상황 내 직접 짝 있음"
+    },
+    {
+      "source": "longissimus_thoracis",
+      "app": "longissimus",
+      "wrist": null,
+      "scope": "상황 내 직접 짝 없음"
+    },
+    {
+      "source": "iliocostalis_lumborum",
+      "app": "lumbar",
+      "wrist": null,
+      "scope": "상황 내 직접 짝 있음"
+    },
+    {
+      "source": "lumbar_multifidus",
+      "app": "lumbar_multifidus",
+      "wrist": null,
+      "scope": "상황 내 직접 짝 없음"
+    },
+    {
+      "source": "quadratus_lumborum",
+      "app": "quadratus_lumborum",
+      "wrist": null,
+      "scope": "상황 내 직접 짝 있음"
+    },
+    {
+      "source": "rectus_abdominis",
+      "app": "rectus_abdominis",
+      "wrist": null,
+      "scope": "구조만"
+    },
+    {
+      "source": "external_oblique",
+      "app": "external_oblique",
+      "wrist": null,
+      "scope": "구조만"
+    },
+    {
+      "source": "internal_oblique",
+      "app": "internal_oblique",
+      "wrist": null,
+      "scope": "구조만"
+    },
+    {
+      "source": "transversus_abdominis",
+      "app": "transversus_abdominis",
+      "wrist": null,
+      "scope": "구조만"
+    },
+    {
+      "source": "psoas_major",
+      "app": "psoas_major",
+      "wrist": null,
+      "scope": "상황 내 직접 짝 있음"
+    },
+    {
+      "source": "iliacus",
+      "app": "iliacus",
+      "wrist": null,
+      "scope": "상황 내 직접 짝 있음"
+    },
+    {
+      "source": "pectineus",
+      "app": "pectineus",
+      "wrist": null,
+      "scope": "상황 미지정"
+    },
+    {
+      "source": "adductor_longus",
+      "app": "adductor_longus",
+      "wrist": null,
+      "scope": "상황 내 직접 짝 있음"
+    },
+    {
+      "source": "adductor_brevis",
+      "app": "adductor_brevis",
+      "wrist": null,
+      "scope": "상황 미지정"
+    },
+    {
+      "source": "adductor_magnus",
+      "app": "adductor_magnus",
+      "wrist": null,
+      "scope": "상황 내 직접 짝 있음"
+    },
+    {
+      "source": "gracilis",
+      "app": "gracilis",
+      "wrist": null,
+      "scope": "상황 내 직접 짝 있음"
+    },
+    {
+      "source": "gluteus_maximus",
+      "app": "maximus",
+      "wrist": null,
+      "scope": "상황 내 직접 짝 있음"
+    },
+    {
+      "source": "gluteus_medius",
+      "app": "medius",
+      "wrist": null,
+      "scope": "상황 내 직접 짝 있음"
+    },
+    {
+      "source": "gluteus_minimus",
+      "app": "gluteus_minimus",
+      "wrist": null,
+      "scope": "상황 내 직접 짝 있음"
+    },
+    {
+      "source": "tensor_fasciae_latae",
+      "app": "tensor_fasciae_latae",
+      "wrist": null,
+      "scope": "상황 내 직접 짝 없음"
+    },
+    {
+      "source": "piriformis",
+      "app": "piriformis",
+      "wrist": null,
+      "scope": "상황 내 직접 짝 있음"
+    },
+    {
+      "source": "sartorius",
+      "app": "sartorius",
+      "wrist": null,
+      "scope": "상황 미지정"
+    },
+    {
+      "source": "rectus_femoris",
+      "app": "rectus",
+      "wrist": null,
+      "scope": "상황 내 직접 짝 있음"
+    },
+    {
+      "source": "vastus_medialis",
+      "app": "vastus",
+      "wrist": null,
+      "scope": "상황 내 직접 짝 있음"
+    },
+    {
+      "source": "vastus_lateralis",
+      "app": "vastus_lateralis",
+      "wrist": null,
+      "scope": "상황 내 직접 짝 있음"
+    },
+    {
+      "source": "vastus_intermedius",
+      "app": "vastus_intermedius",
+      "wrist": null,
+      "scope": "상황 내 직접 짝 있음"
+    },
+    {
+      "source": "biceps_femoris",
+      "app": "hamstring",
+      "wrist": null,
+      "scope": "상황 내 직접 짝 있음"
+    },
+    {
+      "source": "semitendinosus",
+      "app": "semitendinosus",
+      "wrist": null,
+      "scope": "상황 내 직접 짝 있음"
+    },
+    {
+      "source": "semimembranosus",
+      "app": "semimembranosus",
+      "wrist": null,
+      "scope": "상황 내 직접 짝 있음"
+    },
+    {
+      "source": "popliteus",
+      "app": "popliteus",
+      "wrist": null,
+      "scope": "상황 미지정"
+    },
+    {
+      "source": "gastrocnemius",
+      "app": "calf",
+      "wrist": null,
+      "scope": "상황 내 직접 짝 있음"
+    },
+    {
+      "source": "soleus",
+      "app": "soleus",
+      "wrist": null,
+      "scope": "상황 내 직접 짝 있음"
+    },
+    {
+      "source": "tibialis_anterior",
+      "app": "tibialis",
+      "wrist": null,
+      "scope": "상황 내 직접 짝 있음"
+    },
+    {
+      "source": "tibialis_posterior",
+      "app": "tibialis_posterior",
+      "wrist": null,
+      "scope": "상황 내 직접 짝 있음"
+    },
+    {
+      "source": "fibularis_longus",
+      "app": "fibularis",
+      "wrist": null,
+      "scope": "상황 내 직접 짝 있음"
+    },
+    {
+      "source": "fibularis_brevis",
+      "app": "fibularis_brevis",
+      "wrist": null,
+      "scope": "상황 내 직접 짝 있음"
+    },
+    {
+      "source": "extensor_digitorum_longus",
+      "app": "extensor_digitorum_longus",
+      "wrist": null,
+      "scope": "상황 내 직접 짝 있음"
+    },
+    {
+      "source": "extensor_hallucis_longus",
+      "app": "extensor_hallucis_longus",
+      "wrist": null,
+      "scope": "상황 미지정"
+    },
+    {
+      "source": "flexor_hallucis_longus",
+      "app": "flexor_hallucis_longus",
+      "wrist": null,
+      "scope": "상황 내 직접 짝 있음"
+    },
+    {
+      "source": "flexor_digitorum_longus",
+      "app": "flexor_digitorum_longus",
+      "wrist": null,
+      "scope": "상황 미지정"
+    },
+    {
+      "source": "abductor_hallucis",
+      "app": "hallux",
+      "wrist": null,
+      "scope": "상황 내 직접 짝 없음"
+    },
+    {
+      "source": "flexor_hallucis_brevis",
+      "app": "flexor_hallucis_brevis",
+      "wrist": null,
+      "scope": "상황 내 직접 짝 있음"
+    },
+    {
+      "source": "flexor_digitorum_brevis",
+      "app": "flexor_digitorum_brevis",
+      "wrist": null,
+      "scope": "상황 내 직접 짝 있음"
+    },
+    {
+      "source": "abductor_digiti_minimi_of_foot",
+      "app": "littletoe",
+      "wrist": null,
+      "scope": "상황 내 직접 짝 있음"
+    }
+  ],
+  "researchQueue": [
+    {
+      "wave": "0",
+      "topic": "동작 이름 충돌",
+      "decision": "정리",
+      "source": "abduct, curl 등 여러 목록이 같은 ID 사용",
+      "edit": "목록과 ID를 묶고 팔·다리·손가락이 바뀌는 연결 검사",
+      "whenToSearch": "불필요",
+      "verify": "중복 키 오연결 0개"
+    },
+    {
+      "wave": "0",
+      "topic": "처음 활동과 운동 중 느낌",
+      "decision": "정리",
+      "source": "기록에 재확인과 빈손 비교가 이미 있음",
+      "edit": "처음 활동·한 단서·연습 감각·일상 결과를 나눠 저장하고 이전 답 변경 시 파생 기록 폐기",
+      "whenToSearch": "불필요",
+      "verify": "시범만 본 기록에서 운동 전후 점수 0개"
+    },
+    {
+      "wave": "0",
+      "topic": "응답이 없거나 서로 어긋남",
+      "decision": "편집",
+      "source": "세부 위치 선택·추가 비교·제외 규칙이 서로 다른 흐름에 존재",
+      "edit": "모름과 통증을 분리하고 한 번만 쉬운 말로 재질문. 불확실한 방향은 제외",
+      "whenToSearch": "문장 이해도 관찰이 필요할 때만 사용자 테스트",
+      "verify": "상황을 고르는 순서나 탭 열람으로 편안함이 만들어지지 않음"
+    },
+    {
+      "wave": "1",
+      "topic": "의자에서 올라오기와 앉기",
+      "decision": "기존 자료 우선",
+      "source": "base:rise, body:sitStand, body:bridge. PMID 1622314, 32755973, 34803639",
+      "edit": "의자·발·손 지지를 고정하고 엉덩이가 떨어지는 시점 표시. 앉기와 일어서기 분리",
+      "whenToSearch": "서로 다른 의자 높이나 손 지지가 답을 바꿀 때만 원본 시범 확인",
+      "verify": "허리·무릎·엉덩이에서 한 장면 사용. 계단 결과로 합쳐지지 않음"
+    },
+    {
+      "wave": "1",
+      "topic": "발뒤꿈치 단서와 일상 개선",
+      "decision": "추가 근거 검토",
+      "source": "영상 02, 01 및 PMID 34496710은 감각 질문과 동작 설명용",
+      "edit": "무릎 불편만으로 골반 들기 배정 금지. 시안 전용으로 유지",
+      "whenToSearch": "일상 기능을 측정한 비교연구 우선. sit-to-stand function bridge exercise feedback adults",
+      "verify": "연결 근거가 없으면 질문과 그림만 남김"
+    },
+    {
+      "wave": "2",
+      "topic": "숙이기와 일어서는 순간",
+      "decision": "기존 자료 우선",
+      "source": "hinge, hingeSoft, hamStretch, bridge. PMID 37797443, 26669626",
+      "edit": "무릎 각도·깊이·무게·구간을 분리. 누운 시범과 맨손 숙이기는 다른 과제",
+      "whenToSearch": "햄스트링 시범의 지지 조건이 다를 때만 원본 안내 추가 대조",
+      "verify": "찌릿함·찝힘·중량 전용은 연습으로 자동 진행하지 않음"
+    },
+    {
+      "wave": "2",
+      "topic": "손목 책상 장면",
+      "decision": "시범 보완",
+      "source": "support는 손가락과 손목 중심. PMID 17326516, 17360086, 12745690",
+      "edit": "책상·팔꿈치·전완 지지점을 한 화면에 표시. 다른 조건은 고정",
+      "whenToSearch": "같은 기기에서 지지만 달리한 공공기관 자료 또는 자체 촬영",
+      "verify": "두 장면에서 지지점 차이를 식별. 지지 변경을 동일 조건으로 채점하지 않음"
+    },
+    {
+      "wave": "2",
+      "topic": "손목 운전 장면",
+      "decision": "신규 조사",
+      "source": "장시간 잡기는 마우스와 지지 시연을 공유. 조향 과제 장면 없음",
+      "edit": "오래 쥐기와 방향 전환을 구분한 기록을 먼저 제공",
+      "whenToSearch": "steering wheel sustained grip forearm rotation wrist posture. 정차한 환경의 시범만 검토",
+      "verify": "마우스 결과를 운전에 옮기지 않음. 운전 중 수행 지시 없음"
+    },
+    {
+      "wave": "2",
+      "topic": "벤치프레스와 덤벨",
+      "decision": "기존 자료 한계",
+      "source": "손목 벤치 장면, 12~16, 영상 07, PMID 38974522",
+      "edit": "중량 운동의 각도와 고정 여부 관찰. 기본 자가 연습에서 제외",
+      "whenToSearch": "손목 결과를 직접 측정한 연구가 필요할 때 bench press wrist kinematics symptoms. 어깨 부하만 본 연구 제외",
+      "verify": "개인별 그립·중량·바 경로 처방과 중량 재시험 없음"
+    },
+    {
+      "wave": "2",
+      "topic": "고관절 접힘·돌림",
+      "decision": "기존 자료 우선",
+      "source": "hipMarch, hipIn, hipOut 및 영상 09, PMID 34370330",
+      "edit": "앞쪽 깊은 느낌과 안쪽 근육 위치, 잠김 여부 분리. 좌우 모델 방향 확인",
+      "whenToSearch": "반복·걸림은 기존 상담 유지. 앉은 회전 장면과 동일 조건인 자료만 채택",
+      "verify": "기억이 모호하면 보류. 방향 응답만으로 반대쪽 운동 배정 금지"
+    },
+    {
+      "wave": "3",
+      "topic": "실제 계단 내려가기",
+      "decision": "시범 보완",
+      "source": "앉은 무릎 펴기·반 스쿼트·종아리 비교가 있음",
+      "edit": "고정된 발, 난간, 단 높이와 반대쪽 발이 내려가는 순간을 설계",
+      "whenToSearch": "stair descent stance foot handrail knee ankle kinematics. 독립 영상과 임상 안내 대조",
+      "verify": "평지 스쿼트·계단·의자 과제를 각각 구분"
+    },
+    {
+      "wave": "3",
+      "topic": "발로 바닥 밀기",
+      "decision": "시범 보완",
+      "source": "arch, heelRaise, toeMove. PMID 26100463, 39786921",
+      "edit": "엄지 쪽 접촉과 뒤꿈치가 떨어지는 시점 표시. 아치 장면은 보조",
+      "whenToSearch": "보행 중 발 앞쪽과 뒤꿈치가 함께 보이는 자료가 부족하면 추가 촬영",
+      "verify": "제자리 들기와 걷기가 다른 기록으로 남음"
+    },
+    {
+      "wave": "3",
+      "topic": "어깨에 손 지지",
+      "decision": "연결 검증",
+      "source": "armRaise, wallSlide 및 영상 08, PMID 17193867",
+      "edit": "두 동작을 함께 보류하는 bodyFamilies 규칙 검증. 높이·방향·손 지지 분리",
+      "whenToSearch": "환자 기능에 대한 근거가 없으면 벽 지지를 연습으로 자동 선택하지 않음",
+      "verify": "앞으로 들기 보류를 벽 동작으로 우회하지 않음"
+    },
+    {
+      "wave": "3",
+      "topic": "어깨 등 뒤 뻗기",
+      "decision": "시범 보완",
+      "source": "passiveIn은 막대가 개입",
+      "edit": "도구 없는 손 위치와 팔꿈치 시점 설계. 기존 막대는 보류",
+      "whenToSearch": "hand behind back active reach shoulder elbow position. 보조 없는 장면을 우선",
+      "verify": "보조자·도구가 있어야만 되는 동작을 혼자 할 수 있다고 표시하지 않음"
+    },
+    {
+      "wave": "4",
+      "topic": "고개·등과 책상",
+      "decision": "통합",
+      "source": "neck2와 upperback2의 시간과 지지 질문이 겹침",
+      "edit": "책상 시범은 손목과 공유하고 목·등은 다른 카메라와 질문 사용",
+      "whenToSearch": "실제 책상에서 고개와 등 자세가 보이는 측면 자료 필요 시 보완",
+      "verify": "턱 뒤로 당기기를 고개 숙임으로 설명하지 않음"
+    },
+    {
+      "wave": "4",
+      "topic": "생활 상황에 빠진 근육 7개",
+      "decision": "편집",
+      "source": "6개는 연습 짝 보유. 슬와근은 관찰 전용",
+      "edit": "기존 과제에서 설명할 역할부터 검토. 독립 질문 7개를 만들지 않음",
+      "whenToSearch": "역할이 확인되지 않으면 자료 보존만",
+      "verify": "누락과 의도적 관찰 전용을 구분"
+    }
+  ]
+}

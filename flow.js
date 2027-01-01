@@ -380,7 +380,7 @@ function beforeExercise(activity){
   })
   return {box,get score(){return score}}
 }
-function easeComparison(onSave,prior){
+function easeComparison(onSave,prior,locked=false){
   const box=bodyText(panel,'details','','body-more ease-compare')
   bodyText(box,'summary','전후 수월함을 점수로 남기기 · 선택')
   bodyText(box,'p','같은 동작을 같은 조건에서 했을 때 얼마나 수월했나요? 1은 매우 어려움, 5는 매우 쉬움이에요.')
@@ -401,6 +401,7 @@ function easeComparison(onSave,prior){
     if(!i&&prior){
       box.open=true
       row.children[prior-1].click()
+      if(locked)for(const b of row.children)b.disabled=true
     }
   }
   const status=bodyText(box,'p',prior?'이후 점수를 고르면 차이를 표시해요.':'두 점수를 고르면 차이를 표시해요.')
@@ -466,6 +467,19 @@ function followUp(saved,item){
     const next=()=>{
       const change=dailyHistory([saved]).values().next().value?.[0].after
       record={area,activity,previous:new Date(saved.time).toLocaleString('ko-KR')+(change?' · '+change:'')}
+      if(saved.resume.coach){
+        if(!coachAvailable()){
+          record.decision='코칭 자료를 열지 못해 비교를 보류했어요. 새로고침 후 다시 시도해 주세요.'
+          return summary({coach:true})
+        }
+        const value=id=>saved.rows.find(row=>row[0]===fields[id])?.[1]
+        const s={area,activity,phase:value('phase'),conditions:value('conditions'),recheck:saved.resume.coach.reference,previous:record.previous}
+        return coachRecheck(s,worse=>{
+          record=coachResult(s)
+          summary({coach:true,allowResume:!worse,reference:s.recheck})
+          if(worse)openAdvice()
+        })
+      }
       compareDaily(activity,start)
     }
     viewer.select(bodyPoint({key,side,zone}))
@@ -491,7 +505,15 @@ const warning=`<div class="safety">
   <p><strong>지금 119 또는 응급실</strong><br>갑작스러운 가슴 통증·호흡 곤란, 얼굴 한쪽 처짐이나 말하기 어려움, 갑자기 힘이 빠짐, 큰 사고나 관절 변형이 있으면 즉시 도움을 받으세요. 허리 통증과 함께 대소변 조절 변화, 회음부 감각 저하 또는 양쪽 다리의 새 증상이 있어도 마찬가지입니다.</p>
   <p><strong>오늘 진료</strong><br>갑자기 심하거나 빠르게 악화되는 통증, 발열·오한, 뜨겁게 붓는 관절, 한쪽 종아리의 새 통증과 부종이 있으면 진료를 받으세요.</p>
   <p><strong>동작 전에 상담</strong><br>암 병력과 새로운 통증, 야간 통증, 이유 없는 체중 감소, 최근 수술·골절, 새 저림, 일상생활 제한, 임신·산후 또는 운동 제한이 있으면 의료진에게 문의하세요.</p>
-</div>`
+</div>
+<details class="safety-basis no-print">
+  <summary>이 안내를 정리할 때 참고한 자료</summary>
+  <p>아래 공개 안내를 참고해 정리했어요. 의료진이 이 화면을 검수한 것은 아니에요. 판단이 어려우면 진료를 먼저 받으세요.</p>
+  <a href="https://www.kdca.go.kr/bbs/kdca/42/310061/artclView.do" target="_blank" rel="noopener noreferrer">질병관리청 · 뇌졸중·심근경색 조기 증상과 119 ↗</a>
+  <a href="https://www.nhs.uk/conditions/back-pain/" target="_blank" rel="noopener noreferrer">NHS · 허리 통증에서 바로 응급실에 가야 하는 증상 ↗</a>
+  <a href="https://www.nhs.uk/conditions/deep-vein-thrombosis-dvt/" target="_blank" rel="noopener noreferrer">NHS · 한쪽 다리의 통증과 부종(심부정맥혈전증) ↗</a>
+  <a href="https://www.nice.org.uk/guidance/ng59" target="_blank" rel="noopener noreferrer">NICE NG59 · 허리 통증과 좌골신경통 평가와 관리 ↗</a>
+</details>`
 let viewer, pick, flat=false, record={}, hidden=new Set(), current='start'
 const panel=$('panel')
 const button=(label,fn,kind='choice')=>{
@@ -518,7 +540,8 @@ function showSources(id,clip){
   }
   if(clip){
     const {url,scope}=clips[clip]
-    cite(clips[clip].label+' · 동작 출처',url,scope)
+    if(url)cite(clips[clip].label+' · 동작 출처',url,scope)
+    else bodyText(list,'p',scope)
     const ref=referenceFor(clip,id==='example'?'example':'observe')
     if(ref){
       const limits={
@@ -533,7 +556,7 @@ function showSources(id,clip){
         const url='https://pubmed.ncbi.nlm.nih.gov/'+pmid+'/'
         cite('연구 비교 · PubMed '+pmid,url)
       }
-    }else{
+    }else if(!clip.startsWith('body_')||bodyScenes[clip.slice(5)]){
       const p=document.createElement('p')
       p.textContent='병원 교육 자료에서 움직임의 방향을 참고했어요. 이 동작으로 개인의 통증 원인이나 운동 효과를 예측할 수는 없어요.'
       list.append(p)
@@ -561,12 +584,21 @@ function alignPanel(){
 }
 function render(id,step,label,title,description,clip='',reset=false){
   if(wristScene)leaveWrist()
+  for(const button of $('stage').querySelectorAll('.open-motion,.open-structure')){
+    button.hidden=true
+    button.onclick=null
+  }
+  panel.classList.remove('coach')
+  delete panel.dataset.task
+  delete panel.dataset.highlight
+  delete $('stage').dataset.correct
   const previousPage=current
   current=id
   $('stage').classList.remove('no-area')
   $('wrist-view').hidden=id!=='wrist'
   panel.classList.toggle('wrist-panel',id==='wrist')
   $('stage').dataset.page=id
+  $('stage').classList.toggle('enter-wrist',!flat&&id==='wrist'&&['location','start'].includes(previousPage))
   const inSession=['compare','phase','feeling','comparison','anatomy','examples','example','recheck','reference','follow','guided'].includes(id)
   $('halt').hidden=!inSession
   $('quick-stop').hidden=!inSession||!clip
@@ -618,17 +650,76 @@ function xyleLink(placement){
   return link
 }
 let progress='idle'
+function regionPicker(){
+  const groups=[
+    ['머리 · 몸통',['head','neck','upperback','chest','lumbar','abdomen']],
+    ['어깨 · 팔',['shoulder','upperarm','elbow','forearm','wrist','hand']],
+    ['골반 · 다리',['hip','groin','thigh','knee','shin','ankle','foot']]
+  ]
+  const box=bodyText(panel,'div','','region-picker')
+  const title=bodyText(box,'div','','picker-title')
+  bodyText(title,'strong','이름으로 찾기')
+  bodyText(title,'span','동작 확인')
+  bodyText(title,'span','위치 기록','memo-only')
+  const tabs=bodyText(box,'div','','region-tabs')
+  tabs.setAttribute('role','group')
+  tabs.setAttribute('aria-label','신체 범위')
+  const items=bodyText(box,'div','','region-items')
+  const options=bodyText(box,'div','','region-sides')
+  function showGroup(index){
+    for(const [i,tab] of [...tabs.children].entries())tab.setAttribute('aria-pressed',i===index)
+    items.replaceChildren()
+    options.replaceChildren()
+    viewer.highlight?.()
+    for(const key of groups[index][1]){
+      const {label,observe,zones}=regions[key]
+      const item=bodyText(items,'button',label,observe.length?'':'memo-only')
+      item.setAttribute('aria-expanded',false)
+      item.setAttribute('aria-label',label+' · '+(observe.length?'동작 확인':'위치 기록'))
+      item.onpointerenter=item.onfocus=()=>viewer.highlight?.({key})
+      item.onpointerleave=item.onblur=()=>viewer.highlight?.()
+      item.onclick=()=>{
+        const close=item.getAttribute('aria-expanded')==='true'
+        for(const b of items.children)b.setAttribute('aria-expanded',false)
+        options.replaceChildren()
+        if(close)return
+        item.setAttribute('aria-expanded',true)
+        const rear=['lumbar','upperback','hip'].includes(key)||(!['chest','abdomen','groin'].includes(key)&&$('back').getAttribute('aria-pressed')==='true')
+        const zone=zones?(rear?'back':'front'):''
+        if($(rear?'back':'front').getAttribute('aria-pressed')!=='true')$(rear?'back':'front').click()
+        bodyText(options,'strong',label+(key==='hip'?' 뒤쪽':'')+' · 어느 쪽인가요?')
+        const sides=hasMidline(key)?['오른쪽','가운데','왼쪽']:['오른쪽','왼쪽']
+        for(const side of rear?sides.reverse():sides){
+          const b=bodyText(options,'button',side)
+          const hit=bodyPoint({key,zone,side,rear})
+          b.onpointerenter=b.onfocus=()=>viewer.highlight?.(hit)
+          b.onpointerleave=b.onblur=()=>viewer.highlight?.()
+          b.onclick=()=>viewer.select(hit)
+        }
+        if(key==='hip'||key==='groin'){
+          bodyText(options,'strong','배와 허벅지가 접히는 선이라면')
+          for(const side of ['오른쪽','왼쪽']){
+            const b=bodyText(options,'button',side+' 고관절 앞쪽','crease-side')
+            b.onclick=()=>viewer.select(bodyPoint({key:'hip',zone:'crease',side}))
+          }
+        }
+        options.querySelector('button').focus({preventScroll:true})
+      }
+    }
+  }
+  groups.forEach(([name],i)=>bodyText(tabs,'button',name).onclick=()=>showGroup(i))
+  showGroup(0)
+}
 function start(){
   progress='idle'
   pick=null;record={};answers=[];hidden.clear()
-  render('start',0,'01 / 위치 표시','어디가 불편하세요?',flat?'그림에서 원하는 부위를 눌러 주세요. 뒤쪽은 ‘뒤’를 눌러 확인할 수 있어요.':'인체 모델에서 불편한 곳을 눌러 주세요. 뒤쪽은 모델을 돌리거나 ‘뒤’를 눌러 보세요.','',true)
-  panel.insertAdjacentHTML('beforeend',`<ol class="intro">
-    <li><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="7.5"/><circle cx="12" cy="12" r="2.5"/><path d="M12 1v4m0 14v4M1 12h4m14 0h4"/></svg><div><strong>불편한 위치 표시</strong><p>붉게 표시된 범위와 좌우를 확인해요.</p></div></li>
-    <li><svg viewBox="0 0 24 24"><circle cx="13" cy="4" r="2"/><path d="M5 11l5-3 5 2 4-3m-8 2-1 6-5 6m5-6 5 1 2 5"/></svg><div><strong>움직임 비교와 운동 탐색</strong><p>평소 느낌을 기록하고 운동을 살펴봐요.</p></div></li>
-    <li><svg viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="18" rx="3"/><path d="M9 8h6m-6 4h3m-3 4 2 2 5-5"/></svg><div><strong>나만의 메모 완성</strong><p>변화를 기록하고 필요한 내용만 공유해요.</p></div></li>
-  </ol>`)
+  render('start',0,'01 / 위치 표시','어디가 불편하세요?',flat?'그림에서 원하는 부위를 눌러 주세요. 뒤쪽은 ‘뒤’를 눌러 확인할 수 있어요.':'모델에서 불편한 곳을 눌러 보세요. 이름표가 없는 곳도 선택할 수 있어요.','',true)
+  regionPicker()
+  bodyText(panel,'strong','상황으로 바로 찾기','shortcut-title')
+  const shortcuts=bodyText(panel,'div','','pattern-links')
+  shortcuts.append(button('고관절 앞 · 사타구니 찝힘',()=>pickHipSide(),'choice'),button('허리 · 힙힌지',()=>viewer.select(bodyPoint({key:'lumbar',side:'가운데'})),'choice'))
   if(flat)note('3D를 열 수 없어 그림과 설명을 표시합니다. 기록과 공유 기능은 그대로 사용할 수 있어요.')
-  note('한 번에 한 곳씩 기록해요. 좌우는 모델의 몸을 기준으로 표시됩니다.')
+  note('좌우는 모델 기준이에요. 한 곳씩 움직임을 살피고 변화를 기록해요.')
   const browse=()=>showBodyStudy('armRaise')
   button((flat?'':'3D ')+'동작 '+Object.keys(bodyScenes).length+'종 둘러보기',flat?browse:whenReady(prepareRig,browse),'choice body-library')
   button('움직이기 전 안전 안내',openAdvice,'lite')
@@ -657,7 +748,7 @@ function choose(m){
   render('location',0,'01 / 위치 확인','이 부위가 맞나요?',flat?'다른 곳은 그림에서 다시 눌러 주세요.':'위치를 바꾸려면 모델을 다시 눌러 주세요.')
   const spot=document.createElement('div')
   spot.textContent=record.area;spot.className='spot';spot.setAttribute('role','status');panel.append(spot)
-  const centerAllowed=m.zone!=='crease'&&['head','neck','upperback','chest','abdomen','groin','lumbar','hip'].includes(m.key)
+  const centerAllowed=m.zone!=='crease'&&hasMidline(m.key)
   if(!centerAllowed){
     const swap=bodyText(spot,'button',m.side==='왼쪽'?'오른쪽으로 변경':'왼쪽으로 변경')
     swap.onclick=()=>{
@@ -685,6 +776,10 @@ function choose(m){
       sides.append(option)
     }
     panel.append(sides)
+  }
+  if(m.key==='lumbar')button('힙힌지 · 숙일 때 허리와 뒷벅지',()=>patternSafety('back'),'choice case-start')
+  if(m.key==='hip'||m.key==='groin'||m.key==='abdomen'||m.key==='thigh'&&['proximal','inner','front'].includes(m.zone)){
+    button('고관절 앞 · 사타구니 안쪽이 찝혀요',()=>pickHipSide(m.side),'choice case-start')
   }
   if(m.key==='groin'||locationRoute(m)){
     const center=()=>viewer.select(bodyPoint({key:'groin',side:'가운데'}))
@@ -718,7 +813,7 @@ function choose(m){
 let rigReady,rigData
 const packsInFlight=new Map(),preparedPacks=new Map()
 function prepareRig(){
-  return rigReady??=loadAsset('model.js').then(data=>{
+  return rigReady??=loadAsset('gnm-motion.js').then(data=>{
     viewer.addRig(data)
     rigData=data
     return true
@@ -767,19 +862,45 @@ function whenReady(prepare,next){
   }
 }
 function safetyNotes(){
+  if(pick?.key==='hip'||pick?.key==='groin'||pick?.key==='lumbar'||locationRoute(pick||{})){
+    note('지금 다리에 체중을 실을 수 없거나 걷지 못하면 즉시 응급실로 가세요. 깊은 찝힘이 반복되거나 관절이 걸리고 잠기면 운동 전에 진료를 받으세요.')
+  }
   if(pick&&(pick.key==='groin'||locationRoute(pick))){
     note('갑작스럽고 심한 골반·고환 통증, 실신이나 심한 출혈은 즉시 119 또는 응급실에 도움을 요청하세요. 새로 만져지는 덩이, 발열, 배뇨 이상, 임신 가능성이 있으면 운동을 건너뛰고 진료받으세요.')
     bodyLink(panel,'골반 통증 안전 안내 · NHS','https://www.nhs.uk/symptoms/pelvic-pain/')
   }
   panel.insertAdjacentHTML('beforeend',warning)
+  panel.querySelector('.safety p').insertAdjacentHTML('beforeend',' <a class="call" href="tel:119">119 전화</a>')
 }
-function screenSafety(next=compare,education=false){
+function coachAvailable(){
+  return typeof coachOpen==='function'&&typeof coachGuide!=='undefined'&&coachGuide?.version===1&&
+    Object.keys(coachGuide.paths||{}).length===42&&Object.keys(coachGuide.feedback||{}).length===27&&
+    Object.keys(coachGuide.conditions||{}).length===7&&Array.isArray(coachGuide.extra)
+}
+function screenSafety(next=compare,education=false,consult,pattern=''){
   const prepare=education?prepareDetails:prepareRig
   if(!flat&&!education)prepareRig()
   render('safety',education?0:1,record.area,'먼저 확인해 주세요',education?'구조의 위치만 보여 드려요. 아래에 해당하거나 판단하기 어렵다면 중단하세요.':'성인을 위한 안내예요. 해당하는 증상이 있거나 판단하기 어렵다면 진행하지 마세요.')
   safetyNotes()
   button('해당돼요 / 잘 모르겠어요',stop,'choice danger')
-  button('해당하지 않아요 · 계속',flat?()=>next():whenReady(prepare,next),'primary')
+  if(consult)button('응급·당일 증상 없이 반복돼요 · 상담 준비',flat?consult:whenReady(prepare,consult),'choice case-start')
+  const coaching=next===compare||!!pattern
+  if(coaching){
+    const open=()=>coachOpen(pattern)
+    if(coachAvailable())button('위 항목 없음 · 상황별 코칭 시작',flat?open:whenReady(prepare,open),'primary')
+    else note('코칭 파일을 열 수 없어요. 새로고침하거나 위치만 기록해 주세요.')
+    if(!consult&&coachAvailable()){
+      const consultOnly=()=>coachOpen('',null,true)
+      button('반복되는 불편 · 상담 준비',flat?consultOnly:whenReady(prepare,consultOnly),'choice')
+    }
+    if(!coachAvailable()){
+      button('다시 불러오기',()=>location.reload(),'choice')
+      button('위치만 메모하기',summary,'lite')
+      return
+    }
+    note('상황을 고르지 않고 동작 두 개를 직접 비교하려면 아래를 누르세요.')
+  }
+  button('해당하지 않아요 · 계속',flat?()=>next():whenReady(prepare,next),coaching?'lite':'primary')
   button('← 위치 다시 확인',()=>choose(pick),'lite')
 }
 function stop(){
@@ -794,29 +915,68 @@ function motion(id,step,action,question,answers,fn){
   note(id==='recheck'||id==='follow'?'같은 조건에서 비교한 경우에만 답해 주세요. 확인하려고 통증을 재현할 필요는 없어요.':'평소 경험을 떠올려 답해 주세요. 통증을 일부러 재현하지 마세요.')
   for(const answer of answers)button(answer,()=>fn(answer))
 }
-const fields={area:'표시한 위치',directions:'방향별 느낌',activity:'불편했던 상황',conditions:'자세별 추가 응답',relief:'이전에 편해졌던 곳',involved:'동작에 쓰이는 근육',targetArea:'선택한 근육과 구간',care:'살펴본 관리 방법',demo:'참고로 본 양손 시연',lessons:'참고로 본 동작과 부위',first:'첫 동작',second:'두 번째 동작',interest:'함께 보고 싶은 근육',previous:'지난 기록',exercise:'살펴본 운동',did:'운동 경험',reference:'다시 비교한 동작',after:'비교한 느낌',note:'전할 말'}
+const fields={area:'표시한 위치',directions:'방향별 느낌',activity:'불편했던 상황',phase:'불편했던 순간',other:'함께 고른 상황',conditions:'자세별 추가 응답',baseline:'처음 수월함',sensation:'연습 중 느낌',adjustment:'다시 살핀 점',response:'수정 후 느낌',decision:'안내와 보류 이유',relief:'이전에 편해졌던 곳',involved:'동작에 쓰이는 근육',targetArea:'선택한 근육과 구간',care:'살펴본 관리 방법',demo:'참고로 본 양손 시연',lessons:'참고로 본 동작과 부위',first:'첫 동작',second:'두 번째 동작',interest:'함께 보고 싶은 근육',previous:'지난 기록',exercise:'살펴본 운동',did:'운동 경험',reference:'다시 비교한 동작',after:'비교한 느낌',next:'다음에 해 볼 것',questions:'물어볼 질문',note:'전할 말'}
 function visible(){
-  const first=['area','activity','exercise','did','reference','after']
-  return [...first,...Object.keys(fields).filter(k=>!first.includes(k))]
-    .filter(k=>record[k]&&!hidden.has(k)&&!(k==='reference'&&record.reference===record.activity))
+  return noteGroups.flatMap(([,keys])=>keys)
+    .filter(k=>record[k]&&!hidden.has(k)&&!(k==='reference'&&record.reference===record.activity)
+      &&!(k==='after'&&hidden.has('baseline')&&record.after.includes('→')))
 }
-function summary({onPreview,illustration}={}){
+function summary({onPreview,illustration,coach=false,allowResume=false,reference,wrap}={}){
   if(progress==='started'){
     progress='finished'
     countEvent('complete')
   }
-  render('result',3,'04 / 결과 공유','내 움직임 메모','아래 미리보기에 남긴 항목만 저장하고 공유해요.')
+  render('result',3,'04 / 기록 공유','내 움직임 메모','기기에 저장할 항목을 남기세요. 공유 미리보기에서 보낼 내용만 따로 고를 수 있어요.')
+  const snapshot=bodyText(panel,'div','','record-snapshot no-print')
+  const outcome=bodyText(panel,'div','','result-outcome no-print')
+  if(wrap){
+    const card=bodyText(panel,'section','','wrap-up no-print')
+    card.dataset.kind=wrap.kind
+    card.setAttribute('aria-label','이번 기록 정리')
+    bodyText(card,'h2','이번 기록 정리')
+    bodyText(card,'p',wrap.result,'wrap-result')
+    bodyText(card,'h3','다음에 해 볼 것')
+    const steps=bodyText(card,'ol','')
+    for(const line of wrap.next)bodyText(steps,'li',line)
+    if(wrap.link){
+      const more=bodyText(card,'details','')
+      bodyText(more,'summary','주변 부위와 어떻게 이어지나요?')
+      coachChain(more,wrap.chain,record.area)
+      bodyText(more,'p',wrap.link)
+      coachBasis(more)
+      coachVideos(more,wrap.region)
+      bodyText(more,'small','몸의 구조를 설명한 내용이에요. 내 불편의 원인을 가려낸 것은 아니에요.')
+    }
+    bodyText(card,'h3',wrap.kind==='care'||wrap.kind==='stop'?'진료 때 물어볼 질문':'트레이너나 전문가에게 물어볼 질문')
+    const chosen=new Set(wrap.ask)
+    const asks=bodyText(card,'div','','wrap-asks')
+    for(const line of wrap.ask){
+      const label=bodyText(asks,'label','')
+      const box=document.createElement('input')
+      box.type='checkbox'
+      box.checked=true
+      box.onchange=()=>{
+        chosen[box.checked?'add':'delete'](line)
+        record.questions=wrap.ask.filter(q=>chosen.has(q)).join('\n')
+        hidden.delete('questions')
+        update()
+      }
+      label.append(box,line)
+    }
+    bodyText(card,'small','고른 질문은 아래 기록과 공유본에 함께 담겨요. 이 정리는 진단이나 운동 처방이 아니에요.')
+  }
   const actionBox=bodyText(panel,'div','','record-actions no-print')
   const preview=bodyText(panel,'div','','record-heading no-print')
   const count=bodyText(preview,'strong','')
   const short=bodyText(preview,'button','핵심만 남기기','lite')
   const removed=bodyText(panel,'div','','removed no-print')
-  const essential=['area','activity','directions','conditions','exercise','care','reference','after','did','note']
+  const essential=['area','activity','phase','sensation','adjustment','response','decision','directions','conditions','exercise','care','reference','after','did','questions','note']
+  if(easeScores(record.after))essential.push('baseline')
   short.onclick=()=>{
     for(const k of visible())if(!essential.includes(k))hidden.add(k)
     update()
   }
-  const list=document.createElement('dl')
+  const list=document.createElement('div')
   list.className='result-list'
   panel.append(list)
   const footer=document.createElement('p')
@@ -834,7 +994,12 @@ function summary({onPreview,illustration}={}){
   const message=document.createElement('p')
   message.setAttribute('role','status')
   message.className='confirmation'
-  const capture=()=>visible().includes('area')?(illustration?illustration():viewer.capture?.()):undefined
+  const pictureOption=bodyText(actionBox,'label','','picture-option')
+  const pictureInput=document.createElement('input')
+  pictureInput.type='checkbox'
+  pictureInput.checked=true
+  pictureOption.append(pictureInput,'공유 이미지에 위치 그림 포함')
+  const capture=()=>!pictureOption.hidden&&pictureInput.checked&&visible().includes('area')?(illustration?illustration():viewer.capture?.()):undefined
   const setEnabled=shareActions(actionBox,rows,message,capture)
   let savedText
   const save=button('이 기기에 저장',()=>{
@@ -842,8 +1007,9 @@ function summary({onPreview,illustration}={}){
       const keys=visible()
       const items=answers.filter((a,i)=>keys.includes(i?'second':'first')).map(({id,value})=>({id,value}))
       const {key,side,zone}=pick
-      const resume=(items.length||keys.includes('activity'))&&keys.includes('area')?{key,side,zone,items}:undefined
+      const resume=(!coach||allowResume&&keys.includes('phase')&&(!record.conditions||keys.includes('conditions')))&&(items.length||keys.includes('activity'))&&keys.includes('area')?{key,side,zone,items}:undefined
       if(resume&&keys.includes('activity')&&keys.includes('after')&&record.reference&&record.reference!==record.activity)resume.otherReference=true
+      if(resume&&coach)resume.coach={version:1,reference}
       storeNote(rows(),resume)
       savedText=noteText(rows())
       save.disabled=true
@@ -852,8 +1018,16 @@ function summary({onPreview,illustration}={}){
     }catch{message.textContent='저장할 수 없어요. 메모 복사 또는 이미지 저장을 이용해 주세요.'}
   },'primary save-note')
   actionBox.prepend(save)
-  actionBox.append(message)
-  removed.after(restore,edit)
+  actionBox.append(pictureOption,message)
+  removed.after(restore)
+  actionBox.after(edit)
+  const chooser=document.createElement('details')
+  chooser.className='record-items'
+  chooser.open=!wrap
+  const chooserTitle=bodyText(chooser,'summary','')
+  preview.before(chooser)
+  chooser.append(preview,removed,restore,list)
+  onbeforeprint=()=>{chooser.open=true}
   note('공용 기기에서는 저장을 피하세요. 이 기록으로 진단이나 운동 처방을 할 수 없어요.')
   const canEdit=answers.length&&!record.after?.startsWith('더 불편')
   if(canEdit){
@@ -873,7 +1047,36 @@ function summary({onPreview,illustration}={}){
   function update(){
     list.replaceChildren()
     const keys=visible()
-    count.textContent='미리보기 · '+keys.length+'개 항목'
+    snapshot.replaceChildren()
+    snapshot.hidden=!keys.length
+    for(const [key,title] of [['area','위치'],['activity','상황'],['phase','순간'],['conditions','조건'],['exercise','동작'],['did','참여'],['decision','기록']]){
+      if(!keys.includes(key))continue
+      const line=bodyText(snapshot,'div','')
+      bodyText(line,'span',title)
+      bodyText(line,'strong',record[key])
+      if(key==='did')line.className='snapshot-participation'
+    }
+    snapshot.hidden=!snapshot.childElementCount
+    count.textContent='포함할 항목 '+keys.length+'개'
+    chooserTitle.textContent='기록과 공유에 담을 항목 고르기 · '+keys.length+'개'
+    pictureOption.hidden=!keys.includes('area')||flat||!(illustration||(!onPreview&&viewer.capture))
+    outcome.replaceChildren()
+    outcome.hidden=!keys.includes('after')
+    if(!outcome.hidden){
+      outcome.classList.toggle('worse',record.after.startsWith('더 불편'))
+      bodyText(outcome,'small',keys.includes('reference')?record.reference:'다시 확인한 느낌')
+      bodyText(outcome,'strong',record.after)
+      const scores=easeScores(record.after)
+      if(scores){
+        const plot=bodyText(outcome,'div','','ease-plot')
+        plot.setAttribute('aria-hidden','true')
+        for(const [i,n] of scores.entries()){
+          const group=bodyText(plot,'div','')
+          bodyText(group,'span',(i?'이후  ':'처음  ')+n+' / 5')
+          for(let j=0;j<5;j++)bodyText(group,'i','',j<n?'filled':'')
+        }
+      }
+    }
     short.hidden=!keys.some(k=>essential.includes(k))||keys.every(k=>essential.includes(k))
     removed.replaceChildren()
     for(const key of hidden){
@@ -882,17 +1085,24 @@ function summary({onPreview,illustration}={}){
       add.setAttribute('aria-label',fields[key]+' 다시 넣기')
       add.onclick=()=>{hidden.delete(key);update()}
     }
+    let section,entries
     for(const key of keys){
+      const heading=noteGroups.find(([,ids])=>ids.includes(key))[0]
+      if(heading!==section){
+        section=heading
+        if(keys.length>1&&section!=='전할 말')bodyText(list,'h2',section)
+        entries=bodyText(list,'dl','')
+      }
       const row=document.createElement('div')
       row.className='item'
       row.dataset.field=key
       const dt=document.createElement('dt'),dd=document.createElement('dd'),exclude=document.createElement('button')
       dt.textContent=fields[key];dd.textContent=record[key]
       exclude.textContent='빼기';exclude.setAttribute('aria-label',fields[key]+' 빼기')
-      exclude.onclick=()=>{hidden.add(key);update()}
-      const content=document.createElement('div');content.append(dt,dd);row.append(content,exclude);list.append(row)
+      exclude.onclick=()=>{hidden.add(key);if(key==='area'||['next','questions'].some(k=>k!==key&&record[k]?.includes(record[key])))for(const k of ['next','questions'])hidden.add(k);update()}
+      const content=document.createElement('div');content.append(dt,dd);row.append(content,exclude);entries.append(row)
     }
-    message.textContent=keys.length?'':'남은 항목이 없어요. ‘뺀 항목 다시 넣기’를 눌러 주세요.'
+    message.textContent=!keys.length?'남은 항목이 없어요. ‘뺀 항목 다시 넣기’를 눌러 주세요.':hidden.has('questions')&&hidden.has('next')&&record.questions?'뺀 항목이 드러날 수 있는 다음 행동과 질문도 함께 뺐어요. 필요하면 다시 넣어 주세요.':''
     $('stage').classList.toggle('no-area',!keys.includes('area'))
     onPreview?.(keys)
     const saved=savedText===noteText(rows())
@@ -932,6 +1142,11 @@ function switchToMap(){
   viewer=createBodyMap(pick)
 }
 async function initialize(){
+  $('wrist-return').onclick=$('full-view').onclick=()=>{
+    const rear=$('back').getAttribute('aria-pressed')==='true'
+    start()
+    if(rear)$('back').click()
+  }
   $('reset').disabled=true
   $('history').disabled=true
   try{

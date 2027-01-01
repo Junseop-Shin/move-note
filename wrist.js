@@ -47,7 +47,7 @@ function wristRoute(face,edge,results,task,variant,chosen,segment=-1){
   const target=allowed.find(id=>results[id]===0||results[id]===undefined)
   return {keys,primary,refs,choices,pending,target,blocked,conflict,checks,context,path,goal,preferred,probe}
 }
-function openWrist(follow){
+function openWrist(follow,previewDesk){
   const {directions,muscles:paths,care,tasks,sources,observation}=wristGuide
   const faces={back:'손등',palm:'손바닥'}
   const edges=['새끼손가락 쪽','가운데','엄지 쪽']
@@ -76,6 +76,7 @@ function openWrist(follow){
     render('wrist',step,locationText(),title,description)
     record={area:locationText(),note:record.note}
     $('sources').hidden=false
+    $('wrist-return').hidden=true
     $('wrist-stop').hidden=step!==1&&step!==2
     $('wrist-stop').onclick=()=>end(true)
     $('halt').hidden=true
@@ -110,13 +111,13 @@ function openWrist(follow){
   function show(label,caption,details={}){
     if(details.stretch)details.cutaway=details.stretch
     if(details.pair?.family==='braced_wrist'){
-      details.resistance=details.practice?'extension':'combined'
-      if(details.practice){
+      details.resistance=details.practice||details.resistance==='extension'?'extension':'combined'
+      if(details.resistance==='extension'){
         const {id,family,side,phase,range}=details.pair
         details.pair={id,family,side,phase,range,directions:['extend'],centered:true}
       }
     }
-    if(chosen&&(details.cutaway||details.direction||details.body||details.demo)){
+    if(chosen&&!details.history&&(details.cutaway||details.direction||details.body||details.demo)){
       details.chosen=chosen
       details.part=segmentIndex
     }
@@ -125,7 +126,7 @@ function openWrist(follow){
     if(details.cutaway){
       const role=details.direction&&['up','down'].includes(details.direction)&&details.cutaway!==details.direction?'반대 회전에 참여':details.checking?'선택한 위치':details.stretch?'늘어나는 쪽':details.direction==='curl'?'손목 지지에 참여':'동작에 참여'
       const ids=directions[details.cutaway].groups
-      const focus=details.resistance==='combined'?'ecu':ids.includes(chosen)?chosen:route.keys.find(k=>ids.includes(k)&&route.refs(k).length)
+      const focus=details.history?null:details.resistance==='combined'?'ecu':ids.includes(chosen)?chosen:route?.keys.find(k=>ids.includes(k)&&route.refs(k).length)
       if(focus&&(ids.length>1||chosen===focus))details.focus=focus
       const named=chosen&&focus===chosen?targetText():details.resistance==='combined'?paths.ecu.name:details.focus?paths[focus].name+' 외 '+(ids.length-1)+'개':ids.map(k=>paths[k].name).join(' · ')
       $('wrist-layer').textContent=role+' · '+named
@@ -143,7 +144,7 @@ function openWrist(follow){
   function pickSpot(pt){
     spot=pt
     edge=offset(pt)
-    band=pt.y<-.016?0:pt.y>.014?2:1
+    band=pt.y<wristRows[1]?0:pt.y>wristRows[2]?2:1
     locationStep()
   }
   function locate(){
@@ -154,33 +155,89 @@ function openWrist(follow){
     byTask=false
     chosen=interest=undefined
     segmentIndex=-1
-    heading('손목 어디가 불편하세요?','모델에서 불편한 곳을 직접 누르거나 아래에서 위치를 고르세요.',0)
+    heading('손목 어디가 불편하세요?',unavailable?'아래에서 손목의 방향과 높이를 골라 주세요.':'모델에서 청록색 칸을 누르거나 아래에서 방향과 높이를 골라 주세요.',0)
+    $('wrist-return').hidden=false
     show(side+' · '+faces[face],thumbLeft()?'← 엄지 쪽　 ·　 새끼손가락 쪽 →':'← 새끼손가락 쪽　 ·　 엄지 쪽 →',{onPick:pickSpot})
-    group({'왼쪽':'왼쪽 손목','오른쪽':'오른쪽 손목'},side,id=>{side=id;locationStep()})
-    group(faces,face,id=>{face=id;spot=null;edge=undefined;locationStep()})
-    text('h2','손목 너비 방향')
+    const positionControls=text('div','','w-position')
+    const sides=group({'왼쪽':'왼쪽 손목','오른쪽':'오른쪽 손목'},side,id=>{side=id;locationStep()})
+    const surfaces=group(faces,face,id=>{face=id;spot=null;edge=undefined;locationStep()})
+    positionControls.append(sides,surfaces)
     const order=thumbLeft()?[2,1,0]:[0,1,2]
-    group(order.map(i=>edges[i]),order.indexOf(edge),i=>{edge=order[i];locate()})
-    text('h2','손과 팔 사이의 높이')
-    group(bands,band,i=>{band=+i;locate()})
+    const across=group(order.map(i=>edges[i]),order.indexOf(edge),i=>{edge=order[i];locate()})
+    const along=group(bands,band,i=>{band=+i;locate()})
+    for(const [row,title] of [[sides,'왼쪽과 오른쪽'],[surfaces,'손의 앞뒷면'],[across,'손목 너비 방향'],[along,'손과 팔 사이의 높이']]){
+      row.setAttribute('role','group')
+      row.setAttribute('aria-label',title)
+    }
     button(spot?'이 위치로 계속':'위치를 표시해 주세요',()=>{
       variant=undefined
       results={};relief=task=interest=selected=route=viewedPair=null
       pick=bodyPoint({key:'wrist',side})
       safety()
     },'primary').disabled=!spot
+    if(!spot)button('손목 위치가 모호해요 · 상황으로 설명하기',()=>{pick=bodyPoint({key:'wrist',side});safety(true)},'choice')
     button('위치만 메모하기',locationNote)
     button('← 전신에서 다시 고르기',start,'lite')
     note('위치 구분은 기록용이에요. 한쪽 팔 모델을 좌우로 반전해 보여 줘요.')
     cite('anatomy')
   }
-  function safety(){
+  function guidedWrist(){
+    const display=(label,title,desc,id,step,adjust)=>{
+      heading(title,desc,step)
+      panel.querySelector('.eyebrow').textContent=label
+      let details={},caption='붉은 점은 처음 표시한 곳이에요',name=locationText()
+      if(['bench','upperarm','shoulder','chest'].includes(id)){
+        const region=id==='bench'?'wrist':id
+        details={body:'bench',region,anatomy:lessons.maps['bench_'+region],compare:id==='bench'?'alignment':undefined}
+        name='바를 밀 때 · '+lessons.regions[region][0]
+        caption='기구 사용 관찰 · 따라 하지 마세요'
+        cite('bench','benchGrip')
+      }else if(['weight','reverse'].includes(id)){
+        const demo=demoFor(id==='weight'?'12':'13')
+        details={demo,cutaway:demo.directions[0]}
+        name=demo.name
+        caption='덤벨과 손목 각도 관찰'
+        cite('weighted')
+      }else if(['09','10','hold'].includes(id)){
+        const pair=demoFor(id==='hold'?'11':id)
+        details={pair,stretch:pair.stretchGroup,cutaway:id==='hold'?'extend':null,resistance:id==='hold'?'extension':undefined,correct:adjust}
+        name=pair.name
+        caption='보조 손의 위치를 보세요'
+        cite(id==='hold'?'strength':'assisted')
+      }else if(['desk','supported','wheel','turnWheel'].includes(id)){
+        details={direction:'curl',setting:id}
+        name={desk:'책상 모서리',supported:'아래팔 지지',wheel:'운전대 · 오래 잡기',turnWheel:'운전대 · 회전'}[id]
+        caption=id==='desk'||id==='supported'?'지지하는 위치만 비교해요':'정차 상태의 손 위치 예시'
+        if(id==='desk'||id==='supported')cite('desk')
+        else bodyLink($('source-list'),'운전 시 팔 움직임 연구 · 시뮬레이터 사용','https://pubmed.ncbi.nlm.nih.gov/29571031/')
+      }else if(id){
+        const stretch=step===2&&['flex','extend'].includes(id)?opposite[id]:null
+        details={direction:id,cutaway:stretch||(directions[id]?id:id==='curl'?'extend':null),stretch,practice:step===2,correct:adjust}
+        name=motionName(id)
+        caption=adjust?'표시한 기준점 하나만 보세요':step===2?'편했던 범위만 · 불편하면 중단':'방향만 관찰해요'
+      }
+      show(name,caption,details)
+      if(adjust)wristModel?.seek(.44)
+      cite('motion','safety')
+    }
+    if(previewDesk)return previewDesk(display)
+    function focus(key){
+      const group=directions[wristScene?.cutaway]?.groups
+      if(!group?.includes(key)||unavailable)return
+      wristScene.focus=key
+      $('wrist-layer').textContent='주황 · '+paths[key].name+(group.length>1?' / 청록 · 함께 보는 근육':'')
+      wristModel?.seek(Number($('wrist-time').value)/100)
+    }
+    coachOpen('',{face,edge,back:locationStep,page:display,summary:wristSummary,focus,sources:id=>cite(...care[id].sources)})
+  }
+  function safety(uncertain=false){
     heading('움직이기 전에 확인해요','성인의 가벼운 불편감만 다뤄요. 지금 동작을 따라 할 필요는 없어요.',0)
     if(follow){
       record.area=follow.area
       panel.querySelector('.eyebrow').textContent=follow.area
     }
-    show(follow?.area||locationText(),follow?'저장한 상황을 다시 비교해요':'붉은 점은 직접 표시한 곳이에요')
+    if(uncertain)panel.querySelector('.eyebrow').textContent=record.area=side+' 손목 · 세부 위치 미정'
+    show(follow?.area||(uncertain?side+' 손목':locationText()),follow?'저장한 상황을 다시 비교해요':uncertain?'세부 위치 미정':'붉은 점은 직접 표시한 곳이에요')
     const box=text('div','','safety')
     text('strong','지금 응급실 또는 119', '',box)
     text('p','손이 차고 창백하거나 파래짐, 변형, 감각 소실, 갑작스러운 힘 빠짐, 큰 사고가 있어요. 갑작스러운 가슴 압박감이나 심한 호흡곤란도 해당돼요.','',box)
@@ -189,7 +246,18 @@ function openWrist(follow){
     text('strong','운동보다 상담이 먼저예요','',box)
     text('p','최근 부상·수술, 당뇨, 저림, 힘이 약해짐, 아픈 딸깍거림·걸림, 새 혹, 일상 제한, 악화·반복 또는 2주간 호전이 없어요. 임신·산후, 지병이나 운동 제한이 있어도 먼저 상담하세요.','',box)
     button('해당돼요 / 판단하기 어려워요',()=>end(false),'choice danger')
-    button('해당 없고 가벼운 불편감이에요',follow?follow.next:()=>motionStep(tilt()||initial()),'primary')
+    if(!follow)button('응급·당일 증상 없이 반복돼요 · 상담 준비',()=>wristHistory(true,uncertain),'choice case-start')
+    if(!follow&&!uncertain){
+      if(!coachAvailable()){
+        note('코칭 자료를 열 수 없어요. 새로고침하거나 위치만 기록해 주세요.')
+        button('다시 불러오기',()=>location.reload())
+        button('위치만 메모하기',locationNote)
+        return
+      }
+      button('위 항목 없음 · 상황별 코칭 시작',guidedWrist,'primary')
+      note('직접 방향별로 비교하려면 아래에서 계속하세요.')
+    }
+    button('해당 없고 가벼운 불편감이에요',follow?follow.next:uncertain?()=>wristHistory(false,true):()=>motionStep(tilt()||initial()),follow||uncertain?'primary':'choice')
     if(follow)button('다시 기록 취소',start,'lite')
     else button('← 위치 수정',locationStep,'lite')
     cite('safety','ulnar','cool','urgentChest')
@@ -201,10 +269,99 @@ function openWrist(follow){
     text('p','갑작스러운 가슴 압박감·심한 호흡곤란은 즉시 119에 도움을 요청하세요. 손이 차고 파래지거나 변형·감각 소실·갑작스러운 힘 빠짐이 있으면 지금 응급실로 가세요. 심한 통증, 사용 불가, 손을 짚은 뒤 통증, 발열이나 뜨거운 부종은 오늘 바로 진료받으세요. 그 밖의 증상이나 불확실한 경우에도 운동 전에 상담하세요.','safety')
     const tel=text('a','응급상황이면 119 전화','emergency')
     tel.href='tel:119'
+    if(!follow&&!worse)button('반복되는 불편 · 상담용 상황 메모',()=>wristHistory(true,!spot,false,true),'choice case-start')
     button('위치만 메모하기',locationNote,'choice')
     if(worse)button('변화까지 기록하기',()=>comparison?finish(comparison.answer,true,comparison.reference):finish('더 불편해졌거나 새 증상이 생겼어요',false),'choice')
     button('처음으로',start,'lite')
     cite('safety','cool')
+  }
+  function wristHistory(recurrent,uncertain,fromTasks=false,memoOnly=false){
+    const area=uncertain?side+' 손목 · 세부 위치 미정':locationText()
+    const selectedTasks=new Set()
+    const options={
+      mouse:['마우스 오래 쓰기','손목을 고정한 시간이 길어져요. 마우스를 키보드 가까이 두고 아래팔을 받쳐 보세요. 손목 한 점을 책상 모서리에 누르지 마세요.'],
+      wheel:['운전대 오래 잡기','쥐고 버틴 시간과 핸들을 돌리는 순간을 구분해요. 조작이 힘들면 운전을 피하고 안전한 곳에 정차하세요.'],
+      bench:['무거운 벤치프레스','바를 받칠 때 손목 각도와 하중이 함께 달라져요. 아픈 중량은 쉬세요. 통증 위치만으로 그립 폭이나 바를 내릴 지점을 정할 수 없어요.'],
+      turn:['손바닥 뒤집기','손바닥이 위아래로 돌아갈 때 아래팔의 두 뼈가 서로 움직여요. 손목만 꺾는 동작과 달라요.'],
+      circle:['손목 원 그리기','손바닥 쪽 굽힘, 손등 쪽 폄, 양옆 기울임이 이어져요. 어느 방향이 불편했는지 기억나지 않으면 원을 그려 다시 확인하지 마세요.'],
+      other:['구분하기 어려움','자세가 불분명하면 불편이 시작된 때와 지속 시간을 메모해도 좋아요.']
+    }
+    const context=()=>[...selectedTasks].map(id=>options[id][0]).join(' · ')
+    const details=uncertain?'‘바깥쪽’은 사람마다 달라요. 엄지 쪽인지 새끼손가락 쪽인지 모르면 지금은 위치를 좁히지 않아도 돼요.':
+      edge===0?'새끼손가락 쪽에는 손등 쪽 자쪽손목폄근 힘줄과 손바닥 쪽 자쪽손목굽힘근 힘줄이 있어요. 깊은 곳의 삼각섬유연골복합체(TFCC)나 아래팔 두 뼈가 만나는 관절도 함께 살펴야 해서 회전 불편만으로 원인을 가릴 수 없어요.':
+      edge===2?'엄지 쪽에는 엄지를 벌리고 펴는 힘줄과 손목 관절이 가까워요. 엄지를 움직일 때와 바를 받칠 때의 불편을 구분해서 전달하세요.':
+      '손목 가운데에는 관절과 여러 힘줄이 가까이 있어요. 쥘 때와 손바닥을 뒤집을 때의 차이가 진료에 도움이 돼요.'
+    const back=()=>memoOnly?end(false):fromTasks?activity():safety(uncertain)
+    const head=(title,description)=>{
+      heading(title,description,1)
+      record.area=area
+      panel.querySelector('.eyebrow').textContent=area
+    }
+    const save=()=>{
+      record={area,activity:context(),conditions:recurrent?'반복되는 손목 불편 · 운동 전 상담':'평소 불편했던 상황',
+        directions:fromTasks?entries().map(k=>motionName(k)+' · '+feelings[results[k]]).join('\n'):undefined,
+        note:record.note}
+      wristSummary({coach:true})
+      button('← 상황 수정',selectContexts,'lite')
+    }
+    function selectContexts(){
+      head('언제 불편했나요?',memoOnly?'진료가 우선이에요. 급한 증상이 있으면 기록을 중단하세요.':'평소 경험을 여러 개 골라도 돼요. 지금 움직이거나 힘을 줘서 확인하지 마세요.')
+      show(area,'기억나는 상황을 골라 주세요',{spot:uncertain?null:spot})
+      const update=()=>{next.disabled=!selectedTasks.size}
+      patternOptions(options,selectedTasks,update)
+      const next=button(memoOnly?'상담 메모 확인':'함께 살펴보기',memoOnly?save:()=>explain(),'primary')
+      update()
+      if(recurrent)note('반복되거나 회전이 매끄럽지 않다면 손·손목을 보는 진료를 예약하세요. 중량 운동과 강한 비틀기는 보류하세요.')
+      if(memoOnly)note(details)
+      button('← 돌아가기',back,'lite')
+      cite('safety','ulnar','anatomy')
+    }
+    function explain(active){
+      const turn=selectedTasks.has('turn'),circle=selectedTasks.has('circle'),press=selectedTasks.has('bench')
+      const menus={
+        ...(turn?{up:'손바닥 위로',down:'손바닥 아래로'}:{}),
+        ...(circle?{flex:'굽힘',extend:'폄',ulnar:'새끼 쪽',radial:'엄지 쪽'}:{}),
+        ...(press?{bench:'바 정렬'}:{}),
+        support:'쥘 때 지지',hold:'보강 원리',
+        ...(selectedTasks.has('mouse')?{desk:'책상 모서리',supported:'아래팔 받침'}:{}),
+        ...(selectedTasks.has('wheel')?{wheel:'운전대 잡기',turnWheel:'회전 순간'}:{})
+      }
+      const sustained=selectedTasks.has('mouse')||selectedTasks.has('wheel')
+      const id=active||(sustained?'support':Object.keys(menus)[0])
+      const support=id==='support',hold=id==='hold',bench=id==='bench'
+      const setting=['wheel','turnWheel','desk','supported'].includes(id)
+      const name=setting?menus[id]:hold?'손목 각도를 유지하는 등척성 운동':support?'손가락을 쥘 때 손목은 어떻게 버틸까?':bench?'바를 받칠 때 손목과 아래팔':directions[id].name
+      head(name,recurrent?'반복되는 불편은 진료가 먼저예요. 시연만 보고 따라 하지 마세요.':'움직임을 이해하는 예시예요. 아픈 동작을 따라 하지 마세요.')
+      if(setting)show(name,'상담할 상황만 구별해요',{direction:'curl',setting:id,history:true})
+      else if(bench)show('바와 손목의 위치','점선은 아래팔 방향 · 원은 바의 중심',{body:'bench',region:'wrist',anatomy:lessons.maps.bench_wrist,compare:'alignment'})
+      else if(hold)show('손목 고정 · 힘의 방향','손목의 흰 점은 그대로예요',{pair:demoFor('11'),resistance:'extension',cutaway:'extend',history:true})
+      else show(menus[id],'관찰용 · 표시한 근육은 동작에 참여해요',{direction:support?'curl':id,cutaway:support?'extend':id,history:true})
+      group(menus,id,explain,'w-options case-tabs')
+      const info=text('div','','case-focus')
+      text('strong',setting?'당시 자세에서 기억나는 점을 남겨요':hold?'힘을 내도 관절 각도는 유지돼요':bench?'두 그림에서 바와 손목의 선을 비교해요':support?'손가락은 굽히고, 손목은 지탱해요':directions[id].groups.map(k=>paths[k].name).join(' · '),'',info)
+      const settingText={desk:'손목 한 점이 책상 모서리에 닿았는지 기억해 보세요.',supported:'아래팔을 넓게 받친 날에도 불편했는지 떠올려 보세요.',wheel:'오래 잡고 있을 때 처음 불편해지기까지 걸린 시간을 적어 두세요.',turnWheel:'운전대와 함께 손이 움직이는 순간을 보여 줘요. 운전 중에 따라 하지 마세요.'}
+      text('p',setting?settingText[id]:hold?'아래팔을 받치고 손등을 들려는 힘과 반대 손이 막는 힘을 맞추는 예예요. 손목을 실제로 들거나 꺾지 않아요. 진료 때 이 방향으로 저항을 줘도 되는지, 강도와 시간을 어떻게 정할지 확인하세요.':
+        bench?'바가 아래팔 위에 놓인 모습과 손목이 뒤로 젖혀진 모습을 비교해요. 바벨은 손목 강화용으로 쓰지 않아요.':
+        support?'손가락을 굽혀 쥘 때 손목이 같이 접히지 않도록 아래팔 뒤쪽의 손목폄근도 일해요. 오래 쥐는 것과 무거운 바를 받치는 것은 힘의 크기와 시간이 달라요.':
+        id==='up'||id==='down'?'아래팔 전체와 손바닥이 함께 돌아가요. 이 장면은 회전 방향만 보여 줘요. 뼈나 힘줄이 걸리는지 판별할 수 없어요.':directions[id].hint,'',info)
+      if(sustained&&press)text('p','마우스나 운전대는 오래 잡는 시간, 벤치프레스는 하중과 꺾이는 각도를 구분해요. '+(turn||circle?'빈손으로 돌릴 때도 불편하다는 점을 진료 때 꼭 알려 주세요.':''),'case-location')
+      text('p',details,'case-location')
+      button('상담할 상황 메모하기',save,'primary')
+      button('← 불편했던 상황 수정',selectContexts,'lite')
+      if(bench)keyframes(['내린 순간','중간','올린 순간'],[0,.25,.5])
+      else if(hold)keyframes(['준비','힘의 방향','힘 풀기'])
+      else keyframes()
+      text('h2','평소 상황별로 구분해 볼 점')
+      for(const k of selectedTasks){
+        const [label,guide]=options[k]
+        text('strong',label)
+        text('p',guide)
+      }
+      note('저림·악력 저하·아픈 딸깍거림이나 걸림이 있었다면 진료 때 알려 주세요. 손목을 꺾어 시험하거나 아픈 점을 강하게 누르지 마세요.')
+      cite('safety','ulnar','strength','research_grip','desk',...(press?['bench','benchGrip']:[]))
+      bodyLink($('source-list'),'마우스와 손목 위치 · OSHA','https://www.osha.gov/etools/computer-workstations/components/pointer-mouse')
+    }
+    selectContexts()
   }
   function motionStep(id){
     const item=directions[id]
@@ -262,17 +419,22 @@ function openWrist(follow){
     }
     text('h2','상황 선택 · 운동 좁히기','w-question')
     const first=edge===0?'twist':edge===2?'thumb':face==='back'?'load':'grasp'
-    const ids=[first,'training',...Object.keys(tasks).filter(k=>k!==first&&k!=='training')]
+    const ids=[first,...Object.keys(tasks).filter(k=>k!==first&&k!=='training')]
     const situations=text('div','','w-situations')
+    const training=text('div','','w-training',situations)
+    const explain=text('button',tasks.training[0],'w-training-info',training)
+    explain.setAttribute('aria-label',tasks.training[0])
+    explain.setAttribute('aria-description','두 운동 상황의 차이 보기')
+    explain.onclick=()=>chooseTask('training')
+    for(const [i,label] of ['바를 밀며 손목 고정','덤벨로 손목 굽힘·폄'].entries()){
+      const b=text('button',label,'w-training-shortcut',training)
+      b.onclick=()=>chooseTask('training',i)
+    }
     for(const key of ids){
       const b=text('button',tasks[key][0],'',situations)
-      b.onclick=()=>{
-        task=key
-        updateRoute()
-        if(route.blocked||!route.context)noExercise()
-        else askContext()
-      }
+      b.onclick=()=>chooseTask(key)
     }
+    situations.before(button('운전대를 잡을 때 등 여러 상황 함께 보기',()=>wristHistory(false,false,true),'choice case-start'))
     const bySituation=panel.querySelector('.w-by-task')
     if(bySituation)situations.after(bySituation)
     if(id)panel.querySelector('.w-question').textContent='가까운 상황을 하나 고르세요'
@@ -309,6 +471,20 @@ function openWrist(follow){
     if(task==='load'&&edge!==0)return directions.extend.groups
     return route.context?.focus.length?route.context.focus:route.keys.filter(id=>route.refs(id).length)
   }
+  function chooseTask(key,direct){
+    task=key
+    updateRoute()
+    if(route.blocked||!route.context)noExercise()
+    else if(direct!==undefined)choosePath(direct)
+    else askContext()
+  }
+  function choosePath(i){
+    variant=i
+    updateRoute()
+    if(!route.path||route.blocked||route.conflict)noExercise()
+    else if(route.pending.includes(route.target))findMotion(route.target)
+    else plan()
+  }
   function askContext(){
     selected=viewedPair=null
     viewed.clear()
@@ -323,18 +499,11 @@ function openWrist(follow){
     if(chosen)show(targetText(),'선택한 근육과 구간이에요',{muscle:chosen,segment:segmentIndex,face:paths[chosen].face})
     else if(muscle)show(label,related.length?'주황과 청록은 이 상황에서 살펴볼 근육이에요':'주황색은 이 동작에 참여하는 근육이에요',{muscle,related,segment:-1,face:paths[muscle].face})
     else show(label,'붉은 점은 표시한 위치예요')
-    const choose=i=>{
-      variant=i
-      updateRoute()
-      if(!route.path||route.blocked||route.conflict)noExercise()
-      else if(route.pending.includes(route.target))findMotion(route.target)
-      else plan()
-    }
     for(const [i,path] of context.paths.entries()){
-      const b=button(path.label,()=>choose(i),'choice w-answer')
+      const b=button(path.label,()=>choosePath(i),'choice w-answer')
       if(previous===i)b.setAttribute('aria-pressed','true')
     }
-    button('잘 모르겠어요 · 기록만 하기',()=>choose(null),'lite')
+    button('잘 모르겠어요 · 기록만 하기',()=>choosePath(null),'lite')
     const box=text('div','','w-context')
     text('strong',label,'',box)
     if(chosen)text('p','선택한 구간　'+targetText(),'',box)
@@ -837,7 +1006,7 @@ function openWrist(follow){
     const {keys,refs,primary}=route
     const m=paths[id],matched=keys.filter(k=>refs(k).length)
     const related=segment===-1?matched.filter(k=>k!==id&&refs(k).some(d=>refs(id).includes(d))):[]
-    show(m.name,segment!==-1?'청록색은 선택한 구간이에요':related.length?'주황은 선택한 근육 · 청록은 함께 쓰는 근육':'좌우로 드래그해 돌려 보세요',{muscle:id,face:m.face,segment,related,solo,chooseSegment:i=>activity(id,i)})
+    show(m.name,segment!==-1?'선택한 구간 · '+observation.landmarks[id][segment]:'주황색 근육을 눌러 구간을 골라요',{muscle:id,face:m.face,segment,related,solo,chooseSegment:i=>activity(id,i)})
     const tabs=group(Object.fromEntries(matched.map(k=>[k,paths[k].name])),id,key=>activity(key),'w-options w-tabs w-related')
     if(!unavailable&&segment===-1)matched.forEach((key,i)=>{
       if(key===id)tabs.children[i].dataset.tint='focus'
@@ -913,24 +1082,27 @@ function openWrist(follow){
     wristSummary()
     if(!after&&selected)button('← 관리 방법으로 돌아가기',()=>plan(selected),'lite')
   }
-  function wristSummary(){
+  function wristSummary(settings={}){
     answers=[]
     summary({
+      ...settings,
       onPreview(keys){
         $('stage').dataset.page='wrist'
         $('wrist-view').hidden=false
         $('wrist-view').dataset.step='3'
         $('wrist-stop').hidden=true
+        $('wrist-return').hidden=true
         const shown=keys.includes('area')
         const extra=shown&&keys.includes('relief')&&!relief?.upper?relief:null
         show(shown?record.area:'위치 제외',shown?(extra?markerCaption():spot?'빨간 점은 처음 불편했던 곳이에요':'세부 위치 표시 없음'):'저장 이미지에서 모델도 빠져요',
           {spot:shown?spot:null,whole:Boolean(extra),relief:extra})
       },
-      illustration:()=>wristModel?.capture()
+      illustration:spot&&!unavailable?()=>wristModel?.capture():undefined
     })
     if(wristModel&&spot)note('표시한 위치를 포함하면 이미지에 손목의 표시도 담겨요. 기기 기록과 텍스트 공유에는 구역 이름만 남아요.')
   }
-  if(follow)safety()
+  if(previewDesk)guidedWrist()
+  else if(follow)safety()
   else locationStep()
   if(!unavailable&&!wristModel){
     $('wrist-caption').textContent='손목을 확대하고 있어요…'

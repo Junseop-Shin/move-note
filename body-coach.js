@@ -74,6 +74,21 @@ function bodyHeld(choice,id){
   return Object.keys(choice.checks||{}).some(k=>choice.checks[k]!=='편했어요'&&
     (k===id||bodyFamilies.some(list=>list.includes(k)&&list.includes(id))))
 }
+function excludedFromComparison(state,id){
+  return state.rejected.has(id)||bodyHeld(state,id)||
+    answers.some(a=>a.value!=='편했어요'&&bodyGuide.overlap[id]?.includes(a.id))
+}
+function taskMuscle(state,id){
+  const context=bodyGuide.activities[pick.key][state.task]
+  if(!context||!context[3].split(' ').includes(id))return
+  const keys=context[2].split(' ')
+  if(!keys.includes(state.key))return
+  const direct=k=>{
+    const part=bodyGuide.parts[k]
+    return part.mobility.includes(id)||part.strength.includes(id)
+  }
+  return direct(state.key)?state.key:keys.find(direct)
+}
 function bodyPlan(choice=bodyChoice){
   const {key,index,task,rejected}=choice
   const part=bodyGuide.parts[key],context=bodyGuide.activities[pick.key][task]
@@ -237,6 +252,18 @@ function bodyComparison(active){
         if(first.confirmed)why.textContent=muscles[key].label+' · '+(first.role==='related'?'함께 보는 동작':'편했던 자세')+'  /  '+bodyGuide.library[first.id].contrast
       }else if(task>=0||probe)checks.after(next,why)
     }
+    if(!state.preview){
+      const other=candidates.find(c=>c.role==='observe'&&state.checks[c.id]==='편했어요'&&taskMuscle(state,c.id))
+      if(other){
+        const focus=taskMuscle(state,other.id)
+        const switcher=button('편했던 '+bodyScenes[other.id][3]+' · '+muscles[focus].label+' 보기',()=>{
+          change(focus)
+          alignPanel()
+        },'choice body-focus-switch')
+        if(first.confirmed)why.after(switcher)
+        else next.before(switcher)
+      }
+    }
     if(candidates.length>1)bodyButtons(panel,candidates.slice(1,3).map(c=>[c.id,(c.role==='observe'?'관찰 · ':'')+bodyPoses[c.id][3]]),null,bodyLesson,'body-alternatives')
   }else note('관련 동작이 불편했거나 확실하지 않아 시연을 건너뛰어요. 메모를 남겨 상담할 때 활용해 보세요.')
   if(!first&&state.rejected.size)button('제외한 운동 답변 다시 고르기',()=>{state.rejected.clear();refresh()},'choice')
@@ -274,10 +301,14 @@ function bodyChecks(state,ids,refresh,probe){
     refresh()
     alignPanel()
   }
+  if(!flat&&!selected){
+    const available=ids.filter(id=>!excludedFromComparison(state,id))
+    if(available.length>=2)compareExercises(box,available,{preview,state})
+  }
   const pair=bodyButtons(box,ids.map(id=>[id,bodyScenes[id][3]+(state.checks[id]?' · '+state.checks[id]:'')]),selected,preview,'body-pair')
   if(probe&&(!selected||selected===probe[0])){
     const [id,question]=probe
-    const held=state.rejected.has(id)||bodyHeld(state,id)||answers.some(a=>a.value!=='편했어요'&&bodyGuide.overlap[id].includes(a.id))
+    const held=excludedFromComparison(state,id)
     const prompt=bodyText(box,'div','','body-probe')
     pair.before(prompt)
     bodyText(prompt,'strong',state.labels[state.index]+' · '+bodyScenes[id][3])
@@ -301,8 +332,9 @@ function bodyChecks(state,ids,refresh,probe){
       $('quick-stop').hidden=false
       const part=bodyGuide.parts[state.key]
       const linked=[...part.mobility,...part.strength,...part.observe].includes(selected)
-      bodyPreview(selected,linked?state.key:move.focus,linked?state.index:-1,box)
-      if(!linked)bodyText(box,'small','이 장면에서 함께 볼 근육 · '+muscles[move.focus].label)
+      const focus=taskMuscle(state,selected)||(linked?state.key:move.focus)
+      bodyPreview(selected,focus,focus===state.key?state.index:-1,box)
+      if(focus!==state.key)bodyText(box,'small','시연 근육 · '+muscles[focus].label+'　선택 유지 · '+muscles[state.key].label,'body-preview-focus')
     }
     bodyText(box,'p',move.contrast,'body-why')
     const overlap=answers.find(a=>a.value!=='편했어요'&&bodyGuide.overlap[selected]?.includes(a.id))
@@ -401,6 +433,90 @@ function bodyLink(parent,label,url){
   a.target='_blank'
   a.rel='noopener noreferrer'
 }
+const alternatingMoves=new Set(['neckTurn','neckTilt','rotateLoad','sideBend','trunkTurn','wristSide'])
+function bodyStepsAt(id){
+  return alternatingMoves.has(id)?[[0,'시작'],[.25,'한쪽'],[.75,'반대쪽']]:[[0,'시작'],[.25,'중간'],[.5,'끝 자세']]
+}
+function compareExercises(parent,ids,{reason,preview,state}={}){
+  const button=bodyText(parent,'button','두 동작 차이 보기','compare-moves')
+  button.setAttribute('aria-haspopup','dialog')
+  button.onclick=()=>{
+    const frames=viewer.compareScenes(ids.map(id=>{
+      const end=alternatingMoves.has(id) ? .25 : .5
+      return [id,[0,end/2,end]]
+    }))
+    if(!frames){
+      $('status').textContent='시연을 준비하고 있어요. 잠시 후 다시 눌러 주세요.'
+      return
+    }
+    const box=document.createElement('dialog')
+    box.className='pose-dialog compare-dialog'
+    box.setAttribute('aria-labelledby','compare-title')
+    const heading=bodyText(box,'div','','pose-top')
+    bodyText(heading,'strong','두 동작 비교').id='compare-title'
+    const close=bodyText(heading,'button','닫기')
+    close.onclick=()=>box.close()
+    bodyText(box,'p',(reason?reason+' ':'자세 차이를 보여 주는 시연이에요. ')+'지금 따라 하지 마세요.')
+    const options=bodyText(box,'div','','compare-options')
+    const grid=bodyText(box,'div','','pose-grid')
+    const selected=[0,1]
+    let phase=2
+    const stage=bodyButtons(options,[[0,'시작'],[1,'중간'],[2,'비교 자세']],phase,i=>{
+      phase=i
+      for(const [n,b] of [...stage.children].entries())b.setAttribute('aria-pressed',n===phase)
+      draw()
+    },'compare-phase')
+    function draw(){
+      grid.replaceChildren()
+      for(const [side,index] of selected.entries()){
+        const pane=bodyText(grid,'div','','pose-pane')
+        const id=ids[index]
+        const title=bodyScenes[id][3]
+        if(ids.length>2){
+          const tabs=bodyButtons(pane,ids.map((k,i)=>[i,bodyScenes[k][3]]),index,i=>{
+            if(selected[1-side]===i)selected[1-side]=index
+            selected[side]=i
+            draw()
+            grid.children[side].querySelector('[aria-pressed=true]').focus({preventScroll:true})
+          },'pose-tabs')
+          tabs.setAttribute('role','group')
+          tabs.setAttribute('aria-label',(side?'두':'첫')+' 번째 동작')
+        }
+        const header=bodyText(pane,'div','','compare-heading')
+        const caption=bodyText(header,'div','')
+        bodyText(caption,'strong',title)
+        const focus=state&&taskMuscle(state,id)
+        if(focus)bodyText(caption,'small',muscles[focus].label)
+        if(preview&&bodyPoses[id]){
+          const next=bodyText(header,'button','이 자세로 답하기 ›','compare-answer')
+          next.setAttribute('aria-label',title+' · 이 자세로 답하기')
+          next.onclick=()=>{
+            box.close()
+            preview(id)
+            panel.querySelector('.body-answer button')?.focus({preventScroll:true})
+          }
+        }
+        pane.append(frames[index][phase])
+        bodyText(pane,'p',bodyGuide.library[id].contrast)
+      }
+    }
+    draw()
+    const tools=bodyText(box,'div','','pose-bottom')
+    const toggle=bodyText(tools,'button','안내선')
+    const guides=on=>{
+      grid.classList.toggle('plain',!on)
+      toggle.setAttribute('aria-pressed',on)
+    }
+    guides($('guides').getAttribute('aria-pressed')==='true')
+    toggle.onclick=()=>guides(grid.classList.contains('plain'))
+    const stop=$('quick-stop').hidden?$('halt'):$('quick-stop')
+    bodyText(tools,'button','중단','danger').onclick=()=>{box.close();stop.click()}
+    bodyText(tools,'button','돌아가기','primary').onclick=()=>box.close()
+    box.onclose=()=>box.remove()
+    document.body.append(box)
+    box.showModal()
+  }
+}
 function bodyPreview(id,key,index,parent=panel){
   if(flat)return
   viewer.guide()
@@ -408,8 +524,7 @@ function bodyPreview(id,key,index,parent=panel){
   if(key&&muscles[key].modeled)prepareDetails(key).then(ok=>{
     if(ok&&segment.isConnected)viewer.guide(key,index)
   })
-  const alternating=['neckTurn','neckTilt','rotateLoad','sideBend','trunkTurn','wristSide'].includes(id)
-  const steps=alternating?[[0,'시작'],[.25,'한쪽'],[.75,'반대쪽']]:[[0,'시작'],[.25,'중간'],[.5,'끝 자세']]
+  const steps=bodyStepsAt(id)
   const controls=bodyButtons(segment,steps,null,t=>{
     viewer.seek(t)
     steps.forEach(([i],n)=>controls.children[n].setAttribute('aria-pressed',i===t))
@@ -433,11 +548,10 @@ function bodyLesson(id){
   render('guided',2,record.area+'  /  '+(watch?'관찰용':bodyKinds[move.kind]),title,'','body_'+id)
   $('view-title').textContent=title
   const context=bodyGuide.activities[pick.key][task]
-  const assist=sample?context[2].split(' ').find(k=>[...bodyGuide.parts[k].mobility,...bodyGuide.parts[k].strength].includes(id)):null
-  const focus=sample?(assist||move.focus):key
+  const focus=sample?(taskMuscle(state,id)||move.focus):key
   const card=bodyText(panel,'div','','body-part')
   bodyText(card,'strong',area+(sample?'  /  함께 보는 움직임':''))
-  if(sample)bodyText(card,'p',context[1]+(assist?' 확대 위치는 '+muscles[assist].label+'이에요.':''))
+  if(sample)bodyText(card,'p',context[1]+' 확대 위치는 '+muscles[focus].label+'이에요.')
   else bodyText(card,'p',part.landmark+' · '+part.action)
   if(choice===first&&!sample&&!watch&&!choice.confirmed){
     const matched=context?.[2].split(' ').includes(key)&&context[3].split(' ').includes(id)
@@ -557,10 +671,19 @@ function peerLesson(state,id){
   const next={...state,key:peer,index:-1,labels:[],pinned:true,preview:'',goal:''}
   const options=bodyPlan(next).candidates.filter(c=>c.id!==id&&c.role==='direct')
   const candidate=options.find(c=>!part.mobility.includes(c.id)&&!part.strength.includes(c.id))||options[0]
+  const [source,alternate,reason]=part.comparison||[]
+  const contrast=source===id&&!excludedFromComparison(state,alternate)?alternate:candidate?.id
+  if(contrast){
+    const compare=bodyText(panel,'div','','compare-peer')
+    const detail=contrast===alternate?reason:bodyGuide.library[contrast].contrast
+    bodyText(compare,'strong',bodyScenes[id][3]+' / '+bodyScenes[contrast][3])
+    bodyText(compare,'p',detail)
+    if(!flat)compareExercises(compare,[id,contrast],{reason:detail})
+  }
   if(!candidate)return
   const card=bodyText(panel,'div','','body-link')
   bodyText(card,'strong',muscles[peer].label+'도 궁금한가요?')
-  bodyText(card,'p',other.action+' · '+bodyGuide.library[candidate.id].contrast)
+  bodyText(card,'p',other.action+' · 편안함은 이 동작에 대한 답변으로 확인해요.')
   const b=bodyText(card,'button','다른 근육으로 보기 · '+bodyPoses[candidate.id][3],'choice')
   b.onclick=()=>{
     Object.assign(state,next)

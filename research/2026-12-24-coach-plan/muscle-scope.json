@@ -1,0 +1,4982 @@
+{
+  "status": "planning_only",
+  "notForRuntime": true,
+  "reference": {
+    "title": "FIPAT. Terminologia Anatomica. 2nd ed. FIPAT.library.dal.ca. Federative International Programme for Anatomical Terminology, 2019",
+    "version": "2.07",
+    "url": "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-2.pdf",
+    "key": "TA2 number",
+    "scope": "Project selection of muscles and groups, 166 neck to foot plus 2 retained head entries. See muscle-scope.md."
+  },
+  "rules": {
+    "relatedIds": "Design references to scenario-map.json only",
+    "meshes": "Registered detail groups for existing records, unverified atlas candidates for new records",
+    "unflaggedPmids": "Literal text matches only. No intervention or safety conclusions.",
+    "proposedPracticeIn": "Common plan proposals only, pending individual gates",
+    "comparisonGroupOnly": "TA2 2533 maps to the first dorsal interosseous only"
+  },
+  "topics": [
+    {
+      "priority": "A",
+      "topic": "손목과 엄지",
+      "terms": [
+        2492,
+        2516,
+        2517,
+        2518,
+        2522,
+        2526
+      ],
+      "relatedIds": [
+        "hand1",
+        "thumb.1",
+        "thumb.2"
+      ],
+      "prompt": "휴대폰을 받치기만 할 때와 엄지로 입력할 때 중 언제였어요?",
+      "view": "엄지 뿌리와 끝마디, 기기를 든 손을 따로 표시. 아래팔에서 오는 근육과 손 안에서 시작하는 근육 구별",
+      "limit": "엄지 방향과 손목 방향을 따로 저장. 새끼손가락 쪽 답에 이 설명을 붙이지 않음",
+      "examplePmid": "19138862"
+    },
+    {
+      "priority": "A",
+      "topic": "고관절 회전",
+      "terms": [
+        2605,
+        2606,
+        2607,
+        2608,
+        2636
+      ],
+      "relatedIds": [
+        "hip3",
+        "hip.inward",
+        "hip.outward"
+      ],
+      "prompt": "그때는 앉아 있었나요, 서 있었나요? 발과 골반 중 어디가 따라갔어요?",
+      "view": "골반·넙다리뼈·발의 기준선. 근육별 색은 상세 보기에서만 표시",
+      "limit": "접힘 각도를 다른 조건으로 기록. 깊게 걸리거나 잠겼다는 답은 기존 중단 규칙을 먼저 적용",
+      "examplePmid": "10327003"
+    },
+    {
+      "priority": "A",
+      "topic": "등과 허리의 구간",
+      "terms": [
+        2239,
+        2268,
+        2278,
+        2281,
+        2286,
+        2291,
+        2292,
+        2295,
+        2296
+      ],
+      "relatedIds": [
+        "thigh2",
+        "back.thigh",
+        "back.arch"
+      ],
+      "prompt": "숙이는 중, 멈춰 버티는 중, 올라오는 중 언제였어요?",
+      "view": "맨손 숙이기에서 등·허리·골반이 보이는 같은 옆모습을 구간별로 정지",
+      "limit": "기존 허리 근육 설명부터 검증. 영상으로 척추 한 마디나 깊은 근육의 이상을 식별했다고 표시하지 않음",
+      "examplePmid": "37797443"
+    },
+    {
+      "priority": "B",
+      "topic": "어깨와 등",
+      "terms": [
+        2462
+      ],
+      "relatedIds": [
+        "upperarm3",
+        "shoulder2"
+      ],
+      "prompt": "팔을 몸 옆으로 모을 때인가요, 손이 등 뒤로 갈 때인가요?",
+      "view": "두 상황을 구별하고 큰원근과 작은원근을 서로 다른 이름으로 표시",
+      "limit": "모으는 힘 연구를 등 뒤 도달이나 회전의 효과로 옮기지 않음",
+      "examplePmid": "21091416"
+    },
+    {
+      "priority": "B",
+      "topic": "목과 팔 올리기",
+      "terms": [
+        2261,
+        2265,
+        2266,
+        2269,
+        2270,
+        2274,
+        2279,
+        2282,
+        2283
+      ],
+      "relatedIds": [
+        "shoulder1",
+        "neck2"
+      ],
+      "prompt": "화면을 오래 볼 때와 선반으로 팔을 올릴 때 중 어디에서 목이 더 신경 쓰였나요?",
+      "view": "팔과 머리가 동시에 보이는 카메라. 뒷목은 한 묶음으로 먼저 설명",
+      "limit": "팔을 드는 과제와 책상 작업을 구별. 근육 두께 측정값을 사용자의 자세에 표시하지 않음",
+      "examplePmid": "27836771"
+    },
+    {
+      "priority": "B",
+      "topic": "발바닥 지지",
+      "terms": [
+        2676,
+        2684,
+        2685,
+        2686,
+        2687
+      ],
+      "relatedIds": [
+        "foot2",
+        "foot3",
+        "hip2"
+      ],
+      "prompt": "서서 발로 버티던 중인가요, 걸으며 바닥을 밀던 중인가요?",
+      "view": "발바닥 접촉과 뒤꿈치가 떨어지는 시점을 구별",
+      "limit": "선 자세 연구는 보행에 직접 적용하지 않음. 한 발 서기 재현 요구 없음",
+      "examplePmid": "21864955"
+    },
+    {
+      "priority": "B",
+      "topic": "손가락별 움직임",
+      "terms": [
+        2482,
+        2506,
+        2515,
+        2520,
+        2530,
+        2531,
+        2532,
+        2534
+      ],
+      "relatedIds": [
+        "hand2",
+        "hand3",
+        "grasp.1"
+      ],
+      "prompt": "손잡이를 감쌀 때였나요, 놓으면서 한 손가락을 펼 때였나요?",
+      "view": "검지·새끼손가락·손목의 움직임이 분리되는 장면을 먼저 검토",
+      "limit": "손과 발의 같은 이름을 분리하고 여러 근육을 하나로 그린 모델에는 개별 색을 쓰지 않음",
+      "examplePmid": null
+    },
+    {
+      "priority": "B",
+      "topic": "발등과 발가락",
+      "terms": [
+        2649,
+        2670,
+        2671,
+        2682
+      ],
+      "relatedIds": [
+        "shin1",
+        "foot1"
+      ],
+      "prompt": "발등 전체가 들렸나요, 발가락 끝만 움직였나요?",
+      "view": "발목 기준선과 발가락 마디를 같은 화면에서 관찰",
+      "limit": "발목과 발가락을 나눠 설명할 때만 추가. 보행 결과를 앉아서 대체하지 않음",
+      "examplePmid": null
+    },
+    {
+      "priority": "B",
+      "topic": "목의 위치와 회전",
+      "terms": [
+        2148,
+        2149,
+        2150,
+        2151,
+        2152,
+        2154,
+        2249,
+        2250,
+        2251,
+        2252
+      ],
+      "relatedIds": [
+        "neck1",
+        "neck2",
+        "neck3"
+      ],
+      "prompt": "고개가 돌아갔나요, 기울었나요, 앞으로 나왔나요?",
+      "view": "머리와 어깨 기준선. 표면과 깊은 층은 도감에서 구별",
+      "limit": "세 방향의 설명이 구분되는지 검토. 특정 목 근육을 직접 누르게 하지 않음",
+      "examplePmid": null
+    },
+    {
+      "priority": "B",
+      "topic": "무릎과 종아리",
+      "terms": [
+        2625,
+        2663
+      ],
+      "relatedIds": [
+        "knee2",
+        "shin2"
+      ],
+      "prompt": "무릎을 펴는 순간과 발로 바닥을 밀 때 중 언제였어요?",
+      "view": "종아리 전체와 무릎 각도를 먼저 표시",
+      "limit": "두 과제는 별개로 기록. 기존 설명에 추가 가치가 있을 때만 개별 표시",
+      "examplePmid": null
+    },
+    {
+      "priority": "C",
+      "topic": "목의 작은 층",
+      "terms": [
+        2237,
+        2238,
+        2293,
+        2297
+      ],
+      "relatedIds": [
+        "neck3"
+      ],
+      "prompt": "별도 문답 보류",
+      "view": "목 옆 움직임의 심층 구조 검토",
+      "limit": "분절을 골라 운동시키지 않음",
+      "examplePmid": null
+    },
+    {
+      "priority": "C",
+      "topic": "목 앞과 목뿔뼈",
+      "terms": [
+        2147,
+        2164,
+        2165,
+        2166,
+        2168,
+        2169,
+        2173,
+        2174
+      ],
+      "relatedIds": [],
+      "prompt": "기본 문답 제외",
+      "view": "위치와 이름, 연관 구조만 검토",
+      "limit": "삼킴·발성 관련 자가 운동 경로는 이번 범위 밖",
+      "examplePmid": null
+    },
+    {
+      "priority": "C",
+      "topic": "등·가슴벽과 호흡",
+      "terms": [
+        2235,
+        2236,
+        2309,
+        2310,
+        2313,
+        2314,
+        2315,
+        2327
+      ],
+      "relatedIds": [],
+      "prompt": "기본 문답 제외",
+      "view": "갈비뼈와 층별 위치를 설명할 때만 검토",
+      "limit": "가슴 통증·호흡 증상을 근육 운동으로 연결하지 않음",
+      "examplePmid": null
+    },
+    {
+      "priority": "C",
+      "topic": "배의 작은 구조",
+      "terms": [
+        2363
+      ],
+      "relatedIds": [],
+      "prompt": "기본 문답 제외",
+      "view": "복벽에서의 위치와 개인차 검토",
+      "limit": "복부 증상으로 운동을 배정하지 않음",
+      "examplePmid": null
+    },
+    {
+      "priority": "C",
+      "topic": "팔꿈치의 작은 구조",
+      "terms": [
+        2475
+      ],
+      "relatedIds": [],
+      "prompt": "기본 문답 제외",
+      "view": "위팔세갈래근과 구분할 수 있는 자료 확인",
+      "limit": "독립된 저항 검사나 자가 운동으로 연결하지 않음",
+      "examplePmid": null
+    }
+  ],
+  "terms": {
+    "2105": {
+      "area": "기존 머리",
+      "name": "교근",
+      "appId": "masseter",
+      "keywords": [
+        "masseter"
+      ],
+      "meshes": [
+        "masseter_r",
+        "masseter_l"
+      ],
+      "meshLabel": [],
+      "status": "기존 머리",
+      "commonActivities": [],
+      "proposedPracticeIn": [],
+      "wristFocusIn": [],
+      "peerId": "temporalis_muscle",
+      "role": "구조 안내",
+      "comparisonGroupOnly": false,
+      "scopeNote": ""
+    },
+    "2108": {
+      "area": "기존 머리",
+      "name": "측두근",
+      "appId": "temporalis_muscle",
+      "keywords": [
+        "temporalis muscle"
+      ],
+      "meshes": [
+        "temporalis_muscle_r",
+        "temporalis_muscle_l"
+      ],
+      "meshLabel": [],
+      "status": "기존 머리",
+      "commonActivities": [],
+      "proposedPracticeIn": [],
+      "wristFocusIn": [],
+      "peerId": "masseter",
+      "role": "구조 안내",
+      "comparisonGroupOnly": false,
+      "scopeNote": ""
+    },
+    "2147": {
+      "area": "목",
+      "name": "넓은목근",
+      "appId": null,
+      "keywords": [
+        "platysma"
+      ],
+      "meshes": [
+        "FJ1558",
+        "FJ1587"
+      ],
+      "meshLabel": [
+        "platysma"
+      ],
+      "status": "미등록",
+      "priority": "C",
+      "topic": "목 앞과 목뿔뼈",
+      "scopeNote": "",
+      "matchCount": 3,
+      "unflaggedPmids": [
+        "1136705",
+        "30969679",
+        "31082071"
+      ],
+      "heldPmids": [],
+      "suggestionAllowed": false
+    },
+    "2148": {
+      "area": "목",
+      "name": "긴목근",
+      "appId": null,
+      "keywords": [
+        "longus colli"
+      ],
+      "meshes": [
+        "FJ1557",
+        "FJ1600",
+        "FJ1601"
+      ],
+      "meshLabel": [
+        "inferior oblique part of longus colli",
+        "superior oblique part of longus colli",
+        "vertical intermediate part of longus colli"
+      ],
+      "status": "미등록",
+      "priority": "B",
+      "topic": "목의 위치와 회전",
+      "scopeNote": "왼쪽 부분 3개만 확인. 반대쪽 모델은 별도 검토",
+      "matchCount": 3,
+      "unflaggedPmids": [
+        "25681116",
+        "37789886",
+        "39730010"
+      ],
+      "heldPmids": [],
+      "suggestionAllowed": false
+    },
+    "2149": {
+      "area": "목",
+      "name": "긴머리근",
+      "appId": null,
+      "keywords": [
+        "longus capitis"
+      ],
+      "meshes": [
+        "FJ1561",
+        "FJ1582"
+      ],
+      "meshLabel": [
+        "longus capitis"
+      ],
+      "status": "미등록",
+      "priority": "B",
+      "topic": "목의 위치와 회전",
+      "scopeNote": "",
+      "matchCount": 5,
+      "unflaggedPmids": [
+        "8610245",
+        "25681116",
+        "28259769",
+        "29575212",
+        "34265811"
+      ],
+      "heldPmids": [],
+      "suggestionAllowed": false
+    },
+    "2150": {
+      "area": "목",
+      "name": "앞머리곧은근",
+      "appId": null,
+      "keywords": [
+        "rectus capitis anterior"
+      ],
+      "meshes": [
+        "FJ1566",
+        "FJ1588"
+      ],
+      "meshLabel": [
+        "rectus capitis anterior"
+      ],
+      "status": "미등록",
+      "priority": "B",
+      "topic": "목의 위치와 회전",
+      "scopeNote": "",
+      "matchCount": 0,
+      "unflaggedPmids": [],
+      "heldPmids": [],
+      "suggestionAllowed": false
+    },
+    "2151": {
+      "area": "목",
+      "name": "가쪽머리곧은근",
+      "appId": null,
+      "keywords": [
+        "rectus capitis lateralis"
+      ],
+      "meshes": [
+        "FJ1569",
+        "FJ1591"
+      ],
+      "meshLabel": [
+        "rectus capitis lateralis"
+      ],
+      "status": "미등록",
+      "priority": "B",
+      "topic": "목의 위치와 회전",
+      "scopeNote": "",
+      "matchCount": 0,
+      "unflaggedPmids": [],
+      "heldPmids": [],
+      "suggestionAllowed": false
+    },
+    "2152": {
+      "area": "목",
+      "name": "앞목갈비근",
+      "appId": null,
+      "keywords": [
+        "scalenus anterior",
+        "anterior scalene"
+      ],
+      "meshes": [
+        "FJ1570",
+        "FJ1592"
+      ],
+      "meshLabel": [
+        "scalenus anterior"
+      ],
+      "status": "미등록",
+      "priority": "B",
+      "topic": "목의 위치와 회전",
+      "scopeNote": "",
+      "matchCount": 23,
+      "unflaggedPmids": [
+        "15204493",
+        "16490395",
+        "18293008",
+        "19632880",
+        "21628084",
+        "25681116",
+        "27258994",
+        "27261928",
+        "27472855",
+        "29410583",
+        "30745005",
+        "31300885",
+        "31334942",
+        "31399847",
+        "32228029",
+        "32644681",
+        "32644695",
+        "34265811",
+        "34479514",
+        "35366822",
+        "37583921",
+        "41316582"
+      ],
+      "heldPmids": [
+        "30821833"
+      ],
+      "suggestionAllowed": false
+    },
+    "2153": {
+      "area": "목",
+      "name": "중간목갈비근",
+      "appId": "scalene",
+      "keywords": [
+        "scalenus medius"
+      ],
+      "meshes": [
+        "FJ1571",
+        "FJ1593"
+      ],
+      "meshLabel": [],
+      "status": "등록",
+      "commonActivities": [
+        "neck3"
+      ],
+      "proposedPracticeIn": [
+        "neck3"
+      ],
+      "wristFocusIn": [],
+      "peerId": "sternocleidomastoid",
+      "role": "공통 첫 연습 연결",
+      "comparisonGroupOnly": false,
+      "scopeNote": "앱 ID scalene은 중간목갈비근만 가리킴"
+    },
+    "2154": {
+      "area": "목",
+      "name": "뒤목갈비근",
+      "appId": null,
+      "keywords": [
+        "scalenus posterior",
+        "posterior scalene"
+      ],
+      "meshes": [
+        "FJ1572",
+        "FJ1594"
+      ],
+      "meshLabel": [
+        "scalenus posterior"
+      ],
+      "status": "미등록",
+      "priority": "B",
+      "topic": "목의 위치와 회전",
+      "scopeNote": "",
+      "matchCount": 1,
+      "unflaggedPmids": [],
+      "heldPmids": [
+        "12403200"
+      ],
+      "suggestionAllowed": false
+    },
+    "2156": {
+      "area": "목",
+      "name": "흉쇄유돌근",
+      "appId": "sternocleidomastoid",
+      "keywords": [
+        "sternocleidomastoid"
+      ],
+      "meshes": [
+        "FJ1573",
+        "FJ1595"
+      ],
+      "meshLabel": [],
+      "status": "등록",
+      "commonActivities": [
+        "neck1"
+      ],
+      "proposedPracticeIn": [],
+      "wristFocusIn": [],
+      "peerId": "splenius_capitis",
+      "role": "상황 설명",
+      "comparisonGroupOnly": false,
+      "scopeNote": ""
+    },
+    "2160": {
+      "area": "목",
+      "name": "이복근",
+      "appId": "digastric",
+      "keywords": [
+        "digastric"
+      ],
+      "meshes": [
+        "FJ1555",
+        "FJ1556",
+        "FJ1560",
+        "FJ1578",
+        "FJ1579"
+      ],
+      "meshLabel": [],
+      "status": "등록",
+      "commonActivities": [],
+      "proposedPracticeIn": [],
+      "wristFocusIn": [],
+      "peerId": "masseter",
+      "role": "구조 안내",
+      "comparisonGroupOnly": false,
+      "scopeNote": ""
+    },
+    "2164": {
+      "area": "목",
+      "name": "붓목뿔근",
+      "appId": null,
+      "keywords": [
+        "stylohyoid"
+      ],
+      "meshes": [
+        "FJ1576",
+        "FJ1598"
+      ],
+      "meshLabel": [
+        "stylohyoid"
+      ],
+      "status": "미등록",
+      "priority": "C",
+      "topic": "목 앞과 목뿔뼈",
+      "scopeNote": "",
+      "matchCount": 1,
+      "unflaggedPmids": [],
+      "heldPmids": [
+        "22995662"
+      ],
+      "suggestionAllowed": false
+    },
+    "2165": {
+      "area": "목",
+      "name": "턱목뿔근",
+      "appId": null,
+      "keywords": [
+        "mylohyoid"
+      ],
+      "meshes": [
+        "FJ1562",
+        "FJ1583"
+      ],
+      "meshLabel": [
+        "mylohyoid"
+      ],
+      "status": "미등록",
+      "priority": "C",
+      "topic": "목 앞과 목뿔뼈",
+      "scopeNote": "",
+      "matchCount": 16,
+      "unflaggedPmids": [
+        "9880058",
+        "16362509",
+        "18658054",
+        "23632287",
+        "26655623",
+        "29894751",
+        "31206763",
+        "31577721",
+        "32957335",
+        "33086705",
+        "33785793",
+        "37713858",
+        "39073062",
+        "39344429",
+        "43037153"
+      ],
+      "heldPmids": [
+        "22995662"
+      ],
+      "suggestionAllowed": false
+    },
+    "2166": {
+      "area": "목",
+      "name": "턱끝목뿔근",
+      "appId": null,
+      "keywords": [
+        "geniohyoid"
+      ],
+      "meshes": [
+        "FJ1559",
+        "FJ1580"
+      ],
+      "meshLabel": [
+        "geniohyoid"
+      ],
+      "status": "미등록",
+      "priority": "C",
+      "topic": "목 앞과 목뿔뼈",
+      "scopeNote": "",
+      "matchCount": 6,
+      "unflaggedPmids": [
+        "16362509",
+        "18658054",
+        "23632287",
+        "26655623",
+        "33229307"
+      ],
+      "heldPmids": [
+        "22995662"
+      ],
+      "suggestionAllowed": false
+    },
+    "2168": {
+      "area": "목",
+      "name": "복장목뿔근",
+      "appId": null,
+      "keywords": [
+        "sternohyoid"
+      ],
+      "meshes": [
+        "FJ1574",
+        "FJ1596"
+      ],
+      "meshLabel": [
+        "sternohyoid"
+      ],
+      "status": "미등록",
+      "priority": "C",
+      "topic": "목 앞과 목뿔뼈",
+      "scopeNote": "",
+      "matchCount": 3,
+      "unflaggedPmids": [
+        "30252246",
+        "31667935",
+        "33215369"
+      ],
+      "heldPmids": [],
+      "suggestionAllowed": false
+    },
+    "2169": {
+      "area": "목",
+      "name": "어깨목뿔근",
+      "appId": null,
+      "keywords": [
+        "omohyoid"
+      ],
+      "meshes": [
+        "FJ1565",
+        "FJ1586"
+      ],
+      "meshLabel": [
+        "omohyoid"
+      ],
+      "status": "미등록",
+      "priority": "C",
+      "topic": "목 앞과 목뿔뼈",
+      "scopeNote": "",
+      "matchCount": 3,
+      "unflaggedPmids": [
+        "35773222",
+        "37761375",
+        "42334785"
+      ],
+      "heldPmids": [],
+      "suggestionAllowed": false
+    },
+    "2173": {
+      "area": "목",
+      "name": "복장방패근",
+      "appId": null,
+      "keywords": [
+        "sternothyroid"
+      ],
+      "meshes": [
+        "FJ1575",
+        "FJ1597"
+      ],
+      "meshLabel": [
+        "sternothyroid"
+      ],
+      "status": "미등록",
+      "priority": "C",
+      "topic": "목 앞과 목뿔뼈",
+      "scopeNote": "",
+      "matchCount": 1,
+      "unflaggedPmids": [
+        "33785793"
+      ],
+      "heldPmids": [],
+      "suggestionAllowed": false
+    },
+    "2174": {
+      "area": "목",
+      "name": "방패목뿔근",
+      "appId": null,
+      "keywords": [
+        "thyrohyoid"
+      ],
+      "meshes": [
+        "FJ1577",
+        "FJ1599"
+      ],
+      "meshLabel": [
+        "thyrohyoid"
+      ],
+      "status": "미등록",
+      "priority": "C",
+      "topic": "목 앞과 목뿔뼈",
+      "scopeNote": "",
+      "matchCount": 2,
+      "unflaggedPmids": [
+        "33785793"
+      ],
+      "heldPmids": [
+        "22995662"
+      ],
+      "suggestionAllowed": false
+    },
+    "2226": {
+      "area": "견갑대와 얕은 등",
+      "name": "승모근",
+      "appId": "trapezius",
+      "keywords": [
+        "trapezius"
+      ],
+      "meshes": [
+        "FJ1554",
+        "FJ1554M",
+        "FJ1520",
+        "FJ1520M",
+        "FJ1521",
+        "FJ1521M"
+      ],
+      "meshLabel": [],
+      "status": "등록",
+      "commonActivities": [
+        "neck2",
+        "upperback1",
+        "upperback2"
+      ],
+      "proposedPracticeIn": [
+        "upperback1"
+      ],
+      "wristFocusIn": [],
+      "peerId": "levator_scapulae",
+      "role": "공통 첫 연습 연결",
+      "comparisonGroupOnly": false,
+      "scopeNote": ""
+    },
+    "2231": {
+      "area": "견갑대와 얕은 등",
+      "name": "광배근",
+      "appId": "latissimus_dorsi",
+      "keywords": [
+        "latissimus dorsi"
+      ],
+      "meshes": [
+        "latissimus_dorsi_r",
+        "latissimus_dorsi_l"
+      ],
+      "meshLabel": [],
+      "status": "등록",
+      "commonActivities": [],
+      "proposedPracticeIn": [],
+      "wristFocusIn": [],
+      "peerId": "pectoralis_major",
+      "role": "공통 상황 미지정",
+      "comparisonGroupOnly": false,
+      "scopeNote": ""
+    },
+    "2232": {
+      "area": "견갑대와 얕은 등",
+      "name": "대능형근",
+      "appId": "rhomboid_major",
+      "keywords": [
+        "rhomboid major"
+      ],
+      "meshes": [
+        "FJ1536",
+        "FJ1536M"
+      ],
+      "meshLabel": [],
+      "status": "등록",
+      "commonActivities": [
+        "upperback1"
+      ],
+      "proposedPracticeIn": [
+        "upperback1"
+      ],
+      "wristFocusIn": [],
+      "peerId": "rhomboid_minor",
+      "role": "공통 첫 연습 연결",
+      "comparisonGroupOnly": false,
+      "scopeNote": ""
+    },
+    "2233": {
+      "area": "견갑대와 얕은 등",
+      "name": "소능형근",
+      "appId": "rhomboid_minor",
+      "keywords": [
+        "rhomboid minor"
+      ],
+      "meshes": [
+        "FJ1537",
+        "FJ1537M"
+      ],
+      "meshLabel": [],
+      "status": "등록",
+      "commonActivities": [
+        "upperback1"
+      ],
+      "proposedPracticeIn": [
+        "upperback1"
+      ],
+      "wristFocusIn": [],
+      "peerId": "rhomboid_major",
+      "role": "공통 첫 연습 연결",
+      "comparisonGroupOnly": false,
+      "scopeNote": ""
+    },
+    "2234": {
+      "area": "견갑대와 얕은 등",
+      "name": "견갑거근",
+      "appId": "levator_scapulae",
+      "keywords": [
+        "levator scapulae"
+      ],
+      "meshes": [
+        "FJ1532",
+        "FJ1532M"
+      ],
+      "meshLabel": [],
+      "status": "등록",
+      "commonActivities": [
+        "neck2",
+        "neck3",
+        "upperback2"
+      ],
+      "proposedPracticeIn": [
+        "neck3"
+      ],
+      "wristFocusIn": [],
+      "peerId": "trapezius",
+      "role": "공통 첫 연습 연결",
+      "comparisonGroupOnly": false,
+      "scopeNote": ""
+    },
+    "2235": {
+      "area": "견갑대와 얕은 등",
+      "name": "아래뒤톱니근",
+      "appId": null,
+      "keywords": [
+        "serratus posterior inferior"
+      ],
+      "meshes": [
+        "FJ1541",
+        "FJ1541M"
+      ],
+      "meshLabel": [
+        "serratus posterior inferior"
+      ],
+      "status": "미등록",
+      "priority": "C",
+      "topic": "등·가슴벽과 호흡",
+      "scopeNote": "",
+      "matchCount": 2,
+      "unflaggedPmids": [
+        "25440205",
+        "30855905"
+      ],
+      "heldPmids": [],
+      "suggestionAllowed": false
+    },
+    "2236": {
+      "area": "견갑대와 얕은 등",
+      "name": "위뒤톱니근",
+      "appId": null,
+      "keywords": [
+        "serratus posterior superior"
+      ],
+      "meshes": [
+        "FJ1542",
+        "FJ1542M"
+      ],
+      "meshLabel": [
+        "serratus posterior superior"
+      ],
+      "status": "미등록",
+      "priority": "C",
+      "topic": "등·가슴벽과 호흡",
+      "scopeNote": "",
+      "matchCount": 3,
+      "unflaggedPmids": [
+        "10647153",
+        "30725901",
+        "30855905"
+      ],
+      "heldPmids": [],
+      "suggestionAllowed": false
+    },
+    "2237": {
+      "area": "목 뒤와 깊은 등",
+      "name": "목 앞가로돌기사이근군",
+      "appId": null,
+      "keywords": [
+        "anterior cervical intertransversarii",
+        "intertransversarii anteriores cervicis"
+      ],
+      "meshes": [
+        "FJ1549",
+        "FJ1549M"
+      ],
+      "meshLabel": [
+        "set of anterior cervical intertransversarii"
+      ],
+      "status": "미등록",
+      "priority": "C",
+      "topic": "목의 작은 층",
+      "scopeNote": "",
+      "matchCount": 0,
+      "unflaggedPmids": [],
+      "heldPmids": [],
+      "suggestionAllowed": false
+    },
+    "2238": {
+      "area": "목 뒤와 깊은 등",
+      "name": "목 뒤가로돌기사이근 가쪽군",
+      "appId": null,
+      "keywords": [
+        "lateral posterior intertransversarii colli",
+        "intertransversarii posteriores laterales cervicis"
+      ],
+      "meshes": [],
+      "meshLabel": [],
+      "status": "미등록",
+      "priority": "C",
+      "topic": "목의 작은 층",
+      "scopeNote": "",
+      "matchCount": 0,
+      "unflaggedPmids": [],
+      "heldPmids": [],
+      "suggestionAllowed": false
+    },
+    "2239": {
+      "area": "목 뒤와 깊은 등",
+      "name": "허리 가쪽가로돌기사이근군",
+      "appId": null,
+      "keywords": [
+        "lateral lumbar intertransversarius",
+        "intertransversarii laterales lumborum"
+      ],
+      "meshes": [
+        "FJ1547",
+        "FJ1547M"
+      ],
+      "meshLabel": [
+        "lateral lumbar intertransversarius"
+      ],
+      "status": "미등록",
+      "priority": "A",
+      "topic": "등과 허리의 구간",
+      "scopeNote": "",
+      "matchCount": 0,
+      "unflaggedPmids": [],
+      "heldPmids": [],
+      "suggestionAllowed": false
+    },
+    "2249": {
+      "area": "목 뒤와 깊은 등",
+      "name": "큰뒤머리곧은근",
+      "appId": null,
+      "keywords": [
+        "rectus capitis posterior major"
+      ],
+      "meshes": [
+        "FJ1567",
+        "FJ1589"
+      ],
+      "meshLabel": [
+        "rectus capitis posterior major"
+      ],
+      "status": "미등록",
+      "priority": "B",
+      "topic": "목의 위치와 회전",
+      "scopeNote": "",
+      "matchCount": 2,
+      "unflaggedPmids": [
+        "28259769",
+        "34763288"
+      ],
+      "heldPmids": [],
+      "suggestionAllowed": false
+    },
+    "2250": {
+      "area": "목 뒤와 깊은 등",
+      "name": "작은뒤머리곧은근",
+      "appId": null,
+      "keywords": [
+        "rectus capitis posterior minor"
+      ],
+      "meshes": [
+        "FJ1568",
+        "FJ1590"
+      ],
+      "meshLabel": [
+        "rectus capitis posterior minor"
+      ],
+      "status": "미등록",
+      "priority": "B",
+      "topic": "목의 위치와 회전",
+      "scopeNote": "",
+      "matchCount": 2,
+      "unflaggedPmids": [
+        "17383216",
+        "28259769"
+      ],
+      "heldPmids": [],
+      "suggestionAllowed": false
+    },
+    "2251": {
+      "area": "목 뒤와 깊은 등",
+      "name": "위머리빗근",
+      "appId": null,
+      "keywords": [
+        "obliquus capitis superior"
+      ],
+      "meshes": [
+        "FJ1564",
+        "FJ1585"
+      ],
+      "meshLabel": [
+        "obliquus capitis superior"
+      ],
+      "status": "미등록",
+      "priority": "B",
+      "topic": "목의 위치와 회전",
+      "scopeNote": "",
+      "matchCount": 0,
+      "unflaggedPmids": [],
+      "heldPmids": [],
+      "suggestionAllowed": false
+    },
+    "2252": {
+      "area": "목 뒤와 깊은 등",
+      "name": "아래머리빗근",
+      "appId": null,
+      "keywords": [
+        "obliquus capitis inferior"
+      ],
+      "meshes": [
+        "FJ1563",
+        "FJ1584"
+      ],
+      "meshLabel": [
+        "obliquus capitis inferior"
+      ],
+      "status": "미등록",
+      "priority": "B",
+      "topic": "목의 위치와 회전",
+      "scopeNote": "",
+      "matchCount": 4,
+      "unflaggedPmids": [
+        "16193272",
+        "22179527",
+        "30609281",
+        "37598498"
+      ],
+      "heldPmids": [],
+      "suggestionAllowed": false
+    },
+    "2258": {
+      "area": "목 뒤와 깊은 등",
+      "name": "허리엉덩갈비근",
+      "appId": "lumbar",
+      "keywords": [
+        "iliocostalis lumborum"
+      ],
+      "meshes": [
+        "FJ1527",
+        "FJ1527M"
+      ],
+      "meshLabel": [],
+      "status": "등록",
+      "commonActivities": [
+        "lumbar1",
+        "lumbar2"
+      ],
+      "proposedPracticeIn": [
+        "lumbar2"
+      ],
+      "wristFocusIn": [],
+      "peerId": "longissimus",
+      "role": "공통 첫 연습 연결",
+      "comparisonGroupOnly": false,
+      "scopeNote": "앱 ID lumbar는 허리엉덩갈비근 한 항목"
+    },
+    "2260": {
+      "area": "목 뒤와 깊은 등",
+      "name": "등엉덩갈비근",
+      "appId": "thoracic",
+      "keywords": [
+        "iliocostalis thoracis"
+      ],
+      "meshes": [
+        "FJ1528",
+        "FJ1528M"
+      ],
+      "meshLabel": [],
+      "status": "등록",
+      "commonActivities": [
+        "upperback3"
+      ],
+      "proposedPracticeIn": [],
+      "wristFocusIn": [],
+      "peerId": "longissimus",
+      "role": "상황 설명",
+      "comparisonGroupOnly": false,
+      "scopeNote": ""
+    },
+    "2261": {
+      "area": "목 뒤와 깊은 등",
+      "name": "목엉덩갈비근",
+      "appId": null,
+      "keywords": [
+        "iliocostalis cervicis",
+        "iliocostalis colli"
+      ],
+      "meshes": [
+        "FJ1526",
+        "FJ1526M"
+      ],
+      "meshLabel": [
+        "iliocostalis cervicis"
+      ],
+      "status": "미등록",
+      "priority": "B",
+      "topic": "목과 팔 올리기",
+      "scopeNote": "",
+      "matchCount": 0,
+      "unflaggedPmids": [],
+      "heldPmids": [],
+      "suggestionAllowed": false
+    },
+    "2263": {
+      "area": "목 뒤와 깊은 등",
+      "name": "등가장긴근",
+      "appId": "longissimus",
+      "keywords": [
+        "longissimus thoracis"
+      ],
+      "meshes": [
+        "FJ1535",
+        "FJ1535M"
+      ],
+      "meshLabel": [],
+      "status": "등록",
+      "commonActivities": [
+        "upperback3",
+        "lumbar1"
+      ],
+      "proposedPracticeIn": [],
+      "wristFocusIn": [],
+      "peerId": "thoracic",
+      "role": "상황 설명",
+      "comparisonGroupOnly": false,
+      "scopeNote": "앱 ID longissimus는 등가장긴근 한 항목"
+    },
+    "2265": {
+      "area": "목 뒤와 깊은 등",
+      "name": "목가장긴근",
+      "appId": null,
+      "keywords": [
+        "longissimus cervicis",
+        "longissimus colli"
+      ],
+      "meshes": [
+        "FJ1534",
+        "FJ1534M"
+      ],
+      "meshLabel": [
+        "longissimus cervicis"
+      ],
+      "status": "미등록",
+      "priority": "B",
+      "topic": "목과 팔 올리기",
+      "scopeNote": "",
+      "matchCount": 0,
+      "unflaggedPmids": [],
+      "heldPmids": [],
+      "suggestionAllowed": false
+    },
+    "2266": {
+      "area": "목 뒤와 깊은 등",
+      "name": "머리가장긴근",
+      "appId": null,
+      "keywords": [
+        "longissimus capitis"
+      ],
+      "meshes": [
+        "FJ1533",
+        "FJ1533M"
+      ],
+      "meshLabel": [
+        "longissimus capitis"
+      ],
+      "status": "미등록",
+      "priority": "B",
+      "topic": "목과 팔 올리기",
+      "scopeNote": "",
+      "matchCount": 1,
+      "unflaggedPmids": [
+        "9390988"
+      ],
+      "heldPmids": [],
+      "suggestionAllowed": false
+    },
+    "2268": {
+      "area": "목 뒤와 깊은 등",
+      "name": "등가시근",
+      "appId": null,
+      "keywords": [
+        "spinalis thoracis"
+      ],
+      "meshes": [
+        "FJ1544",
+        "FJ1544M"
+      ],
+      "meshLabel": [
+        "spinalis thoracis"
+      ],
+      "status": "미등록",
+      "priority": "A",
+      "topic": "등과 허리의 구간",
+      "scopeNote": "",
+      "matchCount": 2,
+      "unflaggedPmids": [
+        "39650795"
+      ],
+      "heldPmids": [
+        "23121477"
+      ],
+      "suggestionAllowed": false
+    },
+    "2269": {
+      "area": "목 뒤와 깊은 등",
+      "name": "목가시근",
+      "appId": null,
+      "keywords": [
+        "spinalis cervicis",
+        "spinalis colli"
+      ],
+      "meshes": [],
+      "meshLabel": [],
+      "status": "미등록",
+      "priority": "B",
+      "topic": "목과 팔 올리기",
+      "scopeNote": "도감 spinalis 일반 명칭을 목가시근으로 간주하지 않음",
+      "matchCount": 0,
+      "unflaggedPmids": [],
+      "heldPmids": [],
+      "suggestionAllowed": false
+    },
+    "2270": {
+      "area": "목 뒤와 깊은 등",
+      "name": "머리가시근",
+      "appId": null,
+      "keywords": [
+        "spinalis capitis"
+      ],
+      "meshes": [],
+      "meshLabel": [],
+      "status": "미등록",
+      "priority": "B",
+      "topic": "목과 팔 올리기",
+      "scopeNote": "도감 spinalis 일반 명칭을 머리가시근으로 간주하지 않음",
+      "matchCount": 0,
+      "unflaggedPmids": [],
+      "heldPmids": [],
+      "suggestionAllowed": false
+    },
+    "2273": {
+      "area": "목 뒤와 깊은 등",
+      "name": "두판상근",
+      "appId": "splenius_capitis",
+      "keywords": [
+        "splenius capitis"
+      ],
+      "meshes": [
+        "FJ1545",
+        "FJ1545M"
+      ],
+      "meshLabel": [],
+      "status": "등록",
+      "commonActivities": [
+        "neck1"
+      ],
+      "proposedPracticeIn": [
+        "neck1"
+      ],
+      "wristFocusIn": [],
+      "peerId": "sternocleidomastoid",
+      "role": "공통 첫 연습 연결",
+      "comparisonGroupOnly": false,
+      "scopeNote": ""
+    },
+    "2274": {
+      "area": "목 뒤와 깊은 등",
+      "name": "목널판근",
+      "appId": null,
+      "keywords": [
+        "splenius cervicis",
+        "splenius colli"
+      ],
+      "meshes": [
+        "FJ1546",
+        "FJ1546M"
+      ],
+      "meshLabel": [
+        "splenius cervicis"
+      ],
+      "status": "미등록",
+      "priority": "B",
+      "topic": "목과 팔 올리기",
+      "scopeNote": "",
+      "matchCount": 1,
+      "unflaggedPmids": [
+        "37608321"
+      ],
+      "heldPmids": [],
+      "suggestionAllowed": false
+    },
+    "2277": {
+      "area": "목 뒤와 깊은 등",
+      "name": "요추 다열근",
+      "appId": "lumbar_multifidus",
+      "keywords": [
+        "lumbar multifidus"
+      ],
+      "meshes": [
+        "lumbar_multifidus_r",
+        "lumbar_multifidus_l"
+      ],
+      "meshLabel": [],
+      "status": "등록",
+      "commonActivities": [
+        "lumbar1",
+        "lumbar3"
+      ],
+      "proposedPracticeIn": [],
+      "wristFocusIn": [],
+      "peerId": "longissimus",
+      "role": "상황 설명",
+      "comparisonGroupOnly": false,
+      "scopeNote": "목·등의 뭇갈래근까지 확대하지 않음"
+    },
+    "2278": {
+      "area": "목 뒤와 깊은 등",
+      "name": "등뭇갈래근",
+      "appId": null,
+      "keywords": [
+        "thoracic multifidus",
+        "multifidus thoracis"
+      ],
+      "meshes": [],
+      "meshLabel": [],
+      "status": "미등록",
+      "priority": "A",
+      "topic": "등과 허리의 구간",
+      "scopeNote": "",
+      "matchCount": 2,
+      "unflaggedPmids": [
+        "15834328"
+      ],
+      "heldPmids": [
+        "23121477"
+      ],
+      "suggestionAllowed": false
+    },
+    "2279": {
+      "area": "목 뒤와 깊은 등",
+      "name": "목뭇갈래근",
+      "appId": null,
+      "keywords": [
+        "cervical multifidus",
+        "multifidus cervicis",
+        "multifidus colli"
+      ],
+      "meshes": [],
+      "meshLabel": [],
+      "status": "미등록",
+      "priority": "B",
+      "topic": "목과 팔 올리기",
+      "scopeNote": "",
+      "matchCount": 1,
+      "unflaggedPmids": [
+        "17383216"
+      ],
+      "heldPmids": [],
+      "suggestionAllowed": false
+    },
+    "2281": {
+      "area": "목 뒤와 깊은 등",
+      "name": "등반가시근",
+      "appId": null,
+      "keywords": [
+        "semispinalis thoracis"
+      ],
+      "meshes": [
+        "FJ1540",
+        "FJ1540M"
+      ],
+      "meshLabel": [
+        "semispinalis thoracis"
+      ],
+      "status": "미등록",
+      "priority": "A",
+      "topic": "등과 허리의 구간",
+      "scopeNote": "",
+      "matchCount": 0,
+      "unflaggedPmids": [],
+      "heldPmids": [],
+      "suggestionAllowed": false
+    },
+    "2282": {
+      "area": "목 뒤와 깊은 등",
+      "name": "목반가시근",
+      "appId": null,
+      "keywords": [
+        "semispinalis cervicis",
+        "semispinalis colli"
+      ],
+      "meshes": [
+        "FJ1539",
+        "FJ1539M"
+      ],
+      "meshLabel": [
+        "semispinalis cervicis"
+      ],
+      "status": "미등록",
+      "priority": "B",
+      "topic": "목과 팔 올리기",
+      "scopeNote": "",
+      "matchCount": 11,
+      "unflaggedPmids": [
+        "9390988",
+        "17383216",
+        "21415716",
+        "22813223",
+        "25935795",
+        "27836771",
+        "27913924",
+        "28570930",
+        "33215369",
+        "34763288",
+        "37608321"
+      ],
+      "heldPmids": [],
+      "suggestionAllowed": false
+    },
+    "2283": {
+      "area": "목 뒤와 깊은 등",
+      "name": "머리반가시근",
+      "appId": null,
+      "keywords": [
+        "semispinalis capitis"
+      ],
+      "meshes": [
+        "FJ1538",
+        "FJ1538M"
+      ],
+      "meshLabel": [
+        "semispinalis capitis"
+      ],
+      "status": "미등록",
+      "priority": "B",
+      "topic": "목과 팔 올리기",
+      "scopeNote": "",
+      "matchCount": 14,
+      "unflaggedPmids": [
+        "8610245",
+        "9390988",
+        "15288449",
+        "21415716",
+        "22813223",
+        "25972112",
+        "27913924",
+        "28259769",
+        "28826024",
+        "29575212",
+        "33215369",
+        "37517766",
+        "40313543",
+        "42782142"
+      ],
+      "heldPmids": [],
+      "suggestionAllowed": false
+    },
+    "2286": {
+      "area": "목 뒤와 깊은 등",
+      "name": "등돌림근군",
+      "appId": null,
+      "keywords": [
+        "thoracic rotator",
+        "thoracic rotatores",
+        "rotatores thoracis"
+      ],
+      "meshes": [
+        "FJ1525",
+        "FJ1525M"
+      ],
+      "meshLabel": [
+        "thoracic rotator"
+      ],
+      "status": "미등록",
+      "priority": "A",
+      "topic": "등과 허리의 구간",
+      "scopeNote": "",
+      "matchCount": 0,
+      "unflaggedPmids": [],
+      "heldPmids": [],
+      "suggestionAllowed": false
+    },
+    "2291": {
+      "area": "목 뒤와 깊은 등",
+      "name": "허리가시사이근군",
+      "appId": null,
+      "keywords": [
+        "interspinales lumborum",
+        "lumbar interspinales"
+      ],
+      "meshes": [
+        "FJ1550",
+        "FJ1550M"
+      ],
+      "meshLabel": [
+        "set of interspinales lumborum"
+      ],
+      "status": "미등록",
+      "priority": "A",
+      "topic": "등과 허리의 구간",
+      "scopeNote": "",
+      "matchCount": 0,
+      "unflaggedPmids": [],
+      "heldPmids": [],
+      "suggestionAllowed": false
+    },
+    "2292": {
+      "area": "목 뒤와 깊은 등",
+      "name": "등가시사이근군",
+      "appId": null,
+      "keywords": [
+        "interspinales thoracis",
+        "thoracic interspinales",
+        "interspinalis thoracis"
+      ],
+      "meshes": [
+        "FJ1551",
+        "FJ1551M"
+      ],
+      "meshLabel": [
+        "interspinalis thoracis"
+      ],
+      "status": "미등록",
+      "priority": "A",
+      "topic": "등과 허리의 구간",
+      "scopeNote": "",
+      "matchCount": 0,
+      "unflaggedPmids": [],
+      "heldPmids": [],
+      "suggestionAllowed": false
+    },
+    "2293": {
+      "area": "목 뒤와 깊은 등",
+      "name": "목가시사이근군",
+      "appId": null,
+      "keywords": [
+        "interspinales cervicis",
+        "interspinales colli",
+        "cervical interspinales"
+      ],
+      "meshes": [
+        "FJ1552",
+        "FJ1552M"
+      ],
+      "meshLabel": [
+        "set of interspinales cervicis"
+      ],
+      "status": "미등록",
+      "priority": "C",
+      "topic": "목의 작은 층",
+      "scopeNote": "",
+      "matchCount": 0,
+      "unflaggedPmids": [],
+      "heldPmids": [],
+      "suggestionAllowed": false
+    },
+    "2295": {
+      "area": "목 뒤와 깊은 등",
+      "name": "허리 안쪽가로돌기사이근군",
+      "appId": null,
+      "keywords": [
+        "medial lumbar intertransversarius",
+        "intertransversarii mediales lumborum"
+      ],
+      "meshes": [
+        "FJ1548",
+        "FJ1548M"
+      ],
+      "meshLabel": [
+        "medial lumbar intertransversarius"
+      ],
+      "status": "미등록",
+      "priority": "A",
+      "topic": "등과 허리의 구간",
+      "scopeNote": "",
+      "matchCount": 0,
+      "unflaggedPmids": [],
+      "heldPmids": [],
+      "suggestionAllowed": false
+    },
+    "2296": {
+      "area": "목 뒤와 깊은 등",
+      "name": "등가로돌기사이근군",
+      "appId": null,
+      "keywords": [
+        "intertransversarii thoracis",
+        "thoracic intertransversarii"
+      ],
+      "meshes": [],
+      "meshLabel": [],
+      "status": "미등록",
+      "priority": "A",
+      "topic": "등과 허리의 구간",
+      "scopeNote": "",
+      "matchCount": 0,
+      "unflaggedPmids": [],
+      "heldPmids": [],
+      "suggestionAllowed": false
+    },
+    "2297": {
+      "area": "목 뒤와 깊은 등",
+      "name": "목 뒤가로돌기사이근 안쪽군",
+      "appId": null,
+      "keywords": [
+        "medial posterior intertransversarii colli",
+        "intertransversarii posteriores mediales cervicis"
+      ],
+      "meshes": [],
+      "meshLabel": [],
+      "status": "미등록",
+      "priority": "C",
+      "topic": "목의 작은 층",
+      "scopeNote": "",
+      "matchCount": 0,
+      "unflaggedPmids": [],
+      "heldPmids": [],
+      "suggestionAllowed": false
+    },
+    "2301": {
+      "area": "가슴과 호흡",
+      "name": "대흉근",
+      "appId": "pectoralis_major",
+      "keywords": [
+        "pectoralis major"
+      ],
+      "meshes": [
+        "FJ1446",
+        "FJ1446M",
+        "FJ1464",
+        "FJ1464M",
+        "FJ1447",
+        "FJ1447M"
+      ],
+      "meshLabel": [],
+      "status": "등록",
+      "commonActivities": [
+        "shoulder3"
+      ],
+      "proposedPracticeIn": [
+        "shoulder3"
+      ],
+      "wristFocusIn": [],
+      "peerId": "deltoid",
+      "role": "공통 첫 연습 연결",
+      "comparisonGroupOnly": false,
+      "scopeNote": ""
+    },
+    "2305": {
+      "area": "가슴과 호흡",
+      "name": "소흉근",
+      "appId": "pectoralis_minor",
+      "keywords": [
+        "pectoralis minor"
+      ],
+      "meshes": [
+        "FJ1456",
+        "FJ1456M"
+      ],
+      "meshLabel": [],
+      "status": "등록",
+      "commonActivities": [
+        "shoulder3"
+      ],
+      "proposedPracticeIn": [],
+      "wristFocusIn": [],
+      "peerId": "serratus",
+      "role": "상황 설명",
+      "comparisonGroupOnly": false,
+      "scopeNote": ""
+    },
+    "2306": {
+      "area": "가슴과 호흡",
+      "name": "쇄골하근",
+      "appId": "subclavius",
+      "keywords": [
+        "subclavius"
+      ],
+      "meshes": [
+        "FJ1460",
+        "FJ1460M"
+      ],
+      "meshLabel": [],
+      "status": "등록",
+      "commonActivities": [],
+      "proposedPracticeIn": [],
+      "wristFocusIn": [],
+      "peerId": "pectoralis_minor",
+      "role": "구조 안내",
+      "comparisonGroupOnly": false,
+      "scopeNote": ""
+    },
+    "2307": {
+      "area": "가슴과 호흡",
+      "name": "전거근",
+      "appId": "serratus",
+      "keywords": [
+        "serratus anterior"
+      ],
+      "meshes": [
+        "FJ1459",
+        "FJ1459M"
+      ],
+      "meshLabel": [],
+      "status": "등록",
+      "commonActivities": [
+        "shoulder1",
+        "shoulder3"
+      ],
+      "proposedPracticeIn": [
+        "shoulder1",
+        "shoulder3"
+      ],
+      "wristFocusIn": [],
+      "peerId": "trapezius",
+      "role": "공통 첫 연습 연결",
+      "comparisonGroupOnly": false,
+      "scopeNote": ""
+    },
+    "2309": {
+      "area": "가슴과 호흡",
+      "name": "긴갈비올림근군",
+      "appId": null,
+      "keywords": [
+        "levatores costarum longi",
+        "levatores longi costarum"
+      ],
+      "meshes": [
+        "FJ1463",
+        "FJ1463M"
+      ],
+      "meshLabel": [
+        "set of levatores costarum longi"
+      ],
+      "status": "미등록",
+      "priority": "C",
+      "topic": "등·가슴벽과 호흡",
+      "scopeNote": "",
+      "matchCount": 0,
+      "unflaggedPmids": [],
+      "heldPmids": [],
+      "suggestionAllowed": false
+    },
+    "2310": {
+      "area": "가슴과 호흡",
+      "name": "짧은갈비올림근군",
+      "appId": null,
+      "keywords": [
+        "levatores costarum breves",
+        "levatores breves costarum"
+      ],
+      "meshes": [
+        "FJ1462",
+        "FJ1462M"
+      ],
+      "meshLabel": [
+        "set of levatores costarum breves"
+      ],
+      "status": "미등록",
+      "priority": "C",
+      "topic": "등·가슴벽과 호흡",
+      "scopeNote": "",
+      "matchCount": 0,
+      "unflaggedPmids": [],
+      "heldPmids": [],
+      "suggestionAllowed": false
+    },
+    "2311": {
+      "area": "가슴과 호흡",
+      "name": "외늑간근",
+      "appId": "external_intercostal",
+      "keywords": [
+        "external intercostal"
+      ],
+      "meshes": [
+        "FJ1451",
+        "FJ1451M"
+      ],
+      "meshLabel": [],
+      "status": "등록",
+      "commonActivities": [],
+      "proposedPracticeIn": [],
+      "wristFocusIn": [],
+      "peerId": "internal_intercostal",
+      "role": "구조 안내",
+      "comparisonGroupOnly": false,
+      "scopeNote": ""
+    },
+    "2312": {
+      "area": "가슴과 호흡",
+      "name": "내늑간근",
+      "appId": "internal_intercostal",
+      "keywords": [
+        "internal intercostal"
+      ],
+      "meshes": [
+        "FJ1455",
+        "FJ1455M"
+      ],
+      "meshLabel": [],
+      "status": "등록",
+      "commonActivities": [],
+      "proposedPracticeIn": [],
+      "wristFocusIn": [],
+      "peerId": "external_intercostal",
+      "role": "구조 안내",
+      "comparisonGroupOnly": false,
+      "scopeNote": ""
+    },
+    "2313": {
+      "area": "가슴과 호흡",
+      "name": "맨속갈비사이근군",
+      "appId": null,
+      "keywords": [
+        "innermost intercostal",
+        "intercostales intimi"
+      ],
+      "meshes": [
+        "FJ1454",
+        "FJ1454M"
+      ],
+      "meshLabel": [
+        "innermost intercostal muscle"
+      ],
+      "status": "미등록",
+      "priority": "C",
+      "topic": "등·가슴벽과 호흡",
+      "scopeNote": "",
+      "matchCount": 1,
+      "unflaggedPmids": [
+        "30855905"
+      ],
+      "heldPmids": [],
+      "suggestionAllowed": false
+    },
+    "2314": {
+      "area": "가슴과 호흡",
+      "name": "갈비밑근군",
+      "appId": null,
+      "keywords": [
+        "subcostales",
+        "subcostal muscles"
+      ],
+      "meshes": [],
+      "meshLabel": [],
+      "status": "미등록",
+      "priority": "C",
+      "topic": "등·가슴벽과 호흡",
+      "scopeNote": "",
+      "matchCount": 1,
+      "unflaggedPmids": [
+        "30855905"
+      ],
+      "heldPmids": [],
+      "suggestionAllowed": false
+    },
+    "2315": {
+      "area": "가슴과 호흡",
+      "name": "가슴가로근",
+      "appId": null,
+      "keywords": [
+        "transversus thoracis"
+      ],
+      "meshes": [
+        "FJ1461",
+        "FJ1461M"
+      ],
+      "meshLabel": [
+        "transversus thoracis"
+      ],
+      "status": "미등록",
+      "priority": "C",
+      "topic": "등·가슴벽과 호흡",
+      "scopeNote": "",
+      "matchCount": 1,
+      "unflaggedPmids": [
+        "30855905"
+      ],
+      "heldPmids": [],
+      "suggestionAllowed": false
+    },
+    "2327": {
+      "area": "가슴과 호흡",
+      "name": "가로막",
+      "appId": null,
+      "keywords": [
+        "diaphragm",
+        "diaphragmatic muscle"
+      ],
+      "meshes": [
+        "FJ3131"
+      ],
+      "meshLabel": [
+        "diaphragm"
+      ],
+      "status": "미등록",
+      "priority": "C",
+      "topic": "등·가슴벽과 호흡",
+      "scopeNote": "동음이의어와 호흡 맥락 확인",
+      "matchCount": 91,
+      "unflaggedPmids": [
+        "2526721",
+        "2529235",
+        "2532129",
+        "2932990",
+        "4020686",
+        "6238017",
+        "7738561",
+        "8275793",
+        "8458783",
+        "8466124",
+        "8519384",
+        "8882998",
+        "8904553",
+        "9150337",
+        "9623696",
+        "9722205",
+        "10904223",
+        "15489255",
+        "16143282",
+        "19265064",
+        "21285244",
+        "21447433",
+        "22682605",
+        "23504646",
+        "23733642",
+        "24746054",
+        "25040551",
+        "25051355",
+        "25131034",
+        "25248344",
+        "25900327",
+        "25919750",
+        "26258451",
+        "27077252",
+        "27134409",
+        "27879816",
+        "28119875",
+        "28130260",
+        "28820662",
+        "28977266",
+        "29262242",
+        "29410587",
+        "29683923",
+        "29730974",
+        "30640585",
+        "30855905",
+        "31151409",
+        "31268513",
+        "31424761",
+        "31568991",
+        "31771272",
+        "32250328",
+        "32644681",
+        "32709430",
+        "32723857",
+        "33324048",
+        "33671202",
+        "33875492",
+        "33955264",
+        "34454573",
+        "34657872",
+        "35046839",
+        "35112930",
+        "36915106",
+        "37090789",
+        "37484600",
+        "37858261",
+        "37923886",
+        "37949564",
+        "38074147",
+        "38099468",
+        "38283673",
+        "39451633",
+        "39653565",
+        "39679113",
+        "39705260",
+        "39774113",
+        "40025463",
+        "40565470",
+        "40570773",
+        "40721517",
+        "40954640",
+        "41155771",
+        "42288246",
+        "42342294",
+        "42659443",
+        "42801280"
+      ],
+      "heldPmids": [
+        "18084174",
+        "18218914",
+        "27885969",
+        "41165227"
+      ],
+      "suggestionAllowed": false
+    },
+    "2357": {
+      "area": "복벽과 허리",
+      "name": "복직근",
+      "appId": "rectus_abdominis",
+      "keywords": [
+        "rectus abdominis"
+      ],
+      "meshes": [
+        "rectus_abdominis_r",
+        "rectus_abdominis_l"
+      ],
+      "meshLabel": [],
+      "status": "등록",
+      "commonActivities": [],
+      "proposedPracticeIn": [],
+      "wristFocusIn": [],
+      "peerId": "external_oblique",
+      "role": "구조 안내",
+      "comparisonGroupOnly": false,
+      "scopeNote": ""
+    },
+    "2363": {
+      "area": "복벽과 허리",
+      "name": "배세모근",
+      "appId": null,
+      "keywords": [
+        "pyramidalis"
+      ],
+      "meshes": [],
+      "meshLabel": [],
+      "status": "미등록",
+      "priority": "C",
+      "topic": "배의 작은 구조",
+      "scopeNote": "복벽 문맥의 pyramidalis만 검토",
+      "matchCount": 1,
+      "unflaggedPmids": [
+        "37985575"
+      ],
+      "heldPmids": [],
+      "suggestionAllowed": false
+    },
+    "2364": {
+      "area": "복벽과 허리",
+      "name": "외복사근",
+      "appId": "external_oblique",
+      "keywords": [
+        "external oblique"
+      ],
+      "meshes": [
+        "FJ1452",
+        "FJ1452M"
+      ],
+      "meshLabel": [],
+      "status": "등록",
+      "commonActivities": [],
+      "proposedPracticeIn": [],
+      "wristFocusIn": [],
+      "peerId": "internal_oblique",
+      "role": "구조 안내",
+      "comparisonGroupOnly": false,
+      "scopeNote": ""
+    },
+    "2373": {
+      "area": "복벽과 허리",
+      "name": "내복사근",
+      "appId": "internal_oblique",
+      "keywords": [
+        "internal oblique"
+      ],
+      "meshes": [
+        "internal_oblique_r",
+        "internal_oblique_l"
+      ],
+      "meshLabel": [],
+      "status": "등록",
+      "commonActivities": [],
+      "proposedPracticeIn": [],
+      "wristFocusIn": [],
+      "peerId": "external_oblique",
+      "role": "구조 안내",
+      "comparisonGroupOnly": false,
+      "scopeNote": ""
+    },
+    "2375": {
+      "area": "복벽과 허리",
+      "name": "복횡근",
+      "appId": "transversus_abdominis",
+      "keywords": [
+        "transversus abdominis"
+      ],
+      "meshes": [
+        "transversus_abdominis_r",
+        "transversus_abdominis_l"
+      ],
+      "meshLabel": [],
+      "status": "등록",
+      "commonActivities": [],
+      "proposedPracticeIn": [],
+      "wristFocusIn": [],
+      "peerId": "internal_oblique",
+      "role": "구조 안내",
+      "comparisonGroupOnly": false,
+      "scopeNote": ""
+    },
+    "2382": {
+      "area": "복벽과 허리",
+      "name": "요방형근",
+      "appId": "quadratus_lumborum",
+      "keywords": [
+        "quadratus lumborum"
+      ],
+      "meshes": [
+        "quadratus_lumborum_r",
+        "quadratus_lumborum_l"
+      ],
+      "meshLabel": [],
+      "status": "등록",
+      "commonActivities": [
+        "lumbar2"
+      ],
+      "proposedPracticeIn": [
+        "lumbar2"
+      ],
+      "wristFocusIn": [],
+      "peerId": "lumbar",
+      "role": "공통 첫 연습 연결",
+      "comparisonGroupOnly": false,
+      "scopeNote": ""
+    },
+    "2452": {
+      "area": "어깨와 위팔",
+      "name": "삼각근",
+      "appId": "deltoid",
+      "keywords": [
+        "deltoid"
+      ],
+      "meshes": [
+        "FJ1467",
+        "FJ1467M",
+        "FJ1468",
+        "FJ1468M",
+        "FJ1513",
+        "FJ1513M"
+      ],
+      "meshLabel": [],
+      "status": "등록",
+      "commonActivities": [
+        "shoulder1"
+      ],
+      "proposedPracticeIn": [],
+      "wristFocusIn": [],
+      "peerId": "supraspinatus",
+      "role": "상황 설명",
+      "comparisonGroupOnly": false,
+      "scopeNote": ""
+    },
+    "2457": {
+      "area": "어깨와 위팔",
+      "name": "극상근",
+      "appId": "supraspinatus",
+      "keywords": [
+        "supraspinatus"
+      ],
+      "meshes": [
+        "FJ1506",
+        "FJ1506M"
+      ],
+      "meshLabel": [],
+      "status": "등록",
+      "commonActivities": [
+        "shoulder1"
+      ],
+      "proposedPracticeIn": [],
+      "wristFocusIn": [],
+      "peerId": "deltoid",
+      "role": "상황 설명",
+      "comparisonGroupOnly": false,
+      "scopeNote": ""
+    },
+    "2458": {
+      "area": "어깨와 위팔",
+      "name": "극하근",
+      "appId": "infraspinatus",
+      "keywords": [
+        "infraspinatus"
+      ],
+      "meshes": [
+        "FJ1500",
+        "FJ1500M"
+      ],
+      "meshLabel": [],
+      "status": "등록",
+      "commonActivities": [
+        "shoulder2"
+      ],
+      "proposedPracticeIn": [],
+      "wristFocusIn": [],
+      "peerId": "teres_minor",
+      "role": "상황 설명",
+      "comparisonGroupOnly": false,
+      "scopeNote": ""
+    },
+    "2459": {
+      "area": "어깨와 위팔",
+      "name": "소원근",
+      "appId": "teres_minor",
+      "keywords": [
+        "teres minor"
+      ],
+      "meshes": [
+        "FJ1508",
+        "FJ1508M"
+      ],
+      "meshLabel": [],
+      "status": "등록",
+      "commonActivities": [
+        "shoulder2"
+      ],
+      "proposedPracticeIn": [],
+      "wristFocusIn": [],
+      "peerId": "infraspinatus",
+      "role": "상황 설명",
+      "comparisonGroupOnly": false,
+      "scopeNote": ""
+    },
+    "2460": {
+      "area": "어깨와 위팔",
+      "name": "견갑하근",
+      "appId": "subscapularis",
+      "keywords": [
+        "subscapularis"
+      ],
+      "meshes": [
+        "FJ1504",
+        "FJ1504M"
+      ],
+      "meshLabel": [],
+      "status": "등록",
+      "commonActivities": [
+        "shoulder2"
+      ],
+      "proposedPracticeIn": [],
+      "wristFocusIn": [],
+      "peerId": "infraspinatus",
+      "role": "상황 설명",
+      "comparisonGroupOnly": false,
+      "scopeNote": ""
+    },
+    "2462": {
+      "area": "어깨와 위팔",
+      "name": "큰원근",
+      "appId": null,
+      "keywords": [
+        "teres major"
+      ],
+      "meshes": [
+        "FJ1507",
+        "FJ1507M"
+      ],
+      "meshLabel": [
+        "teres major"
+      ],
+      "status": "미등록",
+      "priority": "B",
+      "topic": "어깨와 등",
+      "scopeNote": "",
+      "matchCount": 27,
+      "unflaggedPmids": [
+        "10763723",
+        "20610066",
+        "21091416",
+        "21232986",
+        "21710606",
+        "26491615",
+        "26740950",
+        "28347577",
+        "30411350",
+        "30735521",
+        "31668905",
+        "32720852",
+        "34562751",
+        "34968688",
+        "35137607",
+        "36535589",
+        "37720893",
+        "37734741",
+        "38073907",
+        "38613614",
+        "39242073",
+        "40300908",
+        "40432931",
+        "40925850",
+        "41235345",
+        "41551966"
+      ],
+      "heldPmids": [
+        "40454541"
+      ],
+      "suggestionAllowed": false
+    },
+    "2464": {
+      "area": "어깨와 위팔",
+      "name": "위팔두갈래근",
+      "appId": "biceps",
+      "keywords": [
+        "biceps brachii"
+      ],
+      "meshes": [
+        "FJ1512",
+        "FJ1512M",
+        "FJ1478",
+        "FJ1478M"
+      ],
+      "meshLabel": [],
+      "status": "등록",
+      "commonActivities": [
+        "upperarm1",
+        "upperarm3",
+        "elbow1"
+      ],
+      "proposedPracticeIn": [
+        "upperarm1",
+        "upperarm3",
+        "elbow1"
+      ],
+      "wristFocusIn": [],
+      "peerId": "brachialis",
+      "role": "공통 첫 연습 연결",
+      "comparisonGroupOnly": false,
+      "scopeNote": ""
+    },
+    "2468": {
+      "area": "어깨와 위팔",
+      "name": "오훼완근",
+      "appId": "coracobrachialis",
+      "keywords": [
+        "coracobrachialis"
+      ],
+      "meshes": [
+        "FJ1488",
+        "FJ1488M"
+      ],
+      "meshLabel": [],
+      "status": "등록",
+      "commonActivities": [
+        "upperarm3"
+      ],
+      "proposedPracticeIn": [],
+      "wristFocusIn": [],
+      "peerId": "biceps",
+      "role": "상황 설명",
+      "comparisonGroupOnly": false,
+      "scopeNote": ""
+    },
+    "2469": {
+      "area": "어깨와 위팔",
+      "name": "상완근",
+      "appId": "brachialis",
+      "keywords": [
+        "brachialis"
+      ],
+      "meshes": [
+        "FJ1486",
+        "FJ1486M"
+      ],
+      "meshLabel": [],
+      "status": "등록",
+      "commonActivities": [
+        "upperarm1",
+        "elbow1"
+      ],
+      "proposedPracticeIn": [
+        "upperarm1",
+        "elbow1"
+      ],
+      "wristFocusIn": [],
+      "peerId": "biceps",
+      "role": "공통 첫 연습 연결",
+      "comparisonGroupOnly": false,
+      "scopeNote": ""
+    },
+    "2471": {
+      "area": "어깨와 위팔",
+      "name": "위팔세갈래근",
+      "appId": "triceps",
+      "keywords": [
+        "triceps brachii"
+      ],
+      "meshes": [
+        "FJ1479",
+        "FJ1479M",
+        "FJ1480",
+        "FJ1480M",
+        "FJ1477",
+        "FJ1477M"
+      ],
+      "meshLabel": [],
+      "status": "등록",
+      "commonActivities": [
+        "upperarm2",
+        "elbow2"
+      ],
+      "proposedPracticeIn": [
+        "upperarm2",
+        "elbow2"
+      ],
+      "wristFocusIn": [],
+      "peerId": "anconeus",
+      "role": "공통 첫 연습 연결",
+      "comparisonGroupOnly": false,
+      "scopeNote": ""
+    },
+    "2475": {
+      "area": "어깨와 위팔",
+      "name": "팔꿈치관절근",
+      "appId": null,
+      "keywords": [
+        "articularis cubiti",
+        "subanconeus"
+      ],
+      "meshes": [],
+      "meshLabel": [],
+      "status": "미등록",
+      "priority": "C",
+      "topic": "팔꿈치의 작은 구조",
+      "scopeNote": "",
+      "matchCount": 0,
+      "unflaggedPmids": [],
+      "heldPmids": [],
+      "suggestionAllowed": false
+    },
+    "2478": {
+      "area": "아래팔과 손목",
+      "name": "원엎침근",
+      "appId": "pronator",
+      "keywords": [
+        "pronator teres"
+      ],
+      "meshes": [
+        "FJ1474",
+        "FJ1474M",
+        "FJ1516",
+        "FJ1516M"
+      ],
+      "meshLabel": [],
+      "status": "등록",
+      "commonActivities": [
+        "elbow3",
+        "forearm1"
+      ],
+      "proposedPracticeIn": [
+        "elbow3",
+        "forearm1"
+      ],
+      "wristFocusIn": [
+        "twist.1",
+        "twist.2"
+      ],
+      "peerId": "pronator_quadratus",
+      "role": "공통 첫 연습 연결",
+      "comparisonGroupOnly": false,
+      "scopeNote": ""
+    },
+    "2481": {
+      "area": "아래팔과 손목",
+      "name": "노쪽손목굽힘근",
+      "appId": "flexor",
+      "keywords": [
+        "flexor carpi radialis"
+      ],
+      "meshes": [
+        "FJ1496",
+        "FJ1496M"
+      ],
+      "meshLabel": [],
+      "status": "등록",
+      "commonActivities": [
+        "forearm3"
+      ],
+      "proposedPracticeIn": [],
+      "wristFocusIn": [
+        "thumb.1",
+        "thumb.2",
+        "training.1",
+        "training.2"
+      ],
+      "peerId": "flexor_carpi_ulnaris",
+      "role": "손목 설명에 연결",
+      "comparisonGroupOnly": false,
+      "scopeNote": ""
+    },
+    "2482": {
+      "area": "아래팔과 손목",
+      "name": "긴손바닥근",
+      "appId": null,
+      "keywords": [
+        "palmaris longus"
+      ],
+      "meshes": [
+        "FJ1502",
+        "FJ1502M"
+      ],
+      "meshLabel": [
+        "palmaris longus"
+      ],
+      "status": "미등록",
+      "priority": "B",
+      "topic": "손가락별 움직임",
+      "scopeNote": "",
+      "matchCount": 25,
+      "unflaggedPmids": [
+        "9144615",
+        "11708710",
+        "17574470",
+        "19410990",
+        "21906316",
+        "25549191",
+        "25765117",
+        "27796190",
+        "28723005",
+        "28774248",
+        "29178622",
+        "29305049",
+        "31971749",
+        "32093993",
+        "32310590",
+        "32790091",
+        "33038920",
+        "36062588",
+        "37269095",
+        "38794079",
+        "41933492"
+      ],
+      "heldPmids": [
+        "12584973",
+        "1401782",
+        "26631144",
+        "6313797"
+      ],
+      "suggestionAllowed": false
+    },
+    "2483": {
+      "area": "아래팔과 손목",
+      "name": "척측수근굴근",
+      "appId": "flexor_carpi_ulnaris",
+      "keywords": [
+        "flexor carpi ulnaris"
+      ],
+      "meshes": [
+        "FJ1473",
+        "FJ1473M",
+        "FJ1518",
+        "FJ1518M"
+      ],
+      "meshLabel": [],
+      "status": "등록",
+      "commonActivities": [
+        "forearm3"
+      ],
+      "proposedPracticeIn": [],
+      "wristFocusIn": [
+        "load.1",
+        "load.2",
+        "training.1",
+        "training.2"
+      ],
+      "peerId": "flexor",
+      "role": "손목 설명에 연결",
+      "comparisonGroupOnly": false,
+      "scopeNote": ""
+    },
+    "2486": {
+      "area": "아래팔과 손목",
+      "name": "천지굴근",
+      "appId": "flexor_digitorum_superficialis",
+      "keywords": [
+        "flexor digitorum superficialis"
+      ],
+      "meshes": [
+        "FJ1475",
+        "FJ1475M",
+        "FJ1499",
+        "FJ1499M"
+      ],
+      "meshLabel": [],
+      "status": "등록",
+      "commonActivities": [
+        "forearm3",
+        "hand2"
+      ],
+      "proposedPracticeIn": [
+        "forearm3",
+        "hand2"
+      ],
+      "wristFocusIn": [],
+      "peerId": "flexor_digitorum_profundus",
+      "role": "공통 첫 연습 연결",
+      "comparisonGroupOnly": false,
+      "scopeNote": ""
+    },
+    "2491": {
+      "area": "아래팔과 손목",
+      "name": "심지굴근",
+      "appId": "flexor_digitorum_profundus",
+      "keywords": [
+        "flexor digitorum profundus"
+      ],
+      "meshes": [
+        "FJ1497",
+        "FJ1497M"
+      ],
+      "meshLabel": [],
+      "status": "등록",
+      "commonActivities": [
+        "hand2"
+      ],
+      "proposedPracticeIn": [
+        "hand2"
+      ],
+      "wristFocusIn": [],
+      "peerId": "flexor_digitorum_superficialis",
+      "role": "공통 첫 연습 연결",
+      "comparisonGroupOnly": false,
+      "scopeNote": ""
+    },
+    "2492": {
+      "area": "아래팔과 손목",
+      "name": "긴엄지굽힘근",
+      "appId": null,
+      "keywords": [
+        "flexor pollicis longus"
+      ],
+      "meshes": [
+        "FJ1498",
+        "FJ1498M"
+      ],
+      "meshLabel": [
+        "flexor pollicis longus"
+      ],
+      "status": "미등록",
+      "priority": "A",
+      "topic": "손목과 엄지",
+      "scopeNote": "",
+      "matchCount": 33,
+      "unflaggedPmids": [
+        "1447249",
+        "3978944",
+        "3980932",
+        "9742419",
+        "10521631",
+        "10619102",
+        "15029937",
+        "15240764",
+        "16473677",
+        "18467366",
+        "20709465",
+        "21611763",
+        "23916783",
+        "25549191",
+        "27233589",
+        "28986075",
+        "29439365",
+        "30760136",
+        "30768639",
+        "31054438",
+        "31534172",
+        "31690153",
+        "31971749",
+        "32470872",
+        "33992816",
+        "36842405",
+        "37529160",
+        "39536210",
+        "39762220",
+        "40954627",
+        "40979475",
+        "41755658"
+      ],
+      "heldPmids": [
+        "1401782"
+      ],
+      "suggestionAllowed": false
+    },
+    "2493": {
+      "area": "아래팔과 손목",
+      "name": "방형회내근",
+      "appId": "pronator_quadratus",
+      "keywords": [
+        "pronator quadratus"
+      ],
+      "meshes": [
+        "FJ1503",
+        "FJ1503M"
+      ],
+      "meshLabel": [],
+      "status": "등록",
+      "commonActivities": [
+        "forearm1"
+      ],
+      "proposedPracticeIn": [
+        "forearm1"
+      ],
+      "wristFocusIn": [],
+      "peerId": "pronator",
+      "role": "공통 첫 연습 연결",
+      "comparisonGroupOnly": false,
+      "scopeNote": ""
+    },
+    "2496": {
+      "area": "아래팔과 손목",
+      "name": "위팔노근",
+      "appId": "brachioradialis",
+      "keywords": [
+        "brachioradialis"
+      ],
+      "meshes": [
+        "FJ1487",
+        "FJ1487M"
+      ],
+      "meshLabel": [],
+      "status": "등록",
+      "commonActivities": [
+        "upperarm1",
+        "elbow1"
+      ],
+      "proposedPracticeIn": [
+        "upperarm1",
+        "elbow1"
+      ],
+      "wristFocusIn": [],
+      "peerId": "brachialis",
+      "role": "공통 첫 연습 연결",
+      "comparisonGroupOnly": false,
+      "scopeNote": ""
+    },
+    "2497": {
+      "area": "아래팔과 손목",
+      "name": "긴노쪽손목폄근",
+      "appId": "extensor",
+      "keywords": [
+        "extensor carpi radialis longus"
+      ],
+      "meshes": [
+        "FJ1490",
+        "FJ1490M"
+      ],
+      "meshLabel": [],
+      "status": "등록",
+      "commonActivities": [
+        "forearm2"
+      ],
+      "proposedPracticeIn": [],
+      "wristFocusIn": [
+        "grasp.1",
+        "grasp.2",
+        "thumb.1",
+        "thumb.2",
+        "desk.1",
+        "desk.2"
+      ],
+      "peerId": "extensor_carpi_radialis_brevis",
+      "role": "손목 설명에 연결",
+      "comparisonGroupOnly": false,
+      "scopeNote": ""
+    },
+    "2499": {
+      "area": "아래팔과 손목",
+      "name": "단요측수근신근",
+      "appId": "extensor_carpi_radialis_brevis",
+      "keywords": [
+        "extensor carpi radialis brevis"
+      ],
+      "meshes": [
+        "FJ1489",
+        "FJ1489M"
+      ],
+      "meshLabel": [],
+      "status": "등록",
+      "commonActivities": [
+        "elbow3",
+        "forearm2"
+      ],
+      "proposedPracticeIn": [],
+      "wristFocusIn": [
+        "grasp.1",
+        "grasp.2",
+        "thumb.1",
+        "thumb.2",
+        "desk.1",
+        "desk.2",
+        "training.1",
+        "training.2"
+      ],
+      "peerId": "extensor",
+      "role": "손목 설명에 연결",
+      "comparisonGroupOnly": false,
+      "scopeNote": ""
+    },
+    "2500": {
+      "area": "아래팔과 손목",
+      "name": "총지신근",
+      "appId": "extensor_digitorum_communis",
+      "keywords": [
+        "extensor digitorum communis"
+      ],
+      "meshes": [
+        "FJ1492",
+        "FJ1492M"
+      ],
+      "meshLabel": [],
+      "status": "등록",
+      "commonActivities": [
+        "hand2"
+      ],
+      "proposedPracticeIn": [
+        "hand2"
+      ],
+      "wristFocusIn": [],
+      "peerId": "flexor_digitorum_superficialis",
+      "role": "공통 첫 연습 연결",
+      "comparisonGroupOnly": false,
+      "scopeNote": ""
+    },
+    "2506": {
+      "area": "아래팔과 손목",
+      "name": "새끼폄근",
+      "appId": null,
+      "keywords": [
+        "extensor digiti minimi",
+        "extensor digiti quinti"
+      ],
+      "meshes": [
+        "FJ1491",
+        "FJ1491M"
+      ],
+      "meshLabel": [
+        "extensor digiti minimi"
+      ],
+      "status": "미등록",
+      "priority": "B",
+      "topic": "손가락별 움직임",
+      "scopeNote": "",
+      "matchCount": 7,
+      "unflaggedPmids": [
+        "9195420",
+        "9607655",
+        "18650306",
+        "28723005",
+        "32310590",
+        "35233818",
+        "40710900"
+      ],
+      "heldPmids": [],
+      "suggestionAllowed": false
+    },
+    "2507": {
+      "area": "아래팔과 손목",
+      "name": "척측수근신근",
+      "appId": "extensor_carpi_ulnaris",
+      "keywords": [
+        "extensor carpi ulnaris"
+      ],
+      "meshes": [
+        "FJ1472",
+        "FJ1472M",
+        "FJ1517",
+        "FJ1517M"
+      ],
+      "meshLabel": [],
+      "status": "등록",
+      "commonActivities": [
+        "forearm2"
+      ],
+      "proposedPracticeIn": [],
+      "wristFocusIn": [
+        "grasp.1",
+        "grasp.2",
+        "load.1",
+        "load.2",
+        "desk.1",
+        "desk.2",
+        "training.1",
+        "training.2"
+      ],
+      "peerId": "flexor_carpi_ulnaris",
+      "role": "손목 설명에 연결",
+      "comparisonGroupOnly": false,
+      "scopeNote": ""
+    },
+    "2510": {
+      "area": "아래팔과 손목",
+      "name": "주근",
+      "appId": "anconeus",
+      "keywords": [
+        "anconeus"
+      ],
+      "meshes": [
+        "FJ1485",
+        "FJ1485M"
+      ],
+      "meshLabel": [],
+      "status": "등록",
+      "commonActivities": [
+        "elbow2"
+      ],
+      "proposedPracticeIn": [
+        "elbow2"
+      ],
+      "wristFocusIn": [],
+      "peerId": "triceps",
+      "role": "공통 첫 연습 연결",
+      "comparisonGroupOnly": false,
+      "scopeNote": ""
+    },
+    "2512": {
+      "area": "아래팔과 손목",
+      "name": "회외근",
+      "appId": "supinator_muscle",
+      "keywords": [
+        "supinator muscle"
+      ],
+      "meshes": [
+        "FJ1505",
+        "FJ1505M"
+      ],
+      "meshLabel": [],
+      "status": "등록",
+      "commonActivities": [
+        "elbow3",
+        "forearm1"
+      ],
+      "proposedPracticeIn": [
+        "elbow3",
+        "forearm1"
+      ],
+      "wristFocusIn": [
+        "twist.1",
+        "twist.2"
+      ],
+      "peerId": "biceps",
+      "role": "공통 첫 연습 연결",
+      "comparisonGroupOnly": false,
+      "scopeNote": ""
+    },
+    "2515": {
+      "area": "아래팔과 손목",
+      "name": "집게폄근",
+      "appId": null,
+      "keywords": [
+        "extensor indicis",
+        "extensor indicis proprius"
+      ],
+      "meshes": [
+        "FJ1493",
+        "FJ1493M"
+      ],
+      "meshLabel": [
+        "extensor indicis"
+      ],
+      "status": "미등록",
+      "priority": "B",
+      "topic": "손가락별 움직임",
+      "scopeNote": "",
+      "matchCount": 18,
+      "unflaggedPmids": [
+        "1018085",
+        "9195420",
+        "17117002",
+        "17336845",
+        "17852312",
+        "18650306",
+        "19045521",
+        "19598326",
+        "19770195",
+        "24095151",
+        "25762889",
+        "28094764",
+        "32310590",
+        "33038920",
+        "37269095",
+        "41952746"
+      ],
+      "heldPmids": [
+        "1401782",
+        "17415245"
+      ],
+      "suggestionAllowed": false
+    },
+    "2516": {
+      "area": "아래팔과 손목",
+      "name": "긴엄지폄근",
+      "appId": null,
+      "keywords": [
+        "extensor pollicis longus"
+      ],
+      "meshes": [
+        "FJ1495",
+        "FJ1495M"
+      ],
+      "meshLabel": [
+        "extensor pollicis longus"
+      ],
+      "status": "미등록",
+      "priority": "A",
+      "topic": "손목과 엄지",
+      "scopeNote": "",
+      "matchCount": 18,
+      "unflaggedPmids": [
+        "3978944",
+        "3980932",
+        "10619102",
+        "17336845",
+        "21886545",
+        "26180311",
+        "27796190",
+        "31004460",
+        "31054438",
+        "32093993",
+        "33232025",
+        "33764926",
+        "34980436",
+        "41908090",
+        "41952746"
+      ],
+      "heldPmids": [
+        "1401782",
+        "17415245",
+        "6313797"
+      ],
+      "suggestionAllowed": false
+    },
+    "2517": {
+      "area": "아래팔과 손목",
+      "name": "긴엄지벌림근",
+      "appId": null,
+      "keywords": [
+        "abductor pollicis longus"
+      ],
+      "meshes": [
+        "FJ1484",
+        "FJ1484M"
+      ],
+      "meshLabel": [
+        "abductor pollicis longus"
+      ],
+      "status": "미등록",
+      "priority": "A",
+      "topic": "손목과 엄지",
+      "scopeNote": "",
+      "matchCount": 16,
+      "unflaggedPmids": [
+        "3980932",
+        "7559124",
+        "10619102",
+        "19138862",
+        "21715666",
+        "28723034",
+        "29305049",
+        "29477328",
+        "29911409",
+        "31054438",
+        "37777444",
+        "37852909",
+        "40120194",
+        "40129329"
+      ],
+      "heldPmids": [
+        "16703882",
+        "41331647"
+      ],
+      "suggestionAllowed": false
+    },
+    "2518": {
+      "area": "아래팔과 손목",
+      "name": "짧은엄지폄근",
+      "appId": null,
+      "keywords": [
+        "extensor pollicis brevis"
+      ],
+      "meshes": [
+        "FJ1494",
+        "FJ1494M"
+      ],
+      "meshLabel": [
+        "extensor pollicis brevis"
+      ],
+      "status": "미등록",
+      "priority": "A",
+      "topic": "손목과 엄지",
+      "scopeNote": "",
+      "matchCount": 3,
+      "unflaggedPmids": [
+        "28723034",
+        "31054438"
+      ],
+      "heldPmids": [
+        "16703882"
+      ],
+      "suggestionAllowed": false
+    },
+    "2520": {
+      "area": "손",
+      "name": "짧은손바닥근",
+      "appId": null,
+      "keywords": [
+        "palmaris brevis"
+      ],
+      "meshes": [],
+      "meshLabel": [],
+      "status": "미등록",
+      "priority": "B",
+      "topic": "손가락별 움직임",
+      "scopeNote": "",
+      "matchCount": 1,
+      "unflaggedPmids": [
+        "33232025"
+      ],
+      "heldPmids": [],
+      "suggestionAllowed": false
+    },
+    "2521": {
+      "area": "손",
+      "name": "짧은엄지벌림근",
+      "appId": "thumb",
+      "keywords": [
+        "abductor pollicis brevis"
+      ],
+      "meshes": [
+        "FJ1483",
+        "FJ1483M"
+      ],
+      "meshLabel": [],
+      "status": "등록",
+      "commonActivities": [
+        "hand1"
+      ],
+      "proposedPracticeIn": [],
+      "wristFocusIn": [],
+      "peerId": "opponens_pollicis",
+      "role": "상황 설명",
+      "comparisonGroupOnly": false,
+      "scopeNote": "앱 ID thumb는 짧은엄지벌림근만 가리킴"
+    },
+    "2522": {
+      "area": "손",
+      "name": "짧은엄지굽힘근",
+      "appId": null,
+      "keywords": [
+        "flexor pollicis brevis"
+      ],
+      "meshes": [
+        "FJ1514",
+        "FJ1514M",
+        "FJ1469",
+        "FJ1469M"
+      ],
+      "meshLabel": [
+        "superficial head of flexor pollicis brevis",
+        "flexor pollicis brevis"
+      ],
+      "status": "미등록",
+      "priority": "A",
+      "topic": "손목과 엄지",
+      "scopeNote": "좌우 검토 표시와 얕은갈래 조각의 중복 확인",
+      "matchCount": 18,
+      "unflaggedPmids": [
+        "2231424",
+        "8720784",
+        "9206075",
+        "10619102",
+        "11834104",
+        "16451762",
+        "24913412",
+        "27387078",
+        "29545767",
+        "29939558",
+        "31054438",
+        "31613187",
+        "31971749",
+        "33232025",
+        "34040655",
+        "39765426",
+        "39805349",
+        "42971018"
+      ],
+      "heldPmids": [],
+      "suggestionAllowed": false
+    },
+    "2525": {
+      "area": "손",
+      "name": "무지대립근",
+      "appId": "opponens_pollicis",
+      "keywords": [
+        "opponens pollicis"
+      ],
+      "meshes": [
+        "FJ1501",
+        "FJ1501M"
+      ],
+      "meshLabel": [],
+      "status": "등록",
+      "commonActivities": [
+        "hand1"
+      ],
+      "proposedPracticeIn": [
+        "hand1"
+      ],
+      "wristFocusIn": [],
+      "peerId": "thumb",
+      "role": "공통 첫 연습 연결",
+      "comparisonGroupOnly": false,
+      "scopeNote": ""
+    },
+    "2526": {
+      "area": "손",
+      "name": "엄지모음근",
+      "appId": null,
+      "keywords": [
+        "adductor pollicis"
+      ],
+      "meshes": [
+        "FJ1481",
+        "FJ1481M",
+        "FJ1515",
+        "FJ1515M"
+      ],
+      "meshLabel": [
+        "oblique head of adductor pollicis",
+        "transverse head of adductor pollicis"
+      ],
+      "status": "미등록",
+      "priority": "A",
+      "topic": "손목과 엄지",
+      "scopeNote": "",
+      "matchCount": 18,
+      "unflaggedPmids": [
+        "2180605",
+        "3980932",
+        "8542687",
+        "10619102",
+        "24651985",
+        "24913412",
+        "29939558",
+        "30017546",
+        "31054438",
+        "33232025",
+        "33259448",
+        "34664189",
+        "34980436",
+        "35311362",
+        "35701822",
+        "37585813",
+        "39805349"
+      ],
+      "heldPmids": [
+        "28237009"
+      ],
+      "suggestionAllowed": false
+    },
+    "2529": {
+      "area": "손",
+      "name": "새끼벌림근(손)",
+      "appId": "little",
+      "keywords": [
+        "abductor digiti minimi"
+      ],
+      "meshes": [
+        "FJ1466",
+        "FJ1466M"
+      ],
+      "meshLabel": [],
+      "status": "등록",
+      "commonActivities": [
+        "hand3"
+      ],
+      "proposedPracticeIn": [
+        "hand3"
+      ],
+      "wristFocusIn": [],
+      "peerId": "first_dorsal_interosseous",
+      "role": "공통 첫 연습 연결",
+      "comparisonGroupOnly": false,
+      "scopeNote": ""
+    },
+    "2530": {
+      "area": "손",
+      "name": "짧은새끼손가락굽힘근",
+      "appId": null,
+      "keywords": [
+        "flexor digiti minimi brevis",
+        "flexor digiti minimi manus"
+      ],
+      "meshes": [
+        "FJ1470",
+        "FJ1470M"
+      ],
+      "meshLabel": [
+        "flexor digiti minimi brevis of hand"
+      ],
+      "status": "미등록",
+      "priority": "B",
+      "topic": "손가락별 움직임",
+      "scopeNote": "",
+      "matchCount": 1,
+      "unflaggedPmids": [
+        "33232025"
+      ],
+      "heldPmids": [],
+      "suggestionAllowed": false
+    },
+    "2531": {
+      "area": "손",
+      "name": "새끼손가락맞섬근",
+      "appId": null,
+      "keywords": [
+        "opponens digiti minimi"
+      ],
+      "meshes": [
+        "FJ1482",
+        "FJ1482M"
+      ],
+      "meshLabel": [
+        "opponens digiti minimi of hand"
+      ],
+      "status": "미등록",
+      "priority": "B",
+      "topic": "손가락별 움직임",
+      "scopeNote": "",
+      "matchCount": 3,
+      "unflaggedPmids": [
+        "8720784",
+        "29939558",
+        "33232025"
+      ],
+      "heldPmids": [],
+      "suggestionAllowed": false
+    },
+    "2532": {
+      "area": "손",
+      "name": "손 벌레근군",
+      "appId": null,
+      "keywords": [
+        "lumbrical",
+        "lumbricals",
+        "lumbricales"
+      ],
+      "meshes": [
+        "FJ1510",
+        "FJ1510M"
+      ],
+      "meshLabel": [
+        "set of lumbricals of hand"
+      ],
+      "status": "미등록",
+      "priority": "B",
+      "topic": "손가락별 움직임",
+      "scopeNote": "손·발 구분. 한 파일에 여러 근육 포함",
+      "matchCount": 17,
+      "unflaggedPmids": [
+        "3189882",
+        "7209445",
+        "9350063",
+        "9673709",
+        "10638140",
+        "16225880",
+        "17926999",
+        "29939558",
+        "30819410",
+        "31536210",
+        "33232025",
+        "37353200",
+        "39544035",
+        "40995250",
+        "42971018"
+      ],
+      "heldPmids": [
+        "12584973",
+        "6313797"
+      ],
+      "suggestionAllowed": false
+    },
+    "2533": {
+      "area": "손",
+      "name": "첫째 등쪽뼈사이근(손)",
+      "appId": "first_dorsal_interosseous",
+      "keywords": [
+        "first dorsal interosseous"
+      ],
+      "meshes": [
+        "first_dorsal_interosseous_r",
+        "first_dorsal_interosseous_l"
+      ],
+      "meshLabel": [],
+      "status": "첫째만 등록",
+      "commonActivities": [
+        "hand3"
+      ],
+      "proposedPracticeIn": [
+        "hand3"
+      ],
+      "wristFocusIn": [],
+      "peerId": "little",
+      "role": "공통 첫 연습 연결",
+      "comparisonGroupOnly": true,
+      "scopeNote": "손등뼈사이근군 중 첫째만 등록. 나머지는 묶음 모델의 분리 여부 확인"
+    },
+    "2534": {
+      "area": "손",
+      "name": "손바닥쪽뼈사이근군",
+      "appId": null,
+      "keywords": [
+        "palmar interossei",
+        "palmar interosseous",
+        "volar interossei"
+      ],
+      "meshes": [
+        "FJ1511",
+        "FJ1511M"
+      ],
+      "meshLabel": [
+        "set of palmar interossei of hand"
+      ],
+      "status": "미등록",
+      "priority": "B",
+      "topic": "손가락별 움직임",
+      "scopeNote": "뼈사이근 묶음의 개별 분리 확인",
+      "matchCount": 4,
+      "unflaggedPmids": [
+        "29939558",
+        "33232025",
+        "40710900"
+      ],
+      "heldPmids": [
+        "26940402"
+      ],
+      "suggestionAllowed": false
+    },
+    "2594": {
+      "area": "고관절과 허벅지",
+      "name": "장골근",
+      "appId": "iliacus",
+      "keywords": [
+        "iliacus"
+      ],
+      "meshes": [
+        "FJ1422",
+        "FJ1422M"
+      ],
+      "meshLabel": [],
+      "status": "등록",
+      "commonActivities": [
+        "hip3"
+      ],
+      "proposedPracticeIn": [
+        "hip3"
+      ],
+      "wristFocusIn": [],
+      "peerId": "psoas_major",
+      "role": "공통 첫 연습 연결",
+      "comparisonGroupOnly": false,
+      "scopeNote": ""
+    },
+    "2595": {
+      "area": "고관절과 허벅지",
+      "name": "대요근",
+      "appId": "psoas_major",
+      "keywords": [
+        "psoas major"
+      ],
+      "meshes": [
+        "FJ1431",
+        "FJ1431M"
+      ],
+      "meshLabel": [],
+      "status": "등록",
+      "commonActivities": [
+        "lumbar3",
+        "hip3"
+      ],
+      "proposedPracticeIn": [
+        "lumbar3",
+        "hip3"
+      ],
+      "wristFocusIn": [],
+      "peerId": "iliacus",
+      "role": "공통 첫 연습 연결",
+      "comparisonGroupOnly": false,
+      "scopeNote": ""
+    },
+    "2598": {
+      "area": "고관절과 허벅지",
+      "name": "큰볼기근",
+      "appId": "maximus",
+      "keywords": [
+        "gluteus maximus"
+      ],
+      "meshes": [
+        "FJ1418",
+        "FJ1418M"
+      ],
+      "meshLabel": [],
+      "status": "등록",
+      "commonActivities": [
+        "hip1"
+      ],
+      "proposedPracticeIn": [
+        "hip1"
+      ],
+      "wristFocusIn": [],
+      "peerId": "medius",
+      "role": "공통 첫 연습 연결",
+      "comparisonGroupOnly": false,
+      "scopeNote": ""
+    },
+    "2599": {
+      "area": "고관절과 허벅지",
+      "name": "중간볼기근",
+      "appId": "medius",
+      "keywords": [
+        "gluteus medius"
+      ],
+      "meshes": [
+        "FJ1419",
+        "FJ1419M"
+      ],
+      "meshLabel": [],
+      "status": "등록",
+      "commonActivities": [
+        "hip2"
+      ],
+      "proposedPracticeIn": [
+        "hip2"
+      ],
+      "wristFocusIn": [],
+      "peerId": "gluteus_minimus",
+      "role": "공통 첫 연습 연결",
+      "comparisonGroupOnly": false,
+      "scopeNote": ""
+    },
+    "2600": {
+      "area": "고관절과 허벅지",
+      "name": "소둔근",
+      "appId": "gluteus_minimus",
+      "keywords": [
+        "gluteus minimus"
+      ],
+      "meshes": [
+        "FJ1420",
+        "FJ1420M"
+      ],
+      "meshLabel": [],
+      "status": "등록",
+      "commonActivities": [
+        "hip2"
+      ],
+      "proposedPracticeIn": [
+        "hip2"
+      ],
+      "wristFocusIn": [],
+      "peerId": "medius",
+      "role": "공통 첫 연습 연결",
+      "comparisonGroupOnly": false,
+      "scopeNote": ""
+    },
+    "2602": {
+      "area": "고관절과 허벅지",
+      "name": "대퇴근막장근",
+      "appId": "tensor_fasciae_latae",
+      "keywords": [
+        "tensor fasciae latae"
+      ],
+      "meshes": [
+        "FJ1438",
+        "FJ1438M"
+      ],
+      "meshLabel": [],
+      "status": "등록",
+      "commonActivities": [
+        "hip2"
+      ],
+      "proposedPracticeIn": [],
+      "wristFocusIn": [],
+      "peerId": "medius",
+      "role": "상황 설명",
+      "comparisonGroupOnly": false,
+      "scopeNote": ""
+    },
+    "2604": {
+      "area": "고관절과 허벅지",
+      "name": "이상근",
+      "appId": "piriformis",
+      "keywords": [
+        "piriformis"
+      ],
+      "meshes": [
+        "FJ1428",
+        "FJ1428M"
+      ],
+      "meshLabel": [],
+      "status": "등록",
+      "commonActivities": [
+        "hip3"
+      ],
+      "proposedPracticeIn": [],
+      "wristFocusIn": [],
+      "peerId": "gluteus_minimus",
+      "role": "상황 설명",
+      "comparisonGroupOnly": false,
+      "scopeNote": ""
+    },
+    "2605": {
+      "area": "고관절과 허벅지",
+      "name": "속폐쇄근",
+      "appId": null,
+      "keywords": [
+        "obturator internus",
+        "internal obturator"
+      ],
+      "meshes": [
+        "FJ1426",
+        "FJ1426M"
+      ],
+      "meshLabel": [
+        "obturator internus"
+      ],
+      "status": "미등록",
+      "priority": "A",
+      "topic": "고관절 회전",
+      "scopeNote": "",
+      "matchCount": 15,
+      "unflaggedPmids": [
+        "10327003",
+        "19744678",
+        "20798456",
+        "22146198",
+        "24788026",
+        "25739706",
+        "30642331",
+        "31862009",
+        "34983573",
+        "35248802",
+        "35841785",
+        "37551348",
+        "38015817",
+        "39061749",
+        "40977436"
+      ],
+      "heldPmids": [],
+      "suggestionAllowed": false
+    },
+    "2606": {
+      "area": "고관절과 허벅지",
+      "name": "위쌍둥이근",
+      "appId": null,
+      "keywords": [
+        "gemellus superior",
+        "superior gemellus"
+      ],
+      "meshes": [
+        "FJ1417",
+        "FJ1417M"
+      ],
+      "meshLabel": [
+        "gemellus superior"
+      ],
+      "status": "미등록",
+      "priority": "A",
+      "topic": "고관절 회전",
+      "scopeNote": "",
+      "matchCount": 4,
+      "unflaggedPmids": [
+        "31862009",
+        "35248802",
+        "39061749",
+        "40977436"
+      ],
+      "heldPmids": [],
+      "suggestionAllowed": false
+    },
+    "2607": {
+      "area": "고관절과 허벅지",
+      "name": "아래쌍둥이근",
+      "appId": null,
+      "keywords": [
+        "gemellus inferior",
+        "inferior gemellus"
+      ],
+      "meshes": [
+        "FJ1416",
+        "FJ1416M"
+      ],
+      "meshLabel": [
+        "gemellus inferior"
+      ],
+      "status": "미등록",
+      "priority": "A",
+      "topic": "고관절 회전",
+      "scopeNote": "",
+      "matchCount": 3,
+      "unflaggedPmids": [
+        "31862009",
+        "34983573",
+        "40977436"
+      ],
+      "heldPmids": [],
+      "suggestionAllowed": false
+    },
+    "2608": {
+      "area": "고관절과 허벅지",
+      "name": "넙다리네모근",
+      "appId": null,
+      "keywords": [
+        "quadratus femoris"
+      ],
+      "meshes": [
+        "FJ1432",
+        "FJ1432M"
+      ],
+      "meshLabel": [
+        "quadratus femoris"
+      ],
+      "status": "미등록",
+      "priority": "A",
+      "topic": "고관절 회전",
+      "scopeNote": "",
+      "matchCount": 10,
+      "unflaggedPmids": [
+        "10327003",
+        "17567821",
+        "24788026",
+        "25739706",
+        "31862009",
+        "34711478",
+        "35248802",
+        "35841785",
+        "37270655",
+        "38015817"
+      ],
+      "heldPmids": [],
+      "suggestionAllowed": false
+    },
+    "2610": {
+      "area": "고관절과 허벅지",
+      "name": "봉공근",
+      "appId": "sartorius",
+      "keywords": [
+        "sartorius"
+      ],
+      "meshes": [
+        "FJ1434",
+        "FJ1434M"
+      ],
+      "meshLabel": [],
+      "status": "등록",
+      "commonActivities": [],
+      "proposedPracticeIn": [],
+      "wristFocusIn": [],
+      "peerId": "gracilis",
+      "role": "공통 상황 미지정",
+      "comparisonGroupOnly": false,
+      "scopeNote": ""
+    },
+    "2614": {
+      "area": "고관절과 허벅지",
+      "name": "넙다리곧은근",
+      "appId": "rectus",
+      "keywords": [
+        "rectus femoris"
+      ],
+      "meshes": [
+        "FJ1433",
+        "FJ1433M"
+      ],
+      "meshLabel": [],
+      "status": "등록",
+      "commonActivities": [
+        "thigh1",
+        "knee2"
+      ],
+      "proposedPracticeIn": [
+        "thigh1",
+        "knee2"
+      ],
+      "wristFocusIn": [],
+      "peerId": "vastus",
+      "role": "공통 첫 연습 연결",
+      "comparisonGroupOnly": false,
+      "scopeNote": ""
+    },
+    "2618": {
+      "area": "고관절과 허벅지",
+      "name": "외측광근",
+      "appId": "vastus_lateralis",
+      "keywords": [
+        "vastus lateralis"
+      ],
+      "meshes": [
+        "FJ1442",
+        "FJ1442M"
+      ],
+      "meshLabel": [],
+      "status": "등록",
+      "commonActivities": [
+        "thigh1",
+        "knee1"
+      ],
+      "proposedPracticeIn": [
+        "thigh1"
+      ],
+      "wristFocusIn": [],
+      "peerId": "rectus",
+      "role": "공통 첫 연습 연결",
+      "comparisonGroupOnly": false,
+      "scopeNote": ""
+    },
+    "2619": {
+      "area": "고관절과 허벅지",
+      "name": "중간광근",
+      "appId": "vastus_intermedius",
+      "keywords": [
+        "vastus intermedius"
+      ],
+      "meshes": [
+        "FJ1441",
+        "FJ1441M"
+      ],
+      "meshLabel": [],
+      "status": "등록",
+      "commonActivities": [
+        "knee2"
+      ],
+      "proposedPracticeIn": [
+        "knee2"
+      ],
+      "wristFocusIn": [],
+      "peerId": "rectus",
+      "role": "공통 첫 연습 연결",
+      "comparisonGroupOnly": false,
+      "scopeNote": ""
+    },
+    "2620": {
+      "area": "고관절과 허벅지",
+      "name": "안쪽넓은근",
+      "appId": "vastus",
+      "keywords": [
+        "vastus medialis"
+      ],
+      "meshes": [
+        "FJ1443",
+        "FJ1443M"
+      ],
+      "meshLabel": [],
+      "status": "등록",
+      "commonActivities": [
+        "thigh1",
+        "knee1"
+      ],
+      "proposedPracticeIn": [
+        "thigh1"
+      ],
+      "wristFocusIn": [],
+      "peerId": "rectus",
+      "role": "공통 첫 연습 연결",
+      "comparisonGroupOnly": false,
+      "scopeNote": ""
+    },
+    "2625": {
+      "area": "고관절과 허벅지",
+      "name": "무릎관절근",
+      "appId": null,
+      "keywords": [
+        "articularis genus",
+        "articularis genu",
+        "subcrureus"
+      ],
+      "meshes": [],
+      "meshLabel": [],
+      "status": "미등록",
+      "priority": "B",
+      "topic": "무릎과 종아리",
+      "scopeNote": "",
+      "matchCount": 0,
+      "unflaggedPmids": [],
+      "heldPmids": [],
+      "suggestionAllowed": false
+    },
+    "2627": {
+      "area": "고관절과 허벅지",
+      "name": "치골근",
+      "appId": "pectineus",
+      "keywords": [
+        "pectineus"
+      ],
+      "meshes": [
+        "FJ1427",
+        "FJ1427M"
+      ],
+      "meshLabel": [],
+      "status": "등록",
+      "commonActivities": [],
+      "proposedPracticeIn": [],
+      "wristFocusIn": [],
+      "peerId": "adductor_brevis",
+      "role": "공통 상황 미지정",
+      "comparisonGroupOnly": false,
+      "scopeNote": ""
+    },
+    "2628": {
+      "area": "고관절과 허벅지",
+      "name": "장내전근",
+      "appId": "adductor_longus",
+      "keywords": [
+        "adductor longus"
+      ],
+      "meshes": [
+        "FJ1402",
+        "FJ1402M"
+      ],
+      "meshLabel": [],
+      "status": "등록",
+      "commonActivities": [
+        "thigh3"
+      ],
+      "proposedPracticeIn": [
+        "thigh3"
+      ],
+      "wristFocusIn": [],
+      "peerId": "gracilis",
+      "role": "공통 첫 연습 연결",
+      "comparisonGroupOnly": false,
+      "scopeNote": ""
+    },
+    "2629": {
+      "area": "고관절과 허벅지",
+      "name": "단내전근",
+      "appId": "adductor_brevis",
+      "keywords": [
+        "adductor brevis"
+      ],
+      "meshes": [
+        "FJ1401",
+        "FJ1401M"
+      ],
+      "meshLabel": [],
+      "status": "등록",
+      "commonActivities": [],
+      "proposedPracticeIn": [],
+      "wristFocusIn": [],
+      "peerId": "adductor_longus",
+      "role": "공통 상황 미지정",
+      "comparisonGroupOnly": false,
+      "scopeNote": ""
+    },
+    "2630": {
+      "area": "고관절과 허벅지",
+      "name": "대내전근",
+      "appId": "adductor_magnus",
+      "keywords": [
+        "adductor magnus"
+      ],
+      "meshes": [
+        "FJ1403",
+        "FJ1403M"
+      ],
+      "meshLabel": [],
+      "status": "등록",
+      "commonActivities": [
+        "thigh3"
+      ],
+      "proposedPracticeIn": [
+        "thigh3"
+      ],
+      "wristFocusIn": [],
+      "peerId": "adductor_longus",
+      "role": "공통 첫 연습 연결",
+      "comparisonGroupOnly": false,
+      "scopeNote": ""
+    },
+    "2635": {
+      "area": "고관절과 허벅지",
+      "name": "박근",
+      "appId": "gracilis",
+      "keywords": [
+        "gracilis"
+      ],
+      "meshes": [
+        "FJ1421",
+        "FJ1421M"
+      ],
+      "meshLabel": [],
+      "status": "등록",
+      "commonActivities": [
+        "thigh3"
+      ],
+      "proposedPracticeIn": [
+        "thigh3"
+      ],
+      "wristFocusIn": [],
+      "peerId": "adductor_longus",
+      "role": "공통 첫 연습 연결",
+      "comparisonGroupOnly": false,
+      "scopeNote": ""
+    },
+    "2636": {
+      "area": "고관절과 허벅지",
+      "name": "바깥폐쇄근",
+      "appId": null,
+      "keywords": [
+        "obturator externus",
+        "external obturator"
+      ],
+      "meshes": [
+        "FJ1425",
+        "FJ1425M"
+      ],
+      "meshLabel": [
+        "obturator externus"
+      ],
+      "status": "미등록",
+      "priority": "A",
+      "topic": "고관절 회전",
+      "scopeNote": "",
+      "matchCount": 10,
+      "unflaggedPmids": [
+        "10327003",
+        "20798456",
+        "29630218",
+        "30521263",
+        "31862009",
+        "34983573",
+        "37062725",
+        "38015817",
+        "39061749"
+      ],
+      "heldPmids": [
+        "30926193"
+      ],
+      "suggestionAllowed": false
+    },
+    "2638": {
+      "area": "고관절과 허벅지",
+      "name": "넙다리두갈래근",
+      "appId": "hamstring",
+      "keywords": [
+        "biceps femoris"
+      ],
+      "meshes": [
+        "FJ1395",
+        "FJ1395M",
+        "FJ1444",
+        "FJ1444M"
+      ],
+      "meshLabel": [],
+      "status": "등록",
+      "commonActivities": [
+        "thigh2",
+        "knee3"
+      ],
+      "proposedPracticeIn": [
+        "thigh2",
+        "knee3"
+      ],
+      "wristFocusIn": [],
+      "peerId": "semitendinosus",
+      "role": "공통 첫 연습 연결",
+      "comparisonGroupOnly": false,
+      "scopeNote": "앱 ID hamstring은 넙다리두갈래근 하나에만 대응"
+    },
+    "2641": {
+      "area": "고관절과 허벅지",
+      "name": "반힘줄근",
+      "appId": "semitendinosus",
+      "keywords": [
+        "semitendinosus"
+      ],
+      "meshes": [
+        "FJ1436",
+        "FJ1436M"
+      ],
+      "meshLabel": [],
+      "status": "등록",
+      "commonActivities": [
+        "thigh2",
+        "knee3"
+      ],
+      "proposedPracticeIn": [
+        "thigh2",
+        "knee3"
+      ],
+      "wristFocusIn": [],
+      "peerId": "semimembranosus",
+      "role": "공통 첫 연습 연결",
+      "comparisonGroupOnly": false,
+      "scopeNote": ""
+    },
+    "2642": {
+      "area": "고관절과 허벅지",
+      "name": "반막양근",
+      "appId": "semimembranosus",
+      "keywords": [
+        "semimembranosus"
+      ],
+      "meshes": [
+        "FJ1435",
+        "FJ1435M"
+      ],
+      "meshLabel": [],
+      "status": "등록",
+      "commonActivities": [
+        "thigh2",
+        "knee3"
+      ],
+      "proposedPracticeIn": [
+        "thigh2",
+        "knee3"
+      ],
+      "wristFocusIn": [],
+      "peerId": "semitendinosus",
+      "role": "공통 첫 연습 연결",
+      "comparisonGroupOnly": false,
+      "scopeNote": ""
+    },
+    "2644": {
+      "area": "종아리와 정강이",
+      "name": "앞정강근",
+      "appId": "tibialis",
+      "keywords": [
+        "tibialis anterior"
+      ],
+      "meshes": [
+        "FJ1439",
+        "FJ1439M"
+      ],
+      "meshLabel": [],
+      "status": "등록",
+      "commonActivities": [
+        "shin1",
+        "ankle2"
+      ],
+      "proposedPracticeIn": [
+        "shin1"
+      ],
+      "wristFocusIn": [],
+      "peerId": "tibialis_posterior",
+      "role": "공통 첫 연습 연결",
+      "comparisonGroupOnly": false,
+      "scopeNote": ""
+    },
+    "2645": {
+      "area": "종아리와 정강이",
+      "name": "장지신근",
+      "appId": "extensor_digitorum_longus",
+      "keywords": [
+        "extensor digitorum longus"
+      ],
+      "meshes": [
+        "FJ1406",
+        "FJ1406M"
+      ],
+      "meshLabel": [],
+      "status": "등록",
+      "commonActivities": [
+        "shin1"
+      ],
+      "proposedPracticeIn": [
+        "shin1"
+      ],
+      "wristFocusIn": [],
+      "peerId": "extensor_hallucis_longus",
+      "role": "공통 첫 연습 연결",
+      "comparisonGroupOnly": false,
+      "scopeNote": ""
+    },
+    "2649": {
+      "area": "종아리와 정강이",
+      "name": "셋째종아리근",
+      "appId": null,
+      "keywords": [
+        "fibularis tertius",
+        "peroneus tertius"
+      ],
+      "meshes": [
+        "FJ1411",
+        "FJ1411M"
+      ],
+      "meshLabel": [
+        "fibularis tertius"
+      ],
+      "status": "미등록",
+      "priority": "B",
+      "topic": "발등과 발가락",
+      "scopeNote": "",
+      "matchCount": 2,
+      "unflaggedPmids": [
+        "20738234"
+      ],
+      "heldPmids": [
+        "2292604"
+      ],
+      "suggestionAllowed": false
+    },
+    "2650": {
+      "area": "종아리와 정강이",
+      "name": "장무지신근",
+      "appId": "extensor_hallucis_longus",
+      "keywords": [
+        "extensor hallucis longus"
+      ],
+      "meshes": [
+        "FJ1408",
+        "FJ1408M"
+      ],
+      "meshLabel": [],
+      "status": "등록",
+      "commonActivities": [],
+      "proposedPracticeIn": [],
+      "wristFocusIn": [],
+      "peerId": "extensor_digitorum_longus",
+      "role": "공통 상황 미지정",
+      "comparisonGroupOnly": false,
+      "scopeNote": ""
+    },
+    "2652": {
+      "area": "종아리와 정강이",
+      "name": "긴종아리근",
+      "appId": "fibularis",
+      "keywords": [
+        "fibularis longus"
+      ],
+      "meshes": [
+        "FJ1410",
+        "FJ1410M"
+      ],
+      "meshLabel": [],
+      "status": "등록",
+      "commonActivities": [
+        "shin3",
+        "ankle3",
+        "foot3"
+      ],
+      "proposedPracticeIn": [
+        "shin3",
+        "ankle3"
+      ],
+      "wristFocusIn": [],
+      "peerId": "fibularis_brevis",
+      "role": "공통 첫 연습 연결",
+      "comparisonGroupOnly": false,
+      "scopeNote": ""
+    },
+    "2653": {
+      "area": "종아리와 정강이",
+      "name": "단비골근",
+      "appId": "fibularis_brevis",
+      "keywords": [
+        "fibularis brevis"
+      ],
+      "meshes": [
+        "FJ1409",
+        "FJ1409M"
+      ],
+      "meshLabel": [],
+      "status": "등록",
+      "commonActivities": [
+        "shin3",
+        "ankle3"
+      ],
+      "proposedPracticeIn": [
+        "shin3",
+        "ankle3"
+      ],
+      "wristFocusIn": [],
+      "peerId": "fibularis",
+      "role": "공통 첫 연습 연결",
+      "comparisonGroupOnly": false,
+      "scopeNote": ""
+    },
+    "2657": {
+      "area": "종아리와 정강이",
+      "name": "장딴지근",
+      "appId": "calf",
+      "keywords": [
+        "gastrocnemius"
+      ],
+      "meshes": [
+        "FJ1394",
+        "FJ1394M",
+        "FJ1397",
+        "FJ1397M"
+      ],
+      "meshLabel": [],
+      "status": "등록",
+      "commonActivities": [
+        "knee1",
+        "shin2",
+        "ankle1"
+      ],
+      "proposedPracticeIn": [
+        "shin2"
+      ],
+      "wristFocusIn": [],
+      "peerId": "soleus",
+      "role": "공통 첫 연습 연결",
+      "comparisonGroupOnly": false,
+      "scopeNote": ""
+    },
+    "2660": {
+      "area": "종아리와 정강이",
+      "name": "가자미근",
+      "appId": "soleus",
+      "keywords": [
+        "soleus"
+      ],
+      "meshes": [
+        "FJ1437",
+        "FJ1437M"
+      ],
+      "meshLabel": [],
+      "status": "등록",
+      "commonActivities": [
+        "shin2",
+        "ankle1"
+      ],
+      "proposedPracticeIn": [
+        "ankle1"
+      ],
+      "wristFocusIn": [],
+      "peerId": "calf",
+      "role": "공통 첫 연습 연결",
+      "comparisonGroupOnly": false,
+      "scopeNote": ""
+    },
+    "2663": {
+      "area": "종아리와 정강이",
+      "name": "장딴지빗근",
+      "appId": null,
+      "keywords": [
+        "plantaris"
+      ],
+      "meshes": [
+        "FJ1429",
+        "FJ1429M"
+      ],
+      "meshLabel": [
+        "plantaris"
+      ],
+      "status": "미등록",
+      "priority": "B",
+      "topic": "무릎과 종아리",
+      "scopeNote": "장딴지 주변 문맥 확인",
+      "matchCount": 13,
+      "unflaggedPmids": [
+        "7990194",
+        "15704083",
+        "16344021",
+        "17403797",
+        "19901676",
+        "30422486",
+        "30725666",
+        "31779142",
+        "33088615",
+        "39061749",
+        "41763254"
+      ],
+      "heldPmids": [
+        "2292604",
+        "35622675"
+      ],
+      "suggestionAllowed": false
+    },
+    "2665": {
+      "area": "종아리와 정강이",
+      "name": "슬와근",
+      "appId": "popliteus",
+      "keywords": [
+        "popliteus"
+      ],
+      "meshes": [
+        "FJ1430",
+        "FJ1430M"
+      ],
+      "meshLabel": [],
+      "status": "등록",
+      "commonActivities": [],
+      "proposedPracticeIn": [],
+      "wristFocusIn": [],
+      "peerId": "semimembranosus",
+      "role": "공통 상황 미지정",
+      "comparisonGroupOnly": false,
+      "scopeNote": ""
+    },
+    "2666": {
+      "area": "종아리와 정강이",
+      "name": "후경골근",
+      "appId": "tibialis_posterior",
+      "keywords": [
+        "tibialis posterior"
+      ],
+      "meshes": [
+        "FJ1440",
+        "FJ1440M"
+      ],
+      "meshLabel": [],
+      "status": "등록",
+      "commonActivities": [
+        "ankle2",
+        "foot2"
+      ],
+      "proposedPracticeIn": [
+        "ankle2"
+      ],
+      "wristFocusIn": [],
+      "peerId": "tibialis",
+      "role": "공통 첫 연습 연결",
+      "comparisonGroupOnly": false,
+      "scopeNote": ""
+    },
+    "2667": {
+      "area": "종아리와 정강이",
+      "name": "장지굴근",
+      "appId": "flexor_digitorum_longus",
+      "keywords": [
+        "flexor digitorum longus"
+      ],
+      "meshes": [
+        "FJ1414",
+        "FJ1414M"
+      ],
+      "meshLabel": [],
+      "status": "등록",
+      "commonActivities": [],
+      "proposedPracticeIn": [],
+      "wristFocusIn": [],
+      "peerId": "flexor_hallucis_longus",
+      "role": "공통 상황 미지정",
+      "comparisonGroupOnly": false,
+      "scopeNote": ""
+    },
+    "2668": {
+      "area": "종아리와 정강이",
+      "name": "장무지굴근",
+      "appId": "flexor_hallucis_longus",
+      "keywords": [
+        "flexor hallucis longus"
+      ],
+      "meshes": [
+        "FJ1415",
+        "FJ1415M"
+      ],
+      "meshLabel": [],
+      "status": "등록",
+      "commonActivities": [
+        "foot1"
+      ],
+      "proposedPracticeIn": [
+        "foot1"
+      ],
+      "wristFocusIn": [],
+      "peerId": "flexor_digitorum_longus",
+      "role": "공통 첫 연습 연결",
+      "comparisonGroupOnly": false,
+      "scopeNote": ""
+    },
+    "2670": {
+      "area": "발",
+      "name": "짧은엄지발가락폄근",
+      "appId": null,
+      "keywords": [
+        "extensor hallucis brevis"
+      ],
+      "meshes": [
+        "FJ1407",
+        "FJ1407M"
+      ],
+      "meshLabel": [
+        "extensor hallucis brevis"
+      ],
+      "status": "미등록",
+      "priority": "B",
+      "topic": "발등과 발가락",
+      "scopeNote": "",
+      "matchCount": 5,
+      "unflaggedPmids": [
+        "18515958",
+        "20122466",
+        "34144589",
+        "35490192"
+      ],
+      "heldPmids": [
+        "9523611"
+      ],
+      "suggestionAllowed": false
+    },
+    "2671": {
+      "area": "발",
+      "name": "짧은발가락폄근",
+      "appId": null,
+      "keywords": [
+        "extensor digitorum brevis"
+      ],
+      "meshes": [],
+      "meshLabel": [],
+      "status": "미등록",
+      "priority": "B",
+      "topic": "발등과 발가락",
+      "scopeNote": "",
+      "matchCount": 13,
+      "unflaggedPmids": [
+        "6886709",
+        "7092532",
+        "7498395",
+        "7521289",
+        "9583190",
+        "10746190",
+        "14604055",
+        "22104168",
+        "31675597",
+        "34121145",
+        "35490192",
+        "37531720",
+        "39233687"
+      ],
+      "heldPmids": [],
+      "suggestionAllowed": false
+    },
+    "2672": {
+      "area": "발",
+      "name": "엄지벌림근",
+      "appId": "hallux",
+      "keywords": [
+        "abductor hallucis"
+      ],
+      "meshes": [
+        "FJ1400",
+        "FJ1400M"
+      ],
+      "meshLabel": [],
+      "status": "등록",
+      "commonActivities": [
+        "foot2"
+      ],
+      "proposedPracticeIn": [],
+      "wristFocusIn": [],
+      "peerId": "flexor_hallucis_brevis",
+      "role": "상황 설명",
+      "comparisonGroupOnly": false,
+      "scopeNote": ""
+    },
+    "2673": {
+      "area": "발",
+      "name": "단무지굴근",
+      "appId": "flexor_hallucis_brevis",
+      "keywords": [
+        "flexor hallucis brevis"
+      ],
+      "meshes": [
+        "FJ1393",
+        "FJ1393M",
+        "FJ1396",
+        "FJ1396M"
+      ],
+      "meshLabel": [],
+      "status": "등록",
+      "commonActivities": [
+        "foot1"
+      ],
+      "proposedPracticeIn": [
+        "foot1"
+      ],
+      "wristFocusIn": [],
+      "peerId": "hallux",
+      "role": "공통 첫 연습 연결",
+      "comparisonGroupOnly": false,
+      "scopeNote": ""
+    },
+    "2676": {
+      "area": "발",
+      "name": "엄지발가락모음근",
+      "appId": null,
+      "keywords": [
+        "adductor hallucis"
+      ],
+      "meshes": [
+        "FJ1398",
+        "FJ1398M",
+        "FJ1445",
+        "FJ1445M"
+      ],
+      "meshLabel": [
+        "oblique head of adductor hallucis",
+        "transverse head of adductor hallucis"
+      ],
+      "status": "미등록",
+      "priority": "B",
+      "topic": "발바닥 지지",
+      "scopeNote": "",
+      "matchCount": 12,
+      "unflaggedPmids": [
+        "11310858",
+        "12704272",
+        "23640317",
+        "25683315",
+        "27266887",
+        "27690528",
+        "30427762",
+        "33019530",
+        "37950300",
+        "39518578",
+        "39869463",
+        "42031355"
+      ],
+      "heldPmids": [],
+      "suggestionAllowed": false
+    },
+    "2679": {
+      "area": "발",
+      "name": "새끼벌림근(발)",
+      "appId": "littletoe",
+      "keywords": [
+        "abductor digiti minimi of foot"
+      ],
+      "meshes": [
+        "FJ1390",
+        "FJ1390M"
+      ],
+      "meshLabel": [],
+      "status": "등록",
+      "commonActivities": [
+        "foot3"
+      ],
+      "proposedPracticeIn": [
+        "foot3"
+      ],
+      "wristFocusIn": [],
+      "peerId": "hallux",
+      "role": "공통 첫 연습 연결",
+      "comparisonGroupOnly": false,
+      "scopeNote": ""
+    },
+    "2682": {
+      "area": "발",
+      "name": "짧은새끼발가락굽힘근",
+      "appId": null,
+      "keywords": [
+        "flexor digiti minimi brevis",
+        "flexor digiti minimi pedis"
+      ],
+      "meshes": [
+        "FJ1391",
+        "FJ1391M"
+      ],
+      "meshLabel": [
+        "flexor digiti minimi brevis of foot"
+      ],
+      "status": "미등록",
+      "priority": "B",
+      "topic": "발등과 발가락",
+      "scopeNote": "",
+      "matchCount": 3,
+      "unflaggedPmids": [
+        "9685099",
+        "25724471",
+        "30427762"
+      ],
+      "heldPmids": [],
+      "suggestionAllowed": false
+    },
+    "2683": {
+      "area": "발",
+      "name": "단지굴근",
+      "appId": "flexor_digitorum_brevis",
+      "keywords": [
+        "flexor digitorum brevis"
+      ],
+      "meshes": [
+        "FJ1413",
+        "FJ1413M"
+      ],
+      "meshLabel": [],
+      "status": "등록",
+      "commonActivities": [
+        "foot1"
+      ],
+      "proposedPracticeIn": [
+        "foot1"
+      ],
+      "wristFocusIn": [],
+      "peerId": "flexor_digitorum_longus",
+      "role": "공통 첫 연습 연결",
+      "comparisonGroupOnly": false,
+      "scopeNote": ""
+    },
+    "2684": {
+      "area": "발",
+      "name": "발바닥네모근",
+      "appId": null,
+      "keywords": [
+        "quadratus plantae",
+        "flexor accessorius"
+      ],
+      "meshes": [
+        "FJ1412",
+        "FJ1412M"
+      ],
+      "meshLabel": [
+        "flexor accessorius"
+      ],
+      "status": "미등록",
+      "priority": "B",
+      "topic": "발바닥 지지",
+      "scopeNote": "도감의 flexor accessorius와 명칭 대조",
+      "matchCount": 23,
+      "unflaggedPmids": [
+        "21864955",
+        "24478287",
+        "25724471",
+        "27690528",
+        "28575753",
+        "29364026",
+        "29413632",
+        "30427762",
+        "33837169",
+        "34620739",
+        "35490192",
+        "37247509",
+        "37531720",
+        "37626612",
+        "37898055",
+        "37950300",
+        "37976604",
+        "38427465",
+        "41109002",
+        "41303190",
+        "41827023",
+        "42155155",
+        "42541750"
+      ],
+      "heldPmids": [],
+      "suggestionAllowed": false
+    },
+    "2685": {
+      "area": "발",
+      "name": "발 벌레근군",
+      "appId": null,
+      "keywords": [
+        "lumbrical",
+        "lumbricals",
+        "lumbricales"
+      ],
+      "meshes": [
+        "FJ1383",
+        "FJ1383M",
+        "FJ1385",
+        "FJ1385M",
+        "FJ1387",
+        "FJ1387M",
+        "FJ1389",
+        "FJ1389M"
+      ],
+      "meshLabel": [
+        "first lumbrical of foot",
+        "second lumbrical of foot",
+        "third lumbrical of foot",
+        "fourth lumbrical of foot"
+      ],
+      "status": "미등록",
+      "priority": "B",
+      "topic": "발바닥 지지",
+      "scopeNote": "",
+      "matchCount": 2,
+      "unflaggedPmids": [
+        "27690528",
+        "30427762"
+      ],
+      "heldPmids": [],
+      "suggestionAllowed": false
+    },
+    "2686": {
+      "area": "발",
+      "name": "발등뼈사이근군",
+      "appId": null,
+      "keywords": [
+        "dorsal interossei",
+        "dorsal interosseous"
+      ],
+      "meshes": [],
+      "meshLabel": [],
+      "status": "미등록",
+      "priority": "B",
+      "topic": "발바닥 지지",
+      "scopeNote": "손·발 문맥을 구별해 검색",
+      "matchCount": 4,
+      "unflaggedPmids": [
+        "7092532",
+        "30427762",
+        "31675597",
+        "39518578"
+      ],
+      "heldPmids": [],
+      "suggestionAllowed": false
+    },
+    "2687": {
+      "area": "발",
+      "name": "발바닥뼈사이근군",
+      "appId": null,
+      "keywords": [
+        "plantar interossei",
+        "plantar interosseous"
+      ],
+      "meshes": [
+        "FJ1384",
+        "FJ1384M",
+        "FJ1386",
+        "FJ1386M",
+        "FJ1388",
+        "FJ1388M"
+      ],
+      "meshLabel": [
+        "first plantar interosseous of foot",
+        "second plantar interosseous of foot",
+        "third plantar interosseous of foot"
+      ],
+      "status": "미등록",
+      "priority": "B",
+      "topic": "발바닥 지지",
+      "scopeNote": "",
+      "matchCount": 2,
+      "unflaggedPmids": [
+        "30427762",
+        "39869463"
+      ],
+      "heldPmids": [],
+      "suggestionAllowed": false
+    }
+  }
+}

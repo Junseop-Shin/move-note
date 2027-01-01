@@ -45,16 +45,19 @@ function segmentLabels(parent){
     })
   }
 }
-function copyPose(scene,cues,top,height){
-  const shot=document.createElement('div')
+function copyPose(scene,cues,top,height,target,portion=1){
+  const shot=target||document.createElement('div')
   shot.className='pose-shot'
   const full=scene.clientHeight
   for(const source of [scene,cues]){
-    const frame=document.createElement('canvas')
-    frame.width=source.width
-    frame.height=Math.round(height/full*source.height)
-    frame.getContext('2d').drawImage(source,0,Math.round(top/full*source.height),frame.width,frame.height,0,0,frame.width,frame.height)
-    shot.append(frame)
+    const frame=shot.children[source===scene?0:1]||document.createElement('canvas')
+    const w=Math.round(source.width*portion),h=Math.round(height/full*source.height)
+    if(frame.width!==w)frame.width=w
+    if(frame.height!==h)frame.height=h
+    const ctx=frame.getContext('2d')
+    ctx.clearRect(0,0,w,h)
+    ctx.drawImage(source,Math.floor((source.width-w)/2),Math.round(top/full*source.height),w,h,0,0,w,h)
+    if(!frame.parentElement)shot.append(frame)
   }
   return shot
 }
@@ -134,7 +137,7 @@ function createViewer(onPick,skin) {
   }
   const surface=createSurface(scene,skin)
   let motion=null
-  const visual=createBodyVisual(renderer,scene,surface,stage,canvas)
+  let visual=createBodyVisual(renderer,scene,surface,stage,canvas)
   const shadowCanvas=document.createElement('canvas')
   shadowCanvas.width=shadowCanvas.height=128
   const ctx=shadowCanvas.getContext('2d'), shade=ctx.createRadialGradient(64,64,0,64,64,64)
@@ -148,6 +151,18 @@ function createViewer(onPick,skin) {
   let goal, pointer=null, last=0, group=''
   let layer='all',relatedGroups=[],band=-1
   const landmarks=el('landmarks'),pin=el('location-pin')
+  const zoneToggle=el('zone-toggle')
+  let showAtlas=true
+  function highlight(hit){
+    const browsing=!mark&&allowPick&&!clip
+    surface.preview(showAtlas&&browsing,browsing?hit:null)
+    dirty=true
+  }
+  zoneToggle.onclick=()=>{
+    showAtlas=!showAtlas
+    zoneToggle.setAttribute('aria-pressed',showAtlas)
+    highlight()
+  }
   const tagSegments=segmentLabels(stage)
   let centers=[],chooseSegment
   const spotList=[
@@ -156,7 +171,8 @@ function createViewer(onPick,skin) {
   ]
   function placeLabels(width,height,facing){
     const rear=facing<0
-    landmarks.hidden=!!mark||!allowPick||!!clip||zoom!==1||Math.abs(facing)<.997||Math.abs(pitch)>.09||!!goal
+    landmarks.hidden=!!mark||!allowPick||!!clip||zoom!==1||Math.abs(facing)<.997||Math.abs(pitch)>.09||!!goal||
+      Math.abs(span-Math.max(2.01,height/width*.98))>.002||Math.abs(center.x)>.002||Math.abs(center.y-.775)>.002
     el('compass').classList.toggle('with-labels',!landmarks.hidden)
     if(!landmarks.hidden){
       const signature=[width,height,rear].join('/')
@@ -176,10 +192,13 @@ function createViewer(onPick,skin) {
           b.style.top=top+'px'
           const inset=width*(matchMedia('(max-width:850px)').matches?.04:.09)
           b.style.setProperty('--line-size','max(0px, calc('+(reach-inset)+'px - var(--tag)))')
+          const target=()=>bodyPoint({key,side,zone:regions[key].zones?(rear?'back':'front'):'',rear})
+          b.onpointerenter=b.onfocus=()=>highlight(target())
+          b.onpointerleave=b.onblur=()=>highlight()
           b.onclick=()=>{
             const hit=hitAt((left?-1:1)*2*x*height/span/width,1-2*top/height)
-            if(hit?.key===key){mark=hit;onPick(mark)}
-            else select(bodyPoint({key,side,zone:regions[key].zones?(rear?'back':'front'):'',rear}))
+            if(hit?.key===key&&hit.side===side){mark=hit;onPick(mark)}
+            else select(target())
           }
           landmarks.append(b)
         })
@@ -202,7 +221,7 @@ function createViewer(onPick,skin) {
   }
   function tint(){
     surface.paint(group?null:mark)
-    if(clip)motion.tint(mark?.study?null:mark)
+    if(clip)motion.tint(mark?.study||mark?.zone==='crease'?null:mark)
     dirty=true
   }
   function sync(){
@@ -234,27 +253,40 @@ function createViewer(onPick,skin) {
     }
     last=now
     if(goal){
-      const f=reduce?1:1-Math.exp(-elapsed/75)
-      center.lerp(goal.center,f)
-      span+=(goal.span-span)*f
-      const a=goal.yaw-yaw
-      yaw+=Math.atan2(Math.sin(a),Math.cos(a))*f
-      pitch+=(goal.pitch-pitch)*f
-      if(center.distanceTo(goal.center)<.001&&Math.abs(goal.span-span)<.001&&Math.abs(Math.sin(a/2))<.001&&Math.abs(pitch-goal.pitch)<.001)goal=null
+      const {from,start,duration}=goal
+      const t=reduce?1:T.MathUtils.clamp((now-start)/duration,0,1)
+      const f=t*t*(3-2*t)
+      span=from.span*Math.pow(goal.span/from.span,f)
+      const pan=from.span>goal.span?1.-(1.-f)*span/from.span:f*span/goal.span
+      center.copy(from.center).lerp(goal.center,pan)
+      yaw=from.yaw+goal.turn*f
+      pitch=from.pitch+(goal.pitch-from.pitch)*f
+      if(t===1)frameCamera()
       dirty=true
     }
     if(dirty)sync()
     requestAnimationFrame(frame)
   }
+  function glide(target,duration){
+    const delta=target.yaw-yaw
+    const turn=Math.atan2(Math.sin(delta),Math.cos(delta))
+    const from={center:center.clone(),span,yaw,pitch}
+    const distance=Math.abs(Math.log(span/target.span))
+    const same=distance<.001&&center.distanceTo(target.center)<.001&&Math.abs(turn)<.001&&Math.abs(pitch-target.pitch)<.001
+    goal={...target,turn,from,start:performance.now(),duration:duration||Math.min(680,340+distance*270)}
+    if(!last||reduce||same)frameCamera()
+    dirty=true
+  }
   function home(){
+    span/=zoom
     zoom=1
+    glide(destination(),stage.classList.contains('enter-wrist')?530:undefined)
+  }
+  function destination(){
     const ratio=visual.height(stage.clientHeight)/stage.clientWidth
-    goal={center:new V(0,.775,.085),span:Math.max(2.01,ratio*.98),yaw:0,pitch:.035}
+    const goal={center:new V(0,.775,.085),span:Math.max(2.01,ratio*.98),yaw:0,pitch:.035}
     const sign=mark?.side==='오른쪽'?-1:1
-    if(clip&&visual.camera(goal,clip,sign,ratio)){
-      dirty=true
-      return
-    }
+    if(clip&&visual.camera(goal,clip,sign,ratio))return goal
     if(group){
       const focus=surface.frame(group,mark,layer==='pair'?relatedGroups[0]:null)
       goal.center.set(...focus.center)
@@ -321,7 +353,9 @@ function createViewer(onPick,skin) {
       }
     }else if(mark){
       goal.center.copy(mark.pos)
-      goal.span=Math.max(.85,ratio*.78)
+      const size={head:.57,neck:.55,upperarm:.56,elbow:.47,forearm:.52,wrist:.40,hand:.48,
+        upperback:.77,lumbar:.68,hip:.68,knee:.53,ankle:.48,foot:.5}[mark.key]||.85
+      goal.span=Math.max(size,ratio*size*.90)
       goal.yaw=mark.angle
       if(mark.key==='shoulder'){
         goal.center.set(sign*.165,1.275,.075)
@@ -338,7 +372,7 @@ function createViewer(onPick,skin) {
         goal.yaw=0
       }
     }
-    dirty=true
+    return goal
   }
   function hitAt(nx,ny) {
     const ray=new T.Raycaster()
@@ -371,20 +405,28 @@ function createViewer(onPick,skin) {
       if(touches.size>1){pointer=null;return}
     }
     pointer={id:e.pointerId,x:e.clientX,y:e.clientY,moved:false}
-    el('aim').hidden=true
-    el('hover').hidden=true
+    clearPreview()
   }
-  canvas.onpointerleave=()=>{el('hover').hidden=true}
+  function clearPreview(){
+    el('hover').hidden=true
+    el('aim').hidden=true
+    highlight()
+  }
+  canvas.onpointerleave=canvas.onblur=clearPreview
   let hoverFrame=0
   function previewAt(x,y){
     hoverFrame=0
-    if(!allowPick||pointer||!canvas.matches(':hover'))return
+    if(!allowPick||pointer||goal||!canvas.matches(':hover'))return
     const rect=canvas.getBoundingClientRect()
+    showTarget(x,y,rect)
+  }
+  function showTarget(x,y,rect){
     const hit=hitAt(2*x/rect.width-1,1-2*y/rect.height)
+    highlight(hit)
     const tag=el('hover')
     tag.hidden=!hit
     if(!hit)return
-    tag.textContent=areaLabel(hit)
+    tag.textContent=areaLabel(hit)+(regions[hit.key].observe.length?'':' · 위치 기록')
     tag.style.top=Math.max(10,y-52)+'px'
     tag.style.left=Math.max(8,Math.min(rect.width-tag.offsetWidth-8,x-tag.offsetWidth/2))+'px'
   }
@@ -430,6 +472,8 @@ function createViewer(onPick,skin) {
     el('aim').hidden=false
     el('aim').style.left=(1+aimX)*50+'%'
     el('aim').style.top=(1-aimY)*50+'%'
+    const rect=canvas.getBoundingClientRect()
+    showTarget((1+aimX)*rect.width/2,(1-aimY)*rect.height/2,rect)
   }
   function magnify(k){
     zoom=T.MathUtils.clamp(zoom*k,.65,3.2)
@@ -443,7 +487,8 @@ function createViewer(onPick,skin) {
     el('hint').textContent=allowPick?'드래그로 회전 · 눌러서 표시':'드래그로 회전'
   }
   for(const [id,a] of [['front',0],['back',Math.PI]])el(id).onclick=()=>{
-    goal={center:center.clone(),span,yaw:a,pitch:.06}
+    clearPreview()
+    glide({center:(goal?.center||center).clone(),span:goal?.span||span,yaw:a,pitch:.035},510)
   }
   function play(val){
     running=Boolean(clip&&val)
@@ -462,15 +507,40 @@ function createViewer(onPick,skin) {
   }
   el('speed').onclick=()=>{rate=rate===1?.5:1;el('speed').textContent=rate+'×'}
   document.addEventListener('visibilitychange',()=>{if(document.hidden)play(false)})
-  new ResizeObserver(()=>{renderer.setSize(stage.clientWidth,stage.clientHeight,false);home()}).observe(stage)
+  new ResizeObserver(()=>{
+    renderer.setSize(stage.clientWidth,stage.clientHeight,false)
+    if(goal&&!clip&&!group){
+      goal.span=destination().span
+      dirty=true
+    }else home()
+  }).observe(stage)
+  let dissolve
+  function crossfade(){
+    const previous=document.createElement('canvas')
+    const ctx=previous.getContext('2d')
+    if(!ctx)return
+    previous.width=canvas.width
+    previous.height=canvas.height
+    previous.className='previous-pose'
+    previous.setAttribute('aria-hidden','true')
+    renderer.render(scene,camera)
+    ctx.drawImage(canvas,0,0)
+    canvas.after(previous)
+    previous.onanimationend=()=>previous.remove()
+    dissolve=previous
+  }
   function show(id,interactive,clear=false){
+    dissolve?.remove()
+    const swap=!reduce&&last&&id&&id!==clip&&!stage.classList.contains('flat')
+    if(swap)crossfade()
     visual.reset()
     clip=id
     el('hover').hidden=true
     el('aim').hidden=true
     allowPick=interactive
     motion?.props(clip,mark)
-    if(clear){mark=null;yaw=0}
+    if(clear)mark=null
+    highlight()
     group=''
     layer='all'
     centers=[]
@@ -487,7 +557,11 @@ function createViewer(onPick,skin) {
     play(!reduce)
     pose(0)
     home()
-    if(clear){center.copy(goal.center);span=goal.span;pitch=goal.pitch}
+    if(swap){
+      frameCamera()
+      span*=1.09
+      home()
+    }
   }
   show('',true,true)
   requestAnimationFrame(frame)
@@ -552,31 +626,145 @@ function createViewer(onPick,skin) {
   }
   function guide(key,index=-1){
     band=index
+    if(clip&&key)motion.tint(null)
     const labels=visual.start(motion,clip,mark,key,index,progress)
     el('guides').hidden=el('motion-lines').hidden
     home()
     return labels
   }
-  function poses(times){
+  function frameCamera(){
+    if(!goal)return
+    center.copy(goal.center)
+    span=goal.span
+    yaw=goal.yaw
+    pitch=goal.pitch
+    goal=null
+  }
+  function compareScenes(scenes){
+    if(!mark||!motion||!stage.clientHeight)return
+    const saved={clip,progress,visual,center:center.clone(),span,yaw,pitch,zoom,goal}
+    const overlay=document.createElement('canvas')
+    visual=createBodyVisual(renderer,scene,surface,null,canvas,overlay)
+    surface.reveal('',mark)
+    play(false)
+    try{
+      return scenes.map(([id,times])=>{
+        clip='body_'+id
+        motion.props(clip,mark)
+        motion.tint(null)
+        visual.start(motion,clip,mark,null,-1,0)
+        home()
+        frameCamera()
+        return times.map(t=>{
+          seek(t)
+          sync()
+          return copyPose(canvas,overlay,0,visual.height(stage.clientHeight))
+        })
+      })
+    }finally{
+      visual=saved.visual
+      clip=saved.clip
+      center.copy(saved.center)
+      span=saved.span
+      yaw=saved.yaw
+      pitch=saved.pitch
+      zoom=saved.zoom
+      goal=saved.goal
+      motion.props(clip,mark)
+      seek(saved.progress)
+      if(group)applyLayer()
+      tint()
+      sync()
+    }
+  }
+  // Both variants use the same camera framing and props as the current clip.
+  function studyPair(ids,targets){
+    const layers=ids.map(id=>{
+      const overlay=document.createElement('canvas')
+      const view=createBodyVisual(renderer,scene,surface,null,canvas,overlay)
+      view.start(motion,'body_'+id,mark,null,-1,progress)
+      return {overlay,view}
+    })
+    return t=>{
+      const width=stage.clientWidth,full=stage.clientHeight
+      if(!width||!full||!clip)return
+      const height=layers[0].view.height(full)
+      const lens=camera.clone()
+      const goal={center:new V()}
+      const side=mark.side==='오른쪽'?-1:1
+      layers[0].view.camera(goal,clip,side,height/width)
+      const hinge=ids[0]==='hinge'
+      if(!hinge)goal.center.set(.085*side,.41,.29)
+      goal.span=Math.max(hinge?2.04:1.07,height/width*(hinge?1.36:1.12))
+      lens.top=goal.span/2
+      lens.bottom=-lens.top
+      lens.right=lens.top*width/height
+      lens.left=-lens.right
+      lens.position.set(Math.sin(goal.yaw)*Math.cos(goal.pitch),Math.sin(goal.pitch),Math.cos(goal.yaw)*Math.cos(goal.pitch)).multiplyScalar(5).add(goal.center)
+      lens.lookAt(goal.center)
+      lens.updateProjectionMatrix()
+      try{
+        layers.forEach(({view,overlay},i)=>{
+          motion.pose('body_'+ids[i],mark,t)
+          view.draw(motion,lens,width,full,height,true)
+          copyPose(canvas,overlay,0,height,targets[i],Math.min(1,height*(hinge?.77:1.07)/width))
+        })
+      }finally{
+        motion.pose(clip,mark,progress)
+        sync()
+      }
+    }
+  }
+  function poses(times,bodyOnly=false,target){
     if(!clip||!motion)return
     const before=progress
     play(false)
-    if(goal){
-      center.copy(goal.center)
-      span=goal.span
-      yaw=goal.yaw
-      pitch=goal.pitch
-      goal=null
-    }
+    frameCamera()
     try{
       return times.map(t=>{
         seek(t)
-        sync()
-        return copyPose(canvas,el('motion-lines'),0,visual.height(stage.clientHeight))
+        const removed=bodyOnly?scene.children.filter(node=>node.visible&&!node.isLight&&node!==motion.mesh):[]
+        try{
+          for(const node of removed)node.visible=false
+          sync()
+          return copyPose(canvas,el('motion-lines'),0,visual.height(stage.clientHeight),target)
+        }finally{
+          for(const node of removed)node.visible=true
+        }
       })
     }finally{
       seek(before)
       sync()
+    }
+  }
+  function drawStructure(output,key,selection,angle,elevation,scale,mode,band){
+    const visible=scene.children.filter(node=>node.visible&&!node.isLight)
+    const {center:origin,span:size}=surface.frame(key,selection)
+    const {width,height}=output
+    const h=size*.52*Math.max(1,height/width)/scale,w=h*width/height
+    const lens=new T.OrthographicCamera(-w,w,h,-h,.1,25)
+    const base=selection.side==='가운데'?(Math.abs(muscles[key].yaw)>1.6?Math.PI:0):muscles[key].yaw*(selection.side==='오른쪽'?-1:1)
+    const az=base+angle,tilt=elevation+(key==='supraspinatus'?.56:.1)
+    lens.position.set(Math.sin(az)*Math.cos(tilt),Math.sin(tilt),Math.cos(az)*Math.cos(tilt)).multiplyScalar(5).add(new V(...origin))
+    lens.lookAt(...origin)
+    const ctx=output.getContext('2d')
+    try{
+      for(const node of visible)node.visible=false
+      surface.reveal(key,selection,[],mode==='bones'?'local':mode)
+      if(band>=0)surface.section(key,selection,band)
+      const ratio=renderer.getPixelRatio()
+      const factor=Math.min(canvas.width/width,canvas.height/height,1)
+      const w=width*factor,h=height*factor
+      renderer.setViewport(0,0,w/ratio,h/ratio)
+      renderer.render(scene,lens)
+      ctx.clearRect(0,0,width,height)
+      ctx.drawImage(canvas,0,canvas.height-h,w,h,0,0,width,height)
+    }finally{
+      surface.reveal('',selection)
+      surface.show(false)
+      for(const node of visible)node.visible=true
+      renderer.setViewport(0,0,stage.clientWidth,stage.clientHeight)
+      dirty=true
     }
   }
   function capture(){
@@ -591,15 +779,27 @@ function createViewer(onPick,skin) {
     pen.fillStyle=gradient
     pen.fillRect(0,0,860,540)
     const width=stage.clientWidth,height=stage.clientHeight
-    const scale=Math.min(860/width,540/height)
-    const w=Math.round(width*scale),h=Math.round(height*scale)
+    const shot=camera.clone()
+    const target=destination()
+    const az=target.yaw,tilt=target.pitch
+    shot.position.set(Math.sin(az)*Math.cos(tilt),Math.sin(tilt),Math.cos(az)*Math.cos(tilt)).multiplyScalar(5).add(target.center)
+    shot.lookAt(target.center)
+    shot.top=target.span/2
+    shot.right=shot.top*860/540
+    shot.bottom=-shot.top
+    shot.left=-shot.right
+    shot.near=.1
+    shot.far=30
+    shot.updateProjectionMatrix()
+    shot.updateMatrixWorld()
     try{
-      renderer.setSize(w,h,false)
-      sync()
-      pen.drawImage(canvas,(860-w)/2,(540-h)/2,w,h)
-      if(!pin.hidden){
-        const x=(860-w)/2+w*parseFloat(pin.style.left)/100
-        const y=(540-h)/2+h*parseFloat(pin.style.top)/100
+      renderer.setSize(860,540,false)
+      renderer.render(scene,shot)
+      pen.drawImage(canvas,0,0,860,540)
+      if(mark.pos){
+        const point=mark.pos.clone().project(shot)
+        const x=(1+point.x)*430
+        const y=(1-point.y)*270
         pen.beginPath()
         pen.arc(x,y,10,0,2*Math.PI)
         pen.fillStyle='#d5332b'
@@ -614,7 +814,34 @@ function createViewer(onPick,skin) {
     }
     return image
   }
-  return {show,guide,capture,poses,refine,inspect,addRig,select,seek,setStudy:hit=>{mark=hit},addDetails(parts){surface.addDetails(parts);if(group)applyLayer()},pause:()=>play(false)}
+  return {show,guide,drawStructure,capture,poses,highlight,compareScenes,studyPair,refine,inspect,addRig,select,seek,setStudy:hit=>{mark=hit},addDetails(parts){surface.addDetails(parts);if(group)applyLayer()},pause:()=>play(false)}
+}
+
+// Split axial rotation over the weighted GNM bands without changing the
+// animation controls used by cameras, props and joint markers.
+function bindTwistBands(mesh,bones,twists){
+  const limbs=new Map()
+  for(const [id,base,tip,fraction,distal] of twists){
+    if(!limbs.has(base)){
+      const axis=bones[tip].position.clone().normalize()
+      limbs.set(base,{base:bones[base],tip:bones[tip],axis,distal,bands:[]})
+    }
+    limbs.get(base).bands.push([bones[id],fraction])
+  }
+  const twist=(q,axis)=>{
+    const along=q.x*axis.x+q.y*axis.y+q.z*axis.z
+    return 2*Math.atan2(q.w<0?-along:along,Math.abs(q.w))
+  }
+  const update=mesh.updateMatrixWorld
+  mesh.updateMatrixWorld=function(force){
+    for(const {base,tip,axis,distal,bands} of limbs.values()){
+      const spin=twist(base.quaternion,axis)
+      const target=spin+(distal?twist(tip.quaternion,axis):0)
+      const angle=Math.atan2(Math.sin(target),Math.cos(target))
+      for(const [bone,fraction] of bands)bone.quaternion.setFromAxisAngle(axis,angle*fraction-spin)
+    }
+    update.call(this,force)
+  }
 }
 
 function createMotionRig(scene,BODY){
@@ -632,6 +859,35 @@ function createMotionRig(scene,BODY){
   const heatAttr=new T.BufferAttribute(smoothed,1)
   geom.setAttribute('heat',heatAttr)
   const mesh=new T.SkinnedMesh(geom,studioMaterial('rig'))
+  if(BODY.eye){
+    geom.setAttribute('eye',new T.BufferAttribute(read(BODY.eye,Uint8Array),1))
+    mesh.material.defines.STUDIO_FACE=1
+  }
+  // Interpolate a rest-space joint center where two neighboring bones share skin.
+  const pivots=new Float32Array(points.length/3*4)
+  const parentIndex=BODY.rig.map((_,i)=>i)
+  for(const [id,base] of BODY.twists||[])parentIndex[id]=base
+  const links=BODY.rig.map(([name,parent,x,y,z])=>{
+    const radius=/^calf/.test(name)?.14:/^lowerarm/.test(name)?.10:/^(hand|foot)_/.test(name)?.065:0
+    return {parent,x,y,z,radius}
+  })
+  for(let i=0;i<points.length/3;i++){
+    let amount=0
+    for(let j=4*i;j<4*i+4;j++){
+      const bone=links[parentIndex[idx[j]]]
+      if(!bone.radius||!weights[j])continue
+      for(let k=4*i;k<4*i+4;k++){
+        if(parentIndex[idx[k]]!==bone.parent||!weights[k])continue
+        const d=Math.hypot(points[3*i]-bone.x,points[3*i+1]-bone.y,points[3*i+2]-bone.z)
+        const influence=4*weights[j]*weights[k]*Math.max(0,1-(d/bone.radius)**2)
+        if(influence<=amount)continue
+        amount=influence
+        pivots.set([bone.x,bone.y,bone.z,amount],4*i)
+      }
+    }
+  }
+  geom.setAttribute('pivot',new T.BufferAttribute(pivots,4))
+  surfaceRelief(geom,mesh.material)
   const bones=BODY.rig.map(([name])=>Object.assign(new T.Bone(),{name}))
   const rig=Object.fromEntries(bones.map(b=>[b.name,b]))
   BODY.rig.forEach(([,p,x,y,z],i)=>{
@@ -640,7 +896,8 @@ function createMotionRig(scene,BODY){
     bones[i].position.set(x,y,z)
     if(p>=0) bones[i].position.sub(new V(...BODY.rig[p].slice(2)))
   })
-  studioEyes(rig.head,[.031,.038,.085],[.015,.010,.010])
+  if(BODY.twists)bindTwistBands(mesh,bones,BODY.twists)
+  else studioEyes(rig.head,[.031,.038,.085],[.015,.010,.010])
   mesh.bind(new T.Skeleton(bones))
   mesh.normalizeSkinWeights()
   mesh.frustumCulled=false
@@ -671,7 +928,7 @@ function createMotionRig(scene,BODY){
     const {x,y,z}=getPoint(i), ax=Math.abs(x)
     let b=4*i
     for(let k=b+1;k<4*i+4;k++) if(weights[k]>weights[b])b=k
-    const bone=bones[idx[b]].name
+    const bone=bones[parentIndex[idx[b]]].name
     if(y>1.482)return 'head'
     if(y>1.39&&ax<.093)return 'neck'
     if(/arm|hand|thumb|pinky|ring|middle|index/.test(bone)||y>1.23&&ax>.157) {
@@ -769,7 +1026,7 @@ function createMotionRig(scene,BODY){
       extra??=createBodyPoses({rig,mesh,mat,worldRotation,rotation,setRotation,solveJoint})
       const w=(1-Math.cos(t*2*Math.PI))/2
       const time={rotateLoad:Math.asin(.63*Math.sin(t*2*Math.PI))/(2*Math.PI),palmUp:w*.25,palmDown:1-.25*w,wristFlex:.25*w,wristCurl:.25,wristExtend:1-.25*w,reverseCurl:.75,triceps:(t+.5)%1}
-      const [base]=bodyScenes[id]
+      const [base]=visualPoses[id]
       const baseMark=mark.key==='shoulder'&&base==='curl'?{...mark,key:'upperarm'}:mark
       pose(base,baseMark,time[id]??(id===base||['neckTurn','neckTilt','armRaise','cross','elbowROM','external','fingerSpread','trunkTurn','sideBend','kneeHug','hipMarch','kneeExtend','sitStand','ankleRange','toeUp','pecStretch'].includes(id)?t:0))
       extra.apply(id,mark,t)
@@ -833,7 +1090,8 @@ function createMotionRig(scene,BODY){
         rotation(-elbow).multiply(upper).multiply(rotation(.76))
       if(armTurn){
         const twist=clip==='spread'?-1.34:.42+(clip==='roll'?1.24*wave:0)
-        lower.premultiply(rotation(0,0,-s*twist))
+        const axis=limb('hand').position.clone().applyQuaternion(lower).normalize()
+        lower.premultiply(new Q().setFromAxisAngle(axis,-s*twist))
       }
       worldRotation(limb('lowerarm'),lower)
       if(clip==='wrist'&&active)worldRotation(limb('hand'),rotation(0,-s*.54*wave).multiply(lower))
